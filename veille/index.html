@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Veille IE">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#e3120b">
+
+<title>Veille IE</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un quotidien de référence, calme et exigeant ; phrases courtes.
+   IDEA: la une d'un journal d'analyse : les lectures du jour numérotées par importance, puis « si tu as du temps ».
+   PICTURE: la colonne de lectures elle-même, grands numéros en marge, filets fins entre les articles.
+   COLOUR+TYPE: blanc, encre, rouge de une, ardoise ; Source Serif 4 pour les titres, Inter pour le texte.
+   LAYOUT: une colonne de lecture de 680px, onglet rouge en haut à gauche, navigation discrète en bas. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mut:light-dark(#5d6468,#9fb0b8);--line:light-dark(#e3e6e8,#26363e);--red:#e3120b;--slate:light-dark(#2e6f8e,#7fb6d1);--pale:light-dark(#e3ecf0,#1b2a31);--ok:light-dark(#137a5a,#5fd1a6);--bad:light-dark(#c0362c,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(80px + env(safe-area-inset-bottom));padding-top:env(safe-area-inset-top)}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.col{max-width:680px;margin:0 auto;padding:0 20px}
+.mut{color:var(--mut)}.sm{font-size:14px}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{padding-top:0;border-bottom:1px solid var(--line)}
+.mrow{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.tab{background:var(--red);color:#fff;font:700 22px/1 "Source Serif 4",serif;padding:18px 14px 10px;letter-spacing:-.01em}
+.score{display:flex;gap:14px;font-size:14px;font-weight:600;padding-bottom:8px;white-space:nowrap}
+.score span{display:inline-flex;align-items:center;gap:5px}.score .fl{color:var(--red)}
+.dateline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 0 12px}
+.dateline b{font:600 15px Inter}
+.prog{height:3px;background:var(--line);margin-bottom:-1px}.prog i{display:block;height:100%;background:var(--red);transition:width .6s}
+</style>
+<header class="mast"><div class="col">
+  <div class="mrow"><span class="tab">Veille</span><span class="score"><span class="fl"><svg class="i" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-5-5-7-5-12-3 2-5 5-5 8-1-1-2-2-2-4-2 2-2 5-2 8 0 4 3 7 7 7z"/></svg><span id="stk">0</span> j</span><span id="xp">0 XP</span></span></div>
+  <div class="dateline"><b id="date"></b><span class="sm mut" id="cnt"></span></div>
+</div><div class="col"><div class="prog"><i id="prog" style="width:0"></i></div></div></header>
+
+<style>
+main{padding-top:6px}.view{display:none}.view.on{display:block}
+.edito{font:500 20px/1.45 "Source Serif 4",serif;margin:22px 0 6px;text-wrap:pretty}
+.banner{background:var(--pale);padding:10px 14px;margin-top:18px;font-size:14px}.banner a{font-weight:600}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-top:2px solid var(--ink);margin-top:30px;padding-top:10px}
+.sh h2{font-size:26px}
+.it{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;padding:22px 0;border-bottom:1px solid var(--line);animation:rise .5s both;animation-delay:calc(var(--d)*70ms)}
+.num{font:700 44px/0.9 "Source Serif 4",serif;color:var(--red);padding-top:4px}
+.it.small .num{font-size:34px;color:var(--slate)}
+.kick{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:13px;font-weight:600;color:var(--mut)}
+.nat{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}.nat i{width:9px;height:9px;border-radius:50%}
+.it h3{font-size:clamp(21px,4.6vw,25px);margin:6px 0 4px}.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline;text-decoration-color:var(--red)}
+.src{font-size:14px;color:var(--mut);margin:0}
+.sum{margin:10px 0 0}.why{margin:8px 0 0;font-size:15px;color:var(--mut)}.why b{color:var(--ink)}
+details.cot{margin-top:12px;font-size:14px}details.cot summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--mut)}
+details.cot summary::-webkit-details-marker{display:none}
+.stamp{font:700 14px "Source Serif 4",serif;border:1.5px solid currentColor;padding:0 6px;border-radius:3px;color:var(--slate)}
+.stamp.warn{color:#b7791f}.stamp.bad{color:var(--bad)}
+.cotb{background:var(--pale);padding:10px 14px;margin-top:8px}.cotb ul{margin:6px 0 0;padding-left:18px}
+.nts{margin-top:10px;font-size:14px;color:var(--mut)}.nts a{color:var(--ink);font-weight:600;text-decoration-color:var(--line)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.lnk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);font-weight:600;font-size:15px;text-decoration:none}
+.go{min-height:44px;padding:0 16px;border:0;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px}
+.ok{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ok);font-weight:600;font-size:15px}
+.redo{border:0;background:none;color:var(--mut);text-decoration:underline;min-height:44px;font-size:14px}
+.ag{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.ag p{margin:0}
+.empty{padding:40px 0;color:var(--mut);text-align:center}
+</style>
+<main class="col">
+<section class="view" id="v-jour"></section>
+
+<style>
+.nh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px}
+.nh h2{font-size:32px}
+.qall{min-height:46px;padding:0 18px;border:0;background:var(--red);color:#fff;font-weight:600}
+.qall:disabled{opacity:.4;cursor:default}
+.srch{width:100%;min-height:46px;border:1px solid var(--line);padding:0 14px;background:var(--bg);font-size:16px;margin-top:16px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.tile{display:grid;gap:6px;text-align:left;border:0;padding:16px;background:color-mix(in srgb,var(--c) 10%,var(--bg));min-height:118px;animation:rise .4s both;animation-delay:calc(var(--d)*40ms)}
+.tile:hover{background:color-mix(in srgb,var(--c) 18%,var(--bg))}
+.tile b{font:700 19px/1.15 "Source Serif 4",serif}.tile .n{font:700 30px/1 "Source Serif 4",serif;color:var(--c)}
+.mb{height:4px;background:color-mix(in srgb,var(--c) 22%,var(--bg))}.mb i{display:block;height:100%;background:var(--c)}
+.tile small{font-size:13px;color:var(--mut)}
+.back{border:0;background:none;font-weight:600;min-height:44px;padding:0;display:inline-flex;gap:6px;align-items:center;margin-top:14px}
+.nt{padding:16px 0;border-bottom:1px solid var(--line)}.nt h3{font-size:20px;margin:2px 0 4px}.nt p{margin:4px 0}
+.dots{display:inline-flex;gap:3px;vertical-align:middle}.dots i{width:12px;height:4px;background:var(--line)}.dots i.f{background:var(--ok)}
+@media(max-width:380px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view" id="v-notions"></section>
+
+<style>
+.arc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:16px 0}
+.arc b{font:700 18px "Source Serif 4",serif}.arc:hover b{color:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:20px}
+.stats div{background:var(--bg);padding:14px 8px;text-align:center}.stats b{display:block;font:700 clamp(22px,6vw,30px) "Source Serif 4",serif}.stats span{font-size:12px;color:var(--mut)}
+@media(max-width:480px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="view" id="v-archives"></section>
+
+<style>
+.me h2{font-size:30px;margin-top:24px}.me h3{font-size:20px;margin:26px 0 6px}.me p{margin:6px 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0 0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font:700 26px/1 "Source Serif 4",serif;color:var(--red)}
+table.am{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.am td{padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}.am td:nth-child(odd){font:700 15px "Source Serif 4",serif;width:2em;color:var(--slate)}
+</style>
+<section class="view me" id="v-methode">
+  <h2>Méthode</h2>
+  <p class="mut">Comment cette veille est construite, chaque matin.</p>
+  <ol class="steps">
+    <li><div><b>Balayage.</b> Sources officielles (Élysée, Bercy, SGDSN, Commission, Conseil de l'UE, ONU, OTAN, autorités américaines et chinoises), agences et presse de référence (AFP, Reuters, Le Monde, Les Echos, Financial Times) et think tanks (IFRI, IRIS, FRS, IRSEM, ECFR, CSIS, Carnegie, ISW). Sept natures de conflit sont couvertes : armé, économique, juridique, informationnel et cognitif, cyber, normatif et technologique, hybride.</div></li>
+    <li><div><b>Sélection.</b> Une info n'entre que si elle éclaire un rapport de force : intérêts en jeu, leviers, dépendances, ce qui se dit officiellement et ce qui se joue officieusement.</div></li>
+    <li><div><b>Lecture intégrale.</b> Chaque article est lu en entier avant d'être résumé. Un article inaccessible (paywall, blocage) est écarté.</div></li>
+    <li><div><b>Cotation et recoupement.</b> Chaque contenu reçoit une cotation de l'Amirauté et, si possible, une seconde source indépendante. Seuls les contenus cotés A ou B en source, 1 ou 2 en crédibilité, sont retenus. Une opinion d'expert est signalée comme telle.</div></li>
+    <li><div><b>Classement.</b> Les lectures du jour sont ordonnées de la plus importante à la moins importante pour l'analyste. Les lectures complémentaires suivent la même logique de pertinence.</div></li>
+    <li><div><b>Contrôle de compréhension.</b> Après chaque lecture, un quiz court (QCM, réponse courte, vrai ou faux) vérifie le fait clé, le mécanisme et l'enjeu.</div></li>
+    <li><div><b>Capitalisation.</b> Les notions rencontrées sont classées par thème et révisées par répétition espacée : une notion bien sue revient après 1, 2, 4, 8 puis 16 jours.</div></li>
+    <li><div><b>Fond.</b> Quand l'actualité est moins dense, des lectures complémentaires (économistes, stratèges, théoriciens de l'information) relient l'actu aux grands textes.</div></li>
+  </ol>
+  <h3>La grille de l'Amirauté</h3>
+  <table class="am"><tr><td>A</td><td>Totalement fiable : institution, texte officiel</td><td>1</td><td>Confirmée par une autre source indépendante</td></tr><tr><td>B</td><td>Généralement fiable : agence, presse de référence, think tank</td><td>2</td><td>Probablement vraie</td></tr><tr><td>C</td><td>Plutôt fiable</td><td>3</td><td>Possiblement vraie, ou opinion</td></tr><tr><td>D</td><td>Pas toujours fiable</td><td>4</td><td>Douteuse</td></tr><tr><td>E</td><td>Peu sûre</td><td>5</td><td>Improbable</td></tr><tr><td>F</td><td>Fiabilité inconnue</td><td>6</td><td>Invérifiable</td></tr></table>
+  <h3>Répartition du travail</h3>
+  <p>La collecte, la lecture, la cotation et la préparation des questions sont faites chaque matin par Claude, l'assistant d'Anthropic, selon un cahier des charges que j'ai défini. L'apprentissage, la vérification et l'analyse sont les miens.</p>
+  <div class="stats" id="mStats"></div>
+</section>
+</main>
+
+<style>
+nav.nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav.nav div{max-width:680px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+nav.nav a{display:grid;justify-items:center;gap:2px;padding:9px 2px 10px;font-size:12px;font-weight:600;color:var(--mut);text-decoration:none}
+nav.nav a[aria-current=page]{color:var(--red)}
+</style>
+<nav class="nav" aria-label="Sections"><div>
+  <a href="#jour" data-v="jour"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 0 1-2-2zM17 8h3v10a2 2 0 0 1-2 2M8 8h5M8 12h5M8 16h3"/></svg>Aujourd'hui</a>
+  <a href="#notions" data-v="notions"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Notions</a>
+  <a href="#archives" data-v="archives"><svg class="i" viewBox="0 0 24 24"><path d="M3 4h18v4H3zM5 8v12h14V8M10 12h4"/></svg>Archives</a>
+  <a href="#methode" data-v="methode"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Méthode</a>
+</div></nav>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:10;background:var(--bg);overflow-y:auto;display:none;animation:rise .25s ease-out}.sheet.on{display:block}
+.shH{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;gap:14px;padding:10px 20px;border-bottom:1px solid var(--line);z-index:2}
+.shH button{width:44px;height:44px;border:0;background:none;font-size:26px;flex:none}
+.shH .pb{flex:1;height:3px;background:var(--line)}.shH .pb i{display:block;height:100%;background:var(--red);transition:width .3s}
+.shB{max-width:680px;margin:0 auto;padding:26px 20px 50px;display:grid;gap:12px}
+.shB h2{font-size:clamp(22px,5vw,28px);font-weight:600}
+.kind{font-size:13px;font-weight:600;color:var(--mut)}
+.opt{display:block;width:100%;text-align:left;min-height:54px;padding:12px 16px;border:1.5px solid var(--line);background:var(--bg);font-size:16px}
+.opt:hover:not(:disabled){border-color:var(--ink)}.opt.y{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--bg))}.opt.n{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--bg))}
+.vf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.in{width:100%;min-height:52px;border:1.5px solid var(--line);padding:10px 14px;background:var(--bg);font-size:17px}
+.fb{border-left:3px solid var(--red);padding:8px 14px;background:var(--pale);font-size:15px}
+.big{font:700 64px "Source Serif 4",serif;text-align:center;color:var(--red);margin:10px 0 0}
+.pri{min-height:50px;border:0;background:var(--ink);color:var(--bg);font-weight:600;width:100%}
+.sec2{min-height:46px;border:1.5px solid var(--line);background:none;font-weight:600;width:100%}
+</style>
+<div class="sheet" id="sh" role="dialog" aria-modal="true"><div class="shH"><button id="shX" aria-label="Fermer">×</button><div class="pb"><i id="shP" style="width:0"></i></div></div><div class="shB" id="shB"></div></div>
+
+<script>
+{
+const NAT={arme:["Armé","#d64545"],eco:["Économique","#2b3fe0"],jur:["Juridique","#7a4cc2"],info:["Informationnel et cognitif","#e08a00"],cyber:["Cyber","#0f9b8e"],norm:["Normatif et technologique","#3a86c8"],hyb:["Hybride","#6b7186"]};
+const THEMES=Object.assign({},NAT,{methode:["Méthodes d'analyse","#2e6f8e"],pensee:["Penseurs et théories","#b5651d"]});
+const COUR={guerre:"Guerre économique",compet:"Compétitivité",secu:"Sécurité économique",diplo:"Diplomatie économique"};
+const FIA={A:"source totalement fiable",B:"source généralement fiable",C:"source plutôt fiable",D:"source pas toujours fiable",E:"source peu sûre",F:"fiabilité inconnue"},CRE={1:"info confirmée",2:"info probablement vraie",3:"info possible ou opinion",4:"info douteuse",5:"info improbable",6:"info invérifiable"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const fmt=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const pd=s=>{const[a,b,c]=String(s).split("-").map(Number);return new Date(a,(b||1)-1,c||1)};
+const add=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return fmt(d)};
+const TODAY=()=>fmt(new Date());
+const long=s=>{const t=pd(s).toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});return t.charAt(0).toUpperCase()+t.slice(1)};
+const short=s=>pd(s).toLocaleDateString("fr-FR",{day:"numeric",month:"short"});
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const url=u=>/^https:\/\//.test(u||"")?u:"";
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+function lev(a,b){if(!a.length)return b.length;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]}
+function match(ans,list){const a=norm(ans);if(!a)return false;return(list||[]).some(x=>{const b=norm(x);if(!b)return false;if(a===b)return true;if(b.length>=4&&(a.includes(b)||(b.includes(a)&&a.length>=b.length*.6)))return true;return lev(a,b)<=Math.floor(b.length/6)})}
+const ICO={check:'<path d="M5 12l5 5 9-11"/>',ext:'<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',back:'<path d="M15 18l-6-6 6-6"/>'};
+const ico=k=>`<svg class="i" viewBox="0 0 24 24">${ICO[k]}</svg>`;
+
+/* ---------- état ---------- */
+const LS="briefIE.v1";
+const blank=()=>({v:2,xp:0,days:{},done:{},notions:{},mine:[],qOk:0,qN:0,updated:0});
+let S=blank();try{const r=localStorage.getItem(LS);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){}
+let ref=null,busy=false,again=false,tm=null,BRIEFS=[],cur=null;
+function save(){S.updated=Date.now();try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}if(ref){clearTimeout(tm);tm=setTimeout(flush,900)}}
+async function flush(){if(!ref)return;if(busy){again=true;return}busy=true;try{await ref.set(JSON.parse(JSON.stringify(S)))}catch(e){}busy=false;if(again){again=false;flush()}}
+function gain(x){S.xp+=x;S.days[TODAY()]=(S.days[TODAY()]||0)+x}
+function streak(){let d=TODAY(),n=0;if(!S.days[d])d=add(d,-1);while(S.days[d]){n++;d=add(d,-1)}return n}
+const nid=t=>"n_"+norm(t).replace(/ /g,"-").slice(0,48);
+const themeOf=n=>THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:"eco";
+
+/* un brief, quelle que soit sa version, devient : lectures classées + compléments */
+function shape(B){const feed=Array.isArray(B.lectures)?B.lectures.map((a,i)=>({k:"a"+i,a})):[...(B.lire||[]).map((a,i)=>({k:"l"+i,a})),...(B.regarder||[]).map((a,i)=>({k:"r"+i,a:Object.assign({format:"Vidéo"},a)}))];
+  const comp=(B.complements||[]).map((a,i)=>({k:"c"+i,a}));return{feed,comp,all:feed.concat(comp)}}
+function absorb(B){let ch=false;const {all}=shape(B);const list=(B.notions||[]).concat(...all.map(x=>Array.isArray(x.a.notions)?x.a.notions:[]));
+  list.forEach(n=>{if(!n||!n.terme)return;const id=nid(n.terme);if(S.notions[id])return;S.notions[id]={terme:String(n.terme),def:String(n.def||""),ex:String(n.exemple||""),nat:n.nat,theme:n.theme,alias:Array.isArray(n.alias)?n.alias.map(String):[],date:B.date,b:0,due:B.date};ch=true});if(ch)save()}
+const dk=(B,k)=>B.date+":"+k;
+
+/* ---------- aujourd'hui ---------- */
+function cot(a){const f=String(a.fiabilite||"").toUpperCase().slice(0,1),c=String(a.credibilite||"").slice(0,1);if(!f||!c)return"";
+  const cls="AB".includes(f)&&+c<=2?"":"ABC".includes(f)&&+c<=3?"warn":"bad",rc=(a.recoupe||[]).filter(r=>r&&r.source);
+  return `<details class="cot"><summary><span class="stamp ${cls}">${esc(f+c)}</span>${esc(FIA[f]||"")}, ${esc(CRE[c]||"")}${a.opinion?" · opinion d'expert":""}</summary><div class="cotb">${esc(a.qualif)}${rc.length?`<ul>${rc.map(r=>`<li>Recoupé par ${url(r.url)?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)}</li>`).join("")}</ul>`:""}</div></details>`}
+function itemHTML(B,x,i,small){const a=x.a,res=S.done[dk(B,x.k)],hasQ=Array.isArray(a.quiz)&&a.quiz.length,u=url(a.url);
+  const kick=[NAT[a.nat]?`<span class="nat"><i style="background:${NAT[a.nat][1]}"></i>${NAT[a.nat][0]}</span>`:"",COUR[a.courant]?esc(COUR[a.courant]):"",a.format?esc(a.format):"",a.type&&small?esc(a.type):""].filter(Boolean).join("<span>·</span>");
+  const src=small?[a.auteur,a.annee].filter(Boolean).map(esc).join(", "):[a.source,a.date_pub,a.quand,a.duree].filter(Boolean).map(esc).join(" · ");
+  const nts=(a.notions||[]).filter(n=>n&&n.terme);
+  return `<article class="it${small?" small":""}" style="--d:${i}"><div class="num">${i+1}</div><div>
+  <div class="kick">${kick}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h3><p class="src">${src}</p>
+  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${cot(a)}
+  ${nts.length?`<p class="nts">Notions ajoutées : ${nts.map(n=>`<a href="#notions" data-nt="${esc(nid(n.terme))}">${esc(n.terme)}</a>`).join(", ")}</p>`:""}
+  <div class="act">${u?`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${small?"Ouvrir":a.format&&a.format!=="Article"?"Écouter ou regarder":"Lire l'article"} ${ico("ext")}</a>`:""}
+  ${res?`<span class="ok">${ico("check")} ${res.n?`Compris · ${res.s}/${res.n}`:"Fait"}</span>${hasQ?`<button class="redo" data-q="${x.k}">refaire le quiz</button>`:""}`:`<button class="go" data-q="${x.k}">${hasQ?"J'ai lu · quiz":"Marquer comme lu"}</button>`}</div></div></article>`}
+function renderJour(){const V=$("#v-jour"),B=cur;
+  $("#stk").textContent=streak();$("#xp").textContent=S.xp+" XP";
+  if(!B){$("#date").textContent=long(TODAY());$("#cnt").textContent="";$("#prog").style.width="0";V.innerHTML=`<p class="empty">Ta veille arrive ici chaque matin vers 7 h.</p>`;return}
+  const {feed,comp}=shape(B),d=feed.filter(x=>S.done[dk(B,x.k)]).length;
+  $("#date").textContent=long(B.date);$("#cnt").textContent=`${d} lecture${d>1?"s":""} sur ${feed.length}`;$("#prog").style.width=(feed.length?d/feed.length*100:0)+"%";
+  V.innerHTML=(B.date!==TODAY()?`<div class="banner">Tu consultes la veille du ${esc(short(B.date))}. ${BRIEFS[0]&&BRIEFS[0]!==B?`<a href="#jour" id="toNew">Revenir à la plus récente</a>`:""}</div>`:"")+
+  (B.edito?`<p class="edito">${esc(B.edito)}</p>`:"")+
+  `<div class="sh"><h2>Les lectures du jour</h2><span class="sm mut">par ordre d'importance</span></div>`+feed.map((x,i)=>itemHTML(B,x,i,false)).join("")+
+  (comp.length?`<div class="sh"><h2>Si tu as du temps</h2><span class="sm mut">lectures de fond</span></div>`+comp.map((x,i)=>itemHTML(B,x,i,true)).join(""):"")+
+  ((B.agenda||[]).length?`<div class="sh"><h2>À venir</h2></div>`+B.agenda.map(g=>`<div class="ag"><b>${esc(g.date)}</b><div><p>${url(g.url)?`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.evenement)}</a>`:esc(g.evenement)}</p><p class="sm mut">${esc(g.pourquoi)}</p></div></div>`).join(""):"");
+  const t=$("#toNew");if(t)t.onclick=e=>{e.preventDefault();cur=BRIEFS[0];renderAll();window.scrollTo(0,0)}}
+$("#v-jour").onclick=e=>{const b=e.target.closest("[data-q]"),n=e.target.closest("[data-nt]");
+  if(n){const id=n.dataset.nt;if(S.notions[id]){openTheme=themeOf(S.notions[id]);focusN=id}return}
+  if(!b||!cur)return;const B=cur,x=shape(B).all.find(i=>i.k===b.dataset.q);if(!x)return;const qs=(x.a.quiz||[]).filter(q=>q&&q.q),k=dk(B,x.k);
+  if(!qs.length){if(!S.done[k]){gain(5);S.done[k]={s:0,n:0,xp:5};save();renderAll()}return}
+  runQuiz(x.a.titre,qs,(s,xp)=>{const prev=S.done[k],bonus=prev?0:xp+5;if(bonus)gain(bonus);S.done[k]={s,n:qs.length,xp:prev?prev.xp:bonus};save();renderAll();return bonus})};
+
+/* ---------- quiz ---------- */
+const sh=$("#sh"),shB=$("#shB");
+function open(h,p){shB.innerHTML=h;$("#shP").style.width=p+"%";sh.classList.add("on");sh.scrollTop=0;document.body.style.overflow="hidden"}
+function close(){sh.classList.remove("on");document.body.style.overflow=""}
+$("#shX").onclick=close;document.addEventListener("keydown",e=>{if(e.key==="Escape"&&sh.classList.contains("on"))close()});
+function runQuiz(title,qs,end,each){let i=0,s=0;
+  const after=(ok,why,good)=>{if(ok)s++;S.qN++;if(ok)S.qOk++;if(each)each(qs[i],ok);
+    $("#fb").innerHTML=`<div class="fb"><b>${ok?"Juste.":"Pas tout à fait."}</b> ${good&&!ok?`Réponse attendue : <b>${esc(good)}</b>. `:""}${esc(why||"")}</div>${!ok&&qs[i].type==="court"?`<button class="sec2" id="ovr" style="margin-top:10px">Ma réponse était juste, la compter</button>`:""}<button class="pri" id="nx" style="margin-top:10px">${i+1<qs.length?"Question suivante":"Voir le résultat"}</button>`;
+    $("#nx").onclick=()=>{i++;step()};$("#nx").focus();const o=$("#ovr");if(o)o.onclick=()=>{s++;S.qOk++;if(each)each(qs[i],true);o.remove();$("#fb .fb b").textContent="Compté juste."}};
+  const step=()=>{if(i>=qs.length){const got=end(s,s*10);open(`<p class="kind">${esc(title)}</p><p class="big">${s}/${qs.length}</p><p class="mut" style="text-align:center;margin:0">${got?`+${got} XP`:"Déjà validé : ta mémoire, elle, a gagné."}</p><button class="pri" id="qe" style="margin-top:16px">Continuer ma lecture</button>`,100);$("#qe").onclick=close;return}
+    const q=qs[i],t=q.type||"qcm",lab={qcm:"QCM",court:"Réponse courte",vf:"Vrai ou faux"}[t]||"QCM";let body;
+    if(t==="court")body=`<form id="cf"><input class="in" id="ca" autocomplete="off" placeholder="Ta réponse, en quelques mots"><button class="pri" style="margin-top:10px">Valider</button></form>`;
+    else if(t==="vf")body=`<div class="vf"><button class="opt" data-v="1">Vrai</button><button class="opt" data-v="0">Faux</button></div>`;
+    else body=shuf((q.choix||[]).map((c,k)=>[c,k])).map(c=>`<button class="opt" data-k="${c[1]}">${esc(c[0])}</button>`).join("");
+    open(`<p class="kind">${esc(title)} · ${lab} · ${i+1}/${qs.length}</p><h2>${esc(q.q)}</h2>${body}<div id="fb"></div>`,i/qs.length*100);
+    if(t==="court"){const f=$("#cf");$("#ca").focus();f.onsubmit=e=>{e.preventDefault();const v=$("#ca").value;if(!v.trim())return;$("#ca").disabled=true;f.querySelector("button").remove();const acc=q.reponses||[];after(match(v,acc),q.explication,acc[0])}}
+    else shB.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{let ok;
+      if(t==="vf"){ok=(b.dataset.v==="1")===!!q.vrai;shB.querySelectorAll(".opt").forEach(o=>{o.disabled=true;if((o.dataset.v==="1")===!!q.vrai)o.classList.add("y")})}
+      else{const g=+(q.bonne||0);ok=+b.dataset.k===g;shB.querySelectorAll(".opt").forEach(o=>{o.disabled=true;if(+o.dataset.k===g)o.classList.add("y")})}
+      if(!ok)b.classList.add("n");after(ok,q.explication,"")})};step()}
+
+/* ---------- notions ---------- */
+let openTheme=null,focusN=null;const INT=[1,2,4,8,16,32];
+function notionQuiz(entries,title){if(!entries.length)return;const d=TODAY();const pool=Object.entries(S.notions);
+  let pick=shuf(entries.filter(([,n])=>n.due<=d));if(pick.length<8)pick=pick.concat(shuf(entries.filter(([,n])=>n.due>d)).sort((a,b)=>a[1].b-b[1].b));pick=pick.slice(0,8);
+  const qs=pick.map(([id,n],k)=>{const others=shuf(pool.filter(([o])=>o!==id)).slice(0,3);
+    if(others.length>=2&&k%2===0)return{type:"qcm",q:`Quelle notion correspond à : « ${n.def} »`,choix:[n.terme,...others.map(o=>o[1].terme)],bonne:0,explication:n.ex,_id:id};
+    return{type:"court",q:`Quel terme désigne : « ${n.def} »`,reponses:[n.terme,...(n.alias||[])],explication:n.ex,_id:id}});
+  runQuiz(title,qs,(s,xp)=>{const x=Math.round(xp/2);gain(x);save();renderAll();return x},(q,ok)=>{const n=S.notions[q._id];if(!n)return;n.b=ok?Math.min(n.b+1,5):0;n.due=add(TODAY(),ok?INT[Math.max(n.b-1,0)]:1)})}
+function renderNotions(){const V=$("#v-notions"),all=Object.entries(S.notions),d=TODAY(),q=V.querySelector("#nq"),t=q?norm(q.value):"";
+  const ntHTML=([id,n])=>`<div class="nt" id="${esc(id)}"><span class="dots" title="Maîtrise ${n.b}/5">${[1,2,3,4,5].map(k=>`<i class="${k<=n.b?"f":""}"></i>`).join("")}</span> <span class="sm mut">${n.date?esc(short(n.date)):""}</span><h3>${esc(n.terme)}</h3><p>${esc(n.def)}</p>${n.ex?`<p class="sm mut">${esc(n.ex)}</p>`:""}</div>`;
+  if(openTheme){const T=THEMES[openTheme],L=all.filter(([,n])=>themeOf(n)===openTheme).sort((a,b)=>a[1].terme.localeCompare(b[1].terme,"fr"));
+    V.innerHTML=`<button class="back" id="nBack">${ico("back")} Tous les thèmes</button><div class="nh"><h2 style="color:${T[1]}">${esc(T[0])}</h2><button class="qall" id="nTQ" ${L.length?"":"disabled"}>Quiz de ce thème</button></div><p class="sm mut">${L.length} notion${L.length>1?"s":""} · ${L.filter(([,n])=>n.due<=d).length} à réviser aujourd'hui</p>${L.map(ntHTML).join("")||`<p class="empty">Aucune notion dans ce thème pour l'instant.</p>`}`;
+    $("#nBack").onclick=()=>{openTheme=null;renderNotions();window.scrollTo(0,0)};$("#nTQ").onclick=()=>notionQuiz(L,"Quiz · "+T[0]);
+    if(focusN){const el=document.getElementById(focusN);focusN=null;if(el)setTimeout(()=>el.scrollIntoView({block:"center"}),50)}return}
+  const due=all.filter(([,n])=>n.due<=d).length;
+  V.innerHTML=`<div class="nh"><div><h2>Notions</h2><p class="sm mut" style="margin:4px 0 0">${all.length} notion${all.length>1?"s":""} · ${due} à réviser aujourd'hui</p></div><button class="qall" id="nAll" ${all.length?"":"disabled"}>Quiz général</button></div>
+  <input class="srch" id="nq" type="search" placeholder="Chercher une notion…" aria-label="Chercher une notion" value="${esc(q?q.value:"")}">
+  <div id="nRes">${t?all.filter(([,n])=>norm(n.terme+" "+n.def).includes(t)).map(ntHTML).join("")||`<p class="empty">Aucune notion ne correspond.</p>`:`<div class="tiles">${Object.entries(THEMES).map(([k,T],i)=>{const L=all.filter(([,n])=>themeOf(n)===k),m=L.length?L.reduce((s,[,n])=>s+n.b,0)/(L.length*5):0;return `<button class="tile" data-t="${k}" style="--c:${T[1]};--d:${i}"><span class="n">${L.length}</span><b>${esc(T[0])}</b><span class="mb"><i style="width:${Math.round(m*100)}%"></i></span><small>${L.length?`${Math.round(m*100)} % maîtrisé`:"vide pour l'instant"}</small></button>`}).join("")}</div>`}</div>`;
+  const inp=$("#nq");inp.oninput=()=>{const pos=inp.selectionStart;renderNotions();const n2=$("#nq");n2.focus();try{n2.setSelectionRange(pos,pos)}catch(e){}};
+  $("#nAll").onclick=()=>notionQuiz(all,"Quiz général");
+  V.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{openTheme=b.dataset.t;renderNotions();window.scrollTo(0,0)})}
+
+/* ---------- archives et méthode ---------- */
+function renderArch(){const V=$("#v-archives");const acc=S.qN?Math.round(S.qOk/S.qN*100):0,nd=Object.keys(S.done).length,nn=Object.keys(S.notions).length,ad=Object.keys(S.days).length;
+  const st=`<div class="stats"><div><b>${streak()}</b><span>jours d'affilée</span></div><div><b>${nd}</b><span>lectures validées</span></div><div><b>${nn}</b><span>notions</span></div><div><b>${acc} %</b><span>bonnes réponses</span></div></div>`;
+  $("#mStats").innerHTML=`<div><b>${ad}</b><span>jours de veille</span></div><div><b>${nd}</b><span>lectures validées</span></div><div><b>${nn}</b><span>notions</span></div><div><b>${acc} %</b><span>bonnes réponses</span></div>`;
+  V.innerHTML=`<div class="nh"><h2>Archives</h2></div>${st}<div style="margin-top:10px">${BRIEFS.length?BRIEFS.map((B,k)=>{const {feed}=shape(B),d=feed.filter(x=>S.done[dk(B,x.k)]).length;return `<button class="arc" data-a="${k}"><span><b>${esc(long(B.date))}</b><br><span class="sm mut">${esc(String(B.edito||"").slice(0,120))}${String(B.edito||"").length>120?"…":""}</span></span><span class="sm" style="font-weight:600">${d}/${feed.length}</span></button>`}).join(""):`<p class="empty">Tes anciennes veilles s'afficheront ici.</p>`}</div>`;
+  V.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{cur=BRIEFS[+b.dataset.a];location.hash="jour";renderAll();window.scrollTo(0,0)})}
+
+function renderAll(){renderJour();renderNotions();renderArch()}
+const VIEWS=["jour","notions","archives","methode"];
+function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:"jour";VIEWS.forEach(x=>$("#v-"+x).classList.toggle("on",x===v));document.querySelectorAll("nav.nav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});if(v==="notions")renderNotions();window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);renderAll();route();
+
+(async()=>{
+  try{const r=await fetch("../briefs/index.json",{cache:"no-store"});if(!r.ok)throw 0;
+    const dates=(await r.json()).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse().slice(0,90);
+    const got=await Promise.all(dates.map(d=>fetch("../briefs/"+d+".json").then(x=>x.ok?x.json():null).catch(()=>null)));
+    BRIEFS=got.filter(b=>b&&b.date).sort((a,b)=>a.date<b.date?1:-1);BRIEFS.forEach(absorb);cur=BRIEFS[0]||null;renderAll()}
+  catch(e){renderAll()}
+  })();
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&BRIEFS[0]&&BRIEFS[0].date!==TODAY())location.reload()});
+}
+</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+</body>
+</html>
