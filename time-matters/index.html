@@ -113,6 +113,7 @@ main{max-width:600px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 <section id="vDay">
  <div id="nowBox"></div>
  <div id="cards"></div>
+ <div class="meals" id="meals"></div>
  <div class="nut" id="nut"></div>
  <p class="note" id="dayNote"></p>
 
@@ -135,6 +136,33 @@ main{max-width:600px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .gap{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;margin:-2px 0 6px;cursor:pointer}
 .gap span{grid-column:2;font-size:13px;font-weight:600;color:var(--dim);padding:6px 14px;border-left:2px dashed var(--line);margin-left:20px}
 .empty{padding:30px 20px;color:var(--dim);text-align:center}
+.meals{margin:16px 16px 0;background:var(--card);border-radius:20px;padding:12px 12px 10px;box-shadow:var(--sh)}
+.meals .mh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:0 4px 8px;font-size:15px}
+.meals .mh span{font-size:12px;color:var(--dim);font-weight:600;display:flex;align-items:center;gap:4px}
+.ml{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:6px}
+.ml button{display:flex;flex-direction:column;align-items:center;padding:6px 2px;min-height:56px;background:color-mix(in srgb,var(--meal) 13%,transparent);border-radius:14px;line-height:1.15}
+.ml button b{font-size:17px;font-variant-numeric:tabular-nums}.ml button span{font-size:12px;color:var(--dim);font-weight:600}
+.ml button.done{opacity:.55}
+.bx{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tag{display:inline-flex;vertical-align:middle;margin-left:6px;color:var(--dim)}
+.it.lift{opacity:.25;animation:none}
+.ghost{position:fixed;z-index:50;margin:0;pointer-events:none;animation:none!important;transform:scale(1.03);filter:drop-shadow(0 14px 24px rgba(20,30,80,.28))}
+.ghost .bx{border-color:var(--c)}.ghost time{color:var(--c)!important;background:var(--card);border-radius:8px;padding:2px 4px}
+.ghost.nope .bx{border-color:var(--bad)}.ghost.nope small{color:var(--bad)}
+.gap{cursor:pointer}
+.warncard{border:2px solid color-mix(in srgb,var(--bad) 35%,transparent)}
+.outrow{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.outrow b{flex:1;font-size:15px;min-width:120px}.outrow button{min-height:40px;padding:0 10px;font-size:14px}
+.outrow .ic{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}.outrow .ic svg{width:18px;height:18px}
+.step{display:flex;align-items:center;gap:6px}.step button{width:56px;padding:0}.step b{flex:1;text-align:center;font-size:16px;white-space:nowrap}
+.hint{font-size:13px;color:var(--dim);margin:10px 0 0;display:block}.hint svg{vertical-align:-2px}
+.shift{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}.shift button{flex:1;min-width:58px;padding:0 6px}
+.shift button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.adv2{margin-top:12px;background:color-mix(in srgb,var(--lecture) 14%,transparent);border-radius:14px;padding:10px 12px;font-size:14px}
+.adv2.bad{background:color-mix(in srgb,var(--bad) 13%,transparent)}
+.choice{display:grid;gap:8px}.choice button{height:auto;text-align:left;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.choice b{font-size:16px}.choice span{font-size:13px;color:var(--dim);font-weight:500}
+button:disabled{opacity:.45}
 .small-acts{display:flex;gap:10px;margin:14px 16px 0}.small-acts button{flex:1;background:var(--card);box-shadow:var(--sh)}
 </style>
  <div class="tl" id="tlBox"><h2>Ton programme <small id="tlCount"></small></h2><div id="tl"></div></div>
@@ -292,7 +320,7 @@ const K={
  pro:{cat:'pro',t:'Projet pro',s:'Association, avenir',tip:'Carnet ouvert : une question, une décision, une prochaine action.'},
  gym:{cat:'gym',t:'Salle',s:'Séance, trajet compris',tip:'Fin d’après-midi : force et température du corps proches de leur pic, et la séance se termine au moins 3 h avant le coucher.'},
  snackG:{cat:'meal',t:'Collation post-séance',s:'',tip:'Vise ~400 kcal et 35 g de protéines dans l’heure qui suit la séance.',kcal:400,p:35},
- snack:{cat:'meal',t:'Collation',s:'',tip:'Vise ~400 kcal et 35 g de protéines pour tenir jusqu’au dîner.',kcal:400,p:35},
+ snack:{cat:'meal',t:'Goûter',s:'',tip:'Vise ~400 kcal et 35 g de protéines pour tenir jusqu’au dîner.',kcal:400,p:35},
  walk:{cat:'walk',t:'Marche',s:'Dehors, à la lumière',tip:'Jour sans salle : 45 minutes de marche, idéalement à la lumière de fin d’après-midi.'},
  dinner:{cat:'meal',t:'Dîner',s:'',tip:'Vise ~700 kcal et 40 g de protéines, au moins 2 h 30 avant de te coucher.',kcal:700,p:40},
  free:{cat:'free',t:'Temps libre',s:'',tip:'Guitare, amis, repos : ça fait partie du plan.'},
@@ -302,36 +330,94 @@ const K={
 const GOALS=[['atlas','Atlas'],['russe','Russe'],['lecture','Lecture'],['veille','Veille IE'],['gym','Salle'],['pro','Projet pro']];
 const S={set:clone(DEF),days:{},cur:today(),view:'day'};
 
-/* ---------- planning engine ---------- */
-function build(date,W,B,s,lvl){
- const g=dow(date),gym=s.gymDays.includes(g),pro=s.proDays.includes(g);
- const atlas=lvl>=1?Math.max(60,s.atlas-30):s.atlas,veille=lvl>=2?Math.min(20,s.veille):s.veille,lect=lvl>=3?Math.min(45,s.lecture):s.lecture,pause=lvl>=1?0:10;
- const b=[];let t=W;
- const add=(k,d)=>{const c=K[k];b.push({id:k,cat:c.cat,title:c.t,sub:c.s,tip:c.tip,kcal:c.kcal||0,p:c.p||0,start:t,dur:d,done:false});t+=d};
- const until=to=>{if(to-t>=20){add('free',to-t);b[b.length-1].id='free'+b.length}else if(to>t)t=to};
- add('wake',15);add('breakfast',25);add('atlas',atlas);if(pause)add('pause',pause);add('russe',s.russe);
- until(Math.max(735,W+210));add('lunch',40);add('veille',veille);if(pro)add('pro',30);
- if(gym){until(Math.min(Math.max(s.gymTime,W+360),B-270));add('gym',90);add('snackG',15)}
- else{until(Math.max(990,W+330));add('snack',15);add('walk',45)}
- until(Math.min(Math.max(1170,W+600),B-150));add('dinner',40);
- const rs=B-20-lect;if(t>rs&&lvl<3)return null;
- until(rs);add('lecture',lect);add('wind',20);
- return{blocks:b,warn:t>B+1?'over':lvl>0?'short':null};
+/* ---------- planning engine ----------
+ Blocs FIXES : lever, repas, salle/marche, lecture, coucher, imprévus, et tout bloc que tu as placé toi-même.
+ Blocs FLEXIBLES : Atlas, pause, russe, veille, projet pro. Ils se replacent seuls dans les trous,
+ dans leur ordre, sans jamais toucher un repas. */
+const ORD=Object.keys(K);
+const FIXCATS=['meal','wake','wind','lecture','gym','walk','other'];
+const HARD=b=>b.cat==='meal'||b.cat==='wake'||b.cat==='wind'||b.cat==='other'||b.done;
+function blk(k,start,dur){const c=K[k];return{id:k,key:k,cat:c.cat,title:c.t,sub:c.s,tip:c.tip,kcal:c.kcal||0,p:c.p||0,start,dur,done:false,fixed:FIXCATS.includes(c.cat),ord:ORD.indexOf(k)}}
+const r5=m=>Math.round(m/5)*5;
+function mealPlan(date,W,B){
+ const s=S.set,gymDay=s.gymDays.includes(dow(date)),bf=W+15;
+ const L=r5(Math.max(735,bf+210));                    // déjeuner vers 12 h 15, au moins 3 h 30 après le petit-déj
+ let D=r5(Math.min(Math.max(1170,L+330),B-150));       // dîner vers 19 h 30, au moins 2 h 30 avant le coucher
+ if(D<L+240)D=L+240;                                   // jamais moins de 4 h entre déjeuner et dîner
+ let G=null;if(gymDay){G=r5(Math.min(Math.max(s.gymTime,L+150),D-195));if(G<L+120)G=null}
+ const SN=G!=null?G+90:r5(Math.min(Math.max((L+40+D)/2-10,L+150),D-120));
+ return{bf,L,SN,D,G,gymDay};
 }
-function generate(date,W,B){for(let l=0;l<4;l++){const r=build(date,W,B,S.set,l);if(r)return r}}
 function makeDay(date,W,B,old){
- const r=generate(date,W,B),ob=old&&old.blocks||[];
- const done=new Set(ob.filter(b=>b.done).map(b=>b.id));r.blocks.forEach(b=>{if(done.has(b.id))b.done=true});r.blocks.push(...ob.filter(b=>b.cat==='other'));
- return{date,wake:W,bedPlan:B,wakeOk:old?!!old.wakeOk:false,quality:old?old.quality??null:null,bed:old?old.bed??null:null,warn:r.warn,blocks:r.blocks};
+ const s=S.set,m=mealPlan(date,W,B),pro=s.proDays.includes(dow(date));
+ const b=[blk('wake',W,15),blk('breakfast',m.bf,25),blk('lunch',m.L,40),blk('dinner',m.D,40)];
+ if(m.G!=null)b.push(blk('gym',m.G,90),blk('snackG',m.SN,15));else b.push(blk('snack',m.SN,15),blk('walk',m.SN+15,45));
+ b.push(blk('lecture',B-20-s.lecture,s.lecture),blk('wind',B-20,20));
+ const fl=[['atlas',s.atlas],['pause',10],['russe',s.russe],['veille',s.veille]];if(pro)fl.push(['pro',30]);
+ fl.forEach(([k,du])=>{const x=blk(k,null,du);b.push(x)});
+ const ob=old&&old.blocks||[];const done=new Set(ob.filter(x=>x.done).map(x=>x.key||x.id));
+ b.forEach(x=>{if(done.has(x.key))x.done=true});
+ ob.filter(x=>x.cat==='other').forEach(x=>b.push(Object.assign({},x)));
+ const d={date,wake:W,bedPlan:B,wakeOk:old?!!old.wakeOk:false,quality:old?old.quality??null:null,bed:old?old.bed??null:null,blocks:b,v:2};
+ reflow(d,W);return d;
 }
+function normalize(d){
+ if(!d||!Array.isArray(d.blocks)||d.v===2)return d;
+ d.blocks=d.blocks.filter(b=>b.cat!=='free').map((b,i)=>{const key=b.key||(K[b.id]?b.id:String(b.id).replace(/\d+$/,''));
+  return Object.assign(b,{key,id:b.cat==='other'?b.id:key,fixed:FIXCATS.includes(b.cat),ord:ORD.indexOf(key)>=0?ORD.indexOf(key):50+i})});
+ d.v=2;return d;
+}
+const limitOf=d=>{const c=d.blocks.filter(b=>(b.cat==='lecture'||b.cat==='wind')&&b.start!=null&&b.fixed).map(b=>b.start);return c.length?Math.min(...c):d.bedPlan};
+const fromNow=d=>d.date===today()?Math.max(d.wake,Math.ceil(nowMin()/5)*5):d.wake;
+function reflow(d,from){
+ from=Math.max(d.wake,from??fromNow(d));const lim=limitOf(d);
+ const rest=d.blocks.filter(b=>!b.fixed&&!b.done&&(b.start==null||b.start>=from||b.out)).sort((a,b)=>a.ord-b.ord);
+ const occ=d.blocks.filter(b=>!rest.includes(b)&&b.start!=null);
+ rest.forEach(b=>{b.start=null;b.out=true});
+ // remplit chaque trou, dans l'ordre de la journée, avec le premier bloc prioritaire qui y tient
+ let s=from,last=null;
+ for(let i=0;i<400&&rest.length&&s<lim;i++){
+  const hit=occ.find(f=>f.start<=s&&f.start+f.dur>s);if(hit){s=hit.start+hit.dur;last=null;continue}
+  const nxt=occ.filter(f=>f.start>s).reduce((m,f)=>Math.min(m,f.start),lim),gap=Math.min(nxt,lim)-s;
+  const b=rest.find(x=>x.dur<=gap&&(x.key!=='pause'||last==='atlas'));
+  if(!b){s=nxt;last=null;continue}
+  b.start=s;b.out=false;occ.push(b);rest.splice(rest.indexOf(b),1);s+=b.dur;last=b.key;
+ }
+ // une pause qui n'a pas pu suivre l'Atlas n'a plus de sens : on la retire de l'affichage
+ d.blocks.forEach(b=>{if(b.key==='pause'&&b.start==null)b.out=false});
+}
+// libère les blocs « souples » (salle, marche, lecture, blocs placés à la main) recouverts par b
+function displaceSoft(d,b){const moved=[];
+ d.blocks.forEach(x=>{if(x===b||x.start==null||HARD(x)||x.cat==='wind')return;
+  if(x.start<b.start+b.dur&&x.start+x.dur>b.start){x.fixed=false;x.pinned=false;x.start=null;moved.push(x.title)}});return moved}
+// cherche le créneau libre le plus proche de T (ni repas, ni lever/coucher, ni imprévu, ni bloc fait)
+function settle(d,b,T){
+ const hard=d.blocks.filter(x=>x!==b&&x.start!=null&&HARD(x));const w=d.blocks.find(x=>x.cat==='wind');const end=w?w.start:d.bedPlan;
+ const hitAt=s=>hard.find(x=>x.start<s+b.dur&&x.start+x.dur>s);const fits=s=>s>=d.wake&&s+b.dur<=end&&!hitAt(s);
+ T=r5(T);if(fits(T))return{s:T};const blocker=hitAt(T);
+ for(let k=5;k<=720;k+=5){if(fits(T+k))return{s:T+k,by:blocker};if(fits(T-k))return{s:T-k,by:blocker}}
+ return null;
+}
+const placed=d=>d.blocks.filter(b=>b.start!=null).sort((a,b)=>a.start-b.start||a.ord-b.ord);
 const has=d=>!!(d&&d.blocks&&d.blocks.length);
-const sorted=d=>d.blocks.slice().sort((a,b)=>a.start-b.start);
+const sorted=placed;
 const endOf=d=>{const w=d.blocks.find(b=>b.cat==='wind');return w?w.start+w.dur:d.bedPlan};
 const wakeFor=bed=>c=>bed+S.set.lat+c*90-1440;
 const isGoal=b=>GOALS.some(g=>g[0]===b.cat);
 const real=b=>b.cat!=='free'&&b.cat!=='pause';
 const score=d=>{if(!has(d))return null;const g=d.blocks.filter(isGoal);return g.length?Math.round(g.filter(b=>b.done).length/g.length*100):0};
-const subOf=b=>b.sub!=null?b.sub:(K[b.id]&&K[b.id].s)||'';
+const subOf=b=>b.sub!=null?b.sub:(K[b.key]&&K[b.key].s)||'';
+/* le diététicien : vérifie les écarts entre repas */
+function mealCheck(d,meal,T){
+ const ms=d.blocks.filter(b=>b.cat==='meal'&&b.start!=null&&b!==meal).map(b=>({b,s:b.start}));ms.push({b:meal,s:T});ms.sort((a,b)=>a.s-b.s);
+ const w=[],i=ms.findIndex(x=>x.b===meal),prev=ms[i-1],next=ms[i+1],min=x=>/snack/.test(x.b.key)?120:150;
+ if(prev&&T-prev.s<Math.min(min(prev),min({b:meal})))w.push('seulement '+dur(T-prev.s)+' après '+prev.b.title.toLowerCase()+' (vise au moins '+dur(Math.min(min(prev),min({b:meal})))+')');
+ if(next&&next.s-T<Math.min(min(next),min({b:meal})))w.push('seulement '+dur(next.s-T)+' avant '+next.b.title.toLowerCase());
+ const bed=endOf(d)-20;if(meal.key==='dinner'&&bed-T<150)w.push('dîner à '+dur(bed-T)+' de ton coucher (vise 2 h 30)');
+ if(T<d.wake)w.push('avant ton lever');
+ if(/lunch/.test(meal.key)&&(T<690||T>840))w.push('déjeuner loin de midi');
+ return w;
+}
 
 /* ---------- storage ---------- */
 let db=null;
@@ -350,6 +436,7 @@ async function loadAll(){
   const st=LS.get('planner/settings');if(st)S.set=Object.assign(clone(DEF),st);
   for(let i=-40;i<=7;i++){const k=addD(today(),i),v=LS.get('days/'+k);if(v)S.days[k]=v}
  }
+ Object.values(S.days).forEach(normalize);
 }
 function status(t){$('#status').textContent=t}
 
@@ -418,17 +505,19 @@ function render(){
  if(v==='day')renderDay();else if(v==='prog')renderProg();else renderSet();
 }
 function nowCard(d){
- const n=nowMin(),bs=sorted(d),a=d.wake,z=endOf(d);
+ const n=nowMin(),bs=placed(d),a=d.wake,z=endOf(d);
  if(n<a-60||n>=z)return `<div class="now" style="--c:var(--wind)"><div class="k">Nuit</div><h2>${n>=z?'Au lit, la journée est faite':'Encore un peu de repos'}</h2><p>${n>=z?'Remplis « Préparer demain » ci-dessous si ce n’est pas fait.':'Lever prévu à '+fmt(a)+'.'}</p></div>`;
  const cur=bs.find(b=>n>=b.start&&n<b.start+b.dur&&real(b)),nx=bs.find(b=>b.start>n&&real(b)&&!b.done);
  if(cur){const pct=Math.min(100,(n-cur.start)/cur.dur*100),left=cur.start+cur.dur-n;
   return `<div class="now" style="--c:var(--${esc(cur.cat)})"><div class="k">Maintenant · encore ${dur(left)}</div><h2>${esc(cur.title)}</h2><div class="t">${fmt(cur.start)} – ${fmt(cur.start+cur.dur)}${subOf(cur)?' · '+esc(subOf(cur)):''}</div><div class="pb"><i style="width:${pct}%"></i></div><p>${esc(cur.tip||'')}</p><button class="done-b ${cur.done?'ok':''}" data-d="${esc(cur.id)}">${cur.done?'Fait ✓ · annuler':'C’est fait'}</button></div>`}
- if(nx)return `<div class="now" style="--c:var(--${esc(nx.cat)})"><div class="k">${bs.find(b=>n>=b.start&&n<b.start+b.dur&&b.cat==='free')?'Temps libre · ensuite':'À suivre'} à ${fmt(nx.start)}</div><h2>${esc(nx.title)}</h2><div class="t">dans ${dur(nx.start-n)}${subOf(nx)?' · '+esc(subOf(nx)):''}</div><p>${esc(nx.tip||'')}</p></div>`;
+ if(nx)return `<div class="now" style="--c:var(--${esc(nx.cat)})"><div class="k">Temps libre · ensuite à ${fmt(nx.start)}</div><h2>${esc(nx.title)}</h2><div class="t">dans ${dur(nx.start-n)}${subOf(nx)?' · '+esc(subOf(nx)):''}</div><p>${esc(nx.tip||'')}</p></div>`;
  return '';
 }
+const LOCK='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+const PIN='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 22v-6M8 4h8l-1 6 3 3H6l3-3z"/></svg>';
 function renderDay(){
  const k=S.cur,isT=k===today(),past=k<today(),d=has(S.days[k])?S.days[k]:null;
- $('#tools').hidden=!d;$('#nut').hidden=!d;$('#tlBox').hidden=!d;$('#dayNote').textContent='';
+ $('#tools').hidden=!d;$('#nut').hidden=!d;$('#tlBox').hidden=!d;$('#dayNote').textContent='';$('#meals').hidden=!d;
  $('#nowBox').innerHTML=d&&isT?nowCard(d):'';
  if(!d){$('#tl').innerHTML='';
   if(isT){$('#cards').innerHTML='';renderEvening(k,S.days[k]||null);return}
@@ -441,37 +530,54 @@ function renderDay(){
   $('#sGo').onclick=()=>{const W=parseT($('#sW').value),B=night($('#sB').value);if(W==null||B==null)return;S.days[k]=makeDay(k,W,B,S.days[k]);saveDay(k);render()};
   return;
  }
- const bs=sorted(d),end=endOf(d);
- // morning card
+ const bs=placed(d),end=endOf(d),n=isT?nowMin():-1;
  let c='';
  if(isT&&!d.wakeOk){const prev=S.days[addD(k,-1)];
-  c=`<div class="card sunrise"><h3>Bien dormi ?</h3><p>Note ta nuit en dix secondes : c’est ce qui nourrit ton suivi.</p>
+  c+=`<div class="card sunrise"><h3>Bien dormi ?</h3><p>Note ta nuit en dix secondes : c’est ce qui nourrit ton suivi.</p>
   <div class="g2"><div><label for="mB">Couché à</label><input type="time" id="mB" value="${prev?fmt(prev.bed??prev.bedPlan??S.set.target):''}" ${prev?'':'disabled'}></div><div><label for="mW">Levé à</label><input type="time" id="mW" value="${fmt(d.wake)}"></div></div>
   <label style="margin-top:12px">Ta nuit, de 1 à 5</label><div class="q" id="mQ">${[1,2,3,4,5].map(n=>`<button data-q="${n}" aria-pressed="false">${n}</button>`).join('')}</div>
   <div class="act"><button class="go" id="mGo">C’est parti</button></div></div>`}
+ // en retard : blocs flexibles passés, pas cochés
+ const late=isT&&d.wakeOk?d.blocks.filter(b=>!b.fixed&&!b.done&&b.start!=null&&b.start+b.dur<=n&&b.cat!=='pause'):[];
+ if(late.length)c+=`<div class="card warncard"><h3>Pas encore coché</h3><p>${esc(late.map(b=>b.title).join(', '))}. Si ce n’est pas fait, je les replace dans tes prochains créneaux libres, sans toucher à tes repas.</p>
+  <div class="act"><button id="lDone">C’était fait</button><button class="go" id="lGo">Replacer la suite</button></div></div>`;
+ const out=d.blocks.filter(b=>b.start==null&&!b.done&&b.key!=='pause');
+ if(out.length)c+=`<div class="card warncard"><h3>Plus de place pour</h3><p>Tes repas et tes imprévus sont prioritaires. Raccourcis ces blocs ou laisse-les pour demain.</p>
+  ${out.map(b=>`<div class="outrow" style="--c:var(--${esc(b.cat)})"><span class="ic">${ico(b.cat)}</span><b>${esc(b.title)} · ${dur(b.dur)}</b><button data-short="${esc(b.id)}" ${b.dur<=15?'disabled':''}>−15 min</button><button data-drop="${esc(b.id)}">Pas aujourd’hui</button></div>`).join('')}</div>`;
  $('#cards').innerHTML=c;
- if(c){let q=null;
+ if(isT&&!d.wakeOk){let q=null;
   const lbl=()=>{const w=parseT($('#mW').value);$('#mGo').textContent=w!=null&&Math.abs(w-d.wake)>=20?'Recaler ma journée':'C’est parti'};
   $('#mW').oninput=lbl;
   $('#mQ').onclick=e=>{const b=e.target.closest('button');if(!b)return;q=+b.dataset.q;$('#mQ').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
   $('#mGo').onclick=()=>{const w=parseT($('#mW').value),prev=S.days[addD(k,-1)];
    if(prev&&$('#mB').value){prev.bed=night($('#mB').value);saveDay(prev.date)}
-   let nd=d;if(w!=null&&Math.abs(w-d.wake)>=20){nd=makeDay(k,w,Math.max(d.bedPlan,w+15*60),d);S.days[k]=nd;toast('Journée recalée sur ton lever')}else toast('Belle journée !');
+   let nd=d;if(w!=null&&Math.abs(w-d.wake)>=20){nd=makeDay(k,w,Math.max(d.bedPlan,w+15*60),d);S.days[k]=nd;toast('Journée recalée sur ton lever, repas compris')}else toast('Belle journée !');
    nd.wakeOk=true;nd.quality=q;if(w!=null)nd.wake=w;saveDay(k);render()};
  }
+ if(late.length){$('#lDone').onclick=()=>{late.forEach(b=>b.done=true);saveDay(k);render();celebrate()};
+  $('#lGo').onclick=()=>{late.forEach(b=>{b.start=null;b.out=true});reflow(d);saveDay(k);render();toast('Suite replacée à partir de maintenant')}}
+ $('#cards').querySelectorAll('[data-short]').forEach(x=>x.onclick=()=>{const b=d.blocks.find(y=>y.id===x.dataset.short);b.dur-=15;reflow(d);saveDay(k);render()});
+ $('#cards').querySelectorAll('[data-drop]').forEach(x=>x.onclick=()=>{d.blocks=d.blocks.filter(y=>y.id!==x.dataset.drop);saveDay(k);render();toast('Retiré pour aujourd’hui')});
+ // repas
+ const meals=bs.filter(b=>b.cat==='meal');
+ $('#meals').innerHTML=`<div class="mh"><b>Tes repas</b><span>${LOCK} réservés · touche pour décaler</span></div><div class="ml">${meals.map(m=>`<button data-e="${esc(m.id)}" class="${m.done?'done':''}"><b>${fmt(m.start)}</b><span>${esc(m.title.replace('Collation post-séance','Collation'))}</span></button>`).join('')}</div>`;
  $('#nut').innerHTML=`<div style="--c:var(--gym)"><b>2 350</b><span>kcal</span></div><div style="--c:var(--atlas)"><b>150 g</b><span>protéines</span></div><div style="--c:var(--meal)"><b>290 g</b><span>glucides</span></div><div style="--c:var(--lecture)"><b>65 g</b><span>lipides</span></div>`;
  const notes=[];if(end>S.set.target+30)notes.push('Coucher après ta cible ('+fmt(S.set.target)+') : on rapproche de 30 min par nuit.');notes.push('Dernier café avant '+fmt(end-480)+'.');
- $('#dayNote').innerHTML=esc(notes.join(' '))+(d.warn==='over'?' <span class="warn">Journée trop chargée pour ce coucher : raccourcis ou supprime un bloc.</span>':d.warn==='short'?' <span class="warn">Journée courte : certains blocs sont raccourcis.</span>':'')+' <a href="../kcal/" style="color:var(--atlas);font-weight:600">Compteur kcal ↗</a>';
- const goals=bs.filter(isGoal);$('#tlCount').textContent=goals.filter(b=>b.done).length+' / '+goals.length+' objectifs';
- const n=isT?nowMin():-1;
- $('#tl').innerHTML=bs.map((b,i)=>{
-  if(b.cat==='free')return `<div class="gap" data-e="${esc(b.id)}"><span>Temps libre · ${dur(b.dur)}</span></div>`;
+ $('#dayNote').innerHTML=esc(notes.join(' '))+' <a href="../kcal/" style="color:var(--atlas);font-weight:600">Compteur kcal ↗</a>';
+ const goals=d.blocks.filter(isGoal);$('#tlCount').textContent=goals.filter(b=>b.done).length+' / '+goals.length+' objectifs';
+ let h='',prevEnd=null;
+ bs.forEach((b,i)=>{
+  if(prevEnd!=null&&b.start-prevEnd>=10)h+=`<div class="gap" data-gap="${prevEnd}" data-s="${prevEnd}" data-e2="${b.start}"><span>Temps libre · ${dur(b.start-prevEnd)}</span></div>`;
   const cur=isT&&n>=b.start&&n<b.start+b.dur,sub=subOf(b),meta=[dur(b.dur)];if(sub)meta.push(sub);if(b.kcal)meta.push(b.kcal+' kcal · '+b.p+' g prot.');
-  return `<div class="it ${b.done?'done':''} ${cur?'cur':''}" style="--c:var(--${esc(b.cat)});animation-delay:${Math.min(i,12)*25}ms"><time>${fmt(b.start)}</time>
-  <div class="bx" data-e="${esc(b.id)}"><span class="ic">${ico(b.cat)}</span><span class="tx"><b>${esc(b.title)}</b><small>${esc(meta.join(' · '))}</small></span>
-  <button class="ck" data-d="${esc(b.id)}" aria-pressed="${b.done}" aria-label="Marquer « ${esc(b.title)} » comme fait">${CHECK}</button></div></div>`}).join('');
+  const tag=b.cat==='meal'?`<i class="tag">${LOCK}</i>`:b.pinned?`<i class="tag">${PIN}</i>`:'';
+  h+=`<div class="it ${b.done?'done':''} ${cur?'cur':''}" data-s="${b.start}" data-e2="${b.start+b.dur}" data-id="${esc(b.id)}" style="--c:var(--${esc(b.cat)});animation-delay:${Math.min(i,12)*25}ms"><time>${fmt(b.start)}</time>
+  <div class="bx" data-e="${esc(b.id)}"><span class="ic">${ico(b.cat)}</span><span class="tx"><b>${esc(b.title)}${tag}</b><small>${esc(meta.join(' · '))}</small></span>
+  <button class="ck" data-d="${esc(b.id)}" aria-pressed="${b.done}" aria-label="Marquer « ${esc(b.title)} » comme fait">${CHECK}</button></div></div>`;
+  prevEnd=Math.max(prevEnd??0,b.start+b.dur)});
+ $('#tl').innerHTML=h;
  if(k>=today())renderEvening(k,d);else $('#evening').innerHTML='';
 }
+
 function renderEvening(k,d){
  const bed=d&&d.bed!=null?d.bed:has(d)?endOf(d):S.set.target;
  $('#evening').innerHTML=`<div class="eve"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="#ffd25a"/></svg>
@@ -501,43 +607,137 @@ function renderEvening(k,d){
   S.days[k].bed=X;saveDay(k);S.days[t]=makeDay(t,W,NB,ex);S.days[t].wakeOk=false;saveDay(t);S.cur=t;render();scrollTo({top:0,behavior:'smooth'});toast('Ta journée de demain est prête. Bonne nuit !')};
 }
 
-/* block editing */
-function ripple(d,from,delta,except){
- let sh=delta;for(const b of sorted(d)){if(b.id===except||b.start<from||sh===0)continue;b.start+=sh;if(b.cat==='free'&&sh>0){const e=Math.min(sh,b.dur);b.dur-=e;sh-=e}}
- d.blocks=d.blocks.filter(b=>!(b.cat==='free'&&b.dur<5));
-}
+
+/* ---------- édition ---------- */
 function toMin(d,v){let m=parseT(v);if(m==null)return null;if(m<d.wake-90)m+=1440;return m}
-function edit(id){
- const d=S.days[S.cur],b=id?d.blocks.find(x=>x.id===id):null,isNew=!b;
- const st=b?b.start:Math.max(d.wake,S.cur===today()?Math.ceil(nowMin()/5)*5:d.wake);
- sheet(`<h3>${isNew?'Un imprévu ?':esc(b.title)}</h3><p class="tip">${b&&b.tip?esc(b.tip):'Rendez-vous, sortie, guitare… La suite se décale en prenant d’abord sur ton temps libre.'}</p>
- ${b&&real(b)?`<button class="go" id="fDone" style="width:100%;min-height:52px;margin-bottom:14px;background:var(--${esc(b.cat)});color:#fff">${b.done?'Marquer comme pas fait':'C’est fait'}</button>`:''}
- <label for="fT">Intitulé</label><input id="fT" value="${esc(b?b.title:'')}" placeholder="Ex. : dîner chez un ami">
- <div class="g2" style="margin-top:12px"><div><label for="fS">Début</label><input type="time" id="fS" value="${fmt(st)}"></div><div><label for="fD">Durée (min)</label><input type="number" id="fD" min="5" step="5" inputmode="numeric" value="${b?b.dur:60}"></div></div>
- <label class="chk"><input type="checkbox" id="fR" checked> Décaler la suite de la journée</label>
- <div class="act">${isNew?'':'<button id="fX">Supprimer</button>'}<button class="go" id="fOk">${isNew?'Ajouter':'Enregistrer'}</button></div>`);
- if($('#fDone'))$('#fDone').onclick=()=>{b.done=!b.done;saveDay(S.cur);close();render();if(b.done)celebrate()};
- $('#fOk').onclick=()=>{const s=toMin(d,$('#fS').value),du=Math.max(5,+$('#fD').value||0),ti=$('#fT').value.trim();if(s==null)return;const before=endOf(d);
-  if(isNew){if($('#fR').checked)ripple(d,s,du,null);d.blocks.push({id:'other'+Date.now(),cat:'other',title:ti||'Imprévu',sub:'',tip:'',kcal:0,p:0,start:s,dur:du,done:false})}
-  else{const oe=b.start+b.dur;if(ti)b.title=ti;if($('#fR').checked)ripple(d,oe,(s+du)-oe,b.id);b.start=s;b.dur=du}
-  saveDay(S.cur);close();render();const after=endOf(d);toast(after!==before?'Coucher décalé à '+fmt(after):'Enregistré')};
- if(!isNew)$('#fX').onclick=()=>{if($('#fR').checked)ripple(d,b.start+b.dur,-b.dur,b.id);d.blocks=d.blocks.filter(x=>x!==b);saveDay(S.cur);close();render();toast('Bloc supprimé')};
+function commit(d,msg){reflow(d);saveDay(d.date);close();render();if(msg)toast(msg)}
+function doneBtn(b){return real(b)?`<button class="go" id="fDone" style="width:100%;min-height:52px;margin-bottom:14px;background:var(--${esc(b.cat)});color:#fff">${b.done?'Marquer comme pas fait':'C’est fait'}</button>`:''}
+function bindDone(b){if($('#fDone'))$('#fDone').onclick=()=>{b.done=!b.done;saveDay(S.cur);close();render();if(b.done)celebrate()}}
+function edit(id,startAt){
+ const d=S.days[S.cur],b=id?d.blocks.find(x=>x.id===id):null;
+ if(!b)return editNew(d,startAt);
+ if(b.cat==='meal')return editMeal(d,b);
+ if(b.cat==='wind')return editBed(d,b);
+ if(b.cat==='wake'){sheet(`<h3>Lever · ${fmt(b.start)}</h3><p class="tip">${esc(b.tip)} Pour changer ton heure de lever, utilise la carte « Bien dormi ? » le matin, ou « Recréer le jour ».</p>${doneBtn(b)}`);return bindDone(b)}
+ let du=b.dur;
+ sheet(`<h3>${esc(b.title)}</h3><p class="tip">${esc(b.tip||'')}</p>${doneBtn(b)}
+ ${b.cat==='other'?`<label for="fT">Intitulé</label><input id="fT" value="${esc(b.title)}" style="margin-bottom:12px">`:''}
+ <div class="g2"><div><label for="fS">Heure</label><input type="time" id="fS" value="${b.start!=null?fmt(b.start):''}"></div>
+ <div><label>Durée</label><div class="step"><button id="dm">−15</button><b id="dv">${dur(du)}</b><button id="dp">+15</button></div></div></div>
+ <p class="hint">${b.fixed?(b.pinned?PIN+' Placé par toi : il reste à cette heure.':'Bloc à heure fixe.'):'Placé automatiquement : il se décale tout seul autour de tes repas et imprévus. Choisis une heure pour le fixer.'} Astuce : appuie longuement sur un bloc pour le faire glisser.</p>
+ ${b.pinned?'<button id="fAuto" style="width:100%;margin-top:10px">Remettre en placement automatique</button>':''}
+ <div class="act"><button id="fX">Supprimer</button><button class="go" id="fOk">Enregistrer</button></div>`);
+ bindDone(b);
+ $('#dm').onclick=()=>{du=Math.max(10,du-15);$('#dv').textContent=dur(du)};$('#dp').onclick=()=>{du+=15;$('#dv').textContent=dur(du)};
+ if($('#fAuto'))$('#fAuto').onclick=()=>{b.fixed=false;b.pinned=false;b.start=null;commit(d,'Replacé automatiquement')};
+ $('#fX').onclick=()=>{d.blocks=d.blocks.filter(x=>x!==b);commit(d,'Bloc supprimé')};
+ $('#fOk').onclick=()=>{if($('#fT'))b.title=$('#fT').value.trim()||b.title;const T=toMin(d,$('#fS').value);b.dur=du;
+  if(T!=null&&T!==b.start)return place(d,b,T);
+  if(b.fixed&&b.start!=null){const r=settle(d,b,b.start);if(r&&r.s!==b.start){b.start=r.s;toast(b.title+' décalé à '+fmt(r.s)+' : '+r.by.title+' est réservé')}displaceSoft(d,b)}
+  commit(d)};
+}
+// placer un bloc à l'heure T en respectant les cases réservées
+function place(d,b,T){
+ const r=settle(d,b,T);if(!r){toast('Aucun créneau libre autour de '+fmt(T));render();return}
+ b.start=r.s;if(b.cat!=='other'){b.fixed=true;b.pinned=true}
+ const moved=displaceSoft(d,b);reflow(d);saveDay(d.date);close();render();
+ toast(r.by?`${b.title} à ${fmt(r.s)} : ${r.by.title.toLowerCase()} est réservé`:`${b.title} à ${fmt(r.s)}`+(moved.length?' · '+moved.join(', ')+' replacé':''));
+}
+function editNew(d,startAt){
+ const st=startAt??Math.max(d.wake,S.cur===today()?Math.ceil(nowMin()/5)*5:d.wake);
+ sheet(`<h3>Un imprévu ?</h3><p class="tip">Rendez-vous, sortie, cours, guitare… Tes tâches se replacent autour, et tes repas ne bougent pas.</p>
+ <label for="fT">Intitulé</label><input id="fT" placeholder="Ex. : rendez-vous médecin">
+ <div class="g2" style="margin-top:12px"><div><label for="fS">Début</label><input type="time" id="fS" value="${fmt(st)}"></div><div><label for="fD">Durée (min)</label><input type="number" id="fD" min="5" step="5" inputmode="numeric" value="60"></div></div>
+ <div class="act"><button id="cNo">Annuler</button><button class="go" id="fOk">Ajouter</button></div>`);
+ $('#cNo').onclick=close;
+ $('#fOk').onclick=()=>{const s=toMin(d,$('#fS').value),du=Math.max(5,+$('#fD').value||0);if(s==null)return;
+  const b={id:'other'+Date.now(),key:'other',cat:'other',title:$('#fT').value.trim()||'Imprévu',sub:'',tip:'',kcal:0,p:0,start:s,dur:du,done:false,fixed:true,ord:60};
+  const hit=d.blocks.filter(m=>m.cat==='meal'&&m.start!=null&&m.start<s+du&&m.start+m.dur>s);
+  if(!hit.length){d.blocks.push(b);const moved=displaceSoft(d,b);commit(d,'Imprévu ajouté'+(moved.length?' · '+moved.join(', ')+' replacé':''));return}
+  const m=hit[0],after=s+du,before=r5(s-m.dur-5),cA=mealCheck(d,m,after),cB=mealCheck(d,m,before);
+  sheet(`<h3>Ton imprévu tombe sur ${esc(m.title.toLowerCase())}</h3><p class="tip">${esc(b.title)} de ${fmt(s)} à ${fmt(after)}, et ${esc(m.title.toLowerCase())} est prévu à ${fmt(m.start)}. Ton repas reste prioritaire : que fait-on ?</p>
+  <div class="choice"><button id="o1"><b>Je mange pendant</b><span>Le repas reste à ${fmt(m.start)}, pendant ton imprévu.</span></button>
+  <button id="o2"><b>Juste après · ${fmt(after)}</b><span>${cA.length?'⚠ '+esc(cA.join(' ; ')):'Bon timing pour ta nutrition.'}</span></button>
+  ${before>=d.wake?`<button id="o3"><b>Juste avant · ${fmt(before)}</b><span>${cB.length?'⚠ '+esc(cB.join(' ; ')):'Bon timing pour ta nutrition.'}</span></button>`:''}</div>`);
+  const fin=x=>{d.blocks.push(b);const moved=displaceSoft(d,b);commit(d,x+(moved.length?' · '+moved.join(', ')+' replacé':''))};
+  $('#o1').onclick=()=>{m.sub='Pendant : '+b.title;fin('Imprévu ajouté, repas gardé')};
+  $('#o2').onclick=()=>{m.start=after;fin(m.title+' à '+fmt(after))};
+  if($('#o3'))$('#o3').onclick=()=>{m.start=before;fin(m.title+' à '+fmt(before))};
+ };
+}
+function editMeal(d,m){
+ const show=(T,confirm)=>{const w=mealCheck(d,m,T),hard=d.blocks.find(x=>x!==m&&x.start!=null&&HARD(x)&&x.cat!=='meal'&&x.start<T+m.dur&&x.start+x.dur>T);
+  sheet(`<h3>${esc(m.title)} · ${fmt(m.start)}</h3><p class="tip">${LOCK} Repas réservé : imprévus et glissements ne le déplacent jamais. ${esc(m.tip||'')}</p>${doneBtn(m)}
+  <label>Décaler le repas</label><div class="shift">${[-60,-30,30,60,90].map(x=>`<button data-sh="${x}" ${T===m.start+x?'aria-pressed="true"':''}>${x>0?'+':'−'}${Math.abs(x)>=60?dur(Math.abs(x)).replace(' ',''):Math.abs(x)}</button>`).join('')}</div>
+  ${T!==m.start?`<div class="adv2 ${w.length||hard?'bad':''}"><b>${fmt(T)}</b> · ${hard?'Pris par « '+esc(hard.title)+' ».':w.length?'Le diététicien n’est pas d’accord : '+esc(w.join(' ; '))+'.':'Bon timing, rien à redire.'}</div>
+  <button class="go" id="mOk" style="width:100%;min-height:52px;margin-top:12px" ${hard?'disabled':''}>${w.length?'Décaler quand même à '+fmt(T):'Décaler à '+fmt(T)}</button>`:''}`);
+  bindDone(m);
+  $('#pane').querySelectorAll('[data-sh]').forEach(x=>x.onclick=()=>show(m.start+ +x.dataset.sh));
+  if($('#mOk'))$('#mOk').onclick=()=>{m.start=T;const moved=displaceSoft(d,m);commit(d,m.title+' à '+fmt(T)+(moved.length?' · '+moved.join(', ')+' replacé':''))};};
+ show(m.start);
+}
+function editBed(d,w){
+ const show=T=>{sheet(`<h3>Coucher · ${fmt(w.start+w.dur)}</h3><p class="tip">${esc(w.tip)}</p>
+  <label>Décaler le coucher</label><div class="shift">${[-30,30,60].map(x=>`<button data-sh="${x}">${x>0?'+':'−'}${Math.abs(x)} min</button>`).join('')}</div>
+  ${T!==w.start?`<div class="adv2 ${T>w.start?'bad':''}"><b>${fmt(T+w.dur)}</b> · ${T>w.start?'Plus tard = moins de sommeil ou un lever plus tardif demain.':'Plus tôt, ton horloge te dira merci.'} La lecture suit.</div><button class="go" id="bOk" style="width:100%;min-height:52px;margin-top:12px">Coucher à ${fmt(T+w.dur)}</button>`:''}`);
+  $('#pane').querySelectorAll('[data-sh]').forEach(x=>x.onclick=()=>show(w.start+ +x.dataset.sh));
+  if($('#bOk'))$('#bOk').onclick=()=>{const delta=T-w.start,l=d.blocks.find(x=>x.cat==='lecture'&&x.fixed&&x.start!=null&&Math.abs(x.start+x.dur-w.start)<=5);w.start=T;if(l)l.start+=delta;d.bedPlan=T+w.dur;if(l)displaceSoft(d,l);commit(d,'Coucher à '+fmt(T+w.dur))}};
+ show(w.start);
 }
 function celebrate(){const sc=score(S.days[S.cur]);if(sc===100)toast('Tous tes objectifs sont faits. Bravo Charly !')}
+
+/* ---------- appui long + glisser ---------- */
+let drag=null,lp=null,noClick=0;
+function rowsTime(y){
+ const rows=[...$('#tl').querySelectorAll('[data-s]')].filter(r=>!r.classList.contains('lift'));if(!rows.length)return null;
+ for(const r of rows){const q=r.getBoundingClientRect(),s=+r.dataset.s,e=+r.dataset.e2;
+  if(y<q.top)return s;if(y<=q.bottom)return s+(y-q.top)/(q.height||1)*(e-s)}
+ return +rows[rows.length-1].dataset.e2;
+}
+function lpStart(el,x,y){
+ const id=el.dataset.e,d=S.days[S.cur],b=d&&d.blocks.find(z=>z.id===id);if(!b)return;
+ lp={el,x,y,t:setTimeout(()=>{lp=null;
+  if(b.cat==='meal'||b.cat==='wake'||b.cat==='wind'){toast(b.cat==='meal'?'Repas réservé : touche-le pour le décaler':'Touche-le pour le modifier');buzz(20);return}
+  const it=el.closest('.it'),q=it.getBoundingClientRect(),g=it.cloneNode(true);g.classList.add('ghost');g.style.cssText+=`;left:${q.left}px;top:${q.top}px;width:${q.width}px`;
+  document.body.appendChild(g);it.classList.add('lift');drag={b,d,g,it,dy:y-q.top,y,T:b.start};buzz(15);noClick=Date.now();moveDrag(y)},430)};
+}
+function lpCancel(){if(lp){clearTimeout(lp.t);lp=null}}
+function moveDrag(y){if(!drag)return;drag.y=y;const top=y-drag.dy;drag.g.style.top=top+'px';
+ let T=rowsTime(top+12);if(T==null)return;T=r5(T);drag.T=T;
+ const hard=drag.d.blocks.find(x=>x!==drag.b&&x.start!=null&&HARD(x)&&x.start<T+drag.b.dur&&x.start+x.dur>T);
+ drag.g.querySelector('time').textContent=fmt(T);drag.g.classList.toggle('nope',!!hard);
+ drag.g.querySelector('small').textContent=hard?hard.title+(hard.cat==='meal'?' réservé':' déjà prévu')+' · je placerai à côté':'Lâche pour placer à '+fmt(T);
+}
+function endDrag(){if(!drag)return;const{b,d,g,it,T}=drag;drag=null;g.remove();it.classList.remove('lift');noClick=Date.now();
+ if(T==null||T===b.start){render();return}place(d,b,T)}
+function buzz(n){try{navigator.vibrate&&navigator.vibrate(n)}catch(e){}}
+(function(){const tl=$('#tl');let raf=0;
+ const scroller=()=>{if(!drag){raf=0;return}const y=drag.y,h=innerHeight;let v=0;if(y<90)v=-8;else if(y>h-150)v=8;if(v){scrollBy(0,v);moveDrag(y)}raf=requestAnimationFrame(scroller)};
+ tl.addEventListener('touchstart',e=>{const el=e.target.closest('.bx');if(!el||e.target.closest('.ck')||e.touches.length>1)return;const t=e.touches[0];lpStart(el,t.clientX,t.clientY)},{passive:true});
+ document.addEventListener('touchmove',e=>{const t=e.touches[0];if(drag){e.preventDefault();moveDrag(t.clientY);if(!raf)raf=requestAnimationFrame(scroller);return}
+  if(lp&&Math.hypot(t.clientX-lp.x,t.clientY-lp.y)>10)lpCancel()},{passive:false});
+ document.addEventListener('touchend',()=>{lpCancel();endDrag()});document.addEventListener('touchcancel',()=>{lpCancel();endDrag()});
+ tl.addEventListener('mousedown',e=>{const el=e.target.closest('.bx');if(!el||e.target.closest('.ck')||e.button)return;lpStart(el,e.clientX,e.clientY)});
+ document.addEventListener('mousemove',e=>{if(drag){e.preventDefault();moveDrag(e.clientY);if(!raf)raf=requestAnimationFrame(scroller)}else if(lp&&Math.hypot(e.clientX-lp.x,e.clientY-lp.y)>6)lpCancel()});
+ document.addEventListener('mouseup',()=>{lpCancel();endDrag()});
+ tl.addEventListener('contextmenu',e=>{if(e.target.closest('.bx'))e.preventDefault()});
+})();
 document.addEventListener('click',e=>{
+ if(Date.now()-noClick<500)return;
  const ck=e.target.closest('[data-d]');
  if(ck&&S.view==='day'){e.stopPropagation();const d=S.days[S.cur],b=d.blocks.find(x=>x.id===ck.dataset.d);if(!b)return;
   const r=ck.getBoundingClientRect();b.done=!b.done;saveDay(S.cur);render();
   if(b.done){burst(r.left+r.width/2,r.top+r.height/2,getComputedStyle(document.documentElement).getPropertyValue('--'+b.cat).trim()||'#3a5bff');celebrate()}return}
+ const gp=e.target.closest('[data-gap]');if(gp&&S.view==='day'){edit(null,+gp.dataset.gap);return}
  const ed=e.target.closest('[data-e]');if(ed&&S.view==='day')edit(ed.dataset.e)});
 $('#addB').onclick=()=>edit(null);
-$('#regen').onclick=async()=>{const d=S.days[S.cur];if(!(await ask('Recréer ce jour à partir de ton lever et de ton coucher ? Tes déplacements sont remplacés ; les blocs cochés et tes imprévus restent.','Recréer')))return;
+$('#regen').onclick=async()=>{const d=S.days[S.cur];if(!(await ask('Recréer ce jour à partir de ton lever et de ton coucher ? Les repas reprennent leurs heures idéales ; les blocs cochés et tes imprévus restent.','Recréer')))return;
  S.days[S.cur]=makeDay(S.cur,d.wake,d.bedPlan,d);saveDay(S.cur);render()};
 document.querySelector('.tabbar').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.view=b.dataset.v;render();scrollTo({top:0})};
-// swipe between days
+// glisser à gauche / droite pour changer de jour
 let tx=0,ty=0;
 document.addEventListener('touchstart',e=>{const t=e.touches[0];tx=t.clientX;ty=t.clientY},{passive:true});
-document.addEventListener('touchend',e=>{if(S.view!=='day'||$('#sheet').classList.contains('on'))return;if(e.target.closest('input,.opts,.week'))return;
+document.addEventListener('touchend',e=>{if(S.view!=='day'||$('#sheet').classList.contains('on')||Date.now()-noClick<600)return;if(e.target.closest('input,.opts,.week,.ml'))return;
  const t=e.changedTouches[0],dx=t.clientX-tx,dy=t.clientY-ty;if(Math.abs(dx)>70&&Math.abs(dy)<45){S.cur=addD(S.cur,dx<0?1:-1);render()}},{passive:true});
 
 /* ---------- progress ---------- */
