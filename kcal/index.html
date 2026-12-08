@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1c1c1d">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Kcal">
-<link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
 <title>Compteur kcal</title>
@@ -51,7 +51,7 @@ main{max-width:520px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top))
 .ring .mid b{font-size:clamp(42px,12vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
 .ring .mid span{font-size:14px;color:var(--dim);margin-top:4px}
 .minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}
-.mini{background:var(--card2);border-radius:18px;padding:10px 6px;text-align:center}
+.mini{width:100%;color:inherit;cursor:pointer;background:var(--card2);border-radius:18px;padding:10px 6px;text-align:center}
 .mini svg{width:52px;height:52px;transform:rotate(-90deg)}
 .mini b{display:block;font-size:17px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .mini span{font-size:12px;color:var(--dim)}
@@ -67,6 +67,12 @@ main{max-width:520px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top))
 .del{width:40px;height:40px;border-radius:50%;color:var(--dim);font-size:18px;flex:none}
 .empty{text-align:center;color:var(--dim);padding:26px 10px}
 .empty button{margin-top:12px;background:var(--grad);color:#fff;font-weight:600;border-radius:999px;padding:12px 22px}
+/* macro detail */
+.mrow2{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.mrow2 .t{flex:1}.mrow2 .t div{font-weight:600;line-height:1.2}
+.mrow2 .bar2{height:6px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.mrow2 .bar2 i{display:block;height:100%;border-radius:3px}
+.mrow2 .v{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.mrow2 .v small{display:block;font-weight:400;color:var(--dim);font-size:12px}
+.tip{background:var(--card);border-radius:16px;padding:12px 14px;margin:14px 0 6px;font-size:15px;line-height:1.4}
 /* free days */
 .free{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
 .free button{display:flex;align-items:center;gap:8px;justify-content:center;min-height:48px;border-radius:16px;background:var(--card);font-size:14px;font-weight:600;color:var(--dim);padding:0 10px;text-align:left}
@@ -378,7 +384,7 @@ function render(){
  const L=2*Math.PI*52;$("arc").setAttribute("opacity",t.k>0?1:0);$("arc").setAttribute("stroke-dasharray",(Math.min(1,t.k/G.kcal)*L)+" "+L);$("arc").setAttribute("stroke",over?"var(--bad)":"url(#gk)");
  const l=2*Math.PI*20;
  $("minis").innerHTML=[["p","Protéines","#ff7aa2","#b8336a"],["c","Glucides","#ffc65c","#ff8a3d"],["f","Lipides","#f3df6b","#c9a227"]].map(([k,n,c1,c2])=>{const fr=Math.min(1,t[k]/G[k]);const ov=k!=="p"&&t[k]>G[k]*1.05;
-  return `<div class="mini"><svg viewBox="0 0 48 48"><defs><linearGradient id="m${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><circle cx="24" cy="24" r="20" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="24" cy="24" r="20" fill="none" stroke="${ov?"var(--bad)":`url(#m${k})`}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${fr*l} ${l}" opacity="${fr>0?1:0}"/></svg><b>${r0(t[k])}<span> / ${r0(G[k])} g</span></b><span>${n}</span></div>`}).join("");
+  return `<button class="mini" data-mac="${k}" aria-label="Détail ${n}"><svg viewBox="0 0 48 48"><defs><linearGradient id="m${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><circle cx="24" cy="24" r="20" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="24" cy="24" r="20" fill="none" stroke="${ov?"var(--bad)":`url(#m${k})`}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${fr*l} ${l}" opacity="${fr>0?1:0}"/></svg><b>${r0(t[k])}<span> / ${r0(G[k])} g</span></b><span>${n} ›</span></button>`}).join("");
  document.querySelector(".hero").classList.toggle("off",st.off);
  $("freeMeal").innerHTML=`${art("fete")}<span>Repas non compté</span>`;
  $("offDay").innerHTML=st.off?`${art("fete")}<span>Jour de fête activé</span>`:`${art("fete")}<span>Je ne compte pas aujourd'hui</span>`;
@@ -456,6 +462,21 @@ function editSheet(f,isNew){
  <div class="links">${!isNew&&f.id.startsWith("c")?'<button id="rm">Supprimer</button>':""}${!isNew&&st.edits[f.id]?'<button id="rs">Valeurs d\'origine</button>':""}<button id="cl">Fermer</button></div>`);
  if(BASE_FOODS.some(b=>b.id===f.id))$("e-cat").disabled=true;
 }
+const MACN={p:["Protéines","#ff7aa2","#b8336a"],c:["Glucides","#ffc65c","#ff8a3d"],f:["Lipides","#f3df6b","#c9a227"]};
+function macroSheet(k){
+ const [n,c1,c2]=MACN[k],G=st.goals[k],by={};
+ st.entries.filter(e=>!e.free).forEach(e=>{const key=e.fid||e.n;if(!by[key])by[key]={n:e.n,cat:entryCat(e),v:0,g:0};by[key].v+=e[k];by[key].g+=e.g});
+ const rows=Object.values(by).filter(r=>r.v>=0.5).sort((a,b)=>b.v-a.v),tot=rows.reduce((a,r)=>a+r.v,0),mx=rows.length?rows[0].v:1;
+ let tip="";
+ if(rows.length){const top=rows[0],pc=r0(top.v/tot*100);
+  if(k==="f")tip=tot>G?`Tu dépasses de ${r0(tot-G)} g. ${esc(top.n)} apporte ${pc} % de tes lipides : c'est là qu'il faut réduire en premier.`:`${esc(top.n)} apporte ${pc} % de tes lipides aujourd'hui.`;
+  else if(k==="p")tip=tot<G?`Il te manque ${r0(G-tot)} g. ${esc(top.n)} est ta première source aujourd'hui (${pc} %).`:`Objectif atteint. ${esc(top.n)} est ta première source (${pc} %).`;
+  else tip=`${esc(top.n)} apporte ${pc} % de tes glucides aujourd'hui.`}
+ open(`<div class="sh"><span class="dot" style="background:linear-gradient(145deg,${c1},${c2})"></span><div><h3>${n} : ${r0(tot)} / ${r0(G)} g</h3><small>D'où viennent tes ${n.toLowerCase()} aujourd'hui</small></div></div>
+ ${tip?`<div class="tip">${tip}</div>`:""}
+ <div>${rows.map(r=>`<div class="mrow2">${dot(r.cat)}<span class="t"><div>${esc(r.n)}</div><div class="bar2"><i style="width:${r.v/mx*100}%;background:linear-gradient(90deg,${c1},${c2})"></i></div></span><span class="v">${r.v<10?(Math.round(r.v*10)/10).toString().replace(".",","):r0(r.v)} g<small>${r0(r.v/tot*100)} % · ${r0(r.g)} g mangés</small></span></div>`).join("")||'<div class="empty">Rien mangé pour l\'instant.</div>'}</div>
+ <div class="links"><button id="cl">Fermer</button></div>`);
+}
 let cm=null,md=null;
 function mealSheet(m){
  cm=m;
@@ -502,6 +523,7 @@ $("q").addEventListener("input",e=>{q=e.target.value;renderAdd()});
 document.querySelector("main").addEventListener("click",e=>{
  const a=e.target.closest("[data-add]"),c=e.target.closest("[data-cat]"),n=e.target.closest("[data-new]"),d=e.target.closest("[data-del]"),go=e.target.closest("[data-go]");
  if(go){show(go.dataset.go);return}
+ const mc=e.target.closest("[data-mac]");if(mc){macroSheet(mc.dataset.mac);return}
  const ml=e.target.closest("[data-meal]");if(ml){const m=st.meals.find(x=>x.id===ml.dataset.meal);if(m)mealSheet(m);return}
  if(e.target.closest("[data-newmeal]")){mealEdit({id:"m"+Date.now().toString(36),n:"",items:[]},true);return}
  if(d){const i=st.entries.findIndex(x=>x.id===d.dataset.del);if(i<0)return;lastDel={e:st.entries[i],i};st.entries.splice(i,1);saveDay();render();toast("Retiré : "+lastDel.e.n,true);return}
