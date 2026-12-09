@@ -115,6 +115,8 @@ main{padding-top:4px}.view{display:none}.view.on{display:block}
 .it h3{font-size:clamp(21px,4.6vw,24px);margin:8px 0 4px}.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
 .src{font-size:14px;color:var(--mut);margin:0}
 .sum{margin:10px 0 0}.why{margin:8px 0 0;font-size:15px;color:var(--mut)}.why b{color:var(--ink)}
+.prof{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--gold);background:color-mix(in srgb,var(--gold) 9%,transparent);border-radius:0 10px 10px 0;font-size:15px}.prof b{color:var(--gold)}
+.old{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--seal) 14%,transparent);color:var(--seal);font:700 11px Inter;letter-spacing:.02em;vertical-align:middle}
 details.cot{margin-top:12px;font-size:14px}details.cot summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--mut);min-height:32px}
 details.cot summary::-webkit-details-marker{display:none}
 .stamp{font:700 13px "Source Serif 4",serif;border:1.5px solid currentColor;padding:0 6px;border-radius:5px;color:var(--slate)}
@@ -321,10 +323,12 @@ function extras(a){let h="";
 function itemHTML(B,x,i,small){const a=x.a,res=S.done[dk(B,x.k)],hasQ=Array.isArray(a.quiz)&&a.quiz.length,u=url(a.url),lead=!small&&i===0;
   const kick=[natTag(a.nat),COUR[a.courant]?esc(COUR[a.courant]):"",a.format&&a.format!=="Article"?esc(a.format):"",a.type&&small?esc(a.type):""].filter(Boolean).join(" ");
   const src=small?[a.auteur,a.annee].filter(Boolean).map(esc).join(", "):[a.source,a.date_pub,a.quand,a.duree].filter(Boolean).map(esc).join(" · ");
+  const age=(!small&&a.date_evt&&B.date)?Math.round((pd(B.date)-pd(a.date_evt))/864e5):0,stale=!small&&(a.rattrapage||age>1);
+  const oldTag=stale?`<span class="old">${a.rattrapage?"Rattrapage":"Info du "+esc(short(a.date_evt))}</span>`:"";
   const nts=(a.notions||[]).filter(n=>n&&n.terme);
   return `<article class="it${small?" small":""}${lead?" lead":""}" style="--d:${i};--c:${(NAT[a.nat]||NAT.hyb)[1]}"><div class="num">${i+1}</div><div>
-  ${lead?`<span class="tag1">À la une</span>`:""}<div class="kick">${kick}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h3><p class="src">${src}</p>
-  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${extras(a)}${cotBlock(B,x)}
+  ${lead?`<span class="tag1">À la une</span>`:""}<div class="kick">${kick}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h3><p class="src">${src}${oldTag}</p>
+  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${a.regard?`<p class="prof"><b>Le regard du prof.</b> ${esc(a.regard)}</p>`:""}${extras(a)}${cotBlock(B,x)}
   ${nts.length?`<div class="nts">Notions : ${nts.map(n=>`<button data-xp="${esc(n.terme)}">${esc(n.terme)}</button>`).join("")}</div>`:""}
   <div class="act">${u?`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${small?"Ouvrir":a.format&&a.format!=="Article"?"Écouter ou regarder":"Lire l'article"} ${ico("ext")}</a>`:""}
   ${res?`<span class="ok">${ico("check")} ${res.n?`Compris · ${res.s}/${res.n}`:"Fait"}</span>${hasQ?`<button class="redo" data-q="${x.k}">refaire le quiz</button>`:""}`:`<button class="go" data-q="${x.k}">${hasQ?"J'ai lu · quiz":"Marquer comme lu"}</button>`}</div></div></article>`}
@@ -334,7 +338,7 @@ function renderJour(){const V=$("#v-jour"),B=cur;
   const {feed,comp}=shape(B),d=feed.filter(x=>S.done[dk(B,x.k)]).length;
   $("#date").textContent=long(B.date);$("#cnt").textContent=`${d} sur ${feed.length} lue${feed.length>1?"s":""}`;$("#prog").style.width=(feed.length?d/feed.length*100:0)+"%";
   V.innerHTML=(BRIEFS[0]&&B!==BRIEFS[0]?`<div class="banner">Tu consultes la veille du ${esc(short(B.date))} · <a href="#jour" id="toNew">revenir à la plus récente</a></div>`:"")+
-  (B.edito?`<div class="edito"><small>L'essentiel du jour</small>${esc(B.edito)}</div>`:"")+
+  (B.edito?`<div class="edito"><small>Le mot du professeur</small>${esc(B.edito)}</div>`:"")+
   `<div class="sh"><h2>Les lectures du jour</h2><span>par ordre d'importance</span></div>`+feed.map((x,i)=>itemHTML(B,x,i,false)).join("")+
   (comp.length?`<div class="sh"><h2>Si tu as du temps</h2><span>lectures de fond</span></div>`+comp.map((x,i)=>itemHTML(B,x,i,true)).join(""):"")+
   ((B.agenda||[]).length?`<div class="sh"><h2>À venir</h2></div>`+B.agenda.map(g=>`<div class="ag"><b>${esc(g.date)}</b><div><p>${url(g.url)?`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.evenement)}</a>`:esc(g.evenement)}</p><p class="sm mut">${esc(g.pourquoi)}</p></div></div>`).join(""):"");
