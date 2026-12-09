@@ -341,7 +341,7 @@ const S={set:clone(DEF),days:{},cur:today(),view:'day'};
  dans leur ordre, sans jamais toucher un repas. */
 const ORD=Object.keys(K);
 const FIXCATS=['meal','wake','wind','lecture','gym','walk','other'];
-const HARD=b=>b.cat==='meal'||b.cat==='wake'||b.cat==='wind'||b.cat==='other'||b.done;
+const HARD=b=>(b.cat==='meal'&&!b.during)||b.cat==='wake'||b.cat==='wind'||b.cat==='other'||b.done;
 function blk(k,start,dur){const c=K[k];return{id:k,key:k,cat:c.cat,title:c.t,sub:c.s,tip:c.tip,kcal:c.kcal||0,p:c.p||0,start,dur,done:false,fixed:FIXCATS.includes(c.cat),ord:ORD.indexOf(k)}}
 const r5=m=>Math.round(m/5)*5;
 const LATE=600; // lever à 10 h ou après : petit-déj + déjeuner fusionnent en brunch
@@ -384,7 +384,7 @@ const fromNow=d=>d.date===today()?Math.max(d.wake,Math.ceil(nowMin()/5)*5):d.wak
 function reflow(d,from){
  from=Math.max(d.wake,from??fromNow(d));const lim=limitOf(d);
  const rest=d.blocks.filter(b=>!b.fixed&&!b.done&&(b.start==null||b.start>=from||b.out)).sort((a,b)=>a.ord-b.ord);
- const occ=d.blocks.filter(b=>!rest.includes(b)&&b.start!=null);
+ const occ=d.blocks.filter(b=>!rest.includes(b)&&b.start!=null&&!(b.cat==='meal'&&b.during));
  rest.forEach(b=>{b.start=null;b.out=true});
  // remplit chaque trou, dans l'ordre de la journée, avec le premier bloc prioritaire qui y tient
  let s=from,last=null;
@@ -686,7 +686,7 @@ function editNew(d,startAt){
  $('#cNo').onclick=close;
  $('#fOk').onclick=()=>{const s=toMin(d,$('#fS').value),du=Math.max(5,+$('#fD').value||0);if(s==null)return;
   const b={id:'other'+Date.now(),key:'other',cat:'other',title:$('#fT').value.trim()||'Imprévu',sub:'',tip:'',kcal:0,p:0,start:s,dur:du,done:false,fixed:true,ord:60};
-  const hit=d.blocks.filter(m=>m.cat==='meal'&&m.start!=null&&m.start<s+du&&m.start+m.dur>s);
+  const hit=d.blocks.filter(m=>m.cat==='meal'&&!m.during&&m.start!=null&&m.start<s+du&&m.start+m.dur>s);
   if(!hit.length){d.blocks.push(b);const moved=displaceSoft(d,b);commit(d,'Imprévu ajouté'+(moved.length?' · '+moved.join(', ')+' replacé':''));return}
   const m=hit[0],after=s+du,before=r5(s-m.dur-5),cA=mealCheck(d,m,after),cB=mealCheck(d,m,before);
   sheet(`<h3>Ton imprévu tombe sur ${esc(m.title.toLowerCase())}</h3><p class="tip">${esc(b.title)} de ${fmt(s)} à ${fmt(after)}, et ${esc(m.title.toLowerCase())} est prévu à ${fmt(m.start)}. Ton repas reste prioritaire : que fait-on ?</p>
@@ -700,14 +700,25 @@ function editNew(d,startAt){
  };
 }
 function editMeal(d,m){
- const show=(T,confirm)=>{const w=mealCheck(d,m,T),hard=d.blocks.find(x=>x!==m&&x.start!=null&&HARD(x)&&x.cat!=='meal'&&x.start<T+m.dur&&x.start+x.dur>T);
+ const show=T=>{const w=mealCheck(d,m,T);
+  const ov=T===m.start?[]:d.blocks.filter(x=>x!==m&&x.start!=null&&x.cat!=='free'&&x.cat!=='wake'&&x.start<T+m.dur&&x.start+x.dur>T);
+  const meal=ov.find(x=>x.cat==='meal'),hardT=ov.filter(HARD),names=ov.map(x=>'« '+esc(x.title)+' »').join(', ');
+  let msg='',btns='';
+  if(T!==m.start){
+   if(meal)msg='Tombe sur « '+esc(meal.title)+' » : choisis une autre heure.';
+   else{msg=(ov.length?'Pris par '+names+'. ':'')+(w.length?'Le diététicien n’est pas d’accord : '+esc(w.join(' ; '))+'.':ov.length?'':'Bon timing, rien à redire.');
+    if(ov.length){btns=`<button class="go" id="mDur" style="width:100%;min-height:52px;margin-top:12px">Je mange en même temps · ${fmt(T)}</button>`;
+     if(!hardT.length)btns+=`<button id="mOk" style="width:100%;min-height:52px;margin-top:8px">Décaler ${ov.length>1?'ces tâches':'la tâche'} et manger à ${fmt(T)}</button>`}
+    else btns=`<button class="go" id="mOk" style="width:100%;min-height:52px;margin-top:12px">${w.length?'Décaler quand même à '+fmt(T):'Décaler à '+fmt(T)}</button>`}}
   sheet(`<h3>${esc(m.title)} · ${fmt(m.start)}</h3><p class="tip">${LOCK} Repas réservé : imprévus et glissements ne le déplacent jamais. ${esc(m.tip||'')}</p>${doneBtn(m)}
   <label>Décaler le repas</label><div class="shift">${[-60,-30,30,60,90].map(x=>`<button data-sh="${x}" ${T===m.start+x?'aria-pressed="true"':''}>${x>0?'+':'−'}${Math.abs(x)>=60?dur(Math.abs(x)).replace(' ',''):Math.abs(x)}</button>`).join('')}</div>
-  ${T!==m.start?`<div class="adv2 ${w.length||hard?'bad':''}"><b>${fmt(T)}</b> · ${hard?'Pris par « '+esc(hard.title)+' ».':w.length?'Le diététicien n’est pas d’accord : '+esc(w.join(' ; '))+'.':'Bon timing, rien à redire.'}</div>
-  <button class="go" id="mOk" style="width:100%;min-height:52px;margin-top:12px" ${hard?'disabled':''}>${w.length?'Décaler quand même à '+fmt(T):'Décaler à '+fmt(T)}</button>`:''}`);
+  <label for="mT" style="margin-top:12px">Ou choisis l’heure</label><input type="time" id="mT" value="${fmt(T)}">
+  ${T!==m.start?`<div class="adv2 ${w.length||ov.length?'bad':''}"><b>${fmt(T)}</b> · ${msg}</div>${btns}`:''}`);
   bindDone(m);
   $('#pane').querySelectorAll('[data-sh]').forEach(x=>x.onclick=()=>show(m.start+ +x.dataset.sh));
-  if($('#mOk'))$('#mOk').onclick=()=>{m.start=T;const moved=displaceSoft(d,m);commit(d,m.title+' à '+fmt(T)+(moved.length?' · '+moved.join(', ')+' replacé':''))};};
+  $('#mT').onchange=()=>{const t=toMin(d,$('#mT').value);if(t!=null)show(t)};
+  if($('#mDur'))$('#mDur').onclick=()=>{m.start=T;m.during=true;m.sub='Pendant : '+ov.map(x=>x.title).join(', ');commit(d,m.title+' à '+fmt(T)+', en même temps que '+ov.map(x=>x.title).join(', '))};
+  if($('#mOk'))$('#mOk').onclick=()=>{m.start=T;m.during=false;m.sub=K[m.key]?K[m.key].s:'';const moved=displaceSoft(d,m);commit(d,m.title+' à '+fmt(T)+(moved.length?' · '+moved.join(', ')+' replacé':''))};};
  show(m.start);
 }
 function editBed(d,w){
