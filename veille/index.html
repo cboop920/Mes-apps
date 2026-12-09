@@ -32,6 +32,39 @@ svg.i{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}@keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+.fr{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,#2f5d8a 8%,var(--card));font-size:15px}
+.fr b{display:inline-flex;align-items:center;gap:6px;margin-right:4px}.fr b::before{content:"";width:18px;height:12px;border-radius:2px;background:linear-gradient(90deg,#1f3f8a 33%,#fff 33% 66%,#c8102e 66%);box-shadow:0 0 0 1px var(--line)}
+details.act2{margin-top:10px;font-size:14px}details.act2 summary{cursor:pointer;color:var(--mut);font-weight:600;min-height:32px;display:flex;align-items:center}
+.who{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 12px;padding:8px 0 0}.who b{font-weight:600}
+.dtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.dtag{font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px;color:#fff;background:var(--c)}
+.atl{margin-top:10px;border:1.5px dashed var(--gold);border-radius:12px;padding:10px 14px;font-size:14px}.atl b{color:var(--gold)}
+.cpy{border:0;background:var(--pale);border-radius:99px;min-height:36px;padding:0 12px;font-weight:600;font-size:13px;margin-top:8px}
+.cotme{display:inline-flex;align-items:center;gap:8px;margin-top:12px;border:1.5px dashed var(--line);background:none;border-radius:99px;min-height:38px;padding:0 14px;font-size:14px;font-weight:600;color:var(--mut)}
+.cmp{font-size:13px;font-weight:600;margin-top:6px}.cmp.y{color:var(--ok)}.cmp.m{color:var(--gold)}.cmp.n{color:var(--bad)}
+.grid6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.grid6 button{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);display:grid;place-items:center;align-content:center;gap:2px;padding:4px 2px}
+.grid6 button b{font:700 22px/1 "Source Serif 4",serif}.grid6 button small{font-size:10px;line-height:1.15;color:var(--mut);text-align:center;overflow-wrap:anywhere;hyphens:auto}
+.grid6 button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}.grid6 button[aria-pressed=true] small{color:#ffffffcc}
+.grid6 button.ref{box-shadow:0 0 0 3px var(--gold)}
+.dgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.dt{text-align:left;border:0;border-radius:16px;padding:16px;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 16%,var(--card)),var(--card) 70%);box-shadow:var(--sh);display:grid;gap:6px;min-height:118px}
+.dt b{font:700 19px/1.15 "Source Serif 4",serif}.dt .n{font:700 30px/1 "Source Serif 4",serif;color:var(--c)}.dt small{font-size:12px;color:var(--mut)}
+.tl{margin-top:10px}.ev{position:relative;padding:0 0 18px 22px;border-left:2px solid var(--line);margin-left:6px}
+.ev::before{content:"";position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2.5px solid var(--c)}
+.ev .d{font-size:13px;font-weight:700;color:var(--gold)}.ev h4{font:700 18px/1.2 "Source Serif 4",serif;margin:2px 0 4px}.ev h4 a{text-decoration:none}.ev p{margin:4px 0;font-size:15px}
+.card2{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:16px;margin-top:14px}.card2 h3{font-size:21px;margin-bottom:6px}.card2 p{margin:6px 0}
+.card2 ul{margin:6px 0;padding-left:18px}
+.nlist button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:14px 0;align-items:center}
+.nlist b{font:700 18px "Source Serif 4",serif}
+.ed label{display:grid;gap:4px;font-weight:600;font-size:14px}.ed label small{font-weight:400;color:var(--mut)}
+.ed textarea.in{min-height:110px}
+.meter{display:grid;gap:6px;position:sticky;top:64px;z-index:1;background:var(--bg);padding:8px 0}
+.meter .t{display:flex;justify-content:space-between;font-size:13px;font-weight:600}
+.meter .b{height:8px;border-radius:8px;background:var(--line);position:relative;overflow:hidden}.meter .b i{display:block;height:100%;border-radius:8px;transition:width .3s}
+.meter .b::after{content:"";position:absolute;left:66.6%;right:0;top:0;bottom:0;border-left:2px solid var(--ok);border-right:0;opacity:.6}
+.rev{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:16px}.rev .sc{font:700 44px/1 "Source Serif 4",serif;color:var(--gold)}
+</style>
 </head>
 <body>
 
@@ -131,7 +164,8 @@ details.cot summary::-webkit-details-marker{display:none}
 .stats div{background:var(--card);border-radius:14px;box-shadow:var(--sh);padding:14px 8px;text-align:center}.stats b{display:block;font:700 clamp(22px,6vw,30px) "Source Serif 4",serif}.stats span{font-size:12px;color:var(--mut)}
 @media(max-width:480px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="view" id="v-archives"></section>
+<section class="view" id="v-dossiers"></section>
+<section class="view" id="v-notes"></section>
 
 <style>
 .me h2{font-size:32px;margin-top:24px}.me h3{font-size:21px;margin:28px 0 6px}.me p{margin:6px 0}
@@ -144,13 +178,15 @@ table.am{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.am t
   <h2>Méthode</h2>
   <p class="mut">Comment cette veille est construite, chaque matin.</p>
   <ol class="steps">
-    <li><div><b>Balayage.</b> Sources officielles (Élysée, Bercy, SGDSN, Commission, Conseil de l'UE, ONU, OTAN, autorités américaines et chinoises), agences et presse de référence (AFP, Reuters, Le Monde, Les Echos, Financial Times) et think tanks (IFRI, IRIS, FRS, IRSEM, ECFR, CSIS, Carnegie, ISW). Sept natures de conflit sont couvertes : armé, économique, juridique, informationnel et cognitif, cyber, normatif et technologique, hybride.</div></li>
+    <li><div><b>Orientation.</b> La veille suit en priorité quatre dossiers : l'Iran, l'énergie et les matières critiques, l'agroalimentaire, les ingérences en France. Chaque article dit ce qu'il change pour la France et ses entreprises.</div></li>
+    <li><div><b>Balayage.</b> Sources officielles (Élysée, Bercy, SGDSN, Commission, Conseil de l'UE, ONU, OTAN, autorités américaines et chinoises), agences et presse de référence (AFP, Reuters, Le Monde, Les Echos, Financial Times) et think tanks (IFRI, IRIS, FRS, IRSEM, ECFR, CSIS, Carnegie, ISW), mais aussi sources primaires : Journal officiel, EUR-Lex, Federal Register, communiqués chinois et russes lus dans leur langue, registres d'entreprises. Sept natures de conflit sont couvertes : armé, économique, juridique, informationnel et cognitif, cyber, normatif et technologique, hybride.</div></li>
     <li><div><b>Sélection.</b> Une info n'entre que si elle éclaire un rapport de force : intérêts en jeu, leviers, dépendances, ce qui se dit officiellement et ce qui se joue officieusement.</div></li>
     <li><div><b>Lecture intégrale.</b> Chaque article est lu en entier avant d'être résumé. Un article inaccessible (paywall, blocage) est écarté.</div></li>
-    <li><div><b>Cotation et recoupement.</b> Chaque contenu reçoit une cotation de l'Amirauté et, si possible, une seconde source indépendante. Seuls les contenus cotés A ou B en source, 1 ou 2 en crédibilité, sont retenus. Une opinion d'expert est signalée comme telle.</div></li>
+    <li><div><b>Cotation et recoupement.</b> Chaque contenu reçoit une cotation de l'Amirauté et, si possible, une seconde source indépendante. Seuls les contenus cotés A ou B en source, 1 ou 2 en crédibilité, sont retenus. Une opinion d'expert est signalée comme telle. Je cote chaque lecture à l'aveugle avant de voir la cotation de référence : le taux d'accord mesure ma progression.</div></li>
     <li><div><b>Classement.</b> Les lectures du jour sont ordonnées de la plus importante à la moins importante pour l'analyste. Les lectures complémentaires suivent la même logique de pertinence.</div></li>
     <li><div><b>Contrôle de compréhension.</b> Après chaque lecture, un quiz d'au moins cinq questions (QCM, réponse courte, vrai ou faux) vérifie le fait clé, le mécanisme et l'enjeu. Tout mot inconnu peut être expliqué et ajouté aux révisions pendant le quiz.</div></li>
     <li><div><b>Capitalisation.</b> Les notions rencontrées, ou ajoutées à la main, sont classées par thème et révisées par répétition espacée : une notion bien sue revient après 1, 2, 4, 8 puis 16 jours.</div></li>
+    <li><div><b>Production.</b> Chaque semaine, une note d'analyse d'une page, écrite par moi, pour un décideur français.</div></li>
     <li><div><b>Fond.</b> Quand l'actualité est moins dense, des lectures complémentaires (économistes, stratèges, théoriciens de l'information) relient l'actu aux grands textes.</div></li>
   </ol>
   <h3>La grille de l'Amirauté</h3>
@@ -163,14 +199,15 @@ table.am{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.am t
 
 <style>
 nav.nav{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);z-index:5;padding-bottom:env(safe-area-inset-bottom)}
-nav.nav div{max-width:700px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-nav.nav a{display:grid;justify-items:center;gap:2px;padding:9px 2px 10px;font-size:12px;font-weight:600;color:var(--mut);text-decoration:none}
+nav.nav div{max-width:700px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav.nav a{display:grid;justify-items:center;gap:2px;padding:9px 2px 10px;font-size:11px;font-weight:600;color:var(--mut);text-decoration:none}
 nav.nav a[aria-current=page]{color:var(--red)}
 </style>
 <nav class="nav" aria-label="Sections"><div>
   <a href="#jour" data-v="jour"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 0 1-2-2zM17 8h3v10a2 2 0 0 1-2 2M8 8h5M8 12h5M8 16h3"/></svg>Aujourd'hui</a>
+  <a href="#dossiers" data-v="dossiers"><svg class="i" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Dossiers</a>
+  <a href="#notes" data-v="notes"><svg class="i" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg>Notes</a>
   <a href="#notions" data-v="notions"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Notions</a>
-  <a href="#archives" data-v="archives"><svg class="i" viewBox="0 0 24 24"><path d="M3 4h18v4H3zM5 8v12h14V8M10 12h4"/></svg>Archives</a>
   <a href="#methode" data-v="methode"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Méthode</a>
 </div></nav>
 
@@ -248,7 +285,7 @@ const natTag=k=>NAT[k]?`<span class="nat" style="--c:${NAT[k][1]}"><i></i>${NAT[
 
 /* ---------- état ---------- */
 const LS="briefIE.v1";
-const blank=()=>({v:3,xp:0,days:{},done:{},notions:{},lex:{},qOk:0,qN:0,updated:0});
+const blank=()=>({v:5,xp:0,days:{},done:{},notions:{},lex:{},cot:{},notes:[],qOk:0,qN:0,updated:0});
 let S=blank();try{const r=localStorage.getItem(LS);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){}
 let ref=null,busy=false,again=false,tm=null,BRIEFS=[],cur=null;
 function save(){S.updated=Date.now();try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}if(ref){clearTimeout(tm);tm=setTimeout(flush,900)}}
@@ -269,13 +306,25 @@ const dk=(B,k)=>B.date+":"+k;
 function cot(a){const f=String(a.fiabilite||"").toUpperCase().slice(0,1),c=String(a.credibilite||"").slice(0,1);if(!f||!c)return"";
   const cls="AB".includes(f)&&+c<=2?"":"ABC".includes(f)&&+c<=3?"warn":"bad",rc=(a.recoupe||[]).filter(r=>r&&r.source);
   return `<details class="cot"><summary><span class="stamp ${cls}">${esc(f+c)}</span>${esc(FIA[f]||"")}, ${esc(CRE[c]||"")}${a.opinion?" · opinion d'expert":""}</summary><div class="cotb">${esc(a.qualif)}${rc.length?`<ul>${rc.map(r=>`<li>Recoupé par ${url(r.url)?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)}</li>`).join("")}</ul>`:""}</div></details>`}
+const DOSS={iran:["Iran","#b5413a"],energie:["Énergie et matières critiques","#9c7a2c"],agro:["Agroalimentaire","#4f7a3a"],ingerence:["Ingérences en France","#c27c1a"]};
+const DIMS=["Fondements de la puissance","Acteurs et intérêts","Stratégies de conquête et d'influence","Dépendances et vulnérabilités","Rapports de force et conflits d'intérêts","Perspectives de puissance"];
+const fc=a=>{const f=String(a.fiabilite||"").toUpperCase().slice(0,1),c=String(a.credibilite||"").slice(0,1);return f&&c?f+c:""};
+function cmpTxt(m,r){if(m===r)return["y","Ta cotation : "+m+" · identique à la référence"];if(m[0]===r[0]||m[1]===r[1])return["m","Ta cotation : "+m+" · "+(m[0]===r[0]?"même fiabilité":"même crédibilité")+", écart sur l'autre critère"];return["n","Ta cotation : "+m+" · écart avec la référence"]}
+function cotBlock(B,x){const a=x.a,r=fc(a);if(!r)return"";const mine=S.cot[dk(B,x.k)];
+  if(!mine)return `<button class="cotme" data-ct="${x.k}">${ico("bulb")} Coter cette source avant de voir la cotation</button>`;
+  const[c,t]=cmpTxt(mine.m,r);return cot(a)+`<p class="cmp ${c}">${esc(t)}</p>`}
+function extras(a){let h="";
+  if(a.france)h+=`<p class="fr"><b>Et pour la France ?</b>${esc(a.france)}</p>`;
+  const ac=(a.acteurs||[]).filter(v=>v&&v.acteur);if(ac.length)h+=`<details class="act2"><summary>Qui veut quoi · ${ac.length} acteurs</summary><div class="who">${ac.map(v=>`<b>${esc(v.acteur)}</b><span>${esc(v.veut||v.interet||"")}</span>`).join("")}</div></details>`;
+  const ds=(a.dossiers||[]).filter(d=>DOSS[d]);if(ds.length)h+=`<div class="dtags">${ds.map(d=>`<a class="dtag" href="#dossiers" data-dg="${d}" style="--c:${DOSS[d][1]};text-decoration:none">${DOSS[d][0]}</a>`).join("")}</div>`;
+  return h}
 function itemHTML(B,x,i,small){const a=x.a,res=S.done[dk(B,x.k)],hasQ=Array.isArray(a.quiz)&&a.quiz.length,u=url(a.url),lead=!small&&i===0;
   const kick=[natTag(a.nat),COUR[a.courant]?esc(COUR[a.courant]):"",a.format&&a.format!=="Article"?esc(a.format):"",a.type&&small?esc(a.type):""].filter(Boolean).join(" ");
   const src=small?[a.auteur,a.annee].filter(Boolean).map(esc).join(", "):[a.source,a.date_pub,a.quand,a.duree].filter(Boolean).map(esc).join(" · ");
   const nts=(a.notions||[]).filter(n=>n&&n.terme);
   return `<article class="it${small?" small":""}${lead?" lead":""}" style="--d:${i};--c:${(NAT[a.nat]||NAT.hyb)[1]}"><div class="num">${i+1}</div><div>
   ${lead?`<span class="tag1">À la une</span>`:""}<div class="kick">${kick}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h3><p class="src">${src}</p>
-  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${cot(a)}
+  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${extras(a)}${cotBlock(B,x)}
   ${nts.length?`<div class="nts">Notions : ${nts.map(n=>`<button data-xp="${esc(n.terme)}">${esc(n.terme)}</button>`).join("")}</div>`:""}
   <div class="act">${u?`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${small?"Ouvrir":a.format&&a.format!=="Article"?"Écouter ou regarder":"Lire l'article"} ${ico("ext")}</a>`:""}
   ${res?`<span class="ok">${ico("check")} ${res.n?`Compris · ${res.s}/${res.n}`:"Fait"}</span>${hasQ?`<button class="redo" data-q="${x.k}">refaire le quiz</button>`:""}`:`<button class="go" data-q="${x.k}">${hasQ?"J'ai lu · quiz":"Marquer comme lu"}</button>`}</div></div></article>`}
@@ -290,11 +339,30 @@ function renderJour(){const V=$("#v-jour"),B=cur;
   (comp.length?`<div class="sh"><h2>Si tu as du temps</h2><span>lectures de fond</span></div>`+comp.map((x,i)=>itemHTML(B,x,i,true)).join(""):"")+
   ((B.agenda||[]).length?`<div class="sh"><h2>À venir</h2></div>`+B.agenda.map(g=>`<div class="ag"><b>${esc(g.date)}</b><div><p>${url(g.url)?`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.evenement)}</a>`:esc(g.evenement)}</p><p class="sm mut">${esc(g.pourquoi)}</p></div></div>`).join(""):"");
   const t=$("#toNew");if(t)t.onclick=e=>{e.preventDefault();cur=BRIEFS[0];renderAll();window.scrollTo(0,0)}}
+$("#v-jour").addEventListener("click",e=>{const t=e.target.closest("[data-ct]"),g=e.target.closest("[data-dg]");
+  if(g){openDoss=g.dataset.dg;return}
+  if(t&&cur){e.stopImmediatePropagation();const x=shape(cur).all.find(i=>i.k===t.dataset.ct);if(x)coter(cur,x,null)}},true);
+function coter(B,x,then){const a=x.a,r=fc(a),key=dk(B,x.k);let f="",c="";
+  const L={A:"totalement fiable",B:"généralement fiable",C:"plutôt fiable",D:"pas toujours fiable",E:"peu sûre",F:"inconnue"},N={1:"confirmée",2:"probable",3:"possible ou opinion",4:"douteuse",5:"improbable",6:"invérifiable"};
+  $("#segs").innerHTML="";
+  open(`<div class="qcard"><p class="kind">Ta cotation, avant de voir la référence</p><h2>${esc(a.titre)}</h2><p class="sm mut" style="margin:6px 0 0">${esc(a.source||[a.auteur,a.annee].filter(Boolean).join(", "))}</p></div>
+  <b>Fiabilité de la source</b><p class="hint" style="margin:0">Qui parle ? Une institution, un média de référence, un acteur intéressé ?</p><div class="grid6" id="gF">${Object.entries(L).map(([k,v])=>`<button data-f="${k}" aria-pressed="false"><b>${k}</b><small>${v}</small></button>`).join("")}</div>
+  <b>Crédibilité de l'information</b><p class="hint" style="margin:0">Est-elle confirmée par une autre source indépendante ?</p><div class="grid6" id="gC">${Object.entries(N).map(([k,v])=>`<button data-c="${k}" aria-pressed="false"><b>${k}</b><small>${v}</small></button>`).join("")}</div>
+  <button class="pri" id="cGo" disabled>Révéler la cotation de référence</button><div id="cRes"></div>`);
+  const upd=()=>{$("#cGo").disabled=!(f&&c)};
+  $("#gF").onclick=e=>{const b=e.target.closest("[data-f]");if(!b)return;f=b.dataset.f;$("#gF").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));upd()};
+  $("#gC").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;c=b.dataset.c;$("#gC").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));upd()};
+  $("#cGo").onclick=()=>{const m=f+c,[k,t]=cmpTxt(m,r),first=!S.cot[key];S.cot[key]={m,r,d:TODAY()};if(first){gain(m===r?8:k==="m"?4:1)}save();
+    $("#gF").querySelector(`[data-f="${r[0]}"]`).classList.add("ref");$("#gC").querySelector(`[data-c="${r[1]}"]`).classList.add("ref");$("#cGo").remove();
+    $("#cRes").innerHTML=`<div class="fb ${k==="n"?"n":"y"}"><b>Référence : ${esc(r)}</b> · <span class="cmp ${k}">${esc(t)}</span><p style="margin:8px 0 0">${esc(a.qualif||"")}</p></div><button class="pri" id="cNx" style="margin-top:10px">${then?"Passer au quiz":"Fermer"}</button>`;
+    $("#cNx").onclick=()=>{renderAll();if(then)then();else close()}}}
 $("#v-jour").onclick=e=>{const b=e.target.closest("[data-q]"),n=e.target.closest("[data-xp]");
   if(n){explain(n.dataset.xp,"");return}
-  if(!b||!cur)return;const B=cur,x=shape(B).all.find(i=>i.k===b.dataset.q);if(!x)return;const qs=topUp(B,x),k=dk(B,x.k);
+  if(!b||!cur)return;const B=cur,x=shape(B).all.find(i=>i.k===b.dataset.q);if(!x)return;
+  const go=()=>startQuiz(B,x);if(fc(x.a)&&!S.cot[dk(B,x.k)])coter(B,x,go);else go()};
+function startQuiz(B,x){const qs=topUp(B,x),k=dk(B,x.k);
   if(!qs.length){if(!S.done[k]){gain(5);S.done[k]={s:0,n:0,xp:5};save();renderAll()}return}
-  runQuiz(x.a.titre,qs,(s,xp)=>{const prev=S.done[k],bonus=prev?0:xp+5;if(bonus)gain(bonus);S.done[k]={s,n:qs.length,xp:prev?prev.xp:bonus};save();renderAll();return bonus})};
+  runQuiz(x.a.titre,qs,(s,xp)=>{const prev=S.done[k],bonus=prev?0:xp+5;if(bonus)gain(bonus);S.done[k]={s,n:qs.length,xp:prev?prev.xp:bonus};save();renderAll();return bonus})}
 
 /* ---------- explication d'une notion (Claude) ---------- */
 const exE=$("#ex"),exB=$("#exB");
@@ -433,14 +501,63 @@ function renderNotions(){const V=$("#v-notions"),all=Object.entries(S.notions),d
 $("#v-notions").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(!b)return;const id=b.dataset.rm;if(armed!==id){armed=id;renderNotions();return}delete S.notions[id];S.removed=(S.removed||[]).concat(id);armed=null;save();renderAll()});
 
 /* ---------- archives et méthode ---------- */
-function renderArch(){const V=$("#v-archives");const acc=S.qN?Math.round(S.qOk/S.qN*100):0,nd=Object.keys(S.done).length,nn=Object.keys(S.notions).length,ad=Object.keys(S.days).length;
-  $("#mStats").innerHTML=`<div><b>${ad}</b><span>jours de veille</span></div><div><b>${nd}</b><span>lectures validées</span></div><div><b>${nn}</b><span>notions</span></div><div><b>${acc} %</b><span>bonnes réponses</span></div>`;
-  V.innerHTML=`<div class="nh"><h2>Archives</h2></div><div class="stats"><div><b>${streak()}</b><span>jours d'affilée</span></div><div><b>${nd}</b><span>lectures validées</span></div><div><b>${nn}</b><span>notions</span></div><div><b>${acc} %</b><span>bonnes réponses</span></div></div><div style="margin-top:10px">${BRIEFS.length?BRIEFS.map((B,k)=>{const {feed}=shape(B),d=feed.filter(x=>S.done[dk(B,x.k)]).length;return `<button class="arc" data-a="${k}"><span><b>${esc(long(B.date))}</b><br><span class="sm mut">${esc(String(B.edito||"").slice(0,120))}${String(B.edito||"").length>120?"…":""}</span></span><span class="sm" style="font-weight:700">${d}/${feed.length}</span></button>`}).join(""):`<p class="empty">Tes anciennes veilles s'afficheront ici.</p>`}</div>`;
-  V.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{cur=BRIEFS[+b.dataset.a];location.hash="jour";renderAll();window.scrollTo(0,0)})}
+/* ---------- dossiers suivis ---------- */
+let openDoss=null;
+function cotStats(){const v=Object.values(S.cot||{});if(!v.length)return null;const ex=v.filter(o=>o.m===o.r).length,fl=v.filter(o=>o.m[0]===o.r[0]).length,cr=v.filter(o=>o.m[1]===o.r[1]).length;return{n:v.length,ex:Math.round(ex/v.length*100),f:Math.round(fl/v.length*100),c:Math.round(cr/v.length*100)}}
+function dossItems(d){const out=[];BRIEFS.forEach(B=>shape(B).all.forEach(x=>{if((x.a.dossiers||[]).includes(d))out.push({B,x})}));return out}
+function renderDoss(){const V=$("#v-dossiers"),acc=S.qN?Math.round(S.qOk/S.qN*100):0,cs=cotStats();
+  const stats=`<div class="stats"><div><b>${streak()}</b><span>jours d'affilée</span></div><div><b>${Object.keys(S.done).length}</b><span>lectures validées</span></div><div><b>${cs?cs.ex+" %":"—"}</b><span>cotations identiques</span></div><div><b>${acc} %</b><span>bonnes réponses</span></div></div>`;
+  $("#mStats").innerHTML=`<div><b>${Object.keys(S.days).length}</b><span>jours de veille</span></div><div><b>${Object.keys(S.done).length}</b><span>lectures validées</span></div><div><b>${cs?cs.ex+" %":"—"}</b><span>cotations identiques à la référence</span></div><div><b>${(S.notes||[]).filter(n=>sig(n)>=1500).length}</b><span>notes d'analyse</span></div>`;
+  if(openDoss&&DOSS[openDoss]){const D=DOSS[openDoss],L=dossItems(openDoss);
+    const atlas=openDoss==="iran"?L.filter(o=>o.x.a.atlas&&o.x.a.atlas.texte):[];
+    V.innerHTML=`<button class="back" id="dB">${ico("back")} Tous les dossiers</button><div class="nh"><h2 style="color:${D[1]}">${esc(D[0])}</h2></div><p class="sm mut">${L.length} lecture${L.length>1?"s":""}, de la plus récente à la plus ancienne.</p>
+    ${atlas.length?`<div class="card2"><h3>Pour ton atlas</h3><p class="sm mut">Propositions rangées selon ta grille à six dimensions. À relire et reformuler avant de les intégrer : la veille ne touche jamais à ta fiche.</p>${atlas.map(({B,x},i)=>`<div class="atl"><b>${esc(short(B.date))} · Dimension ${esc(x.a.atlas.dimension)} : ${esc(DIMS[(+x.a.atlas.dimension||1)-1]||"")}</b><p style="margin:6px 0">${esc(x.a.atlas.texte)}</p>${x.a.atlas.sources?`<p class="sm mut" style="margin:0"><i>${esc(x.a.atlas.sources)}</i></p>`:""}<button class="cpy" data-cp="${i}">Copier</button></div>`).join("")}</div>`:""}
+    <div class="tl" style="--c:${D[1]}">${L.map(({B,x})=>{const a=x.a,u=url(a.url);return `<div class="ev"><span class="d">${esc(short(B.date))}</span><h4>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h4><p class="mut">${esc(a.resume)}</p>${a.france?`<p class="fr" style="font-size:14px"><b>Et pour la France ?</b>${esc(a.france)}</p>`:""}</div>`}).join("")||`<p class="empty">Rien encore dans ce dossier : il se remplit avec les prochaines veilles.</p>`}</div>`;
+    $("#dB").onclick=()=>{openDoss=null;renderDoss();scrollTo(0,0)};
+    V.querySelectorAll("[data-cp]").forEach(b=>b.onclick=async()=>{const o=atlas[+b.dataset.cp].x.a.atlas;try{await navigator.clipboard.writeText(o.texte+(o.sources?"\n\n"+o.sources:""));b.textContent="Copié"}catch(e){b.textContent="Copie impossible"}});return}
+  V.innerHTML=`<div class="nh"><h2>Dossiers suivis</h2></div><p class="sm mut">Les sujets que ta veille suit jour après jour, pour voir les signaux s'accumuler.</p>
+  <div class="dgrid">${Object.entries(DOSS).map(([k,D])=>{const L=dossItems(k);return `<button class="dt" data-d="${k}" style="--c:${D[1]}"><span class="n">${L.length}</span><b>${esc(D[0])}</b><small>${L.length?"dernière info : "+esc(short(L[0].B.date)):"se remplit dès la prochaine veille"}</small></button>`}).join("")}</div>
+  ${stats}${cs?`<p class="sm mut">Cotation à l'aveugle : ${cs.n} lectures cotées, fiabilité juste à ${cs.f} %, crédibilité juste à ${cs.c} %.</p>`:""}
+  <div class="nh"><h2 style="font-size:24px">Toutes les veilles</h2></div>${BRIEFS.map((B,k)=>{const{feed}=shape(B),d=feed.filter(x=>S.done[dk(B,x.k)]).length;return `<button class="arc" data-a="${k}"><span><b>${esc(long(B.date))}</b><br><span class="sm mut">${esc(String(B.edito||"").slice(0,110))}${String(B.edito||"").length>110?"…":""}</span></span><span class="sm" style="font-weight:700">${d}/${feed.length}</span></button>`}).join("")||`<p class="empty">Tes veilles s'afficheront ici.</p>`}`;
+  V.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{openDoss=b.dataset.d;renderDoss();scrollTo(0,0)});
+  V.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{cur=BRIEFS[+b.dataset.a];location.hash="jour";renderAll();scrollTo(0,0)})}
 
-function renderAll(){renderJour();renderNotions();renderArch()}
-const VIEWS=["jour","notions","archives","methode"];
-function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:"jour";VIEWS.forEach(x=>$("#v-"+x).classList.toggle("on",x===v));document.querySelectorAll("nav.nav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});window.scrollTo(0,0)}
+/* ---------- note d'analyse hebdomadaire ---------- */
+const NF=[["titre","Titre","Une phrase qui annonce ta conclusion",0],["commanditaire","Pour qui","ex. Direction de la stratégie d'un groupe agroalimentaire français",0],["question","La question posée","La question précise à laquelle la note répond",0],["resume","Résumé pour le décideur","3 à 5 lignes : la réponse d'abord (≈ 500 signes)",1],["faits","Les faits","Ce qui est établi, daté et sourcé",1],["analyse","L'analyse","Acteurs, intérêts, leviers, rapports de force ; ce qui est sûr et ce qui est hypothèse",1],["france","Et pour la France","Ce que ça change pour l'État ou l'entreprise commanditaire",1],["reco","Recommandations","2 ou 3 actions concrètes, avec un signal à surveiller",1],["sources","Sources","Une par ligne, avec sa cotation",0]];
+const sig=n=>NF.filter(f=>f[3]).reduce((t,f)=>t+String(n[f[0]]||"").length,0);
+function noteText(n){return NF.map(([k,l])=>n[k]?`${l.toUpperCase()}\n${n[k]}`:"").filter(Boolean).join("\n\n")}
+function renderNotes(){const V=$("#v-notes"),sub=BRIEFS.find(B=>B.note_semaine&&B.note_semaine.question),wk=monday(TODAY()),done=(S.notes||[]).some(n=>n.wk===wk&&sig(n)>=1500);
+  V.innerHTML=`<div class="nh"><div><h2>Note de la semaine</h2><p class="sm mut" style="margin:4px 0 0">${done?"Note de cette semaine écrite. Bravo.":"Une note d'analyse d'une page, écrite par toi, pour un décideur français."}</p></div><button class="qall" id="nNew">${ico("plus")} Nouvelle note</button></div>
+  ${sub?`<div class="card2"><h3>Sujet proposé</h3><p><b>Pour :</b> ${esc(sub.note_semaine.commanditaire||"")}</p><p><b>Question :</b> ${esc(sub.note_semaine.question)}</p>${(sub.note_semaine.pistes||[]).length?`<ul>${sub.note_semaine.pistes.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}<button class="pri" id="nSub">Écrire sur ce sujet</button></div>`:""}
+  <div class="card2"><h3>Le format attendu</h3><p>Une page, soit <b>3 000 à 4 500 signes</b> espaces compris, sources à part. Un décideur la lit en trois minutes. En dessous de 1 500 signes c'est une brève, au-delà de 6 000 c'est déjà une étude.</p><p>Elle répond à <b>une question précise, posée par un commanditaire</b>, et donne la réponse dès le résumé. Les faits sont séparés des hypothèses, les sources cotées, et la note finit sur des recommandations et un signal à surveiller.</p><p class="sm mut">C'est le standard des notes professionnelles en intelligence économique, et non une règle officielle d'admission à l'EGE.</p></div>
+  <div class="nlist" style="margin-top:8px">${(S.notes||[]).slice().sort((a,b)=>b.id-a.id).map(n=>`<button data-n="${n.id}"><span><b>${esc(n.titre||"Note sans titre")}</b><br><span class="sm mut">${esc(short(n.date))} · ${sig(n)} signes${n.rev?` · relue : ${esc(n.rev.note)}`:""}</span></span>${ico("ext")}</button>`).join("")||`<p class="empty">Ta première note t'attend.</p>`}</div>`;
+  $("#nNew").onclick=()=>editNote(newNote({}));const ns=$("#nSub");if(ns)ns.onclick=()=>editNote(newNote({commanditaire:sub.note_semaine.commanditaire||"",question:sub.note_semaine.question}));
+  V.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{const n=S.notes.find(x=>String(x.id)===b.dataset.n);if(n)editNote(n)})}
+function newNote(o){const n=Object.assign({id:Date.now(),date:TODAY(),wk:monday(TODAY())},o);S.notes=(S.notes||[]).concat(n);save();return n}
+function editNote(n){$("#segs").innerHTML="";let armedDel=false,t;
+  open(`<div class="ed" style="display:grid;gap:12px"><p class="kind">Note d'analyse · ${esc(short(n.date))}</p><div class="meter"><div class="t"><span id="mC"></span><span class="mut">cible : 3 000 à 4 500</span></div><div class="b"><i id="mB"></i></div></div>
+  ${NF.map(([k,l,h,c])=>`<label>${esc(l)}<small>${esc(h)}</small>${k==="titre"||k==="commanditaire"?`<input class="in" data-f="${k}" value="${esc(n[k]||"")}">`:`<textarea class="in" data-f="${k}" ${k==="question"?'style="min-height:70px"':""}>${esc(n[k]||"")}</textarea>`}</label>`).join("")}
+  <div id="rv"></div><button class="pri" id="eRev">${ico("bulb")} Faire relire par Claude</button><button class="sec2" id="eCp">Copier la note</button><button class="sec2" id="eDel" style="color:var(--bad)">Supprimer</button></div>`);
+  const meter=()=>{const v=sig(n),p=Math.min(100,v/4500*100);$("#mC").textContent=v+" signes";$("#mB").style.width=p+"%";$("#mB").style.background=v>=3000&&v<=4500?"var(--ok)":v>4500?"var(--bad)":"var(--gold)"};meter();
+  if(n.rev)showRev(n.rev);
+  shB.querySelectorAll("[data-f]").forEach(el=>el.oninput=()=>{n[el.dataset.f]=el.value;meter();clearTimeout(t);t=setTimeout(()=>{save();renderNotes()},600)});
+  $("#eCp").onclick=async()=>{try{await navigator.clipboard.writeText(noteText(n));$("#eCp").textContent="Copiée"}catch(e){$("#eCp").textContent="Copie impossible"}};
+  $("#eDel").onclick=()=>{if(!armedDel){armedDel=true;$("#eDel").textContent="Confirmer la suppression";return}S.notes=S.notes.filter(x=>x!==n);save();renderNotes();close()};
+  $("#eRev").onclick=()=>reviewNote(n)}
+function showRev(r){$("#rv").innerHTML=`<div class="rev"><span class="sc">${esc(r.note)}</span><p><b>Points forts.</b> ${esc(r.forces)}</p><p><b>À corriger.</b> ${esc(r.faiblesses)}</p>${(r.conseils||[]).length?`<ul>${r.conseils.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}</div>`}
+const REVQ=n=>`Tu es un professionnel de l'intelligence économique depuis plus de quinze ans et tu recrutes pour l'École de Guerre Économique. Évalue sans complaisance cette note d'analyse d'un étudiant. Critères : réponse claire à la question du commanditaire dès le résumé, séparation des faits et des hypothèses, qualité et cotation des sources, analyse des acteurs et des rapports de force, angle France, recommandations actionnables, concision (cible 3 000 à 4 500 signes), style. Signale toute erreur factuelle.\n\n${noteText(n)}`;
+async function reviewNote(n){if(sig(n)<400){$("#rv").innerHTML=`<p class="err">Écris d'abord l'essentiel de ta note.</p>`;return}
+  if(!(await canAsk())){try{await navigator.clipboard.writeText(REVQ(n))}catch(e){}$("#rv").innerHTML=`<div class="rev"><p>Ta note et la consigne de relecture sont copiées. Claude s'ouvre : colle-les dans la conversation.</p><a class="pri" href="https://claude.ai/new" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Ouvrir Claude</a></div>`;return}
+  $("#rv").innerHTML=`<div class="load">Claude relit ta note…</div>`;const s=await getSample();
+  const pr=REVQ(n)+`\n\nRéponds uniquement en JSON : {"note":"x/20","forces":"2 phrases","faiblesses":"2 phrases","conseils":["3 conseils concrets"]}`;
+  try{let r;try{r=await s.json(pr,{modelTier:"default"})}catch(e){if(e&&e.code&&e.code!=="invalid_json")throw e;const t=await s(pr,{modelTier:"default"});r=JSON.parse(t.text.replace(/^[^{]*/,"").replace(/[^}]*$/,""))}
+    n.rev={note:String(r.note||""),forces:String(r.forces||""),faiblesses:String(r.faiblesses||""),conseils:Array.isArray(r.conseils)?r.conseils.map(String):[]};gain(15);save();renderNotes();showRev(n.rev)}
+  catch(e){$("#rv").innerHTML=`<p class="err">${e&&e.code==="rate_limited"?"Trop de demandes, réessaie dans une minute.":"Relecture impossible pour le moment."}</p>`}}
+const monday=s=>{const d=pd(s),k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);return fmt(d)};
+
+function renderAll(){renderJour();renderNotions();renderDoss();renderNotes()}
+const VIEWS=["jour","dossiers","notes","notions","methode"];
+function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:"jour";VIEWS.forEach(x=>$("#v-"+x).classList.toggle("on",x===v));if(v==="dossiers")renderDoss();if(v==="notes")renderNotes();document.querySelectorAll("nav.nav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});window.scrollTo(0,0)}
 window.addEventListener("hashchange",route);renderAll();route();
 
 (async()=>{let db=null;if(window.claude&&window.claude.use){try{db=await window.claude.use("db")}catch(e){}}
