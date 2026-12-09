@@ -20,9 +20,9 @@
    PICTURE: hero sky whose colour follows the hour, sun on its arc at "now", block dots along the path
    COLOUR and TYPE: sky gradients (dawn peach, day blue, dusk rose, night indigo), one bright hue per activity; Outfit
    LAYOUT: phone app — hero, "maintenant" card, timeline cards, fixed bottom tab bar, floating +, bottom sheets */
-:root{color-scheme:light;--sh:0 6px 20px rgba(30,40,90,.08);--bg:#f4f6fb;--ink:#141726;--dim:#646a80;--card:#ffffff;--soft:#eceff6;--line:#e3e6ef;--atlas:#3a5bff;--russe:#ef4a5f;--lecture:#10a37f;--veille:#8b5cf6;--gym:#ff6a2c;--walk:#5f9e0f;--pro:#0ea5b7;--meal:#f29a0c;--wind:#5b5bd6;--wake:#f5b100;--free:#a4aabb;--pause:#a4aabb;--other:#475069;--bad:#e0453a}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--sh:0 6px 20px rgba(0,0,0,.35);--bg:#0b0e1c;--ink:#eef0f8;--dim:#9ca3bd;--card:#161a2e;--soft:#20253d;--line:#262b45;--atlas:#7f96ff;--russe:#ff8191;--lecture:#4fd6ac;--veille:#b79bff;--gym:#ff9461;--walk:#9fd34a;--pro:#4fd4e3;--meal:#ffc04d;--wind:#9a9bff;--wake:#ffd25a;--free:#596079;--pause:#596079;--other:#c3c8d9;--bad:#ff7b70}}
-:root[data-theme=dark]{color-scheme:dark;--sh:0 6px 20px rgba(0,0,0,.35);--bg:#0b0e1c;--ink:#eef0f8;--dim:#9ca3bd;--card:#161a2e;--soft:#20253d;--line:#262b45;--atlas:#7f96ff;--russe:#ff8191;--lecture:#4fd6ac;--veille:#b79bff;--gym:#ff9461;--walk:#9fd34a;--pro:#4fd4e3;--meal:#ffc04d;--wind:#9a9bff;--wake:#ffd25a;--free:#596079;--pause:#596079;--other:#c3c8d9;--bad:#ff7b70}
+:root{color-scheme:light;--sh:0 6px 20px rgba(30,40,90,.08);--bg:#f4f6fb;--ink:#141726;--dim:#646a80;--card:#ffffff;--soft:#eceff6;--line:#e3e6ef;--atlas:#3a5bff;--russe:#ef4a5f;--lecture:#10a37f;--veille:#8b5cf6;--gym:#ff6a2c;--walk:#5f9e0f;--pro:#0ea5b7;--meal:#f29a0c;--wind:#5b5bd6;--wake:#f5b100;--guitare:#d9468f;--free:#a4aabb;--pause:#a4aabb;--other:#475069;--bad:#e0453a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--sh:0 6px 20px rgba(0,0,0,.35);--bg:#0b0e1c;--ink:#eef0f8;--dim:#9ca3bd;--card:#161a2e;--soft:#20253d;--line:#262b45;--atlas:#7f96ff;--russe:#ff8191;--lecture:#4fd6ac;--veille:#b79bff;--gym:#ff9461;--walk:#9fd34a;--pro:#4fd4e3;--meal:#ffc04d;--wind:#9a9bff;--wake:#ffd25a;--guitare:#ff7fc0;--free:#596079;--pause:#596079;--other:#c3c8d9;--bad:#ff7b70}}
+:root[data-theme=dark]{color-scheme:dark;--sh:0 6px 20px rgba(0,0,0,.35);--bg:#0b0e1c;--ink:#eef0f8;--dim:#9ca3bd;--card:#161a2e;--soft:#20253d;--line:#262b45;--atlas:#7f96ff;--russe:#ff8191;--lecture:#4fd6ac;--veille:#b79bff;--gym:#ff9461;--walk:#9fd34a;--pro:#4fd4e3;--meal:#ffc04d;--wind:#9a9bff;--wake:#ffd25a;--guitare:#ff7fc0;--free:#596079;--pause:#596079;--other:#c3c8d9;--bad:#ff7b70}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
@@ -228,6 +228,7 @@ button:disabled{opacity:.45}
    <a href="https://claude.ai/artifact/T9gaDbNCX17hsSryFxDry4" target="_blank" rel="noopener">Atlas des rapports de force <span>↗</span></a>
    <a href="../veille/">Veille IE <span>↗</span></a>
    <a href="../kcal/">Compteur kcal <span>↗</span></a>
+   <a href="https://claude.ai/artifact/BsSVpFcQZ2t2qUxMNjDrMd" target="_blank" rel="noopener">Carnet de guitare <span>↗</span></a>
   </div></div>
  <div class="pc"><h2>Sauvegarde</h2>
   <p class="howto">Tes données sont enregistrées <b>sur ce téléphone</b>. De temps en temps, exporte une copie dans Fichiers : elle te permet de tout récupérer si tu changes de téléphone.</p>
@@ -303,31 +304,35 @@ const ICON={
  wind:'<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
  pause:'<path d="M5 8h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 9h2a2 2 0 0 1 0 4h-2"/>',
  other:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M12 13v5M9.5 15.5h5"/>',
+ guitare:'<path d="m14 10 6-6M18 2l4 4"/><path d="M13.5 10.5a4 4 0 0 0-5.3-.8L6 11.2a5 5 0 1 0 6.8 6.8l1.5-2.2a4 4 0 0 0-.8-5.3z"/><circle cx="9.5" cy="14.5" r="1.5"/>',
  free:'<circle cx="12" cy="12" r="2"/>'
 };
 const ico=c=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[c]||ICON.other}</svg>`;
 const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
 
-const DEF={target:1380,cycles:5,lat:15,atlas:90,veille:30,lecture:60,russe:60,gymTime:1020,gymDays:[1,3,5,0],proDays:[2,4,6]};
+const DEF={target:1380,cycles:5,lat:15,atlas:90,veille:30,lecture:60,russe:60,guitare:60,gymTime:1020,gymDays:[1,3,5,0],proDays:[2,4,6]};
 const K={
  wake:{cat:'wake',t:'Lever',s:'Lumière du jour + grand verre d’eau',tip:'Lumière du jour dans les 30 minutes : c’est ce qui recale ton horloge et t’aidera à t’endormir plus tôt ce soir.'},
  breakfast:{cat:'meal',t:'Petit-déjeuner',s:'Avec ta créatine 5 g',tip:'Vise ~550 kcal et 35 g de protéines : skyr, flocons protéinés, banane.',kcal:550,p:35},
+ brunch:{cat:'meal',t:'Brunch',s:'Petit-déj + déjeuner en un · créatine 5 g',tip:'Levé tard : petit-déj et déjeuner fusionnent. Vise ~800 kcal et 50 g de protéines : œufs ou skyr, flocons protéinés, fruit, plus une base salée (poulet-riz ou pain complet).',kcal:800,p:50},
  atlas:{cat:'atlas',t:'Atlas',s:'Travail profond',tip:'Le plus exigeant d’abord : les premières heures après le lever sont les plus fraîches pour analyser et rédiger. Téléphone dans une autre pièce.'},
  pause:{cat:'pause',t:'Pause',s:'Debout, sans écran',tip:'Dix minutes pour recharger l’attention avant le russe.'},
  russe:{cat:'russe',t:'Russe',s:'Leçon + révision du vocabulaire',tip:'Encore en matinée, l’esprit frais. Garde 10 minutes à la fin pour réviser le vocabulaire.'},
  lunch:{cat:'meal',t:'Déjeuner',s:'',tip:'Vise ~700 kcal et 40 g de protéines : poulet, 80 g de basmati, légumes à volonté.',kcal:700,p:40},
  veille:{cat:'veille',t:'Veille IE',s:'Lire, trier, noter',tip:'Le creux d’après-déjeuner convient à une tâche courte et cadrée : lire, trier, noter un concept.'},
  pro:{cat:'pro',t:'Projet pro',s:'Association, avenir',tip:'Carnet ouvert : une question, une décision, une prochaine action.'},
+ guitare:{cat:'guitare',t:'Guitare',s:'Accords + Comets',tip:'10 min de changements d’accords, 30 min sur la chanson, 20 min sur le passage le plus dur, au ralenti.'},
  gym:{cat:'gym',t:'Salle',s:'Séance, trajet compris',tip:'Fin d’après-midi : force et température du corps proches de leur pic, et la séance se termine au moins 3 h avant le coucher.'},
  snackG:{cat:'meal',t:'Collation post-séance',s:'',tip:'Vise ~400 kcal et 35 g de protéines dans l’heure qui suit la séance.',kcal:400,p:35},
  snack:{cat:'meal',t:'Goûter',s:'',tip:'Vise ~400 kcal et 35 g de protéines pour tenir jusqu’au dîner.',kcal:400,p:35},
  walk:{cat:'walk',t:'Marche',s:'Dehors, à la lumière',tip:'Jour sans salle : 45 minutes de marche, idéalement à la lumière de fin d’après-midi.'},
  dinner:{cat:'meal',t:'Dîner',s:'',tip:'Vise ~700 kcal et 40 g de protéines, au moins 2 h 30 avant de te coucher.',kcal:700,p:40},
- free:{cat:'free',t:'Temps libre',s:'',tip:'Guitare, amis, repos : ça fait partie du plan.'},
+ snackE:{cat:'meal',t:'Collation du soir',s:'',tip:'Jour décalé : elle récupère les calories du petit-déj fusionné. ~450 kcal et 30 g de protéines : fromage blanc ou skyr, flocons, oléagineux.',kcal:450,p:30},
+ free:{cat:'free',t:'Temps libre',s:'',tip:'Amis, repos : ça fait partie du plan.'},
  lecture:{cat:'lecture',t:'Lecture',s:'Livre papier, lumière douce',tip:'Remplacer l’écran par un livre le soir aide à t’endormir.'},
  wind:{cat:'wind',t:'Au lit',s:'Écrans off, prépare demain',tip:'Chambre fraîche et sombre. Demain matin, note ton heure de lever réelle.'}
 };
-const GOALS=[['atlas','Atlas'],['russe','Russe'],['lecture','Lecture'],['veille','Veille IE'],['gym','Salle'],['pro','Projet pro']];
+const GOALS=[['atlas','Atlas'],['russe','Russe'],['lecture','Lecture'],['veille','Veille IE'],['gym','Salle'],['pro','Projet pro'],['guitare','Guitare']];
 const S={set:clone(DEF),days:{},cur:today(),view:'day'};
 
 /* ---------- planning engine ----------
@@ -339,21 +344,28 @@ const FIXCATS=['meal','wake','wind','lecture','gym','walk','other'];
 const HARD=b=>b.cat==='meal'||b.cat==='wake'||b.cat==='wind'||b.cat==='other'||b.done;
 function blk(k,start,dur){const c=K[k];return{id:k,key:k,cat:c.cat,title:c.t,sub:c.s,tip:c.tip,kcal:c.kcal||0,p:c.p||0,start,dur,done:false,fixed:FIXCATS.includes(c.cat),ord:ORD.indexOf(k)}}
 const r5=m=>Math.round(m/5)*5;
+const LATE=600; // lever à 10 h ou après : petit-déj + déjeuner fusionnent en brunch
 function mealPlan(date,W,B){
- const s=S.set,gymDay=s.gymDays.includes(dow(date)),bf=W+15;
- const L=r5(Math.max(735,bf+210));                    // déjeuner vers 12 h 15, au moins 3 h 30 après le petit-déj
+ const s=S.set,gymDay=s.gymDays.includes(dow(date)),late=W>=LATE,bf=W+15;
+ const L=late?bf:r5(Math.max(735,bf+210));            // déjeuner vers 12 h 15, au moins 3 h 30 après le petit-déj
  let D=r5(Math.min(Math.max(1170,L+330),B-150));       // dîner vers 19 h 30, au moins 2 h 30 avant le coucher
  if(D<L+240)D=L+240;                                   // jamais moins de 4 h entre déjeuner et dîner
  let G=null;if(gymDay){G=r5(Math.min(Math.max(s.gymTime,L+150),D-195));if(G<L+120)G=null}
  const SN=G!=null?G+90:r5(Math.min(Math.max((L+40+D)/2-10,L+150),D-120));
- return{bf,L,SN,D,G,gymDay};
+ // jour décalé : collation du soir (au moins 2 h 30 après le dîner, finie avant la lecture) pour garder 2 350 kcal
+ let E=null;if(late){const e=r5(Math.min(D+180,B-20-s.lecture-15));if(e>=D+150)E=e}
+ return{bf,L,SN,D,G,E,gymDay,late};
 }
 function makeDay(date,W,B,old){
  const s=S.set,m=mealPlan(date,W,B),pro=s.proDays.includes(dow(date));
- const b=[blk('wake',W,15),blk('breakfast',m.bf,25),blk('lunch',m.L,40),blk('dinner',m.D,40)];
+ const b=[blk('wake',W,15),blk('dinner',m.D,40)];
+ if(m.late){const br=blk('brunch',m.bf,40);b.push(br);
+  if(m.E!=null)b.push(blk('snackE',m.E,15));
+  else{br.kcal=1050;br.p=65;b.find(x=>x.key==='dinner').kcal=900;b.find(x=>x.key==='dinner').p=50}}
+ else b.push(blk('breakfast',m.bf,25),blk('lunch',m.L,40));
  if(m.G!=null)b.push(blk('gym',m.G,90),blk('snackG',m.SN,15));else b.push(blk('snack',m.SN,15),blk('walk',m.SN+15,45));
  b.push(blk('lecture',B-20-s.lecture,s.lecture),blk('wind',B-20,20));
- const fl=[['atlas',s.atlas],['pause',10],['russe',s.russe],['veille',s.veille]];if(pro)fl.push(['pro',30]);
+ const fl=[['atlas',s.atlas],['pause',10],['russe',s.russe],['veille',s.veille]];if(pro)fl.push(['pro',30]);if(s.guitare)fl.push(['guitare',s.guitare]);
  fl.forEach(([k,du])=>{const x=blk(k,null,du);b.push(x)});
  const ob=old&&old.blocks||[];const done=new Set(ob.filter(x=>x.done).map(x=>x.key||x.id));
  b.forEach(x=>{if(done.has(x.key))x.done=true});
@@ -551,7 +563,7 @@ function renderDay(){
   $('#mQ').onclick=e=>{const b=e.target.closest('button');if(!b)return;q=+b.dataset.q;$('#mQ').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
   $('#mGo').onclick=()=>{const w=parseT($('#mW').value),prev=S.days[addD(k,-1)];
    if(prev&&$('#mB').value){prev.bed=night($('#mB').value);saveDay(prev.date)}
-   let nd=d;if(w!=null&&Math.abs(w-d.wake)>=20){nd=makeDay(k,w,Math.max(d.bedPlan,w+15*60),d);S.days[k]=nd;toast('Journée recalée sur ton lever, repas compris')}else toast('Belle journée !');
+   let nd=d;if(w!=null&&Math.abs(w-d.wake)>=20){nd=makeDay(k,w,Math.max(d.bedPlan,w+15*60),d);S.days[k]=nd;toast(nd.blocks.some(x=>x.key==='brunch')?'Levé tard : petit-déj et déjeuner fusionnés en brunch':'Journée recalée sur ton lever, repas compris')}else toast('Belle journée !');
    nd.wakeOk=true;nd.quality=q;if(w!=null)nd.wake=w;saveDay(k);render()};
  }
  if(late.length){$('#lDone').onclick=()=>{late.forEach(b=>b.done=true);saveDay(k);render();celebrate()};
@@ -595,7 +607,7 @@ function renderEvening(k,d){
   if(X<=T+30)a.push('Parfait, tu es dans ta cible.');
   else if(X<T+150)a.push('Un peu tard. Demain, vise '+fmt(nb)+' : 30 minutes plus tôt chaque soir, c’est ce que ton horloge suit le mieux.');
   else a.push('Très tard pour ta cible de '+fmt(T)+'. Ne rattrape pas en dormant jusqu’à midi : garde le lever proposé, prends la lumière du jour, et demain vise '+fmt(nb)+'.');
-  if(wf(cyc)>600)a.push('Lever après 10 h : tu perds la lumière du matin.');
+  if(wf(cyc)>=LATE)a.push('Lever après 10 h : tu perds la lumière du matin. Pas de petit-déj séparé : brunch au lever, puis une collation du soir pour garder tes 2 350 kcal.');
   a.push('Je compte '+S.set.lat+' min pour t’endormir.');
   $('#eA').textContent=a.join(' ')};
  upd();$('#eB').oninput=()=>upd();
@@ -771,7 +783,7 @@ function renderProg(){
    tot[c]+=c==='gym'||c==='pro'?dn.length:dn.reduce((x,b)=>x+b.dur,0);
    g+=`<i class="${!bs.length?'o':dn.length?'y':'n'}" style="--c:var(--${c})"></i>`})});
  $('#habits').innerHTML=g;
- const s=S.set,goal={atlas:s.atlas*7,russe:s.russe*7,lecture:s.lecture*7,veille:s.veille*7,gym:s.gymDays.length,pro:s.proDays.length};
+ const s=S.set,goal={atlas:s.atlas*7,russe:s.russe*7,lecture:s.lecture*7,veille:s.veille*7,guitare:(s.guitare||0)*7,gym:s.gymDays.length,pro:s.proDays.length};
  $('#week7').innerHTML=GOALS.map(([c,l])=>{const u=c==='gym'||c==='pro',v=tot[c],gl=goal[c]||1;
   return `<div class="r"><span style="color:var(--ink);font-weight:700;font-size:15px">${l}</span><span>${u?v+' / '+gl+' séances':dur(v)+' / '+dur(gl)}</span></div><div class="bar" style="--c:var(--${c})"><i style="width:${Math.min(100,v/gl*100)}%"></i></div>`}).join('');
  drawSleep();
@@ -785,11 +797,12 @@ function renderSet(){
  <div><label for="sC">Sommeil par défaut</label><select id="sC"><option value="5" ${s.cycles===5?'selected':''}>7 h 30</option><option value="6" ${s.cycles===6?'selected':''}>9 h</option></select></div></div>
  <div class="g2"><div><label for="sA">Atlas</label><select id="sA">${opt(s.atlas,[60,75,90,105,120])}</select></div><div><label for="sV">Veille IE</label><select id="sV">${opt(s.veille,[20,30,40])}</select></div></div>
  <div class="g2"><div><label for="sR">Russe</label><select id="sR">${opt(s.russe,[45,60,75])}</select></div><div><label for="sL">Lecture</label><select id="sL">${opt(s.lecture,[45,60])}</select></div></div>
+ <div class="g2"><div><label for="sGu">Guitare</label><select id="sGu"><option value="0" ${!s.guitare?'selected':''}>Pas de guitare</option>${opt(s.guitare,[30,45,60,90])}</select></div><div></div></div>
  <div><label for="sG">Heure de séance préférée</label><input type="time" id="sG" value="${fmt(s.gymTime)}"></div>
  <div><label>Jours de salle</label>${dayB('sGD',s.gymDays)}</div>
  <div><label>Jours projet pro (30 min)</label>${dayB('sPD',s.proDays)}</div>`;
  const f=$('#setForm');
- f.onchange=e=>{const t=e.target;if(t.id==='sT')s.target=night(t.value)??s.target;if(t.id==='sC')s.cycles=+t.value;if(t.id==='sA')s.atlas=+t.value;if(t.id==='sV')s.veille=+t.value;if(t.id==='sR')s.russe=+t.value;if(t.id==='sL')s.lecture=+t.value;if(t.id==='sG')s.gymTime=parseT(t.value)??s.gymTime;saveSet();toast('Réglage enregistré')};
+ f.onchange=e=>{const t=e.target;if(t.id==='sT')s.target=night(t.value)??s.target;if(t.id==='sC')s.cycles=+t.value;if(t.id==='sA')s.atlas=+t.value;if(t.id==='sV')s.veille=+t.value;if(t.id==='sR')s.russe=+t.value;if(t.id==='sL')s.lecture=+t.value;if(t.id==='sGu')s.guitare=+t.value;if(t.id==='sG')s.gymTime=parseT(t.value)??s.gymTime;saveSet();toast('Réglage enregistré')};
  f.onclick=e=>{const b=e.target.closest('.days button');if(!b)return;const arr=b.parentElement.id==='sGD'?s.gymDays:s.proDays,i=+b.dataset.i,p=arr.indexOf(i);if(p>=0)arr.splice(p,1);else arr.push(i);b.setAttribute('aria-pressed',p<0);saveSet()};
 }
 
