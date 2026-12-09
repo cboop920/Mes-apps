@@ -638,8 +638,10 @@ function edit(id,startAt){
  <div><label>Durée</label><div class="step"><button id="dm">−15</button><b id="dv">${dur(du)}</b><button id="dp">+15</button></div></div></div>
  <p class="hint">${b.fixed?(b.pinned?PIN+' Placé par toi : il reste à cette heure.':'Bloc à heure fixe.'):'Placé automatiquement : il se décale tout seul autour de tes repas et imprévus. Choisis une heure pour le fixer.'} Astuce : appuie longuement sur un bloc pour le faire glisser.</p>
  ${b.pinned?'<button id="fAuto" style="width:100%;margin-top:10px">Remettre en placement automatique</button>':''}
+ ${!b.done?`<button id="fRep" style="width:100%;margin-top:10px">${ico('other')} Remplacer par autre chose</button>`:''}
  <div class="act"><button id="fX">Supprimer</button><button class="go" id="fOk">Enregistrer</button></div>`);
  bindDone(b);
+ if($('#fRep'))$('#fRep').onclick=()=>replaceSheet(d,b);
  $('#dm').onclick=()=>{du=Math.max(10,du-15);$('#dv').textContent=dur(du)};$('#dp').onclick=()=>{du+=15;$('#dv').textContent=dur(du)};
  if($('#fAuto'))$('#fAuto').onclick=()=>{b.fixed=false;b.pinned=false;b.start=null;commit(d,'Replacé automatiquement')};
  $('#fX').onclick=()=>{d.blocks=d.blocks.filter(x=>x!==b);commit(d,'Bloc supprimé')};
@@ -647,6 +649,26 @@ function edit(id,startAt){
   if(T!=null&&T!==b.start)return place(d,b,T);
   if(b.fixed&&b.start!=null){const r=settle(d,b,b.start);if(r&&r.s!==b.start){b.start=r.s;toast(b.title+' décalé à '+fmt(r.s)+' : '+r.by.title+' est réservé')}displaceSoft(d,b)}
   commit(d)};
+}
+// remplacer une tâche par autre chose, sur le même créneau
+function replaceSheet(d,b){
+ const T=b.start!=null?b.start:fromNow(d),cl=b.cat!=='other';
+ sheet(`<h3>Remplacer ${esc(b.title)}</h3><p class="tip">Qu’est-ce que tu fais à la place ? Ça prend son créneau${b.start!=null?' de '+fmt(T):''}, et tes repas ne bougent pas.</p>
+ <label for="rT">À la place</label><input id="rT" placeholder="Ex. : préparer le rendez-vous de demain">
+ <div class="g2" style="margin-top:12px"><div><label for="rS">Début</label><input type="time" id="rS" value="${fmt(T)}"></div><div><label for="rD">Durée (min)</label><input type="number" id="rD" min="5" step="5" inputmode="numeric" value="${b.dur}"></div></div>
+ ${cl?`<label class="chk"><input type="checkbox" id="rK"> Caser ${esc(b.title)} plus tard s’il reste de la place</label>`:''}
+ <div class="act"><button id="rNo">Annuler</button><button class="go" id="rOk">Remplacer</button></div>`);
+ setTimeout(()=>$('#rT').focus(),250);
+ $('#rNo').onclick=()=>edit(b.id);
+ $('#rOk').onclick=()=>{const ti=$('#rT').value.trim();if(!ti){$('#rT').focus();return}
+  const s0=toMin(d,$('#rS').value),du=Math.max(5,+$('#rD').value||b.dur);if(s0==null)return;
+  const keep=cl&&$('#rK').checked;
+  const nb={id:'other'+Date.now(),key:'other',cat:'other',title:ti,sub:'Remplace : '+b.title,tip:'',kcal:0,p:0,start:s0,dur:du,done:false,fixed:true,ord:60};
+  const r=settle(d,nb,s0);if(!r){toast('Aucun créneau libre autour de '+fmt(s0));return}
+  if(keep){b.fixed=false;b.pinned=false;b.start=null;b.out=true}else d.blocks=d.blocks.filter(x=>x!==b);
+  nb.start=r.s;d.blocks.push(nb);const moved=displaceSoft(d,nb);
+  commit(d,b.title+' remplacé par '+ti+(r.by?' · décalé à '+fmt(r.s):'')+(keep?' · '+b.title+' recasé si possible':'')+(moved.length?' · '+moved.join(', ')+' replacé':''));
+ };
 }
 // placer un bloc à l'heure T en respectant les cases réservées
 function place(d,b,T){
