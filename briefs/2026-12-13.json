@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-13",
+  "edito": "Dimanche calme en surface, mais quatre lectures qui parlent toutes de la même chose : la puissance se joue d'abord à l'intérieur. Un gouvernement belge qui tombe sur son budget, une Malaisie qui renégocie son train chinois, un Iran qui grelotte sous l'embargo, une Amérique qui verrouille la chaîne du froid quantique : retiens que les rapports de force internationaux se lisent dans les contraintes domestiques de chacun.",
+  "lectures": [
+    {
+      "titre": "La Belgique sans gouvernement : De Wever démissionne, faute d'accord sur le budget",
+      "source": "Boursorama (dépêche, photos Belga et AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/chute-du-gouvernement-belge-faute-d-accord-sur-le-budget-28d59840b3ce1446e54420ee064412e0",
+      "date_evt": "2026-12-12",
+      "date_pub": "12 déc.",
+      "rattrapage": false,
+      "duree": "4 min, en français",
+      "format": "Article",
+      "courant": "diplo",
+      "nat": "eco",
+      "zone": "Europe",
+      "fiabilite": "B",
+      "credibilite": "1",
+      "opinion": false,
+      "qualif": "Dépêche factuelle reprise par un grand portail financier, appuyée sur le communiqué du Palais et le message du Premier ministre ; les faits (démission acceptée, affaires courantes) sont confirmés par Belga et Reuters. Le lien avec les avoirs russes d'Euroclear n'est pas dans ce texte : c'est une interprétation à construire à partir d'autres sources.",
+      "recoupe": [
+        {"source": "L'Avenir (Belga)", "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-gouvernementale-en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-ROTP2CBASFAZRKH2D7KR43X65E/"},
+        {"source": "Zonebourse (Reuters)", "url": "https://www.zonebourse.com/actualite-bourse/belgique-chute-du-gouvernement-et-demission-de-wever-pour-cause-d-impasse-budgetaire-ce7850d9db81f321"},
+        {"source": "Kyiv Post (contexte Euroclear, 2 nov.)", "url": "https://www.kyivpost.com/post/88892"}
+      ],
+      "resume": "Samedi, le roi Philippe a accepté la démission de Bart De Wever, dont la coalition de cinq partis n'a pas réussi à s'entendre sur un effort budgétaire de 10 milliards d'euros d'ici 2029 ; le gouvernement ne gère plus que les affaires courantes. L'enjeu dépasse la Belgique : c'est l'État qui abrite Euroclear, donc l'essentiel des avoirs russes gelés, qui entre en paralysie à quelques jours des grandes échéances européennes de fin d'année.",
+      "pourquoi": "C'est l'événement européen du jour : un État fondateur, siège des institutions et dépositaire des avoirs russes, perd son exécutif de plein exercice. Quand le pays qui tient la clé d'Euroclear ne peut plus prendre d'engagement nouveau, c'est toute la stratégie européenne de financement de l'Ukraine qui se trouve suspendue.",
+      "regard": "Remarque que la dépêche ne dit pas un mot d'Euroclear : la presse lit une crise budgétaire, l'analyste doit y lire une crise de capacité de décision. Pose-toi la question que Moscou se pose déjà : un gouvernement d'affaires courantes peut-il accepter un risque juridique de 185 milliards d'euros ?",
+      "france": "Pour Paris, c'est un partenaire de moins capable de trancher dans les négociations européennes de fin d'année (financement de l'Ukraine, budget, défense). Les grands groupes français très présents en Belgique (Engie, BNP Paribas Fortis, Axa) devront aussi composer avec un budget fédéral reconduit par défaut, donc sans réforme fiscale lisible.",
+      "acteurs": [
+        {"acteur": "Bart De Wever (N-VA)", "veut": "Imposer un assainissement massif sans hausse d'impôts, et ne pas porter seul l'échec : la démission renvoie la responsabilité aux partenaires."},
+        {"acteur": "MR (libéraux francophones)", "veut": "Limiter au maximum les recettes nouvelles et protéger son électorat de classes moyennes et d'indépendants."},
+        {"acteur": "Vooruit (socialistes flamands)", "veut": "Faire payer davantage les hauts revenus et sauver l'indexation des salaires, sous la pression des syndicats."},
+        {"acteur": "Russie", "veut": "Que la paralysie belge enterre définitivement toute utilisation des avoirs gelés à Euroclear au profit de l'Ukraine."}
+      ],
+      "dossiers": [],
+      "quiz": [
+        {"type": "qcm", "q": "Quel est l'effort budgétaire que De Wever voulait faire accepter à sa coalition ?", "choix": ["10 milliards d'euros à l'horizon 2029", "5 milliards d'euros pour 2027", "185 milliards d'euros sur dix ans", "1,5 milliard d'euros par an"], "bonne": 0, "explication": "Le Premier ministre plaidait pour un effort massif de 10 milliards d'euros d'ici 2029 pour redresser les finances publiques.", "extrait": "un effort budgétaire massif de 10 milliards", "ou": "8e paragraphe"},
+        {"type": "vf", "q": "Après avoir accepté la démission, le roi a chargé le gouvernement d'expédier les affaires courantes.", "vrai": true, "explication": "C'est la formule du communiqué du Palais : le gouvernement reste en place mais sans pouvoir prendre de décision politique nouvelle.", "extrait": "le Roi a accepté cette démission et chargé le gouvernement", "ou": "4e paragraphe"},
+        {"type": "qcm", "q": "Quelle était la position du MR dans la négociation ?", "choix": ["Limiter au maximum les nouvelles recettes", "Taxer davantage les hauts revenus", "Supprimer l'indexation des salaires", "Augmenter le budget de la défense"], "bonne": 0, "explication": "Les libéraux francophones refusaient les hausses de recettes, à l'opposé de Vooruit.", "extrait": "plaidant pour limiter au maximum les nouvelles recettes", "ou": "9e paragraphe"},
+        {"type": "court", "q": "Quel parti, seul parti de gauche de la coalition, exigeait une plus grande contribution des hauts revenus ?", "reponses": ["Vooruit", "vooruit"], "explication": "Les socialistes flamands de Vooruit réclamaient une fiscalité plus lourde sur les hauts revenus et le maintien de l'indexation.", "extrait": "une plus grande contribution fiscale des hauts revenus", "ou": "9e et 10e paragraphes"},
+        {"type": "qcm", "q": "Quel niveau atteint le déficit public belge selon l'article ?", "choix": ["Plus de 5 % du PIB", "Environ 3 % du PIB", "Moins de 2 % du PIB", "Plus de 10 % du PIB"], "bonne": 0, "explication": "Avec un déficit supérieur à 5 % du PIB, la Belgique fait partie des mauvais élèves de la zone euro, ce qui justifiait l'effort demandé.", "extrait": "Le déficit dépasse les 5", "ou": "6e paragraphe"},
+        {"type": "qcm", "q": "Raisonnement : pourquoi cette crise budgétaire intérieure compte-t-elle pour l'intelligence économique européenne ?", "choix": ["Parce qu'un gouvernement limité aux affaires courantes ne peut prendre aucun engagement nouveau, alors que la Belgique détient une clé des décisions européennes (Euroclear, budget, Ukraine)", "Parce que la Belgique va quitter la zone euro", "Parce que le roi peut désormais gouverner seul", "Parce que la crise annule les sanctions contre la Russie"], "bonne": 0, "explication": "Les affaires courantes interdisent les décisions politiques nouvelles : sur tous les dossiers où l'accord belge est nécessaire, l'Europe attend.", "extrait": "le Roi a accepté cette démission et chargé le gouvernement", "ou": "4e paragraphe"}
+      ],
+      "notions": [
+        {"terme": "Gouvernement d'affaires courantes", "alias": ["affaires courantes", "gouvernement demissionnaire"], "def": "Gouvernement démissionnaire maintenu en fonction pour assurer la continuité de l'État, mais qui ne peut plus prendre que des décisions urgentes ou de simple gestion.", "exemple": "En Belgique, le gouvernement De Wever expédie les affaires courantes depuis le 12 décembre 2026.", "theme": "jur"},
+        {"terme": "Capacité de décision comme vulnérabilité", "alias": ["paralysie decisionnelle", "veto par defaut"], "def": "Lorsqu'un acteur dont l'accord est indispensable perd sa capacité à décider, il bloque de fait une décision collective sans même s'y opposer.", "exemple": "La paralysie belge gèle toute évolution sur les avoirs russes détenus par Euroclear.", "theme": "methode"}
+      ],
+      "lexique": [
+        {"terme": "Bart De Wever", "alias": ["de wever"], "def": "Nationaliste flamand, ancien bourgmestre d'Anvers, Premier ministre belge depuis février 2025 ; premier nationaliste flamand à diriger le gouvernement fédéral.", "theme": "eco"},
+        {"terme": "N-VA", "alias": ["alliance neoflamande", "nva"], "def": "Alliance néo-flamande, parti nationaliste flamand de centre-droit dirigé par Bart De Wever.", "theme": "eco"},
+        {"terme": "MR", "alias": ["mouvement reformateur"], "def": "Mouvement réformateur, parti libéral francophone, allié aux Engagés en Wallonie et membre de la coalition fédérale.", "theme": "eco"},
+        {"terme": "Vooruit", "alias": ["socialistes flamands"], "def": "Parti socialiste flamand, seule formation de gauche de la coalition De Wever.", "theme": "eco"},
+        {"terme": "CD&V", "alias": ["cdv", "chretiens democrates flamands"], "def": "Parti chrétien-démocrate flamand, membre de la coalition fédérale.", "theme": "eco"},
+        {"terme": "Indexation des salaires", "alias": ["indexation automatique", "indexation"], "def": "Mécanisme belge qui ajuste automatiquement les salaires à l'inflation ; y toucher est un marqueur politique majeur.", "theme": "eco"},
+        {"terme": "Euroclear", "alias": ["euroclear bank"], "def": "Dépositaire central de titres basé à Bruxelles, qui détient l'essentiel des avoirs de la banque centrale russe gelés par l'UE.", "theme": "eco"},
+        {"terme": "Déficit public", "alias": ["deficit"], "def": "Écart négatif entre les recettes et les dépenses de l'État sur une année, exprimé en pourcentage du PIB ; les règles européennes visent un plafond de 3 %.", "theme": "eco"}
+      ]
+    },
+    {
+      "titre": "La Malaisie inaugure son grand train chinois, après l'avoir renégocié à son avantage",
+      "source": "Malaysiakini",
+      "url": "https://www.malaysiakini.com/news/916369-anwar-launches-ecrl-says-rm2545b-in-contracts-allocated-to-local-firms-bumiputera",
+      "date_evt": "2026-12-12",
+      "date_pub": "12 déc.",
+      "rattrapage": false,
+      "duree": "4 min, en anglais",
+      "format": "Article",
+      "courant": "compet",
+      "nat": "eco",
+      "zone": "Chine et Indo-Pacifique",
+      "fiabilite": "B",
+      "credibilite": "1",
+      "opinion": false,
+      "qualif": "Média en ligne malaisien indépendant et reconnu, qui s'appuie sur les déclarations publiques d'Anwar et sur l'agence officielle Bernama ; chiffres et chronologie concordent avec Bernama et China Daily. Les montants de contrats locaux sont des chiffres gouvernementaux, non audités.",
+      "recoupe": [
+        {"source": "Bernama", "url": "https://www.bernama.com/en/general/news.php?id=2647191"},
+        {"source": "China Daily", "url": "https://www.chinadaily.com.cn/a/202612/12/WS6b1d4dc9e4b03ebf851a1d6e.html"}
+      ],
+      "resume": "Le Premier ministre Anwar Ibrahim a inauguré samedi la première phase (523 km) de l'East Coast Rail Link, construit par le chinois CCCC, en mettant en avant 25 milliards de ringgits de contrats réservés aux entreprises locales et un coût ramené de 86 à 75 milliards après renégociations. C'est une vitrine des Nouvelles routes de la soie au cœur de l'Asie du Sud-Est, mais aussi la preuve qu'un pays moyen peut arracher des contreparties à Pékin.",
+      "pourquoi": "Pendant que l'Occident parle de « réduire les risques » vis-à-vis de la Chine, la Chine livre, en pleine semaine du G20, un projet phare dans un pays clé du détroit de Malacca. C'est la leçon la plus utile du jour en compétition d'influence.",
+      "regard": "Ne lis pas cela comme une victoire chinoise pure : la Malaisie a suspendu le projet en 2018, l'a renégocié deux fois et obtient du contenu local. Remarque aussi qui était là : un vice-président de l'Assemblée nationale populaire, pas Xi Jinping ; la Chine dose son investissement symbolique.",
+      "france": "Impact indirect : le train impose des normes ferroviaires chinoises (écartement, signalisation) en Asie du Sud-Est, un marché où Alstom et Systra se battent pour les contrats ; chaque projet livré réduit la place des normes européennes. C'est aussi un modèle de négociation de contenu local que la France pourrait invoquer dans ses propres grands contrats.",
+      "acteurs": [
+        {"acteur": "Anwar Ibrahim, Premier ministre malaisien", "veut": "Montrer des retombées pour les entreprises locales et bumiputera, et garder l'équilibre entre Pékin et Washington."},
+        {"acteur": "CCCC (China Communications Construction Company)", "veut": "Faire de l'ECRL sa vitrine à l'étranger et participer à son exploitation, donc à une rente durable."},
+        {"acteur": "Pékin", "veut": "Démontrer, au moment du G20, que les Nouvelles routes de la soie produisent des infrastructures concrètes et exporter ses normes."},
+        {"acteur": "États de la côte est (Kelantan, Terengganu, Pahang)", "veut": "Sortir de leur enclavement et capter investissements et tourisme."}
+      ],
+      "dossiers": [],
+      "quiz": [
+        {"type": "qcm", "q": "Quel montant de contrats Anwar dit-il avoir réservé aux entreprises locales et bumiputera ?", "choix": ["Environ 25,45 milliards de ringgits", "Environ 75 milliards de ringgits", "Environ 4 milliards de ringgits", "Environ 86 milliards de ringgits"], "bonne": 0, "explication": "25,45 milliards de ringgits, dont 4,35 milliards spécifiquement pour les entrepreneurs bumiputera.", "extrait": "some RM25.45 billion worth of contracts had been allocated to local companies and bumiputera contractors", "ou": "3e paragraphe", "trad": "quelque 25,45 milliards de ringgits de contrats ont été attribués à des entreprises locales et à des entrepreneurs bumiputera"},
+        {"type": "court", "q": "En quelle année le projet avait-il été suspendu par le gouvernement Pakatan Harapan ?", "reponses": ["2018", "juillet 2018"], "explication": "Le projet a été suspendu en juillet 2018 en raison de l'explosion de son coût, puis relancé en 2019.", "extrait": "The project was suspended in July 2018 after Pakatan Harapan took office amid concerns over ballooning costs", "ou": "11e paragraphe", "trad": "Le projet a été suspendu en juillet 2018 après l'arrivée au pouvoir du Pakatan Harapan, sur fond d'inquiétudes face à l'envolée des coûts"},
+        {"type": "qcm", "q": "Comment le coût du projet a-t-il évolué après les renégociations ?", "choix": ["Il est passé de 85,97 à 74,96 milliards de ringgits", "Il a doublé", "Il est resté inchangé", "Il est passé de 50 à 25 milliards de ringgits"], "bonne": 0, "explication": "Les renégociations et le changement de tracé ont réduit le coût d'environ 11 milliards de ringgits.", "extrait": "reduced from RM85.97 billion to RM74.96 billion following renegotiations, including changes to the rail alignment", "ou": "13e paragraphe", "trad": "ramené de 85,97 milliards à 74,96 milliards de ringgits après renégociations, y compris des modifications du tracé"},
+        {"type": "vf", "q": "Selon Anwar, la participation locale faisait partie des conditions qu'il avait posées directement à Xi Jinping.", "vrai": true, "explication": "Anwar présente le contenu local comme une exigence négociée au plus haut niveau.", "extrait": "local participation was among the conditions he had raised with Chinese President Xi Jinping", "ou": "5e paragraphe", "trad": "la participation locale figurait parmi les conditions qu'il avait soulevées auprès du président chinois Xi Jinping"},
+        {"type": "qcm", "q": "Quelle part des 1 800 ingénieurs et techniciens du projet sont malaisiens ?", "choix": ["80 %", "40 %", "50 %", "100 %"], "bonne": 0, "explication": "80 % des personnels techniques sont malaisiens, le reste venant de Chine.", "extrait": "Malaysians accounted for 80 percent of the 1,800 engineering and technical personnel involved in the project", "ou": "9e paragraphe", "trad": "Les Malaisiens représentent 80 % des 1 800 ingénieurs et techniciens engagés dans le projet"},
+        {"type": "qcm", "q": "Raisonnement : que montre l'insistance d'Anwar sur le contenu local et la baisse du coût ?", "choix": ["Qu'un pays partenaire peut utiliser sa valeur stratégique pour renégocier un projet chinois et en tirer des retombées internes", "Que la Chine a renoncé aux Nouvelles routes de la soie", "Que la Malaisie a rompu avec les États-Unis", "Que le projet a été financé par l'Union européenne"], "bonne": 0, "explication": "La renégociation de 2019 (40 % de participation locale aux travaux) puis les contrats réservés montrent un rapport de force moins déséquilibré qu'on ne le dit souvent.", "extrait": "that increased local participation to 40 percent of civil works", "ou": "12e paragraphe", "trad": "qui a porté la participation locale à 40 % des travaux de génie civil"}
+      ],
+      "notions": [
+        {"terme": "Contenu local", "alias": ["local content", "participation locale"], "def": "Part d'un grand contrat que le pays hôte impose de confier à ses entreprises, à sa main-d'œuvre ou à ses fournisseurs, pour en capter les retombées.", "exemple": "La Malaisie a obtenu 40 % des travaux de génie civil de l'ECRL pour ses entreprises.", "theme": "eco"},
+        {"terme": "Exportation de normes par l'infrastructure", "alias": ["normes techniques", "standard setting"], "def": "Construire une infrastructure selon ses propres normes techniques enferme durablement le pays hôte dans ses équipements, sa maintenance et ses formations.", "exemple": "L'ECRL utilise l'écartement et l'électrification chinois, ce qui oriente les futurs achats malaisiens.", "theme": "norm"}
+      ],
+      "lexique": [
+        {"terme": "ECRL", "alias": ["east coast rail link"], "def": "Ligne ferroviaire de la côte est malaisienne, voyageurs et fret, reliant à terme la côte est à Port Klang sur le détroit de Malacca.", "theme": "eco"},
+        {"terme": "CCCC", "alias": ["china communications construction company", "china communications construction"], "def": "Géant chinois public du BTP et des infrastructures, constructeur et co-exploitant de l'ECRL.", "theme": "eco"},
+        {"terme": "Nouvelles routes de la soie", "alias": ["bri", "belt and road", "obor"], "def": "Programme chinois lancé en 2013 de financement et de construction d'infrastructures à l'étranger, outil d'influence économique de Pékin.", "theme": "eco"},
+        {"terme": "Bumiputera", "alias": ["bumiputra"], "def": "Terme désignant les Malais et peuples autochtones de Malaisie, bénéficiaires de politiques préférentielles dans l'économie.", "theme": "eco"},
+        {"terme": "Ringgit", "alias": ["rm", "myr"], "def": "Monnaie de la Malaisie.", "theme": "eco"},
+        {"terme": "Pakatan Harapan", "alias": ["ph"], "def": "Coalition politique malaisienne arrivée au pouvoir en 2018, aujourd'hui menée par Anwar Ibrahim.", "theme": "eco"},
+        {"terme": "Mahathir Mohamad", "alias": ["mahathir"], "def": "Ancien Premier ministre malaisien qui suspendit puis renégocia l'ECRL avec CCCC en 2018-2019.", "theme": "eco"},
+        {"terme": "Détroit de Malacca", "alias": ["malacca"], "def": "Détroit entre la péninsule malaise et Sumatra, par lequel transite une grande partie des importations énergétiques de la Chine.", "theme": "arme"}
+      ]
+    },
+    {
+      "titre": "Iran : la guerre se mène aussi au thermostat, et sur les réseaux sociaux",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts",
+      "date_evt": "2026-12-12",
+      "date_pub": "12 déc.",
+      "rattrapage": false,
+      "duree": "6 min, en anglais",
+      "format": "Article",
+      "courant": "guerre",
+      "nat": "info",
+      "zone": "Moyen-Orient",
+      "fiabilite": "B",
+      "credibilite": "2",
+      "opinion": false,
+      "qualif": "Reportage d'un correspondant d'Al Jazeera à Téhéran, mêlant déclarations officielles vérifiables, données iraniennes de consommation de gaz et témoignages. Les chiffres de consommation proviennent des autorités iraniennes et ne sont pas vérifiables de façon indépendante ; la fermeture du pays est confirmée par d'autres médias.",
+      "recoupe": [
+        {"source": "AND Magazine, Morning Brief (citant Al-Monitor)", "url": "https://andmagazine.substack.com/p/morning-brief-12-december-2026"}
+      ],
+      "resume": "Coupures d'électricité de deux heures, fermeture du pays deux jours par semaine, files d'attente pour le kérosène : l'Iran, deuxième réserve de gaz du monde, manque d'énergie cet hiver sous l'effet combiné des frappes, de l'embargo américain sur ses ports du sud et de la vétusté du réseau. Le Trésor américain s'en félicite publiquement, le président Pezeshkian riposte sur X : la pénurie devient un champ de bataille informationnel.",
+      "pourquoi": "Au troisième rang parce qu'on y voit, en temps réel, le rendement d'une arme économique : l'énergie domestique d'un pays de 90 millions d'habitants. C'est aussi un cas d'école de guerre des récits sur l'efficacité des sanctions.",
+      "regard": "Observe qui parle : c'est le secrétaire au Trésor, pas le Pentagone, qui revendique l'effet des coupures. Quand l'arme économique devient le principal levier, ses gestionnaires deviennent aussi ses communicants ; méfie-toi donc autant du triomphalisme de Washington que du chiffre officiel iranien.",
+      "france": "Impact indirect mais réel : un Iran à bout de souffle peut être tenté de durcir encore la pression sur Ormuz, où passent les navires de CMA CGM et une part du pétrole et du GNL qui fixent les prix de l'énergie en France. Pour la diplomatie française, l'argument humanitaire (populations civiles privées de chauffage) pèsera dans tout débat européen sur les sanctions.",
+      "acteurs": [
+        {"acteur": "Scott Bessent, secrétaire au Trésor", "veut": "Prouver que la pression économique fonctionne et pousser Téhéran à céder sans nouvelle escalade militaire."},
+        {"acteur": "Masoud Pezeshkian, président iranien", "veut": "Retourner la responsabilité vers Washington et souder l'opinion autour de la résistance nationale."},
+        {"acteur": "Population iranienne", "veut": "Du chauffage et de l'électricité ; elle reproche aussi au pouvoir des années de mauvaise gestion."},
+        {"acteur": "Ministère iranien des Affaires étrangères", "veut": "Dénoncer des « instruments de cruauté » pour délégitimer les sanctions à l'international."}
+      ],
+      "dossiers": ["iran", "energie"],
+      "atlas": {
+        "dimension": 4,
+        "texte": "La guerre ouverte depuis février 2026 a transformé une fragilité ancienne en vulnérabilité majeure : l'Iran, qui détient les deuxièmes réserves de gaz du monde, ne parvient plus à couvrir sa propre demande hivernale. Les frappes sur les installations gazières et électriques, l'embargo américain sur les ports du sud et des années de sanctions limitant l'accès au financement et à la technologie s'ajoutent à un réseau vieillissant et à une consommation peu efficace. À la mi-décembre 2026, la consommation résidentielle et des petites entreprises absorbait plus de 80 % de la production quotidienne de gaz, au détriment des centrales et de l'industrie ; le gouvernement a imposé des coupures d'électricité, fermé le pays deux jours par semaine et distribué du kérosène. Cette dépendance d'un pays producteur à son propre gaz domestique fait de l'énergie un levier de pression extérieure autant qu'un risque de contestation intérieure. (Al Jazeera, 12 décembre 2026)",
+        "sources": "Maziar Motamedi, « Tehran hits back after US taunts Iran over energy shortages and blackouts », Al Jazeera, 12 décembre 2026."
+      },
+      "quiz": [
+        {"type": "qcm", "q": "Quelle durée ont les coupures d'électricité qui frappent Téhéran et d'autres villes ?", "choix": ["Deux heures", "Vingt minutes", "Douze heures", "Trois jours"], "bonne": 0, "explication": "L'article décrit des coupures de deux heures dans la capitale et d'autres villes au cours des dernières semaines.", "extrait": "Two-hour blackouts have hit Tehran and other cities in recent weeks", "ou": "2e paragraphe", "trad": "Des coupures de courant de deux heures ont frappé Téhéran et d'autres villes ces dernières semaines"},
+        {"type": "qcm", "q": "Quelle mesure américaine, prise après les attaques contre la navigation à Ormuz, l'article cite-t-il ?", "choix": ["Un embargo sur les ports du sud de l'Iran", "Un blocus de la mer Caspienne", "Le gel des avoirs iraniens en Europe", "L'interdiction des vols vers Téhéran"], "bonne": 0, "explication": "Washington a lancé un embargo sur les ports iraniens du sud, qui pèse sur la production et les exportations d'énergie.", "extrait": "the US launched an embargo on southern Iranian ports", "ou": "3e paragraphe", "trad": "les États-Unis ont lancé un embargo sur les ports du sud de l'Iran"},
+        {"type": "court", "q": "Quel responsable américain a lancé « Good job, guys. Have a wonderful winter » ? (nom de famille)", "reponses": ["Bessent", "scott bessent"], "explication": "Le secrétaire au Trésor Scott Bessent a ironisé sur les pénuries iraniennes et affirmé que la pression économique fonctionnait.", "extrait": "Good job, guys. Have a wonderful winter,", "ou": "8e paragraphe", "trad": "Bravo, les gars. Passez un excellent hiver"},
+        {"type": "qcm", "q": "Quelle part de la production quotidienne de gaz a été absorbée par les ménages, commerces et petites industries le jeudi cité ?", "choix": ["84 %", "50 %", "20 %", "100 %"], "bonne": 0, "explication": "84 % de la production partait vers ces usages, ce qui laissait peu de gaz pour les centrales électriques et la grande industrie.", "extrait": "absorbed 84 percent of Iran’s daily gas output", "ou": "22e paragraphe", "trad": "a absorbé 84 % de la production quotidienne de gaz de l'Iran"},
+        {"type": "vf", "q": "Selon l'article, les coupures d'électricité en Iran sont un phénomène entièrement nouveau, apparu avec la guerre.", "vrai": false, "explication": "Les coupures frappent l'Iran depuis des années, été comme hiver ; la guerre et les sanctions les aggravent.", "extrait": "years-long US sanctions that limit access to financing and technology", "ou": "13e et 14e paragraphes", "trad": "des sanctions américaines vieilles de plusieurs années qui limitent l'accès au financement et à la technologie"},
+        {"type": "qcm", "q": "Raisonnement : pourquoi Bessent affirme-t-il publiquement que « les lumières s'éteignent dans tout le pays » ?", "choix": ["Pour démontrer l'efficacité des sanctions et peser sur le moral et les calculs de Téhéran", "Pour annoncer la levée prochaine des sanctions", "Pour proposer une aide énergétique à l'Iran", "Pour critiquer la politique énergétique de l'Union européenne"], "bonne": 0, "explication": "Revendiquer l'effet des sanctions sert à la fois à justifier la stratégie à Washington et à mener une guerre psychologique contre le régime et la population.", "extrait": "the lights are going off for the whole country", "ou": "9e paragraphe", "trad": "les lumières s'éteignent dans tout le pays"}
+      ],
+      "notions": [
+        {"terme": "Narratif d'efficacité des sanctions", "alias": ["communication sur les sanctions", "efficacite des sanctions"], "def": "Bataille de récits par laquelle l'émetteur des sanctions en revendique les effets et la cible en dénonce la cruauté, chacun visant les opinions et les alliés.", "exemple": "Bessent ironise sur les coupures iraniennes, Pezeshkian répond qu'on se moque de familles plongées dans le noir.", "theme": "info"},
+        {"terme": "Vulnérabilité énergétique domestique", "alias": ["paradoxe du producteur", "penurie interieure"], "def": "Situation d'un pays producteur d'énergie incapable de satisfaire sa propre demande, faute d'investissements, de technologie ou à cause de destructions.", "exemple": "L'Iran, deuxième réserve de gaz mondiale, rationne le chauffage et distribue du kérosène.", "theme": "eco"}
+      ],
+      "lexique": [
+        {"terme": "Scott Bessent", "alias": ["bessent"], "def": "Secrétaire au Trésor des États-Unis, chargé notamment des sanctions financières.", "theme": "eco"},
+        {"terme": "Masoud Pezeshkian", "alias": ["pezeshkian"], "def": "Président de la République islamique d'Iran depuis 2024.", "theme": "info"},
+        {"terme": "Embargo", "alias": ["blocus commercial"], "def": "Interdiction, décidée par un État, de commercer avec un pays ou d'accéder à certains de ses ports.", "theme": "eco"},
+        {"terme": "Détroit d'Ormuz", "alias": ["ormuz", "hormuz"], "def": "Passage maritime entre l'Iran et Oman par lequel transite une large part du pétrole et du GNL mondiaux.", "theme": "arme"},
+        {"terme": "Kérosène", "alias": ["petrole lampant"], "def": "Carburant liquide dérivé du pétrole, utilisé ici pour des poêles de chauffage d'appoint.", "theme": "eco"},
+        {"terme": "Rial", "alias": ["riyal iranien"], "def": "Monnaie de l'Iran, en forte dépréciation.", "theme": "eco"},
+        {"terme": "Trésor américain", "alias": ["us treasury", "departement du tresor"], "def": "Ministère américain des Finances, dont dépend l'OFAC qui administre les sanctions économiques.", "theme": "eco"}
+      ]
+    },
+    {
+      "titre": "Washington impose une licence mondiale sur les technologies-clés de l'ordinateur quantique",
+      "source": "Federal Register (BIS, département du Commerce)",
+      "url": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+      "date_evt": "2026-12-11",
+      "date_pub": "11 déc.",
+      "rattrapage": true,
+      "duree": "20 min, en anglais (lire le Background)",
+      "format": "Document officiel",
+      "courant": "secu",
+      "nat": "norm",
+      "zone": "Amériques",
+      "fiabilite": "A",
+      "credibilite": "1",
+      "opinion": false,
+      "qualif": "Texte réglementaire officiel du Bureau of Industry and Security, déposé en consultation publique avant publication au Federal Register le 15 décembre. Les faits sont certains ; la portée réelle (refus de licences, réactions des alliés et de la Chine) relève encore de l'interprétation.",
+      "recoupe": [
+        {"source": "AI Weekly (d'après Bloomberg)", "url": "https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech"}
+      ],
+      "resume": "Le département du Commerce soumet à licence, pour toute destination dans le monde, quatre briques technologiques : les grands réfrigérateurs à hélium, les logiciels de conception de puces cryogéniques, les cavités résonantes ultra-stables et la technologie d'alimentation par la face arrière des puces. Washington vise explicitement les ordinateurs quantiques capables de casser le chiffrement actuel et verrouille les goulets d'étranglement plutôt que les machines elles-mêmes.",
+      "pourquoi": "Rattrapage : publié le 11 décembre en fin de journée, ce texte nous avait échappé. Il mérite sa place, car il étend la guerre des semi-conducteurs au quantique, technologie qui menace directement la confidentialité des communications d'État et d'entreprise.",
+      "regard": "Remarque la méthode : on ne contrôle pas l'ordinateur quantique, qui n'existe pas encore à grande échelle, mais la chaîne du froid et les logiciels sans lesquels on ne peut pas le construire. C'est la logique du point d'étranglement ; et une licence « mondiale », alliés compris, est aussi un outil de surveillance des concurrents.",
+      "france": "La France figure parmi les pays du groupe A:5, pour lesquels l'exception STA reste ouverte, mais les laboratoires et start-up quantiques français (Pasqal, Alice & Bob, Quandela) qui dépendent de logiciels ou d'équipements cryogéniques américains devront documenter chaque flux. À l'inverse, Air Liquide, grand spécialiste de la cryogénie, pourrait être vu comme une alternative non américaine, ce qui l'expose aussi à des pressions pour aligner ses propres exportations.",
+      "acteurs": [
+        {"acteur": "BIS (Bureau of Industry and Security)", "veut": "Garder une avance américaine sur le quantique et empêcher la Chine de bâtir un ordinateur capable de casser le chiffrement."},
+        {"acteur": "Chine", "veut": "Accéder aux composants critiques ou les produire elle-même pour ne pas dépendre des fournisseurs occidentaux."},
+        {"acteur": "Éditeurs américains de logiciels de conception (Synopsys, Cadence)", "veut": "Limiter les pertes de marchés et obtenir des licences rapides pour leurs clients alliés."},
+        {"acteur": "Alliés hors groupe A:5", "veut": "Éviter d'être traités au cas par cas et obtenir des garanties d'accès."}
+      ],
+      "dossiers": [],
+      "quiz": [
+        {"type": "qcm", "q": "Pourquoi le texte juge-t-il les grands réfrigérateurs à hélium si sensibles ?", "choix": ["Parce qu'ils sont seuls capables de refroidir des ordinateurs quantiques capables de casser le chiffrement", "Parce qu'ils servent à fabriquer des missiles hypersoniques", "Parce que l'hélium est un gaz toxique", "Parce qu'ils sont fabriqués exclusivement en Chine"], "bonne": 0, "explication": "Le BIS les décrit comme uniquement capables de satisfaire les énormes besoins de refroidissement des ordinateurs quantiques « cryptographiquement pertinents ».", "extrait": "uniquely capable of meeting the massive cooling requirements of cryptographically relevant quantum computers", "ou": "section I. Background", "trad": "seuls capables de satisfaire les énormes besoins de refroidissement des ordinateurs quantiques cryptographiquement pertinents"},
+        {"type": "vf", "q": "La nouvelle exigence de licence ne concerne que les exportations vers la Chine et la Russie.", "vrai": false, "explication": "La licence est exigée pour toute destination dans le monde, avec examen au cas par cas ; seules les exceptions GOV et STA (groupe A:5) subsistent.", "extrait": "to any destination worldwide when the ECCN includes an RS license requirement", "ou": "§ 742.6(a)(15)", "trad": "vers toute destination dans le monde lorsque l'ECCN comporte une exigence de licence RS"},
+        {"type": "qcm", "q": "À partir de quelle puissance de refroidissement un système à hélium en circuit fermé est-il visé ?", "choix": ["1 500 W ou plus", "15 W ou plus", "150 kW ou plus", "Toute puissance"], "bonne": 0, "explication": "Le seuil retenu est une puissance de refroidissement d'au moins 1 500 W à 4,5 kelvins.", "extrait": "Closed-loop helium refrigeration systems designed to provide cooling power greater than or equal to 1,500 W", "ou": "Part 774, ECCN 3A004", "trad": "Systèmes de réfrigération à hélium en circuit fermé conçus pour fournir une puissance de refroidissement supérieure ou égale à 1 500 W"},
+        {"type": "vf", "q": "Les puces déjà fabriquées avec l'architecture d'alimentation par la face arrière (BSPD) tombent sous les nouveaux contrôles.", "vrai": false, "explication": "Seuls les logiciels et la technologie de développement et de production sont visés, pas les circuits déjà produits avec cette architecture.", "extrait": "do not affect the scope of controls on integrated circuits that have been produced using the BSPD architecture", "ou": "section I. Background", "trad": "n'affectent pas le champ des contrôles sur les circuits intégrés produits avec l'architecture BSPD"},
+        {"type": "court", "q": "Selon le BIS, le contrôle du logiciel Cryo-ECAD vise à combler une faille… ? (un adjectif anglais)", "reponses": ["critical", "critique"], "explication": "Le BIS parle de « critical loophole » : des contrôles de 2024 sur le cryo-CMOS pouvaient être contournés par les logiciels de conception.", "extrait": "implementing this software control to close a critical loophole", "ou": "section I. Background", "trad": "met en place ce contrôle logiciel pour combler une faille critique"},
+        {"type": "qcm", "q": "Raisonnement : pourquoi viser les réfrigérateurs et les logiciels plutôt que les ordinateurs quantiques eux-mêmes ?", "choix": ["Parce que ce sont des points d'étranglement indispensables, contrôlables dès aujourd'hui, avant que des machines puissantes n'existent", "Parce que les ordinateurs quantiques sont déjà en vente libre en Chine", "Parce que les logiciels ne sont soumis à aucune loi américaine", "Parce que l'hélium est produit uniquement aux États-Unis"], "bonne": 0, "explication": "Contrôler les intrants rares d'une technologie émergente permet de freiner les concurrents en amont ; le BIS invoque la prévention d'une modernisation militaire déstabilisante.", "extrait": "destabilizing military modernization activities", "ou": "section I. Background", "trad": "activités de modernisation militaire déstabilisatrices"}
+      ],
+      "notions": [
+        {"terme": "Ordinateur quantique cryptographiquement pertinent", "alias": ["crqc", "cryptographically relevant quantum computer"], "def": "Ordinateur quantique assez puissant pour casser les algorithmes de chiffrement à clé publique utilisés aujourd'hui (RSA, courbes elliptiques).", "exemple": "Le BIS justifie sa règle de décembre 2026 par la menace de ces machines sur le chiffrement.", "theme": "cyber"},
+        {"terme": "Contrôle des intrants critiques", "alias": ["point d etranglement", "chokepoint"], "def": "Stratégie qui consiste à restreindre l'accès aux composants, équipements ou logiciels indispensables à une technologie plutôt qu'à la technologie finale.", "exemple": "Les États-Unis contrôlent la cryogénie et les logiciels de conception plutôt que les ordinateurs quantiques.", "theme": "norm"}
+      ],
+      "lexique": [
+        {"terme": "BIS", "alias": ["bureau of industry and security"], "def": "Agence du département américain du Commerce chargée des contrôles à l'exportation des biens et technologies à double usage.", "theme": "norm"},
+        {"terme": "Federal Register", "alias": ["journal officiel americain"], "def": "Journal officiel fédéral des États-Unis, où sont publiés les règlements des agences.", "theme": "jur"},
+        {"terme": "Règle intérimaire finale", "alias": ["interim final rule", "ifr"], "def": "Règlement américain applicable immédiatement, avant la fin de la consultation publique, qui peut être modifié ensuite.", "theme": "jur"},
+        {"terme": "ECCN", "alias": ["export control classification number"], "def": "Code de classification d'un bien ou d'une technologie sur la liste de contrôle américaine (Commerce Control List).", "theme": "norm"},
+        {"terme": "Groupe de pays A:5", "alias": ["a5", "a:5"], "def": "Catégorie américaine regroupant les alliés les plus proches, qui peuvent bénéficier d'exceptions de licence comme STA.", "theme": "norm"},
+        {"terme": "Exception STA", "alias": ["strategic trade authorization", "sta"], "def": "Exception de licence américaine qui permet certaines exportations vers les alliés proches sous conditions de traçabilité.", "theme": "norm"},
+        {"terme": "BSPD", "alias": ["backside power delivery", "alimentation par la face arriere"], "def": "Architecture de puce qui fait passer l'alimentation électrique par l'arrière du silicium, libérant de la place pour les signaux à l'avant.", "theme": "norm"},
+        {"terme": "Cryo-ECAD", "alias": ["ecad cryogenique", "conception cryogenique"], "def": "Logiciels de conception électronique pour puces fonctionnant à très basse température (4,5 kelvins ou moins), indispensables au quantique.", "theme": "norm"},
+        {"terme": "CFIUS", "alias": ["committee on foreign investment in the united states"], "def": "Comité interministériel américain qui contrôle les investissements étrangers ; les technologies visées deviennent « critiques » à ses yeux.", "theme": "jur"}
+      ]
+    }
+  ],
+  "complements": [
+    {
+      "titre": "Diplomacy and Domestic Politics: The Logic of Two-Level Games",
+      "auteur": "Robert D. Putnam",
+      "annee": "1988",
+      "type": "Article",
+      "url": "https://gwern.net/doc/politics/1988-putnam.pdf",
+      "courant": "diplo",
+      "nat": "hyb",
+      "fiabilite": "A",
+      "credibilite": "1",
+      "qualif": "Article fondateur publié dans International Organization (vol. 42, n° 3), revue académique de référence en relations internationales. Le modèle est théorique mais illustré par un cas réel, le sommet de Bonn de 1978.",
+      "recoupe": [{"source": "Cambridge University Press (notice)", "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/diplomacy-and-domestic-politics-the-logic-of-twolevel-games/B2E11FB757C4465C4097015BD421035F"}],
+      "resume": "Putnam montre que toute négociation internationale se joue sur deux tables à la fois : entre négociateurs (niveau I) et, chez chacun, entre les groupes qui devront ratifier l'accord (niveau II). L'ensemble des accords que le niveau II peut accepter, le « win-set », fixe la marge de manœuvre du négociateur. Paradoxe utile : un négociateur dont le win-set est étroit, parce qu'il est contraint chez lui, peut obtenir davantage de ses partenaires.",
+      "pourquoi": "La chute du gouvernement belge en est l'illustration parfaite : faute d'accord interne (niveau II), Bruxelles ne peut plus rien concéder ni promettre à ses partenaires européens (niveau I), notamment sur Euroclear. Dans un écrit EGE, mobilise Putnam pour montrer que la vulnérabilité d'un État se lit dans ses contraintes domestiques, et qu'un adversaire peut les exploiter.",
+      "quiz": [
+        {"type": "qcm", "q": "Comment Putnam appelle-t-il la négociation entre les négociateurs, qui aboutit à un accord provisoire ?", "choix": ["Le niveau I", "Le niveau II", "Le win-set", "La ratification"], "bonne": 0, "explication": "Le niveau I est la table internationale ; le niveau II, la discussion interne sur la ratification.", "extrait": "bargaining between the negotiators, leading to a tentative agreement; call that Level I.", "ou": "p. 436", "trad": "la négociation entre les négociateurs, qui mène à un accord provisoire ; appelons-la niveau I.", "source_reponse": "Putnam, International Organization, 1988"},
+        {"type": "court", "q": "Quel terme anglais désigne l'ensemble des accords qu'une base nationale est prête à ratifier ?", "reponses": ["win-set", "win set", "winset"], "explication": "Le win-set délimite la marge de manœuvre du négociateur : plus il est large, plus un accord est facile, mais moins le négociateur peut exiger.", "extrait": "we may define the \"win-set\" for a given Level II constituency", "ou": "p. 437", "trad": "on peut définir le « win-set » d'une base donnée de niveau II", "source_reponse": "Putnam, International Organization, 1988"},
+        {"type": "qcm", "q": "Sur quel cas historique Putnam ouvre-t-il son article ?", "choix": ["Le sommet de Bonn de 1978", "Les accords de Bretton Woods de 1944", "Le traité de Rome de 1957", "La crise de Suez de 1956"], "bonne": 0, "explication": "Le sommet du G7 de Bonn en 1978 montre comment des pressions internes ont rendu possible un accord international.", "extrait": "culminated at the Bonn summit conference of 1978.", "ou": "p. 427", "trad": "a culminé lors du sommet de Bonn de 1978.", "source_reponse": "Putnam, International Organization, 1988"},
+        {"type": "vf", "q": "Pour Putnam, ce qui se passe au niveau II (la ratification interne) n'a pas d'effet sur la négociation internationale.", "vrai": false, "explication": "C'est tout l'inverse : la taille du win-set interne détermine les accords possibles au niveau I.", "extrait": "separate discussions within each group of constituents about whether to ratify the agreement; call that Level II.", "ou": "p. 436", "trad": "des discussions séparées au sein de chaque groupe de mandants sur la ratification de l'accord ; appelons-les niveau II.", "source_reponse": "Putnam, International Organization, 1988"},
+        {"type": "qcm", "q": "Raisonnement : appliqué à la Belgique de décembre 2026, que prédit le modèle ?", "choix": ["Sans majorité interne, le win-set belge se réduit presque à rien : la Belgique ne peut ni concéder ni s'engager, ce qui bloque les décisions européennes qui exigent son accord", "La Belgique va pouvoir accepter n'importe quel accord européen", "La crise interne renforce automatiquement la position de l'Ukraine", "Le modèle ne s'applique qu'aux traités commerciaux"], "bonne": 0, "explication": "Un gouvernement d'affaires courantes n'a plus de base pour ratifier quoi que ce soit : le niveau II paralyse le niveau I.", "extrait": "The politics of many international negotiations can usefully be conceived as a two-level game.", "ou": "p. 434", "trad": "La politique de nombreuses négociations internationales peut utilement être conçue comme un jeu à deux niveaux.", "source_reponse": "Putnam, International Organization, 1988"}
+      ],
+      "notions": [
+        {"terme": "Jeu à deux niveaux", "alias": ["two-level game", "win-set"], "def": "Modèle selon lequel le négociateur doit satisfaire simultanément ses partenaires étrangers et ses propres mandants, dont l'accord conditionne la ratification.", "exemple": "La paralysie budgétaire belge réduit à néant la marge de Bruxelles dans les négociations européennes.", "theme": "pensee"}
+      ],
+      "lexique": [
+        {"terme": "Robert Putnam", "alias": ["putnam"], "def": "Politiste américain (Harvard), auteur de travaux sur la négociation internationale et le capital social.", "theme": "pensee"},
+        {"terme": "Ratification", "alias": ["ratifier"], "def": "Approbation formelle ou politique d'un accord par les instances internes (parlement, coalition, opinion) qui le rend applicable.", "theme": "jur"},
+        {"terme": "Négociateur en chef", "alias": ["chief negotiator"], "def": "Chez Putnam, le dirigeant unique qui représente son camp à la table internationale.", "theme": "pensee"},
+        {"terme": "Sommet de Bonn (1978)", "alias": ["bonn 1978"], "def": "Sommet du G7 où Allemagne, Japon et États-Unis échangèrent relance économique et politique énergétique, cas d'étude de Putnam.", "theme": "eco"},
+        {"terme": "International Organization", "alias": ["revue io"], "def": "Revue académique américaine de référence en relations internationales et économie politique internationale.", "theme": "pensee"},
+        {"terme": "Win-set", "alias": ["ensemble gagnant"], "def": "Ensemble des accords internationaux qui obtiendraient la ratification interne d'un camp donné.", "theme": "pensee"}
+      ]
+    },
+    {
+      "titre": "Intelligence économique, compétitivité et cohésion sociale (rapport au Premier ministre)",
+      "auteur": "Bernard Carayon",
+      "annee": "2003",
+      "type": "Rapport",
+      "url": "https://medias.vie-publique.fr/data_storage_s3/rapport/pdf/034000484.pdf",
+      "courant": "compet",
+      "nat": "eco",
+      "fiabilite": "A",
+      "credibilite": "1",
+      "qualif": "Rapport officiel remis au Premier ministre en vertu d'une lettre de mission, publié par la Documentation française. C'est un texte de doctrine et de propositions, donc normatif, mais il a directement inspiré la politique publique d'IE française.",
+      "recoupe": [{"source": "Vie publique, fiche auteur Bernard Carayon", "url": "https://www.vie-publique.fr/auteur/4406-bernard-carayon"}],
+      "resume": "Le député Bernard Carayon définit l'intelligence économique comme une politique publique de « patriotisme économique » : identifier les secteurs et technologies stratégiques, les protéger, et accompagner les entreprises dans la compétition mondiale. Il constate que l'État n'a jamais défini ces secteurs stratégiques et que la souveraineté passe désormais par des technologies-clés détenues par des entreprises. Il propose une organisation interministérielle dédiée, autour d'un haut fonctionnaire coordinateur.",
+      "pourquoi": "La règle américaine sur le quantique, c'est exactement ce que Carayon réclamait pour la France il y a plus de vingt ans : un périmètre stratégique défini et protégé par l'État. Dans un écrit, oppose la capacité américaine à décréter un contrôle mondial en une journée à la difficulté française et européenne à arrêter une liste de technologies critiques.",
+      "quiz": [
+        {"type": "qcm", "q": "À quelle formule Carayon assimile-t-il l'intelligence économique ?", "choix": ["Un patriotisme économique", "Une politique de libre-échange", "Un service de renseignement militaire", "Une technique de marketing"], "bonne": 0, "explication": "La formule, devenue célèbre, fait de l'IE une politique de défense des intérêts économiques nationaux.", "extrait": "l’intelligence économique est un patriotisme économique.", "ou": "p. 11", "source_reponse": "Rapport Carayon, 2003"},
+        {"type": "vf", "q": "Selon le rapport, l'État français avait déjà clairement défini les secteurs d'activités stratégiques.", "vrai": false, "explication": "Carayon dénonce au contraire l'absence de toute définition de ces secteurs par l'État.", "extrait": "L’État n’a jamais défini ni les secteurs d’activités stratégiques", "ou": "p. 25", "source_reponse": "Rapport Carayon, 2003"},
+        {"type": "qcm", "q": "Selon Carayon, par quoi la souveraineté des États est-elle désormais en partie portée ?", "choix": ["Par des technologies-clefs issues des entreprises", "Par les seules forces armées", "Par les organisations internationales", "Par les réserves d'or"], "bonne": 0, "explication": "La puissance passe par la maîtrise technologique détenue par le secteur privé, d'où la nécessité d'une alliance État-entreprises.", "extrait": "La souveraineté des États est en partie portée désormais par des technologies-clefs issues des entreprises.", "ou": "p. 17", "source_reponse": "Rapport Carayon, 2003"},
+        {"type": "court", "q": "Quel type de délégué Carayon propose-t-il de nommer pour la compétitivité et la sécurité économique ?", "reponses": ["interministériel", "delegue interministeriel", "interministeriel"], "explication": "Il propose un délégué interministériel, haut fonctionnaire coordonnant l'action de l'État ; la fonction de haut responsable à l'IE sera créée peu après.", "extrait": "Nommer un délégué interministériel à la Compétitivité et à la Sécurité économique.", "ou": "p. 28", "source_reponse": "Rapport Carayon, 2003"},
+        {"type": "qcm", "q": "Raisonnement : que révèle la règle américaine du 11 décembre 2026 au regard du rapport Carayon ?", "choix": ["Que les États-Unis disposent de l'outil que Carayon réclamait : un périmètre de technologies stratégiques défini et protégé par l'État", "Que le patriotisme économique est abandonné par les États-Unis", "Que la France a devancé les États-Unis sur le quantique", "Que les technologies-clés ne relèvent plus des entreprises"], "bonne": 0, "explication": "Washington désigne des technologies-clés et en contrôle l'accès : c'est la logique du périmètre stratégique décrite par Carayon.", "extrait": "La souveraineté des États est en partie portée désormais par des technologies-clefs issues des entreprises.", "ou": "p. 17", "source_reponse": "Rapport Carayon, 2003"}
+      ],
+      "notions": [
+        {"terme": "Patriotisme économique", "alias": ["patriotisme economique"], "def": "Politique qui assume la défense des intérêts économiques nationaux (entreprises, technologies, emplois) face à la concurrence étrangère, sans renoncer à l'ouverture.", "exemple": "Le rapport Carayon de 2003 en fait le cœur de l'intelligence économique française.", "theme": "pensee"}
+      ],
+      "lexique": [
+        {"terme": "Bernard Carayon", "alias": ["carayon"], "def": "Député du Tarn, auteur en 2003 du rapport qui a relancé la politique publique française d'intelligence économique.", "theme": "pensee"},
+        {"terme": "Lettre de mission", "alias": ["mission"], "def": "Document par lequel le Premier ministre confie à une personnalité une mission d'étude et de propositions.", "theme": "jur"},
+        {"terme": "Secteurs stratégiques", "alias": ["perimetre strategique", "secteurs d activites strategiques"], "def": "Activités jugées vitales pour la souveraineté (défense, énergie, technologies-clés) et justifiant une protection particulière de l'État.", "theme": "eco"},
+        {"terme": "Technologies-clés", "alias": ["technologies clefs", "technologies critiques"], "def": "Technologies dont la maîtrise conditionne la puissance économique et militaire d'un pays.", "theme": "norm"},
+        {"terme": "Délégué interministériel", "alias": ["delegue interministeriel"], "def": "Haut fonctionnaire chargé de coordonner l'action de plusieurs ministères sur une politique transversale.", "theme": "jur"},
+        {"terme": "Sécurité économique", "alias": ["securite economique"], "def": "Protection des actifs économiques stratégiques d'un pays contre les menaces étrangères (captations, espionnage, dépendances).", "theme": "eco"}
+      ]
+    },
+    {
+      "titre": "Public Opinion",
+      "auteur": "Walter Lippmann",
+      "annee": "1922",
+      "type": "Livre",
+      "url": "https://gutenberg.org/cache/epub/6456/pg6456.html",
+      "courant": "guerre",
+      "nat": "info",
+      "fiabilite": "A",
+      "credibilite": "1",
+      "qualif": "Texte original intégral (Project Gutenberg) d'un classique de la science politique et des études de l'information. Thèse théorique, nourrie de l'expérience de la propagande de la Première Guerre mondiale.",
+      "recoupe": [{"source": "Project Gutenberg, notice", "url": "https://www.gutenberg.org/ebooks/6456"}],
+      "resume": "Lippmann soutient que nous n'agissons pas sur le monde réel, trop vaste et trop complexe, mais sur un « pseudo-environnement » : les images que nous en avons dans la tête. Ces images, filtrées par des stéréotypes, déterminent les comportements, et celui qui les façonne influence l'action. Le livre fonde l'analyse moderne de la propagande et de la fabrique de l'opinion.",
+      "pourquoi": "L'échange entre Bessent et Pezeshkian est une bataille pour imposer l'image que l'opinion se fera des coupures iraniennes : preuve de l'efficacité des sanctions, ou preuve de leur cruauté. Dans un écrit sur la guerre de l'information, Lippmann permet d'expliquer pourquoi la perception d'une sanction compte autant que son effet matériel.",
+      "quiz": [
+        {"type": "court", "q": "Quel nom Lippmann donne-t-il à ce qui s'intercale entre l'homme et son environnement ? (un mot composé)", "reponses": ["pseudo-environnement", "pseudo environnement", "pseudo-environment"], "explication": "Le pseudo-environnement est la représentation simplifiée du monde sur laquelle chacun agit.", "extrait": "It is the insertion between man and his environment of a pseudo-environment.", "ou": "chap. I, section 3", "trad": "C'est l'insertion, entre l'homme et son environnement, d'un pseudo-environnement.", "source_reponse": "Lippmann, Public Opinion, 1922"},
+        {"type": "qcm", "q": "Pourquoi, selon Lippmann, avons-nous besoin de ces représentations ?", "choix": ["Parce que l'environnement réel est trop vaste, trop complexe et trop fugace pour être connu directement", "Parce que les gouvernements interdisent l'accès à l'information", "Parce que les journaux mentent toujours", "Parce que l'homme refuse de voir la réalité"], "bonne": 0, "explication": "La simplification est une nécessité cognitive, pas d'abord une manipulation.", "extrait": "For the real environment is altogether too big, too complex, and too fleeting for direct acquaintance.", "ou": "chap. I, section 3", "trad": "Car l'environnement réel est bien trop vaste, trop complexe et trop fugace pour être connu directement.", "source_reponse": "Lippmann, Public Opinion, 1922"},
+        {"type": "vf", "q": "Pour Lippmann, les « fictions » qui composent ces représentations sont nécessairement des mensonges.", "vrai": false, "explication": "Lippmann précise qu'il ne parle pas de mensonges, mais de représentations construites, plus ou moins fidèles.", "extrait": "By fictions I do not mean lies.", "ou": "chap. I, section 3", "trad": "Par fictions, je n'entends pas des mensonges.", "source_reponse": "Lippmann, Public Opinion, 1922"},
+        {"type": "qcm", "q": "Qu'est-ce qui détermine, selon Lippmann, ce que les hommes feront à un moment donné ?", "choix": ["La manière dont ils se représentent le monde", "Leur intérêt économique objectif", "Les ordres de leur gouvernement", "Le hasard"], "bonne": 0, "explication": "L'action découle de l'image du monde, d'où l'enjeu stratégique de façonner ces images.", "extrait": "The way in which the world is imagined determines at any particular moment what men will do.", "ou": "chap. I, section 6", "trad": "La manière dont le monde est imaginé détermine, à un moment donné, ce que les hommes feront.", "source_reponse": "Lippmann, Public Opinion, 1922"},
+        {"type": "qcm", "q": "Raisonnement : pourquoi Washington et Téhéran se disputent-ils publiquement l'interprétation des coupures d'électricité iraniennes ?", "choix": ["Parce que l'image que les opinions retiendront (efficacité ou cruauté des sanctions) orientera leurs décisions et soutiens", "Parce que les coupures n'existent pas réellement", "Parce que les deux pays veulent négocier un accord énergétique", "Parce que Lippmann l'avait prévu pour l'Iran"], "bonne": 0, "explication": "En agissant sur le pseudo-environnement des opinions iranienne, américaine et internationale, chacun cherche à orienter leurs comportements.", "extrait": "The way in which the world is imagined determines at any particular moment what men will do.", "ou": "chap. I, section 6", "trad": "La manière dont le monde est imaginé détermine, à un moment donné, ce que les hommes feront.", "source_reponse": "Lippmann, Public Opinion, 1922"}
+      ],
+      "notions": [
+        {"terme": "Pseudo-environnement", "alias": ["pseudo environnement", "images dans nos tetes"], "def": "Représentation simplifiée et filtrée du monde sur laquelle les individus fondent leurs actions, faute de pouvoir connaître directement la réalité.", "exemple": "Les opinions occidentales perçoivent la guerre en Iran à travers les récits concurrents de Washington et de Téhéran.", "theme": "info"}
+      ],
+      "lexique": [
+        {"terme": "Walter Lippmann", "alias": ["lippmann"], "def": "Journaliste et essayiste américain (1889-1974), penseur de l'opinion publique et de la propagande.", "theme": "pensee"},
+        {"terme": "Stéréotype", "alias": ["stereotypes"], "def": "Chez Lippmann, schéma préconçu qui permet de classer rapidement l'information mais déforme la perception.", "theme": "info"},
+        {"terme": "Propagande", "alias": ["propaganda"], "def": "Action organisée visant à orienter les opinions par la diffusion sélective d'informations et de récits.", "theme": "info"},
+        {"terme": "Opinion publique", "alias": ["public opinion"], "def": "Ensemble des représentations et jugements partagés dans une société, que les acteurs politiques cherchent à influencer.", "theme": "info"},
+        {"terme": "Fiction (au sens de Lippmann)", "alias": ["fictions"], "def": "Représentation construite de la réalité, plus ou moins fidèle, qui n'est pas nécessairement un mensonge.", "theme": "info"},
+        {"terme": "Project Gutenberg", "alias": ["gutenberg"], "def": "Bibliothèque numérique gratuite d'œuvres tombées dans le domaine public.", "theme": "methode"}
+      ]
+    }
+  ],
+  "agenda": [
+    {"date": "13-16 déc.", "evenement": "Sommet du G20 à Miami, avec une quatrième rencontre Trump-Xi de l'année", "pourquoi": "La prolongation de la trêve commerciale sino-américaine et le sort de la trêve chinoise sur les terres rares y seront tranchés ; l'Europe risque d'y être spectatrice.", "url": "https://www.fmprc.gov.cn/mfa_eng/xw/wsrc/202612/t20261211_12077755.html"},
+    {"date": "15 déc.", "evenement": "Publication au Federal Register et entrée en vigueur de la règle américaine sur le quantique et le BSPD", "pourquoi": "À suivre : réactions de Pékin, des alliés et des industriels, et premières demandes de licence.", "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"}
+  ]
+}
