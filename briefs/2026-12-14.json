@@ -1,0 +1,1357 @@
+{
+ "date": "2026-12-14",
+ "edito": "Le fil rouge du week-end : Washington et Moscou se parlent directement, et l'Europe regarde. Les trêves des fêtes s'annoncent au téléphone, pendant que les drones ukrainiens frappent les recettes russes et que le G20 de Miami se réduit à un tête-à-tête Trump-Xi. Retiens la leçon de Schelling : négocier et contraindre ne s'opposent pas, ce sont les deux mains du même jeu, et celui qui n'a ni l'une ni l'autre n'est pas à la table.",
+ "lectures": [
+  {
+   "titre": "Trump annonce deux trêves des fêtes en Ukraine et un échange de 3 404 prisonniers après un appel avec Poutine",
+   "source": "Associated Press (repris par ITV News)",
+   "url": "https://www.itv.com/news/2026-12-11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine",
+   "date_evt": "2026-12-11",
+   "date_pub": "11 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "hyb",
+   "zone": "Russie et Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche AP, agence de référence, qui croise la déclaration de Trump, le compte rendu du Kremlin (Iouri Ouchakov) et la réaction de Zelensky : les faits (appel, dates des trêves, chiffre de l'échange) sont confirmés par les deux capitales. L'interprétation (« modeste pas en avant ») est celle de l'agence ; les durées exactes divergent légèrement selon les sources (fenêtre du 24 au 25 ou au 26 décembre).",
+   "recoupe": [
+    {
+     "source": "The Moscow Times (russe), d'après Reuters et le Kremlin",
+     "url": "https://ru.themoscowtimes.com/2026/12/11/putin-pogovoril-s-trampom-obsudil-prazdnichnoe-peremirie-i-obmen-plennymi-a814181"
+    },
+    {
+     "source": "Kyiv Independent, appel Zelensky-Trump",
+     "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+    },
+    {
+     "source": "Kyiv Independent, rappel des violations des trêves passées",
+     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    }
+   ],
+   "resume": "Le 11 décembre, après un appel avec Vladimir Poutine, Donald Trump a annoncé deux trêves en Ukraine (31 décembre-2 janvier et 6-8 janvier, Noël orthodoxe), un échange de 3 404 prisonniers les 15 et 16 décembre et, côté russe, la libération promise d'un journaliste de Pervy Kanal détenu aux États-Unis. C'est un geste limité, mais il installe un canal bilatéral Washington-Moscou qui fixe le tempo des négociations sans les Européens.",
+   "pourquoi": "C'est l'événement du week-end qui pèse le plus sur la sécurité européenne : la seule désescalade concrète depuis des mois a été négociée entre Washington et Moscou, la veille d'un G20 où l'Europe sera spectatrice. Regarde qui fixe l'agenda, et qui le subit.",
+   "regard": "Remarque la monnaie d'échange : Poutine obtient la libération d'un journaliste d'une chaîne sous sanctions, donc une brèche symbolique dans le régime de sanctions, contre des trêves de quelques jours que la Russie a déjà violées par le passé. Et note la dernière phrase : l'invitation faite aux Européens de venir « clarifier » leur position à Moscou vise à les diviser, pas à les associer.",
+   "france": "Paris, qui porte avec Londres la « coalition des volontaires » et les garanties de sécurité, n'a aucune prise sur ce canal : le risque est une négociation dont les termes (sanctions, territoires) seraient fixés sans l'Europe. Pour les entreprises françaises encore exposées à la Russie, rien ne change à court terme : le 22e paquet de sanctions vient d'être prolongé pour 36 mois.",
+   "acteurs": [
+    {
+     "acteur": "Donald Trump",
+     "veut": "Afficher un succès de paix avant le G20 et sortir de la guerre sans coût pour les États-Unis."
+    },
+    {
+     "acteur": "Vladimir Poutine",
+     "veut": "Garder le lien direct avec Washington, obtenir des gestes sur les sanctions et diviser les Européens, sans céder sur le fond."
+    },
+    {
+     "acteur": "Volodymyr Zelensky",
+     "veut": "Ne pas paraître hostile à la paix tout en réclamant un cessez-le-feu complet et inconditionnel sur la ligne de front."
+    },
+    {
+     "acteur": "Union européenne",
+     "veut": "Rester à la table, maintenir la pression des sanctions et éviter un accord conclu par-dessus sa tête."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien de prisonniers l'échange annoncé doit-il concerner au total ?",
+     "choix": [
+      "3 404, moitié russes, moitié ukrainiens",
+      "1 702, tous ukrainiens",
+      "800, civils de Kherson",
+      "5 000, dont des militaires nord-coréens"
+     ],
+     "bonne": 0,
+     "explication": "Le texte précise 3 404 prisonniers, répartis à parts égales entre la Russie et l'Ukraine (1 702 chacun).",
+     "extrait": "The agreement will allow 3,404 prisoners, half from Russia and half from Ukraine",
+     "ou": "7e paragraphe",
+     "trad": "L'accord permettra à 3 404 prisonniers, moitié russes et moitié ukrainiens"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle période couvre la première trêve ?",
+     "choix": [
+      "Du 31 décembre au 2 janvier, pour le Nouvel An",
+      "Du 24 au 26 décembre, pour Noël",
+      "Du 6 au 8 janvier uniquement",
+      "Tout le mois de janvier"
+     ],
+     "bonne": 0,
+     "explication": "La première trêve vise le Nouvel An (31 décembre-2 janvier) ; la seconde, le Noël orthodoxe ; une fenêtre autour du 25 décembre n'était qu'à l'étude.",
+     "extrait": "The ceasefires were arranged to cover the New Year's holiday from Dec. 31 through Jan. 2",
+     "ou": "4e paragraphe",
+     "trad": "Les cessez-le-feu ont été organisés pour couvrir les fêtes du Nouvel An, du 31 décembre au 2 janvier"
+    },
+    {
+     "type": "court",
+     "q": "Quel est le nom du journaliste russe dont Trump a promis la libération ?",
+     "reponses": [
+      "Akinchenko",
+      "mikhail akinchenko"
+     ],
+     "explication": "Mikhaïl Akintchenko, correspondant de la chaîne d'État Pervy Kanal, détenu par les autorités américaines.",
+     "extrait": "Homeland Security said Mikhail Akinchenko entered the country in August 2022",
+     "ou": "11e paragraphe",
+     "trad": "Le département de la Sécurité intérieure a indiqué que Mikhaïl Akintchenko était entré dans le pays en août 2022"
+    },
+    {
+     "type": "vf",
+     "q": "Selon AP, ces accords constituent une paix durable entre la Russie et l'Ukraine.",
+     "vrai": false,
+     "explication": "AP parle d'un « modeste pas en avant », loin de la paix durable recherchée par Trump.",
+     "extrait": "The agreements amount to a modest step forward in Trump's attempts to wind down fighting in Ukraine",
+     "ou": "3e paragraphe",
+     "trad": "Ces accords représentent un modeste pas en avant dans les efforts de Trump pour mettre fin aux combats en Ukraine"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel intérêt Poutine trouve-t-il à réitérer son invitation aux responsables européens à venir à Moscou ?",
+     "choix": [
+      "Les traiter un par un, hors du cadre commun de l'UE, et fissurer leur front",
+      "Leur confier la médiation à la place des États-Unis",
+      "Négocier la levée des sanctions avec la Commission européenne",
+      "Préparer l'adhésion de l'Ukraine à l'UE"
+     ],
+     "bonne": 0,
+     "explication": "Inviter les Européens à « clarifier leur position » à Moscou revient à ouvrir des canaux bilatéraux qui affaiblissent la position unie des Vingt-Sept.",
+     "extrait": "He added that Putin reiterated his invitation for European officials to come to Moscow",
+     "ou": "21e paragraphe",
+     "trad": "Il a ajouté que Poutine avait réitéré son invitation aux responsables européens à venir à Moscou"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui représentera la Russie au G20 de Miami ?",
+     "choix": [
+      "Sergueï Lavrov, ministre des Affaires étrangères",
+      "Vladimir Poutine en personne",
+      "Iouri Ouchakov",
+      "Dmitri Peskov"
+     ],
+     "bonne": 0,
+     "explication": "Poutine a confirmé à Trump qu'il envoyait Lavrov à la tête de la délégation russe.",
+     "extrait": "Putin wished Trump luck and confirmed that he is sending Russia's Foreign Minister Sergey Lavrov",
+     "ou": "19e paragraphe",
+     "trad": "Poutine a souhaité bonne chance à Trump et confirmé qu'il envoyait le ministre russe des Affaires étrangères, Sergueï Lavrov"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Diplomatie des gestes",
+     "alias": "diplomatie des petits pas, mesures de confiance",
+     "def": "Échanges de concessions limitées et réversibles (trêves courtes, prisonniers, libérations) qui entretiennent un canal de négociation sans engager le fond du conflit.",
+     "exemple": "Trêves des fêtes et échange de 3 404 prisonniers annoncés le 11 décembre 2026.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Négociation par-dessus la tête des alliés",
+     "alias": "decouplage, bilateralisation",
+     "def": "Situation où une grande puissance traite directement avec l'adversaire sur un sujet qui engage la sécurité de ses alliés, qui se retrouvent placés devant le fait accompli.",
+     "exemple": "Le canal Trump-Poutine sur l'Ukraine, sans représentants européens.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Iouri Ouchakov",
+     "alias": [
+      "ouchakov",
+      "ushakov"
+     ],
+     "def": "Conseiller diplomatique de Vladimir Poutine, chargé de rendre compte des échanges du président russe avec ses homologues.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Pervy Kanal",
+     "alias": [
+      "channel one",
+      "perviy kanal"
+     ],
+     "def": "Première chaîne de télévision publique russe, instrument central de la propagande d'État et visée par des sanctions occidentales.",
+     "theme": "info"
+    },
+    {
+     "terme": "Noël orthodoxe",
+     "alias": [
+      "7 janvier"
+     ],
+     "def": "Fête de Noël célébrée le 7 janvier par les Églises orthodoxes qui suivent le calendrier julien, dont l'Église russe.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Coalition des volontaires",
+     "alias": [
+      "coalition of the willing"
+     ],
+     "def": "Groupe de pays européens et alliés, mené par la France et le Royaume-Uni, qui prépare des garanties de sécurité pour l'Ukraine après un cessez-le-feu.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Truth Social",
+     "alias": [
+      "truth"
+     ],
+     "def": "Réseau social appartenant à Donald Trump, sur lequel il fait souvent ses annonces diplomatiques.",
+     "theme": "info"
+    },
+    {
+     "terme": "Cessez-le-feu",
+     "alias": [
+      "treve",
+      "cessez le feu"
+     ],
+     "def": "Arrêt temporaire ou durable des hostilités convenu entre belligérants ; il ne règle pas le conflit sur le fond.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Échange de prisonniers",
+     "alias": [
+      "echange"
+     ],
+     "def": "Restitution réciproque de prisonniers de guerre ou de détenus, souvent négociée par un médiateur tiers (ici après des pourparlers à Abou Dhabi).",
+     "theme": "hyb"
+    }
+   ]
+  },
+  {
+   "titre": "L'Ukraine frappe le complexe Novatek d'Ust-Louga et une usine d'engrais Acron, loin derrière le front",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+   "date_evt": "2026-12-11",
+   "date_pub": "11 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Russie",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média ukrainien de référence, qui cite l'état-major ukrainien (partie au conflit) et le gouverneur russe de la région : l'attaque et l'incendie du port sont confirmés par les deux camps. L'ampleur des dégâts n'est établie par personne, et le chiffre de 6 millions de tonnes vient de l'état-major ukrainien.",
+   "recoupe": [
+    {
+     "source": "iStories (média russe indépendant)",
+     "url": "https://istories.media/news/2026/12/11/vsu-snova-udarili-po-portu-v-ust-luge-v-lenoblasti/"
+    },
+    {
+     "source": "Warhistory, carte du 11 décembre",
+     "url": "https://warhistory.org/maps/ukraine/2026-12-11/drones-attack-ust-luga-port-in-leningrad-oblast-and-an-explosives-producing-chemical-plant-media-report"
+    }
+   ],
+   "resume": "Dans la nuit du 10 au 11 décembre, des drones ukrainiens ont frappé le complexe de traitement de condensat de gaz de Novatek à Ust-Louga, premier port russe de la Baltique, ainsi que les abords de l'usine chimique Acron de Veliki Novgorod, gros producteur d'engrais azotés. Kiev poursuit ainsi une campagne méthodique contre les revenus énergétiques et l'industrie chimique russes, alors même que Washington et Moscou parlent de trêves.",
+   "pourquoi": "Le même jour que l'annonce des trêves, la guerre économique par frappes à longue distance continue : c'est elle qui pèse sur les recettes du Kremlin, donc sur sa capacité à durer. Une leçon pour toi : la négociation et la coercition avancent en parallèle.",
+   "regard": "Regarde la cible secondaire : une usine d'engrais qui produit aussi du nitrate d'ammonium, intrant des explosifs. Le double usage permet de justifier militairement une frappe qui touche aussi un marché agricole mondial. Et méfie-toi du chiffre de capacité, fourni par l'attaquant.",
+   "france": "TotalEnergies a gelé sans la céder (à vérifier dans ses derniers comptes) sa participation d'environ 19 % dans Novatek : chaque frappe dévalue un actif déjà déprécié. Pour l'agriculture française, toute tension sur l'offre russe d'engrais azotés, déjà taxée à l'entrée de l'UE, se répercute sur les coûts des exploitants.",
+   "acteurs": [
+    {
+     "acteur": "État-major ukrainien",
+     "veut": "Tarir les revenus pétroliers et gaziers russes et gêner la logistique militaire en frappant loin derrière le front."
+    },
+    {
+     "acteur": "Novatek",
+     "veut": "Préserver ses exportations de condensat et de produits pétroliers par la Baltique malgré les sanctions."
+    },
+    {
+     "acteur": "Groupe Acron (Viatcheslav Kantor)",
+     "veut": "Maintenir ses ventes d'engrais vers les marchés étrangers et protéger ses sites."
+    },
+    {
+     "acteur": "Kremlin",
+     "veut": "Minimiser l'impact des frappes et préserver ses recettes d'exportation."
+    }
+   ],
+   "dossiers": [
+    "energie",
+    "agro"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle quantité de condensat de gaz le complexe traite-t-il chaque année selon l'état-major ukrainien ?",
+     "choix": [
+      "Plus de 6 millions de tonnes",
+      "Environ 1,8 million de tonnes",
+      "Plus de 60 millions de tonnes",
+      "Environ 600 000 tonnes"
+     ],
+     "bonne": 0,
+     "explication": "L'état-major ukrainien avance plus de 6 millions de tonnes par an, chiffre fourni par l'attaquant.",
+     "extrait": "The oil refinery complex processes over 6 million tons of gas condensate annually",
+     "ou": "3e paragraphe",
+     "trad": "Le complexe de raffinage traite plus de 6 millions de tonnes de condensat de gaz par an"
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de drones le gouverneur de la région de Leningrad affirme-t-il avoir fait abattre ?",
+     "choix": [
+      "69",
+      "169",
+      "27",
+      "6"
+     ],
+     "bonne": 0,
+     "explication": "Alexandre Drozdenko revendique 69 drones abattus au-dessus de la région.",
+     "extrait": "Drozdenko claimed that Russian air defenses had shot down 69 drones over the region",
+     "ou": "6e paragraphe",
+     "trad": "Drozdenko a affirmé que la défense antiaérienne russe avait abattu 69 drones au-dessus de la région"
+    },
+    {
+     "type": "court",
+     "q": "Dans quelle ville se trouve l'usine chimique Acron visée ?",
+     "reponses": [
+      "Veliky Novgorod",
+      "veliki novgorod",
+      "novgorod"
+     ],
+     "explication": "L'incendie a été signalé près de l'usine Acron de Veliki Novgorod.",
+     "extrait": "Meanwhile, a fire was reported near the Acron chemical plant in Russia's Veliky Novgorod.",
+     "ou": "9e paragraphe",
+     "trad": "Parallèlement, un incendie a été signalé près de l'usine chimique Acron de Veliki Novgorod, en Russie."
+    },
+    {
+     "type": "qcm",
+     "q": "Que produit principalement l'usine Acron ?",
+     "choix": [
+      "Des engrais minéraux, de l'ammoniac et du nitrate d'ammonium",
+      "Du gaz naturel liquéfié",
+      "Des munitions d'artillerie",
+      "Des pièces de drones"
+     ],
+     "bonne": 0,
+     "explication": "Acron est un grand producteur d'engrais ; le nitrate d'ammonium sert aussi à fabriquer des explosifs, d'où le double usage.",
+     "extrait": "The Acron plant is a major Russian producer of mineral fertilizers, ammonia, and ammonium nitrate",
+     "ou": "14e paragraphe",
+     "trad": "L'usine Acron est un important producteur russe d'engrais minéraux, d'ammoniac et de nitrate d'ammonium"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment l'état-major ukrainien justifie-t-il ce type de frappe ?",
+     "choix": [
+      "Priver l'ennemi de carburant réduit la mobilité de ses équipements militaires",
+      "Il s'agit de représailles aux frappes sur Zaporijia",
+      "Le port abritait des troupes nord-coréennes",
+      "Il veut forcer Moscou à accepter la trêve"
+     ],
+     "bonne": 0,
+     "explication": "L'argument est logistique et économique : chaque tonne de carburant refusée à l'ennemi pèse sur ses opérations.",
+     "extrait": "Every ton of fuel denied to the enemy means less military equipment on the move",
+     "ou": "2e paragraphe",
+     "trad": "Chaque tonne de carburant refusée à l'ennemi, c'est moins d'équipement militaire en mouvement"
+    },
+    {
+     "type": "vf",
+     "q": "Au moment de la publication, l'étendue des dégâts sur les deux sites était connue.",
+     "vrai": false,
+     "explication": "L'article précise que les dégâts restent incertains sur les deux sites.",
+     "extrait": "The extent of the damage at both sites remains unclear.",
+     "ou": "13e paragraphe",
+     "trad": "L'étendue des dégâts sur les deux sites reste incertaine."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Frappes dans la profondeur économique",
+     "alias": "deep strike, frappes en profondeur",
+     "def": "Frappes à longue distance contre les infrastructures qui financent ou alimentent l'effort de guerre adverse (raffineries, ports, usines), plutôt que contre ses forces au front.",
+     "exemple": "Les frappes ukrainiennes répétées sur Ust-Louga et les sites d'Acron.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Bien à double usage",
+     "alias": "double usage, dual use",
+     "def": "Produit ou technologie utilisable à des fins civiles et militaires, comme le nitrate d'ammonium (engrais et explosif).",
+     "exemple": "L'usine d'engrais Acron, présentée comme cible militaire légitime.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Ust-Louga",
+     "alias": [
+      "ust-luga",
+      "ust luga"
+     ],
+     "def": "Port russe de la Baltique, dans la région de Leningrad, grand terminal d'exportation de pétrole, de produits raffinés et de condensat.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Novatek",
+     "alias": [
+      "novatek"
+     ],
+     "def": "Premier producteur privé de gaz naturel et de GNL en Russie ; TotalEnergies en est actionnaire minoritaire.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Condensat de gaz",
+     "alias": [
+      "condensat"
+     ],
+     "def": "Hydrocarbure liquide léger extrait avec le gaz naturel, qu'on fractionne en naphta, kérosène ou gazole.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Acron",
+     "alias": [
+      "acron"
+     ],
+     "def": "Groupe chimique russe producteur d'engrais azotés et phosphatés, contrôlé par Viatcheslav Kantor.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Nitrate d'ammonium",
+     "alias": [
+      "nitrate"
+     ],
+     "def": "Composé azoté utilisé comme engrais et comme base d'explosifs industriels et militaires.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Alexandre Drozdenko",
+     "alias": [
+      "drozdenko"
+     ],
+     "def": "Gouverneur de la région de Leningrad, source officielle russe sur les attaques visant Ust-Louga.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "État-major général ukrainien",
+     "alias": [
+      "etat-major",
+      "general staff"
+     ],
+     "def": "Commandement militaire suprême de l'Ukraine, qui revendique et documente les frappes à longue portée.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "G20 de Miami : un Trump affaibli reçoit chez lui un sommet taillé pour son face-à-face avec Xi",
+   "source": "AFP (repris par La Libre Belgique)",
+   "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
+   "date_evt": "2026-12-11",
+   "date_pub": "11 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en français",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "eco",
+   "zone": "Amériques",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Papier d'analyse de l'AFP, agence de référence, nourri de faits vérifiables (invitations, exclusion de l'Afrique du Sud, lieu du sommet) et d'avis d'experts (Atlantic Council, CSIS). Le cadrage « affaibli » relève de l'interprétation de l'agence, appuyée sur la perte du Congrès en janvier.",
+   "recoupe": [
+    {
+     "source": "CBS Miami, ouverture du sommet le 13 décembre",
+     "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+    },
+    {
+     "source": "Radio Free Asia, enjeux pour l'Asie (13 décembre)",
+     "url": "https://www.rfa.org/english/china/2026/12/13/china-tibet-g20-trump-xi-talk/"
+    }
+   ],
+   "resume": "Le G20 s'ouvre à Doral, dans un complexe de golf appartenant à la famille Trump, avec quinze pays invités hors G20 mais sans l'Afrique du Sud, membre écartée par Washington, et sans Poutine. Les États-Unis veulent recentrer le forum sur l'économie et en faire le décor d'une quatrième rencontre Trump-Xi, pendant que les Européens peinent à peser sur Washington.",
+   "pourquoi": "Les deux jours qui viennent fixent le cadre commercial sino-américain du début 2027, dont dépendent les chaînes d'approvisionnement européennes. Ce papier te donne la grille de lecture avant le sommet : qui est invité, qui est écarté, et pourquoi le lieu lui-même est un message.",
+   "regard": "Le choix des invités est un acte de puissance : exclure un membre (l'Afrique du Sud) et convier le Qatar et les Émirats, c'est récompenser la proximité avec Washington. Remarque aussi le calendrier : un président qui perd le Congrès en janvier a intérêt à engranger des accords commerciaux par décret avant cette date.",
+   "france": "Un G20 réduit à l'économie et au tête-à-tête sino-américain marginalise les priorités que Paris y portait (climat, financement du développement, Afrique). L'exclusion sud-africaine complique aussi la relation de la France avec un partenaire clé du continent, que Paris avait associé à son G7 d'Évian.",
+   "acteurs": [
+    {
+     "acteur": "Donald Trump",
+     "veut": "Faire du G20 une vitrine personnelle et conclure des accords commerciaux avant de perdre le Congrès."
+    },
+    {
+     "acteur": "Xi Jinping",
+     "veut": "Prolonger la trêve commerciale au-delà du 10 janvier sans concession sur les contrôles chinois."
+    },
+    {
+     "acteur": "Européens",
+     "veut": "Obtenir de Washington davantage de pression sur Moscou, sans grand succès jusqu'ici."
+    },
+    {
+     "acteur": "Afrique du Sud",
+     "veut": "Retrouver sa place dans le forum dont elle est membre, quitte à offrir des concessions minières et gazières."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien de pays non membres du G20 Trump a-t-il invités ?",
+     "choix": [
+      "15",
+      "20",
+      "5",
+      "34"
+     ],
+     "bonne": 0,
+     "explication": "Quinze dirigeants de pays non membres sont invités, dont le Qatar et les Émirats arabes unis.",
+     "extrait": "Donald Trump a invité les dirigeants de 15 pays non membres du G20, dont le Qatar et les Émirats arabes unis",
+     "ou": "11e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "L'Afrique du Sud, pourtant membre du G20, a été tenue à l'écart du sommet.",
+     "vrai": true,
+     "explication": "Washington a écarté Pretoria, sur la base d'accusations que l'AFP juge infondées.",
+     "extrait": "L'Afrique du Sud, membre du G20, a été tenue à l'écart.",
+     "ou": "12e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Que se passe-t-il en janvier qui affaiblit Trump ?",
+     "choix": [
+      "Son parti cède le contrôle du Congrès aux démocrates",
+      "Il doit se présenter à une élection",
+      "La Cour suprême invalide tous ses droits de douane",
+      "Il quitte la présidence"
+     ],
+     "bonne": 0,
+     "explication": "Les républicains perdent le Congrès en janvier, ce qui pourrait permettre aux élus de reprendre la main sur les droits de douane.",
+     "extrait": "dont le parti cédera en janvier le contrôle du Congrès aux démocrates.",
+     "ou": "3e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "La rencontre de Miami sera la combientième entre Trump et Xi cette année ?",
+     "choix": [
+      "La quatrième",
+      "La première",
+      "La deuxième",
+      "La dixième"
+     ],
+     "bonne": 0,
+     "explication": "Xi Jinping vient à Miami pour une quatrième rencontre avec Trump en 2026.",
+     "extrait": "Xi Jinping, lui, sera bien là, et rencontrera Donald Trump pour la quatrième fois cette année.",
+     "ou": "13e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'AFP, les Européens ont réussi à convaincre Washington d'accentuer la pression sur Moscou.",
+     "vrai": false,
+     "explication": "L'agence souligne au contraire que leurs efforts restent sans grand succès jusqu'ici.",
+     "extrait": "Les Européens tentent de convaincre Washington, sans grand succès jusqu'ici,",
+     "ou": "8e paragraphe"
+    },
+    {
+     "type": "court",
+     "q": "Qui gère désormais les complexes hôteliers de la famille Trump ?",
+     "reponses": [
+      "ses fils",
+      "eric et don jr",
+      "les fils du president"
+     ],
+     "explication": "Eric et Donald Jr. Trump gèrent les complexes ; la Maison Blanche assure que le sommet est accueilli « à prix coûtant ».",
+     "extrait": "sont désormais gérés par les fils du président, Eric et Don Jr.",
+     "ou": "20e paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Pouvoir de convocation",
+     "alias": "convening power",
+     "def": "Capacité d'un État à choisir qui s'assoit à la table d'un forum international, et donc à récompenser ou punir par l'invitation ou l'exclusion.",
+     "exemple": "L'Afrique du Sud écartée du G20 de Miami, le Qatar et les Émirats invités.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "G20",
+     "alias": [
+      "groupe des vingt"
+     ],
+     "def": "Forum des 19 plus grandes économies, de l'Union européenne et de l'Union africaine, créé en 1999 et élevé au rang de sommet des chefs d'État en 2008.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Doral",
+     "alias": [
+      "trump national doral"
+     ],
+     "def": "Complexe de golf de la famille Trump près de Miami, choisi pour accueillir le sommet.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Clause des émoluments",
+     "alias": [
+      "emoluments",
+      "emoluments clause"
+     ],
+     "def": "Dispositions de la Constitution américaine interdisant au président de recevoir des avantages d'États étrangers ou de l'État fédéral au-delà de son traitement.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Trêve commerciale",
+     "alias": [
+      "treve de busan"
+     ],
+     "def": "Suspension réciproque de hausses de droits de douane et de contrôles à l'export entre Washington et Pékin, qui expire le 10 janvier 2027.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Mar-a-Lago",
+     "alias": [
+      "mar a lago"
+     ],
+     "def": "Club privé de Donald Trump à Palm Beach, en Floride, devenu un lieu de diplomatie informelle.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "CSIS",
+     "alias": [
+      "center for strategic and international studies"
+     ],
+     "def": "Think tank américain de Washington spécialisé en défense et relations internationales.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Atlantic Council",
+     "alias": [
+      "atlantic council"
+     ],
+     "def": "Think tank de Washington consacré aux relations transatlantiques et à l'économie mondiale.",
+     "theme": "methode"
+    }
+   ]
+  },
+  {
+   "titre": "Washington ouvre une enquête « sécurité nationale » sur les batteries et le stockage importés, dominés par la Chine",
+   "source": "Reuters (repris par Devdiscourse)",
+   "url": "https://www.devdiscourse.com/article/international/4020298-us-opens-tariff-probes-into-imported-batteries-storage-systems",
+   "date_evt": "2026-12-11",
+   "date_pub": "12 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "jur",
+   "zone": "Amériques et Chine",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche Reuters reprise par un agrégateur, sous forme de résumé : le fait (ouverture d'une enquête par le département du Commerce) est établi, les détails techniques de l'avis officiel restent à lire au Federal Register. Un second agrégateur reprend la même dépêche, mais aucune source primaire n'a pu être lue.",
+   "recoupe": [
+    {
+     "source": "The Daily Guardian (même dépêche)",
+     "url": "https://thedailyguardian.com/business/us-opens-tariff-probes-into-imported-batteries-storage-systems-782984/"
+    },
+    {
+     "source": "BIS, page des enquêtes Section 232",
+     "url": "https://www.bis.gov/232"
+    }
+   ],
+   "resume": "Le 11 décembre, le département américain du Commerce a lancé une enquête au titre de la sécurité nationale (Section 232) sur les importations de batteries et de systèmes de stockage d'énergie, un marché dominé par la Chine, et sollicite des avis sur le risque de restrictions d'exportation par des pays tiers. Elle ouvre la voie à des droits de douane fondés sur la sécurité nationale, moins contestables en justice que les tarifs d'urgence.",
+   "pourquoi": "Le stockage est devenu l'infrastructure critique de l'électricité et des data centers : en faire une question de sécurité nationale, c'est préparer des droits de douane durables à trois jours d'un sommet Trump-Xi. Retiens que l'outil juridique compte autant que le tarif.",
+   "regard": "Lis la troisième phrase : Washington ne s'inquiète pas seulement des importations, mais des restrictions d'exportation que d'autres pays pourraient imposer. C'est la reconnaissance implicite que Pékin peut couper l'approvisionnement, comme il l'a fait pour le gallium ou les terres rares.",
+   "france": "Impact indirect : les fabricants européens comme Saft (TotalEnergies) ou les gigafactories françaises (ACC, Verkor) pourraient être frappés par d'éventuels droits, mais aussi gagner un marché si les batteries chinoises sont taxées. Pour l'Europe, le signal est clair : sans outil comparable, elle risque de devenir le débouché des surplus chinois.",
+   "acteurs": [
+    {
+     "acteur": "Département américain du Commerce",
+     "veut": "Bâtir une base juridique solide pour taxer les batteries au nom de la sécurité nationale."
+    },
+    {
+     "acteur": "CATL",
+     "veut": "Préserver ses débouchés, le stockage devant représenter la moitié de ses ventes d'ici 2030."
+    },
+    {
+     "acteur": "Développeurs de stockage et de data centers américains",
+     "veut": "Garder un accès à des batteries bon marché pour leurs projets."
+    },
+    {
+     "acteur": "Pékin",
+     "veut": "Utiliser sa domination industrielle comme levier dans la négociation de la trêve commerciale."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle administration américaine a ouvert l'enquête ?",
+     "choix": [
+      "Le département du Commerce",
+      "Le Trésor (OFAC)",
+      "Le représentant au Commerce (USTR)",
+      "Le département de l'Énergie"
+     ],
+     "bonne": 0,
+     "explication": "C'est le département du Commerce, compétent pour les enquêtes de la Section 232.",
+     "extrait": "The US Commerce Department said on Friday it has opened a new national security investigation",
+     "ou": "1er paragraphe",
+     "trad": "Le département américain du Commerce a annoncé vendredi l'ouverture d'une nouvelle enquête de sécurité nationale"
+    },
+    {
+     "type": "vf",
+     "q": "La Chine domine la production mondiale de batteries.",
+     "vrai": true,
+     "explication": "C'est précisément cette dépendance qui motive l'enquête.",
+     "extrait": "China dominates the world's battery production.",
+     "ou": "2e paragraphe",
+     "trad": "La Chine domine la production mondiale de batteries."
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quel risque particulier le Commerce sollicite-t-il aussi l'avis du public ?",
+     "choix": [
+      "Des restrictions d'exportation décidées par des pays étrangers",
+      "Les incendies de batteries dans les data centers",
+      "Le travail forcé dans les mines de lithium",
+      "Le prix de l'électricité aux États-Unis"
+     ],
+     "bonne": 0,
+     "explication": "Washington anticipe qu'un pays fournisseur puisse couper ses exportations, comme la Chine l'a fait sur d'autres matières critiques.",
+     "extrait": "Commerce also wants public input on the potential for export restrictions by foreign nations",
+     "ou": "3e paragraphe",
+     "trad": "Le Commerce sollicite aussi l'avis du public sur le risque de restrictions d'exportation par des pays étrangers"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle part de ses ventes mondiales CATL attend-il du stockage d'énergie d'ici 2030 ?",
+     "choix": [
+      "La moitié",
+      "Un quart",
+      "Un dixième",
+      "La totalité"
+     ],
+     "bonne": 0,
+     "explication": "Le stockage doit passer d'environ un quart à la moitié des ventes du leader mondial, ce qui montre l'enjeu du marché visé.",
+     "extrait": "CATL, the world's biggest battery maker, expects energy storage to account for half of its global sales by 2030",
+     "ou": "4e paragraphe",
+     "trad": "CATL, premier fabricant mondial de batteries, s'attend à ce que le stockage représente la moitié de ses ventes mondiales d'ici 2030"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi passer par une enquête de « sécurité nationale » plutôt que par un simple tarif ?",
+     "choix": [
+      "Elle fonde des droits de douane durables et difficiles à contester en justice",
+      "Elle permet d'interdire totalement les batteries chinoises dès demain",
+      "Elle oblige la Chine à négocier à l'OMC",
+      "Elle transfère la décision au Congrès"
+     ],
+     "bonne": 0,
+     "explication": "La Section 232 permet au président d'imposer des droits au nom de la sécurité nationale, une base juridique plus solide que les tarifs d'urgence contestés devant les tribunaux.",
+     "extrait": "said on Friday it has opened a new national security investigation",
+     "ou": "1er paragraphe",
+     "trad": "a annoncé vendredi l'ouverture d'une nouvelle enquête de sécurité nationale"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Section 232",
+     "alias": "section 232, trade expansion act",
+     "def": "Disposition de la loi américaine de 1962 qui autorise le président à restreindre des importations jugées menaçantes pour la sécurité nationale, après enquête du département du Commerce.",
+     "exemple": "Enquête ouverte le 11 décembre 2026 sur les batteries et le stockage.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Département du Commerce",
+     "alias": [
+      "commerce department",
+      "doc"
+     ],
+     "def": "Ministère américain chargé du commerce, des contrôles à l'exportation (via le BIS) et des enquêtes Section 232.",
+     "theme": "eco"
+    },
+    {
+     "terme": "BIS",
+     "alias": [
+      "bureau of industry and security"
+     ],
+     "def": "Bureau du département du Commerce chargé des contrôles à l'exportation et des enquêtes de sécurité nationale.",
+     "theme": "norm"
+    },
+    {
+     "terme": "CATL",
+     "alias": [
+      "contemporary amperex technology"
+     ],
+     "def": "Groupe chinois, premier fabricant mondial de batteries lithium-ion.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Stockage d'énergie",
+     "alias": [
+      "bess",
+      "stockage"
+     ],
+     "def": "Systèmes, surtout à batteries, qui stockent l'électricité pour la restituer au réseau, devenus essentiels avec les renouvelables et les data centers.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Droit de douane",
+     "alias": [
+      "tarif",
+      "tariff"
+     ],
+     "def": "Taxe sur les importations, utilisée comme instrument de protection ou de pression.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Federal Register",
+     "alias": [
+      "registre federal"
+     ],
+     "def": "Journal officiel du gouvernement fédéral américain, où sont publiés les avis d'enquête et règlements.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Ulrich Siegmund devient le premier ministre-président AfD d'Allemagne, en Saxe-Anhalt",
+   "source": "deutschland.de (dépêche dpa)",
+   "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election",
+   "date_evt": "2026-12-08",
+   "date_pub": "8 déc.",
+   "rattrapage": true,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "info",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article de deutschland.de, portail édité pour le gouvernement fédéral, fondé sur une dépêche dpa : les faits (vote, scores, sièges) sont officiels et confirmés par la presse suisse et autrichienne. Le portail reste un média institutionnel, prudent dans ses jugements sur le parti.",
+   "recoupe": [
+    {
+     "source": "Blue News (Suisse)",
+     "url": "https://www.bluewin.ch/en/news/siegmund-elected-as-germany-s-first-afd-minister-president-li.3703473"
+    },
+    {
+     "source": "ORF (Autriche)",
+     "url": "https://orf.at/stories/3450440/"
+    }
+   ],
+   "resume": "Le 8 décembre, le Parlement de Saxe-Anhalt a élu Ulrich Siegmund (AfD) ministre-président au second tour avec 44 voix sur 83, grâce à des voix venues d'autres groupes, après la victoire de son parti avec 43,8 % aux élections de septembre. Pour la première fois, un parti classé extrémiste dans ce Land dirige un exécutif régional allemand.",
+   "pourquoi": "Rattrapage : publié le 8 déc., ce basculement n'avait pas été traité alors qu'il change le paysage politique du premier partenaire de la France. Un cordon sanitaire qui cède par des votes secrets, c'est un précédent que tout analyste européen doit connaître avant la présidentielle française de 2027.",
+   "regard": "L'élection s'est jouée au vote secret, avec cinq voix d'autres groupes : le cordon sanitaire ne tombe pas par des accords publics, mais par des défections individuelles qu'on ne peut pas attribuer. Pose-toi la question du terrain : un Land où l'économie recule et où la moitié des habitants doute du fonctionnement de la démocratie.",
+   "france": "Pour Paris, c'est un signal sur la solidité du couple franco-allemand si l'AfD, hostile au soutien à l'Ukraine et proche de positions russes, gagne d'autres Länder de l'Est en 2026-2027. C'est aussi un cas d'étude pour la présidentielle de 2027 : les ingérences étrangères ciblent les mêmes fractures territoriales et démocratiques.",
+   "acteurs": [
+    {
+     "acteur": "Ulrich Siegmund (AfD)",
+     "veut": "Prouver que l'AfD peut gouverner et banaliser le parti avant les prochains scrutins."
+    },
+    {
+     "acteur": "CDU de Friedrich Merz",
+     "veut": "Contenir les défections de ses élus et maintenir le refus de toute coalition avec l'AfD."
+    },
+    {
+     "acteur": "Office de protection de la Constitution",
+     "veut": "Faire reconnaître le caractère extrémiste du parti, contesté devant les tribunaux."
+    },
+    {
+     "acteur": "Moscou",
+     "veut": "Profiter de la montée d'un parti critique envers les sanctions et l'aide à l'Ukraine."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Avec combien de voix Siegmund a-t-il été élu ?",
+     "choix": [
+      "44, la majorité d'un Parlement de 83 sièges",
+      "39, le nombre de sièges de l'AfD",
+      "41, au premier tour",
+      "50, avec l'appui de la CDU"
+     ],
+     "bonne": 0,
+     "explication": "Il a obtenu 44 voix au second tour, soit la majorité absolue ; l'AfD ne compte que 39 sièges.",
+     "extrait": "Siegmund received 44 votes in favour, securing a majority in the 83-member parliament.",
+     "ou": "2e paragraphe",
+     "trad": "Siegmund a recueilli 44 voix, obtenant la majorité dans un Parlement de 83 membres."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel score l'AfD a-t-elle obtenu aux élections régionales ?",
+     "choix": [
+      "43,8 %",
+      "20,8 %",
+      "17,2 %",
+      "28 %"
+     ],
+     "bonne": 0,
+     "explication": "L'AfD a plus que doublé son score de 2021 (20,8 %).",
+     "extrait": "the AfD doubled its share of the vote to 43.8 per cent (2021: 20.8)",
+     "ou": "6e paragraphe",
+     "trad": "l'AfD a doublé son score, à 43,8 % (2021 : 20,8)"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est devenu le score de la CDU ?",
+     "choix": [
+      "Il s'est effondré à 17,2 %",
+      "Il est resté stable autour de 37 %",
+      "Il a progressé à 40 %",
+      "La CDU n'a plus de députés"
+     ],
+     "bonne": 0,
+     "explication": "La CDU passe de 37,1 % à 17,2 %, une débâcle qui explique sa fragilité.",
+     "extrait": "The CDU's share of the vote plummeted to 17.2 per cent (37.1).",
+     "ou": "7e paragraphe",
+     "trad": "Le score de la CDU s'est effondré à 17,2 % (37,1)."
+    },
+    {
+     "type": "vf",
+     "q": "Les Länder allemands sont compétents en matière de politique étrangère et de défense.",
+     "vrai": false,
+     "explication": "Ils gèrent surtout l'éducation, la culture et la police ; la politique étrangère et la défense relèvent du gouvernement fédéral.",
+     "extrait": "The federal states are primarily responsible for education, culture and policing",
+     "ou": "10e paragraphe",
+     "trad": "Les Länder sont principalement compétents pour l'éducation, la culture et la police"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'a jugé le tribunal administratif de Cologne en février 2026 ?",
+     "choix": [
+      "L'Office fédéral ne peut pas classer l'ensemble du parti comme extrémiste avéré",
+      "L'AfD doit être dissoute",
+      "La branche de Saxe-Anhalt n'est pas extrémiste",
+      "L'élection de 2021 était invalide"
+     ],
+     "bonne": 0,
+     "explication": "Le tribunal a interdit le classement du parti entier, mais la branche de Saxe-Anhalt reste classée extrémiste par l'office régional.",
+     "extrait": "In February 2026, the administrative court in Cologne ruled that the office may not categorise the party as a whole",
+     "ou": "13e paragraphe",
+     "trad": "En février 2026, le tribunal administratif de Cologne a jugé que l'office ne pouvait pas classer le parti dans son ensemble"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel chiffre de l'article aide le mieux à comprendre le terreau du vote AfD ?",
+     "choix": [
+      "Seuls 51 % des habitants de l'Est sont satisfaits du fonctionnement réel de la démocratie",
+      "98 % des Allemands rejettent la démocratie",
+      "L'économie du Land a progressé de 5 %",
+      "L'AfD a été fondée en 2013"
+     ],
+     "bonne": 0,
+     "explication": "Le contraste entre l'adhésion au principe démocratique et l'insatisfaction envers son fonctionnement nourrit le vote protestataire.",
+     "extrait": "only 51 per cent of respondents in eastern Germany were satisfied with how it actually works.",
+     "ou": "14e paragraphe",
+     "trad": "seuls 51 % des personnes interrogées dans l'est de l'Allemagne étaient satisfaites de son fonctionnement réel."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Cordon sanitaire",
+     "alias": "brandmauer, mur coupe-feu",
+     "def": "Engagement des partis de gouvernement à ne jamais s'allier ni voter avec un parti jugé extrémiste ; en Allemagne, la « Brandmauer » vise l'AfD.",
+     "exemple": "Cinq voix d'autres groupes au vote secret ont permis l'élection de Siegmund le 8 décembre 2026.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "AfD",
+     "alias": [
+      "alternative fur deutschland",
+      "alternative pour l'allemagne"
+     ],
+     "def": "Parti allemand fondé en 2013, d'abord eurosceptique puis axé sur l'immigration et l'identité nationale, classé extrémiste dans plusieurs Länder.",
+     "theme": "info"
+    },
+    {
+     "terme": "Land",
+     "alias": [
+      "lander",
+      "etat federe"
+     ],
+     "def": "État fédéré allemand ; l'Allemagne en compte 16, compétents notamment pour l'éducation, la culture et la police.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Ministre-président",
+     "alias": [
+      "ministerprasident"
+     ],
+     "def": "Chef du gouvernement d'un Land, élu par le Parlement régional.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Office de protection de la Constitution",
+     "alias": [
+      "verfassungsschutz",
+      "bfv"
+     ],
+     "def": "Service de renseignement intérieur allemand chargé de surveiller les menaces contre l'ordre démocratique, y compris les partis extrémistes.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "BSW",
+     "alias": [
+      "bundnis sahra wagenknecht"
+     ],
+     "def": "Alliance Sahra Wagenknecht, parti de gauche souverainiste et critique de l'aide militaire à l'Ukraine.",
+     "theme": "info"
+    },
+    {
+     "terme": "dpa",
+     "alias": [
+      "deutsche presse-agentur"
+     ],
+     "def": "Principale agence de presse allemande.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Friedrich Merz",
+     "alias": [
+      "merz"
+     ],
+     "def": "Chancelier fédéral allemand (CDU) depuis 2025.",
+     "theme": "hyb"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Arms and Influence, chap. 1 : « The Diplomacy of Violence »",
+   "auteur": "Thomas C. Schelling",
+   "annee": "1966",
+   "type": "Livre",
+   "url": "https://pages.ucsd.edu/~bslantchev/courses/pdf/Schelling%20-%20The%20Diplomacy%20of%20Violence.pdf",
+   "courant": "diplo",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Chapitre d'un classique de la stratégie publié par Yale University Press, dont l'auteur a reçu le prix Nobel d'économie en 2005. Texte théorique, non une enquête factuelle : sa valeur tient à la force de ses concepts.",
+   "recoupe": [
+    {
+     "source": "Stimson Center, présentation de l'ouvrage",
+     "url": "https://www.stimson.org/2015/arms-and-influence/"
+    }
+   ],
+   "resume": "Schelling distingue la force brute, qui prend ce qu'elle veut, de la coercition, qui obtient un comportement en menaçant de faire mal. Pour lui, le pouvoir de nuire est un pouvoir de négociation, d'autant plus efficace qu'il reste en réserve. La guerre moderne devient ainsi une diplomatie de la violence, où la souffrance infligée ou promise sert à faire céder la volonté adverse.",
+   "pourquoi": "Les trêves de Noël et les frappes d'Ust-Louga, le même jour, en sont l'illustration : chacun montre ce qu'il peut encore infliger pour peser dans la négociation. Dans un écrit EGE, Schelling permet d'analyser une sanction ou une menace de coupure d'approvisionnement comme une coercition qui vaut d'abord par sa crédibilité.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon Schelling, que représente le pouvoir de nuire ?",
+     "choix": [
+      "Un pouvoir de négociation",
+      "Un aveu de faiblesse",
+      "Une violation du droit",
+      "Un simple outil de défense"
+     ],
+     "bonne": 0,
+     "explication": "C'est la thèse centrale : la capacité d'infliger un dommage se négocie.",
+     "extrait": "The power to hurt is bargaining power.",
+     "ou": "début du chapitre",
+     "trad": "Le pouvoir de nuire est un pouvoir de négociation.",
+     "source_reponse": "T. C. Schelling, Arms and Influence (1966), chap. 1"
+    },
+    {
+     "type": "qcm",
+     "q": "Quand le pouvoir de nuire est-il le plus efficace selon Schelling ?",
+     "choix": [
+      "Quand il est tenu en réserve",
+      "Quand il est utilisé massivement dès le début",
+      "Quand il est délégué à un allié",
+      "Quand il est rendu public après coup"
+     ],
+     "bonne": 0,
+     "explication": "La force brute réussit quand on l'emploie, la coercition quand on la garde en réserve.",
+     "extrait": "brute force succeeds when it is used, whereas the power to hurt is most successful when held in reserve.",
+     "ou": "section « The Contrast of Brute Force with Coercion »",
+     "trad": "la force brute réussit quand elle est employée, alors que le pouvoir de nuire est le plus efficace quand il est tenu en réserve.",
+     "source_reponse": "T. C. Schelling, Arms and Influence (1966), chap. 1"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle distinction Schelling met-il au cœur de son raisonnement ?",
+     "choix": [
+      "Entre force brute et intimidation, défense et dissuasion",
+      "Entre guerre juste et guerre injuste",
+      "Entre armée de terre et marine",
+      "Entre démocraties et dictatures"
+     ],
+     "bonne": 0,
+     "explication": "Il oppose la force qui s'empare à la force qui contraint par la menace.",
+     "extrait": "It is the difference between defense and deterrence, between brute force and intimidation",
+     "ou": "section « The Contrast of Brute Force with Coercion »",
+     "trad": "C'est la différence entre défense et dissuasion, entre force brute et intimidation",
+     "source_reponse": "T. C. Schelling, Arms and Influence (1966), chap. 1"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Schelling, la victoire militaire met toujours fin à la violence.",
+     "vrai": false,
+     "explication": "Il écrit au contraire que la victoire précède souvent la violence, utilisée ensuite pour contraindre.",
+     "extrait": "Military victory is often the prelude to violence, not the end of it.",
+     "ou": "section « The Strategic Role of Pain and Damage »",
+     "trad": "La victoire militaire est souvent le prélude à la violence, et non sa fin.",
+     "source_reponse": "T. C. Schelling, Arms and Influence (1966), chap. 1"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment appliquer Schelling aux frappes ukrainiennes contre l'énergie russe pendant les pourparlers de trêve ?",
+     "choix": [
+      "Kiev montre un pouvoir de nuire durable pour peser dans la négociation",
+      "Kiev cherche une victoire par la force brute sur Moscou",
+      "Kiev renonce à négocier",
+      "Kiev applique le droit humanitaire"
+     ],
+     "bonne": 0,
+     "explication": "Les frappes rendent crédible la menace sur les revenus russes : c'est la violence latente qui influence les choix de l'adversaire.",
+     "extrait": "It is latent violence that can influence someone's choice",
+     "ou": "section « The Contrast of Brute Force with Coercion »",
+     "trad": "C'est la violence latente qui peut influencer le choix de quelqu'un",
+     "source_reponse": "T. C. Schelling, Arms and Influence (1966), chap. 1"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Coercition (compellence)",
+     "alias": "compellence, coercition",
+     "def": "Usage de la menace ou d'une douleur limitée pour amener un adversaire à faire, ou à cesser de faire, quelque chose ; Schelling l'oppose à la force brute.",
+     "exemple": "Frappes ukrainiennes sur les revenus énergétiques russes pendant les négociations de décembre 2026.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Thomas Schelling",
+     "alias": [
+      "schelling"
+     ],
+     "def": "Économiste et stratège américain (1921-2016), prix Nobel d'économie 2005 pour ses travaux sur la théorie des jeux et le conflit.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Force brute",
+     "alias": [
+      "brute force"
+     ],
+     "def": "Chez Schelling, force employée pour prendre ou détruire directement, sans chercher à influencer la volonté de l'adversaire.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Dissuasion",
+     "alias": [
+      "deterrence"
+     ],
+     "def": "Menace destinée à empêcher un adversaire d'agir, en lui faisant craindre un coût supérieur au gain.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Violence latente",
+     "alias": [
+      "latent violence"
+     ],
+     "def": "Violence non exercée mais crédible, dont la seule possibilité pèse sur les décisions de l'adversaire.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Théorie des jeux",
+     "alias": [
+      "game theory"
+     ],
+     "def": "Étude mathématique des décisions stratégiques interdépendantes, mobilisée par Schelling pour penser la négociation et le conflit.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Yale University Press",
+     "alias": [
+      "yale"
+     ],
+     "def": "Maison d'édition universitaire américaine qui a publié Arms and Influence en 1966.",
+     "theme": "methode"
+    }
+   ]
+  },
+  {
+   "titre": "From Geopolitics to Geo-Economics: Logic of Conflict, Grammar of Commerce",
+   "auteur": "Edward N. Luttwak",
+   "annee": "1990",
+   "type": "Article",
+   "url": "https://en.wikipedia.org/wiki/Geoeconomics",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "qualif": "Article publié dans The National Interest (n° 20, été 1990), présenté ici via la notice encyclopédique « Geoeconomics » qui en résume la thèse et la situe dans l'histoire du concept. La notice rappelle que Luttwak a popularisé le terme sans l'avoir inventé.",
+   "recoupe": [
+    {
+     "source": "SKEMA Knowledge, les sanctions comme arme géoéconomique",
+     "url": "https://knowledge.skema.edu/sanctions-geoeconomic-weapon-globalisation/"
+    }
+   ],
+   "resume": "À la fin de la guerre froide, Luttwak annonce que la rivalité entre États se déplacera du terrain militaire au terrain économique. La logique du conflit (gagner contre l'autre) s'exprime désormais dans la grammaire du commerce : subventions, protection, conquête de marchés et de technologies. Les États restent des acteurs de puissance, mais leurs armes deviennent économiques.",
+   "pourquoi": "L'enquête Section 232 sur les batteries et le G20 transformé en tête-à-tête commercial Trump-Xi illustrent la thèse : le tarif douanier et le contrôle des chaînes d'approvisionnement deviennent des armes. C'est un texte fondateur pour l'EGE, à citer avec Christian Harbulot pour articuler guerre économique et géoéconomie.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Dans quelle revue et quand l'article de Luttwak a-t-il paru ?",
+     "choix": [
+      "The National Interest, été 1990",
+      "Foreign Affairs, 1945",
+      "The Economist, 2001",
+      "Le Monde diplomatique, 1990"
+     ],
+     "bonne": 0,
+     "explication": "L'article paraît dans le n° 20 de The National Interest, à l'été 1990, au moment de la fin de la guerre froide.",
+     "extrait": "Luttwak, Edward N. (Summer 1990).",
+     "ou": "section Notes and references",
+     "source_reponse": "Wikipedia, article « Geoeconomics »"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle est l'idée centrale de Luttwak ?",
+     "choix": [
+      "La logique du conflit militaire s'applique aussi au commerce international",
+      "Le commerce rend la guerre impossible",
+      "Les États perdent tout rôle dans l'économie",
+      "La géopolitique est une science dépassée"
+     ],
+     "bonne": 0,
+     "explication": "Pour Luttwak, les États transposent la logique de l'affrontement dans la compétition économique.",
+     "extrait": "Luttwak argues that the same logic that underlies military conflict also pertains to international commerce:",
+     "ou": "section sur Luttwak",
+     "source_reponse": "Wikipedia, article « Geoeconomics »"
+    },
+    {
+     "type": "vf",
+     "q": "Selon la notice, Luttwak est l'inventeur du terme « géoéconomie ».",
+     "vrai": false,
+     "explication": "La notice indique que cette attribution est erronée : Luttwak a popularisé le terme à la fin de la guerre froide, sans l'avoir forgé.",
+     "extrait": "has long been falsely attributed to Edward Luttwak",
+     "ou": "introduction",
+     "source_reponse": "Wikipedia, article « Geoeconomics »"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Chatham House, cité par la notice, définit-il la géoéconomie ?",
+     "choix": [
+      "L'usage d'outils économiques pour atteindre des objectifs géopolitiques",
+      "L'étude des prix des matières premières",
+      "La géographie des échanges commerciaux",
+      "La science des marchés financiers"
+     ],
+     "bonne": 0,
+     "explication": "C'est la définition la plus opérationnelle pour un analyste : l'économie au service de la puissance.",
+     "extrait": "the use of economic tools to advance geopolitical objectives",
+     "ou": "paragraphe des définitions",
+     "source_reponse": "Wikipedia, article « Geoeconomics »"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels leviers la notice associe-t-elle à la géoéconomie ?",
+     "choix": [
+      "Le pouvoir économique, les réseaux financiers et les chaînes d'approvisionnement",
+      "Les porte-avions et les bases militaires",
+      "Les élections et les partis",
+      "La culture et le sport"
+     ],
+     "bonne": 0,
+     "explication": "Ce sont exactement les leviers en jeu dans l'enquête américaine sur les batteries.",
+     "extrait": "It emphasizes how states can leverage economic power, financial networks, and supply chains",
+     "ou": "introduction",
+     "source_reponse": "Wikipedia, article « Geoeconomics »"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Géoéconomie",
+     "alias": "geoeconomics, geo-economics",
+     "def": "Usage par les États d'instruments économiques (tarifs, sanctions, contrôles, investissements) pour atteindre des objectifs de puissance.",
+     "exemple": "L'enquête Section 232 sur les batteries chinoises, décembre 2026.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Edward Luttwak",
+     "alias": [
+      "luttwak"
+     ],
+     "def": "Stratège et historien militaire américain, auteur de travaux sur la stratégie et la géoéconomie.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "The National Interest",
+     "alias": [
+      "national interest"
+     ],
+     "def": "Revue américaine de relations internationales d'orientation réaliste, fondée en 1985.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Chatham House",
+     "alias": [
+      "royal institute of international affairs"
+     ],
+     "def": "Think tank britannique de référence en relations internationales, fondé en 1920.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Guerre froide",
+     "alias": [
+      "guerre froide"
+     ],
+     "def": "Rivalité américano-soviétique de 1947 à 1991, dont la fin ouvre selon Luttwak l'ère géoéconomique.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Chaîne d'approvisionnement",
+     "alias": [
+      "supply chain"
+     ],
+     "def": "Ensemble des étapes et fournisseurs nécessaires pour produire et livrer un bien, devenu levier de pression entre États.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Guerre économique",
+     "alias": [
+      "guerre eco"
+     ],
+     "def": "Affrontement entre États ou entreprises par des moyens économiques, informationnels et juridiques pour conquérir ou défendre des positions de puissance.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "14 déc.",
+   "evenement": "Conseil Affaires étrangères de l'UE à Bruxelles (Ukraine, Moyen-Orient, menaces hybrides)",
+   "pourquoi": "Première réponse européenne aux trêves annoncées par Trump et Poutine ; à suivre la conférence de presse de Kaja Kallas.",
+   "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/"
+  },
+  {
+   "date": "14-15 déc.",
+   "evenement": "Sommet du G20 à Doral (Miami), dîner Trump-Xi le 15",
+   "pourquoi": "Sort de la trêve commerciale sino-américaine qui expire le 10 janvier, et signature annoncée d'un accord commercial avec le Vietnam.",
+   "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+  },
+  {
+   "date": "15-16 déc.",
+   "evenement": "Échange de 3 404 prisonniers entre la Russie et l'Ukraine",
+   "pourquoi": "Premier test de la parole russe avant les trêves du 31 décembre et du 6 janvier.",
+   "url": "https://www.itv.com/news/2026-12-11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine"
+  },
+  {
+   "date": "15 déc.",
+   "evenement": "Paquet de la Commission sur le marché unique de l'énergie et le Circular Economy Act (prévu)",
+   "pourquoi": "Volet européen de la sécurité énergétique et des matières critiques, à lire avec DiversifyEU.",
+   "url": "https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-14-au-20-decembre-2026/"
+  }
+ ],
+ "note_semaine": {
+  "commanditaire": "Centre d'analyse, de prévision et de stratégie (CAPS) du ministère de l'Europe et des Affaires étrangères",
+  "question": "Le canal direct Trump-Poutine (trêves des fêtes, échange de prisonniers) marginalise-t-il durablement la France et l'UE dans le règlement de la guerre en Ukraine, et de quels leviers Paris dispose-t-il pour revenir à la table d'ici le printemps 2027 ?",
+  "pistes": [
+   "Compte rendu du Kremlin (Iouri Ouchakov) et message de Trump sur Truth Social du 11 décembre",
+   "Conclusions du Conseil Affaires étrangères du 14 décembre et texte du 22e paquet de sanctions (Conseil de l'UE, 11 décembre)",
+   "Discours d'Emmanuel Macron à l'École de guerre du 10 décembre",
+   "Travaux de l'IFRI et de l'ECFR sur les garanties de sécurité et la coalition des volontaires"
+  ]
+ }
+}
