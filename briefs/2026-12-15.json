@@ -1,0 +1,1677 @@
+{
+ "date": "2026-12-15",
+ "edito": "Le fil rouge du jour : punir, récompenser, promettre. L'Europe sanctionne les saboteurs iraniens de nos supermarchés et les architectes de l'influence russe, Pékin libère une seule entreprise sur quatorze, Washington vend des baisses de droits contre des avions. Retiens la question de méthode : par rapport à quelle situation de départ me présente-t-on une sanction, ou un cadeau ?",
+ "lectures": [
+  {
+   "titre": "L'UE sanctionne l'unité cyber iranienne accusée d'avoir saboté les frigos de 700 supermarchés français",
+   "source": "The Record (Recorded Future News)",
+   "url": "https://therecord.media/iran-cyberattacks-france-eu",
+   "date_evt": "2026-12-14",
+   "date_pub": "14 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Europe et Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média spécialisé en cybersécurité, rattaché à l'éditeur de renseignement Recorded Future ; la décision et les noms sont confirmés par le communiqué du Conseil de l'UE. Les sanctions sont un fait ; la responsabilité de l'Iran est une attribution officielle française, reprise par l'UE et contestée par Téhéran. Une erreur à relever : l'article situe les attaques « le mois dernier », alors qu'elles datent d'octobre.",
+   "recoupe": [
+    {
+     "source": "Conseil de l'UE, communiqué du 14 décembre",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/"
+    },
+    {
+     "source": "Boursorama avec AFP",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/refrigerateurs-de-supermarches-pirates-l-ue-impose-des-sanctions-a-l-iran-1f93a82d127b2495d3838ee4095ba4ac"
+    },
+    {
+     "source": "France Épargne, détail des actes et de l'enquête",
+     "url": "https://www.france-epargne.fr/news/lue-sanctionne-lunite-iranienne-accusee-davoir-sabote-les-frigos-de-700-supermarches-francais"
+    }
+   ],
+   "resume": "Le 14 décembre, l'Union européenne a gelé les avoirs de Shahid Kaveh, une unité cyber des Gardiens de la révolution, et sanctionné trois de ses responsables pour le sabotage du froid d'environ 700 supermarchés français, avec au moins 15 incendies. Paris transforme ainsi une attribution technique en réponse politique européenne, deux mois après l'attaque.",
+   "pourquoi": "C'est la France qui a été frappée, dans sa chaîne alimentaire, et c'est la France qui obtient la riposte des Vingt-Sept : rien d'autre aujourd'hui ne touche d'aussi près notre sécurité économique. Suis la chaîne complète, de la preuve technique à l'enquête judiciaire, puis à la sanction.",
+   "regard": "Regarde ce que la liste ne contient pas : une seconde unité iranienne, que l'ANSSI met pourtant en cause pour d'autres attaques, n'est pas sanctionnée, et la deuxième vague de novembre n'est pas attribuée. L'attribution est un choix autant qu'un constat. Leçon de méthode : l'article se trompe sur la date des attaques, donc recoupe toujours avec le communiqué officiel.",
+   "france": "Grande distribution, bouchers, abattoir et petites centrales hydroélectriques ont été visés à travers des automates ordinaires : la cible n'est plus seulement l'opérateur d'importance vitale, mais ses fournisseurs d'équipements. Pour les groupes français, la priorité est d'inventorier les régulateurs industriels accessibles depuis Internet et de relire les exclusions « attaque étatique » de leurs polices cyber.",
+   "acteurs": [
+    {
+     "acteur": "France (Quai d'Orsay, ANSSI, services)",
+     "veut": "Faire payer politiquement le sabotage et européaniser sa riposte, sans escalade militaire."
+    },
+    {
+     "acteur": "Conseil de l'UE",
+     "veut": "Montrer que son régime de sanctions cyber sert à quelque chose et afficher l'unité derrière un État membre."
+    },
+    {
+     "acteur": "Gardiens de la révolution (Shahid Kaveh)",
+     "veut": "Infliger un coût aux Européens à bas prix, sous le seuil de la guerre."
+    },
+    {
+     "acteur": "Téhéran",
+     "veut": "Nier, pour garder ouverts ses canaux diplomatiques avec les Européens."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "ingerence"
+   ],
+   "atlas": {
+    "dimension": 3,
+    "texte": "La stratégie iranienne d'influence et de coercition s'étend désormais au sabotage numérique d'équipements civils en Europe. La France a attribué en novembre 2026 à Shahid Kaveh, unité cyber des Gardiens de la révolution, la perturbation des systèmes de réfrigération d'environ 700 supermarchés en octobre, à l'origine d'au moins quinze incendies ; le 14 décembre 2026, le Conseil de l'Union européenne a sanctionné l'unité et trois de ses responsables. Ce mode d'action offre à Téhéran un moyen de pression peu coûteux, situé sous le seuil de l'affrontement armé et assorti d'un démenti systématique. Il comporte toutefois un coût diplomatique, puisqu'il a conduit les Vingt-Sept à reprendre collectivement l'attribution française, que l'Iran conteste.",
+    "sources": "Conseil de l'Union européenne, communiqué du 14 décembre 2026 ; The Record, 14 décembre 2026 ; Boursorama avec AFP, 14 décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce que l'unité a perturbé dans environ 700 supermarchés français ?",
+     "choix": [
+      "Les systèmes de réfrigération",
+      "Les terminaux de paiement",
+      "Les sites de commande en ligne",
+      "Les réseaux électriques des entrepôts"
+     ],
+     "bonne": 0,
+     "explication": "L'attaque a visé le froid : c'est un sabotage physique obtenu par voie numérique, pas un vol de données.",
+     "extrait": "disrupted refrigeration systems at about 700 French supermarkets",
+     "ou": "1er paragraphe",
+     "trad": "a perturbé les systèmes de réfrigération d'environ 700 supermarchés français"
+    },
+    {
+     "type": "qcm",
+     "q": "À quelle organisation appartient l'unité sanctionnée ?",
+     "choix": [
+      "Au Corps des gardiens de la révolution islamique",
+      "Au ministère iranien du Renseignement",
+      "Au Hezbollah libanais",
+      "À un groupe criminel sans lien avec un État"
+     ],
+     "bonne": 0,
+     "explication": "Il s'agit d'une unité cyber militaire des Gardiens, ce qui engage l'État iranien et permet une réponse diplomatique.",
+     "extrait": "The European Union on Monday sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps",
+     "ou": "1er paragraphe",
+     "trad": "L'Union européenne a sanctionné lundi une unité cyber militaire du Corps des gardiens de la révolution islamique d'Iran"
+    },
+    {
+     "type": "court",
+     "q": "Combien d'incendies au moins les attaques ont-elles provoqués ?",
+     "reponses": [
+      "15",
+      "quinze",
+      "au moins 15"
+     ],
+     "explication": "Au moins 15 incendies, en plus des pertes de stocks : le dommage est physique.",
+     "extrait": "substantial stock losses, financial damage and at least 15 fires.",
+     "ou": "5e paragraphe",
+     "trad": "d'importantes pertes de stocks, des dommages financiers et au moins 15 incendies."
+    },
+    {
+     "type": "vf",
+     "q": "Les attributions couvrent aussi la seconde vague d'attaques contre des systèmes de réfrigération.",
+     "vrai": false,
+     "explication": "La seconde vague, début novembre, reste sans attribution officielle : on sanctionne ce que l'on peut prouver et assumer.",
+     "extrait": "The attributions did not address a second wave of refrigeration attacks",
+     "ou": "15e paragraphe",
+     "trad": "Les attributions ne portaient pas sur une seconde vague d'attaques contre la réfrigération"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel autre volet français s'ajoute aux sanctions européennes ?",
+     "choix": [
+      "Une information judiciaire et des demandes de mandats d'arrêt internationaux",
+      "Une frappe cyber de représailles revendiquée",
+      "La fermeture de l'ambassade d'Iran",
+      "Un embargo alimentaire"
+     ],
+     "bonne": 0,
+     "explication": "Paris combine les registres : preuve technique, justice pénale et sanctions européennes.",
+     "extrait": "The Paris prosecutor opened a judicial investigation into the three men and requested international arrest warrants.",
+     "ou": "11e paragraphe",
+     "trad": "Le parquet de Paris a ouvert une information judiciaire visant les trois hommes et demandé des mandats d'arrêt internationaux."
+    },
+    {
+     "type": "qcm",
+     "q": "Les personnes visées n'ont sans doute guère d'avoirs en Europe. Quel est alors l'intérêt principal de ces mesures ?",
+     "choix": [
+      "Officialiser l'attribution à Vingt-Sept et créer un coût politique et juridique",
+      "Rembourser les supermarchés grâce aux fonds gelés",
+      "Couper l'Iran d'Internet",
+      "Contraindre l'Iran à extrader les trois hommes"
+     ],
+     "bonne": 0,
+     "explication": "L'effet financier est probablement limité ; l'effet politique est de rendre l'attribution collective et d'établir un précédent.",
+     "extrait": "Those listed today are subject to an asset freeze",
+     "ou": "6e paragraphe",
+     "trad": "Les personnes inscrites aujourd'hui font l'objet d'un gel des avoirs"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Sabotage cyber-physique",
+     "alias": [
+      "cybersabotage",
+      "sabotage numerique"
+     ],
+     "def": "Action informatique qui vise non pas à voler des données mais à dérégler un équipement pour produire un dommage matériel.",
+     "exemple": "Le dérèglement du froid de 700 supermarchés français, suivi d'au moins 15 incendies.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Régime horizontal de sanctions cyber",
+     "alias": [
+      "regime de sanctions cyber"
+     ],
+     "def": "Cadre créé par l'UE en mai 2019 qui permet de sanctionner des auteurs de cyberattaques quel que soit leur pays, sans viser un État en tant que tel.",
+     "exemple": "Après le 14 décembre 2026, il vise 30 personnes et 13 entités.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Shahid Kaveh",
+     "alias": [
+      "shahid kaveh"
+     ],
+     "def": "Unité cyber offensive rattachée au centre électronique et cyber des Gardiens de la révolution, spécialisée dans les systèmes industriels.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Gardiens de la révolution",
+     "alias": [
+      "irgc",
+      "cgri",
+      "gardiens",
+      "pasdaran"
+     ],
+     "def": "Force militaire et économique iranienne, distincte de l'armée régulière, chargée de défendre le régime.",
+     "theme": "arme"
+    },
+    {
+     "terme": "ANSSI",
+     "alias": [
+      "anssi"
+     ],
+     "def": "Agence nationale de la sécurité des systèmes d'information, rattachée au SGDSN : elle protège l'État et les opérateurs critiques.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "C4",
+     "alias": [
+      "centre de coordination des crises cyber"
+     ],
+     "def": "Centre français de coordination des crises cyber, qui réunit l'ANSSI, le commandement cyber, la DGSE et la DGSI.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Système de contrôle industriel",
+     "alias": [
+      "automate",
+      "automates",
+      "ics",
+      "controleur industriel"
+     ],
+     "def": "Équipement qui pilote un processus physique (froid, vanne, turbine) ; souvent ancien et mal protégé.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Gel des avoirs",
+     "alias": [
+      "gel d'avoirs",
+      "gel"
+     ],
+     "def": "Interdiction de disposer de fonds ou de ressources dans l'UE ; ce n'est pas une confiscation.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Information judiciaire",
+     "alias": [
+      "information judiciaire"
+     ],
+     "def": "Enquête pénale confiée en France à un juge d'instruction.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CyberAv3ngers",
+     "alias": [
+      "cyberav3ngers"
+     ],
+     "def": "Identité de façade que les agences américaines relient à Shahid Kaveh, utilisée contre des réseaux d'eau aux États-Unis.",
+     "theme": "cyber"
+    }
+   ]
+  },
+  {
+   "titre": "Pékin retire un fournisseur allemand de la filière ASML de sa liste noire, juste après la rencontre Xi-Merz",
+   "source": "The Financial News (Corée du Sud)",
+   "url": "https://en.fnnews.com/news/202612141338210757",
+   "date_evt": "2026-12-14",
+   "date_pub": "14 déc.",
+   "rattrapage": false,
+   "duree": "2 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Quotidien économique sud-coréen, ici dans une traduction automatique signalée ; le retrait est confirmé par l'annonce n° 68 du ministère chinois du Commerce. Le lien avec la rencontre Xi-Merz est une interprétation fondée sur la chronologie, et la situation financière de l'entreprise est rapportée au conditionnel. Divergence mineure : l'article date le 21e paquet européen du 24 juillet, d'autres sources du 23.",
+   "recoupe": [
+    {
+     "source": "Ministère chinois du Commerce, annonce n° 68, via Xinhua (en chinois)",
+     "url": "https://www.news.cn/fortune/20261214/72e58e3a142a4fe1b46700f1680dced1/c.html"
+    },
+    {
+     "source": "Porte-parole du ministère chinois du Commerce, via Xinhua (en chinois)",
+     "url": "https://www.news.cn/fortune/20261214/e5c90dfe2a3c4744b8053e2e3f13c319/c.html"
+    },
+    {
+     "source": "VLSI Korea, analyse du périmètre",
+     "url": "https://www.vlsi.kr/en/mofcom-sindlhauser-delisting-flash-en/"
+    },
+    {
+     "source": "VIPress, les trois entités françaises listées en juillet",
+     "url": "https://vipress.net/pekin-cible-14-entreprises-europeennes-dont-rheinmetall-et-le-francais-iii-v-lab/"
+    }
+   ],
+   "resume": "Le 14 décembre, Pékin a retiré l'allemand Sindlhauser Materials, fournisseur lié à la filière ASML, de la liste de contrôle des exportations où figuraient depuis juillet quatorze entités européennes. Une seule est libérée, au lendemain d'un entretien entre Xi Jinping et le chancelier Merz : la Chine récompense au cas par cas et garde les autres sous pression.",
+   "pourquoi": "Tu tiens ici une démonstration de coercition fine : on ne lève pas la sanction, on ouvre une porte, pour une seule entreprise et au moment choisi. C'est le mécanisme que toute direction de l'intelligence économique européenne doit comprendre ce matin.",
+   "regard": "La presse parle d'apaisement ; compte plutôt ceux qui restent. Trois entités françaises figuraient sur la liste de juillet, et l'annonce ne libère que l'allemande. Note aussi que les « engagements » pris par l'entreprise ne sont pas publics : demande-toi ce qu'elle a promis, et si ses clients européens le savent.",
+   "france": "III-V Lab (Thales, Nokia, CEA-Leti), le fabricant de drones Cavok UAS et InPACT, producteur de phosphure d'indium, avaient été inscrits en juillet et ne sont pas concernés par ce retrait. Paris doit éviter que chaque capitale négocie seule ses exemptions, et ces entreprises doivent trouver du gallium et de l'indium hors de Chine.",
+   "acteurs": [
+    {
+     "acteur": "Pékin (ministère du Commerce)",
+     "veut": "Prouver que la coopération paie, obtenir des contreparties et diviser les Européens."
+    },
+    {
+     "acteur": "Berlin",
+     "veut": "Protéger son industrie et ses fournisseurs, quitte à traiter en direct."
+    },
+    {
+     "acteur": "Sindlhauser Materials",
+     "veut": "Retrouver ses terres rares avant l'asphyxie financière."
+    },
+    {
+     "acteur": "Commission européenne",
+     "veut": "Conserver une réponse commune face à des faveurs distribuées pays par pays."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "À la filière de quel équipementier des semi-conducteurs Sindlhauser est-il lié ?",
+     "choix": [
+      "ASML",
+      "TSMC",
+      "Infineon",
+      "Samsung"
+     ],
+     "bonne": 0,
+     "explication": "L'article le présente comme partenaire d'ASML, fabricant de machines de lithographie : un petit fournisseur peut fragiliser toute une chaîne.",
+     "extrait": "China removed German company Sindlhauser Materials, a partner of semiconductor lithography equipment maker ASML",
+     "ou": "1er paragraphe",
+     "trad": "La Chine a retiré l'entreprise allemande Sindlhauser Materials, partenaire du fabricant d'équipements de lithographie ASML"
+    },
+    {
+     "type": "court",
+     "q": "Combien d'entreprises de l'UE la Chine avait-elle visées au départ ?",
+     "reponses": [
+      "14",
+      "quatorze"
+     ],
+     "explication": "Quatorze entreprises avaient été privées de biens à double usage en réaction au 21e paquet européen contre la Russie.",
+     "extrait": "China had banned exports of dual-use items to 14 companies in the European Union",
+     "ou": "3e paragraphe",
+     "trad": "La Chine avait interdit les exportations de biens à double usage vers 14 entreprises de l'Union européenne"
+    },
+    {
+     "type": "qcm",
+     "q": "Après quel événement diplomatique ce retrait est-il intervenu ?",
+     "choix": [
+      "Une rencontre entre Xi Jinping et Friedrich Merz",
+      "Un sommet entre Xi Jinping et Emmanuel Macron",
+      "Une visite d'Ursula von der Leyen à Pékin",
+      "La signature d'un accord UE-Chine"
+     ],
+     "bonne": 0,
+     "explication": "Le retrait suit de près l'entretien avec le chancelier allemand, en marge du G20 de Miami.",
+     "extrait": "shortly after a summit between Chinese President Xi Jinping and German Chancellor Friedrich Merz",
+     "ou": "1er paragraphe",
+     "trad": "peu après un sommet entre le président chinois Xi Jinping et le chancelier allemand Friedrich Merz"
+    },
+    {
+     "type": "vf",
+     "q": "Le retrait de la liste autorise automatiquement toutes les livraisons chinoises à Sindlhauser.",
+     "vrai": false,
+     "explication": "Les exportateurs peuvent désormais déposer une demande : Pékin garde la main sur chaque licence.",
+     "extrait": "may apply to the ministry for approval under relevant laws and regulations, the spokesperson said",
+     "ou": "2e paragraphe",
+     "trad": "peuvent demander l'autorisation au ministère selon les lois et règlements applicables, a indiqué le porte-parole"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle dépendance rendait l'entreprise si vulnérable ?",
+     "choix": [
+      "Les terres rares et minerais critiques chinois",
+      "Le gaz russe",
+      "Les logiciels américains de conception",
+      "Les capitaux d'un fonds chinois"
+     ],
+     "bonne": 0,
+     "explication": "Une sanction est efficace quand la cible n'a pas de fournisseur de rechange : c'est la mesure d'une dépendance critique.",
+     "extrait": "Sindlhauser, which had relied on Chinese rare earths and critical minerals",
+     "ou": "3e paragraphe",
+     "trad": "Sindlhauser, qui dépendait des terres rares et des minerais critiques chinois"
+    },
+    {
+     "type": "qcm",
+     "q": "Que suggère l'annonce publiée une dizaine de minutes après la nouvelle de l'entretien ?",
+     "choix": [
+      "Un geste politique calculé, même si la preuve directe manque",
+      "Une coïncidence démontrée par le ministère",
+      "Une erreur de calendrier administrative",
+      "Une décision prise par l'Allemagne"
+     ],
+     "bonne": 0,
+     "explication": "La chronologie est un indice fort, pas une preuve : c'est une hypothèse à coter comme telle.",
+     "extrait": "came about 10 minutes after the news broke",
+     "ou": "4e paragraphe",
+     "trad": "est intervenue environ dix minutes après la diffusion de la nouvelle"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Radiation sélective",
+     "alias": [
+      "delisting selectif",
+      "retrait selectif"
+     ],
+     "def": "Fait de retirer une seule cible d'une liste de sanctions pour récompenser un comportement et inciter les autres à négocier séparément.",
+     "exemple": "Sindlhauser libéré le 14 décembre 2026, sans calendrier annoncé pour les autres entités européennes.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Contrôle des réexportations",
+     "alias": [
+      "effet extraterritorial",
+      "reexportation"
+     ],
+     "def": "Interdiction faite aussi aux acteurs étrangers de transférer à une cible des biens originaires du pays qui sanctionne.",
+     "exemple": "Les mesures chinoises de juillet 2026 visaient aussi les intermédiaires hors de Chine.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Sindlhauser Materials",
+     "alias": [
+      "sindlhauser"
+     ],
+     "def": "Entreprise de Kempten (Bavière) qui fabrique des matériaux de revêtement, notamment des cibles de pulvérisation.",
+     "theme": "eco"
+    },
+    {
+     "terme": "ASML",
+     "alias": [
+      "asml"
+     ],
+     "def": "Groupe néerlandais, acteur dominant des machines de lithographie nécessaires aux puces avancées.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Ministère chinois du Commerce",
+     "alias": [
+      "mofcom"
+     ],
+     "def": "Administration qui gère en Chine les contrôles à l'exportation et les listes d'entités visées.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Terres rares",
+     "alias": [
+      "terre rare"
+     ],
+     "def": "Groupe de dix-sept métaux indispensables à l'électronique, aux aimants et à la défense, dont la Chine domine le raffinage.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Double usage",
+     "alias": [
+      "biens a double usage",
+      "dual-use"
+     ],
+     "def": "Se dit de produits utilisables à des fins civiles comme militaires.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Lithographie",
+     "alias": [
+      "lithographie"
+     ],
+     "def": "Étape de fabrication des puces qui imprime les circuits sur le silicium.",
+     "theme": "norm"
+    },
+    {
+     "terme": "21e paquet",
+     "alias": [
+      "21e paquet de sanctions"
+     ],
+     "def": "Train de sanctions européennes contre la Russie adopté en juillet 2026, qui visait aussi des entreprises chinoises.",
+     "theme": "jur"
+    },
+    {
+     "terme": "III-V Lab",
+     "alias": [
+      "iii-v lab"
+     ],
+     "def": "Laboratoire français commun à Thales, Nokia et au CEA-Leti, spécialisé dans les semi-conducteurs composés.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "Ingérence : l'UE sanctionne les architectes de l'influence du Kremlin, un think tank et un studio de jeux vidéo",
+   "source": "Conseil de l'Union européenne",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+   "date_evt": "2026-12-14",
+   "date_pub": "14 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Document officiel",
+   "courant": "secu",
+   "nat": "info",
+   "zone": "Europe et Russie",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Communiqué officiel de l'institution qui a pris la décision : les noms, les chiffres et le régime juridique sont sûrs. Les motifs sont en revanche la thèse du Conseil, non un jugement, et les preuves détaillées ne figurent pas dans le communiqué. Petite divergence : il écrit « Vadim Petrovich », quand PolitiqueMatin donne le nom de Vadim Titov.",
+   "recoupe": [
+    {
+     "source": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14003/7/eu-sanctions-eight-people-three-entities-deemed-responsible-for-information-manipulation-and-interference"
+    },
+    {
+     "source": "European Pravda",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/14/7252089/"
+    },
+    {
+     "source": "PolitiqueMatin, lecture des actes juridiques",
+     "url": "https://www.politiquematin.fr/ue-sanctions-ingerences-russes-14-decembre-2026"
+    }
+   ],
+   "resume": "Le Conseil a ajouté huit personnes et trois entités à son régime contre les actions de déstabilisation russes, dont Sergueï Kirienko et trois autres responsables de l'administration présidentielle, l'institut EISI, le média Readovka et le studio Cats Who Play. L'UE ne vise plus seulement les diffuseurs de propagande : elle remonte vers les donneurs d'ordre et élargit la cible à la culture populaire.",
+   "pourquoi": "À quelques mois de la présidentielle française, savoir qui conçoit l'influence russe compte autant que d'en repérer les messages. Ce texte te donne presque un organigramme : lis-le comme tel.",
+   "regard": "Kirienko est déjà sous sanctions européennes depuis 2020, dans l'affaire Navalny : pour lui, l'effet pratique est faible. Les vraies nouveautés sont le think tank et le jeu vidéo, c'est-à-dire la fabrique des idées et celle de l'imaginaire. Ne confonds pas non plus ces sanctions, déjà en vigueur, avec le 22e paquet, approuvé politiquement le même jour mais pas encore publié.",
+   "france": "Le communiqué ne cite pas la France, mais l'ingérence électorale y est un motif explicite, et VIGINUM aura à protéger la présidentielle de 2027. Les plateformes, éditeurs de jeux et régies publicitaires opérant en France ne peuvent plus mettre de fonds à disposition des entités listées : c'est un contrôle de conformité à faire dès maintenant.",
+   "acteurs": [
+    {
+     "acteur": "Conseil de l'UE",
+     "veut": "Renchérir le coût de l'influence en visant les commanditaires, pas seulement les relais."
+    },
+    {
+     "acteur": "Administration présidentielle russe",
+     "veut": "Peser sur les opinions et les élections à bas coût, sans signature officielle."
+    },
+    {
+     "acteur": "Arménie et Moldavie",
+     "veut": "Être reconnues comme cibles et protégées par le parapluie politique européen."
+    },
+    {
+     "acteur": "Cats Who Play, Readovka, EISI",
+     "veut": "Diffuser un récit favorable au pouvoir tout en gardant une apparence d'acteurs privés ou intellectuels."
+    }
+   ],
+   "dossiers": [
+    "ingerence"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien de personnes et d'entités ont été ajoutées le 14 décembre ?",
+     "choix": [
+      "Huit personnes et trois entités",
+      "Trois personnes et une entité",
+      "118 personnes et 24 entités",
+      "Plus de 160 personnes et entités"
+     ],
+     "bonne": 0,
+     "explication": "118 et 24 sont les totaux du régime après l'ajout ; trois et une correspondent aux sanctions cyber contre l'Iran du même jour.",
+     "extrait": "Today the Council decided to adopt restrictive measures against an additional eight individuals and three entities",
+     "ou": "1er paragraphe",
+     "trad": "Le Conseil a décidé aujourd'hui d'adopter des mesures restrictives contre huit personnes et trois entités supplémentaires"
+    },
+    {
+     "type": "qcm",
+     "q": "À quelle institution appartiennent les responsables cités en premier ?",
+     "choix": [
+      "L'administration présidentielle russe",
+      "Le ministère russe de la Défense",
+      "Le FSB",
+      "La Douma"
+     ],
+     "bonne": 0,
+     "explication": "Le Conseil vise le centre de décision politique, et non de simples exécutants.",
+     "extrait": "The Council is listing prominent officials of the Russian presidential administration",
+     "ou": "2e paragraphe",
+     "trad": "Le Conseil inscrit sur la liste des responsables de premier plan de l'administration présidentielle russe"
+    },
+    {
+     "type": "court",
+     "q": "Cite l'un des deux pays tiers nommément cités comme cibles.",
+     "reponses": [
+      "Arménie",
+      "armenie",
+      "moldavie",
+      "republique de moldavie",
+      "moldova"
+     ],
+     "explication": "L'Arménie et la Moldavie, deux pays que Moscou considère comme sa zone d'influence et qui se rapprochent de l'UE.",
+     "extrait": "against the Union and its Member States, as well as Armenia and the Republic of Moldova",
+     "ou": "2e paragraphe",
+     "trad": "contre l'Union et ses États membres, ainsi que l'Arménie et la République de Moldavie"
+    },
+    {
+     "type": "qcm",
+     "q": "Que reproche le Conseil au studio de jeux vidéo inscrit sur la liste ?",
+     "choix": [
+      "De présenter favorablement les opérations militaires russes en Ukraine",
+      "De voler les données de joueurs européens",
+      "De financer directement l'armée russe",
+      "De pirater des sites électoraux"
+     ],
+     "bonne": 0,
+     "explication": "Le jeu est traité comme un vecteur de récit : l'influence passe aussi par le divertissement.",
+     "extrait": "producing games depicting Russia’s military operations in Ukraine from a Russian perspective and in a positive light",
+     "ou": "6e paragraphe",
+     "trad": "produisant des jeux qui montrent les opérations militaires russes en Ukraine du point de vue russe et sous un jour positif"
+    },
+    {
+     "type": "vf",
+     "q": "Ce régime de sanctions existe depuis l'invasion de février 2022.",
+     "vrai": false,
+     "explication": "Il a été créé le 8 octobre 2024, spécifiquement contre les actions de déstabilisation, et se distingue des sanctions économiques liées à la guerre.",
+     "extrait": "The framework for restrictive measures in response to Russia’s destabilising actions was established on 8 October 2024",
+     "ou": "section Background, 1er paragraphe",
+     "trad": "Le cadre des mesures restrictives en réponse aux actions déstabilisatrices de la Russie a été établi le 8 octobre 2024"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi sanctionner un think tank, l'EISI, et pas seulement des médias ?",
+     "choix": [
+      "Parce qu'il contribue à fabriquer les récits que d'autres diffusent",
+      "Parce qu'il possède les principaux médias russes",
+      "Parce qu'il commande des unités militaires",
+      "Parce qu'il gère les avoirs du Kremlin en Europe"
+     ],
+     "bonne": 0,
+     "explication": "Viser un centre de réflexion, c'est remonter de la diffusion vers la conception doctrinale.",
+     "extrait": "disseminates anti-Western, anti-Ukrainian and pro-war propaganda and narratives",
+     "ou": "3e paragraphe",
+     "trad": "diffuse une propagande et des récits anti-occidentaux, anti-ukrainiens et favorables à la guerre"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "FIMI",
+     "alias": [
+      "manipulation de l'information et ingerence etrangeres"
+     ],
+     "def": "Manipulation de l'information et ingérence menées depuis l'étranger : la notion européenne vise un comportement coordonné et trompeur, pas seulement un contenu faux.",
+     "exemple": "Motif des onze inscriptions du 14 décembre 2026.",
+     "theme": "info"
+    },
+    {
+     "terme": "Influence par le divertissement",
+     "alias": [
+      "jeu video d'influence",
+      "militainment"
+     ],
+     "def": "Usage de produits culturels populaires pour installer un récit politique sans l'annoncer comme tel.",
+     "exemple": "Le studio Cats Who Play, sanctionné pour ses jeux sur la guerre en Ukraine.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Sergueï Kirienko",
+     "alias": [
+      "kirienko",
+      "kiriyenko"
+     ],
+     "def": "Premier chef adjoint de l'administration présidentielle russe, chargé notamment de la politique intérieure.",
+     "theme": "info"
+    },
+    {
+     "terme": "EISI",
+     "alias": [
+      "eisi"
+     ],
+     "def": "Institut expert de recherches sociales, centre de réflexion lié à l'administration présidentielle russe.",
+     "theme": "info"
+    },
+    {
+     "terme": "Readovka",
+     "alias": [
+      "readovka"
+     ],
+     "def": "Média et chaîne Telegram pro-Kremlin.",
+     "theme": "info"
+    },
+    {
+     "terme": "ANO Dialog Regions",
+     "alias": [
+      "ano dialog",
+      "dialog regions"
+     ],
+     "def": "Organisation liée à l'État russe qui gère la communication publique sur les réseaux sociaux.",
+     "theme": "info"
+    },
+    {
+     "terme": "Cats Who Play",
+     "alias": [
+      "cats who play"
+     ],
+     "def": "Studio russe de jeux vidéo, sanctionné pour sa présentation favorable de la guerre en Ukraine.",
+     "theme": "info"
+    },
+    {
+     "terme": "Conseil de l'Union européenne",
+     "alias": [
+      "conseil"
+     ],
+     "def": "Institution où siègent les ministres des États membres ; il adopte les sanctions, à l'unanimité.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Mesures restrictives",
+     "alias": [
+      "mesure restrictive"
+     ],
+     "def": "Terme juridique européen pour désigner les sanctions : gel des avoirs, interdiction de fonds et d'entrée.",
+     "theme": "jur"
+    },
+    {
+     "terme": "VIGINUM",
+     "alias": [
+      "viginum"
+     ],
+     "def": "Service français, rattaché au SGDSN, qui détecte les ingérences numériques étrangères.",
+     "theme": "info"
+    }
+   ]
+  },
+  {
+   "titre": "Au G20, Trump signe avec le Vietnam et l'Inde des accords commerciaux aux contours encore flous",
+   "source": "BBC (via Yahoo News)",
+   "url": "https://www.yahoo.com/news/politics/articles/us-signs-trade-deals-vietnam-040803105.html",
+   "date_evt": "2026-12-14",
+   "date_pub": "15 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Amériques et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "La BBC est un média de référence et la signature est un fait confirmé par plusieurs médias. En revanche, les montants viennent de la Maison-Blanche et de Donald Trump, sans texte publié pour les vérifier : d'où la cote 2. Les sources divergent sur la suppression des droits vietnamiens, qui porterait sur « la plupart » ou « presque toutes » les exportations américaines.",
+   "recoupe": [
+    {
+     "source": "Just the News, avec l'Associated Press pour Boeing",
+     "url": "https://justthenews.com/nation/economy/us-vietnam-sign-trade-deal-g20-summit-including-boeing-planes-and-end-tariffs-us"
+    },
+    {
+     "source": "Daily Maverick / Reuters, ouverture du G20",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit/"
+    }
+   ],
+   "resume": "Le 14 décembre, en marge du G20 de Miami, Washington a signé des accords commerciaux intérimaires avec le Vietnam et l'Inde : baisses de droits vietnamiens, avions Boeing, produits agricoles, coopération nucléaire. Le tarif américain appliqué au Vietnam n'est pas précisé : l'incertitude elle-même devient un levier de négociation.",
+   "pourquoi": "Pendant que le G20 échoue à parler d'une seule voix, Washington avance pays par pays. Place cet article à côté de l'accord que l'Union doit signer avec l'Inde demain : tu as sous les yeux deux façons concurrentes de conquérir les mêmes marchés.",
+   "regard": "Méfie-toi du chiffre de 500 milliards : Trump le présente comme la valeur de l'accord indien, son négociateur Jamieson Greer comme un objectif d'échanges annuels en 2030. Ce n'est pas la même chose. Note aussi la concomitance avec une Trump Tower autorisée à Hanoï : Trump dément tout rôle, mais la question du conflit d'intérêts est posée.",
+   "france": "Airbus est directement concurrencé, puisque l'achat d'avions Boeing devient une monnaie d'échange tarifaire. La filière nucléaire française (EDF, Framatome) voit de même Washington se placer au Vietnam sur les petits réacteurs modulaires.",
+   "acteurs": [
+    {
+     "acteur": "Administration Trump",
+     "veut": "Afficher des victoires commerciales et des commandes après la défaite des élections de mi-mandat."
+    },
+    {
+     "acteur": "Vietnam",
+     "veut": "Échapper à des droits punitifs sans rompre avec Pékin, quitte à payer en achats."
+    },
+    {
+     "acteur": "Inde",
+     "veut": "Gagner l'accès au marché américain tout en protégeant ses agriculteurs."
+    },
+    {
+     "acteur": "Boeing et l'agriculture américaine",
+     "veut": "Transformer la pression tarifaire en contrats."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle information essentielle manquait lors de l'annonce de l'accord avec le Vietnam ?",
+     "choix": [
+      "Le droit de douane américain appliqué aux produits vietnamiens",
+      "Le nom du dirigeant vietnamien",
+      "Le lieu de la signature",
+      "L'existence d'achats d'avions"
+     ],
+     "bonne": 0,
+     "explication": "Sans taux, l'accord n'est pas évaluable : l'essentiel du coût pour Hanoï reste inconnu.",
+     "extrait": "Trump did not specify the tariff rate Washington intends to impose on Vietnamese goods",
+     "ou": "4e paragraphe",
+     "trad": "Trump n'a pas précisé le taux de droits que Washington entend imposer aux produits vietnamiens"
+    },
+    {
+     "type": "court",
+     "q": "Quel avionneur profite de l'accord avec le Vietnam ?",
+     "reponses": [
+      "Boeing"
+     ],
+     "explication": "La Maison-Blanche évoque 20 nouveaux avions Boeing : l'achat politique sert de contrepartie commerciale.",
+     "extrait": "Vietnam signed deals valued at $19.2bn, including for 20 new Boeing aircraft",
+     "ou": "10e paragraphe",
+     "trad": "Le Vietnam a signé des contrats évalués à 19,2 milliards de dollars, dont 20 nouveaux avions Boeing"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle technologie figure dans la coopération américano-vietnamienne ?",
+     "choix": [
+      "Les réacteurs nucléaires, dont les petits réacteurs modulaires",
+      "La 6G",
+      "Les satellites d'observation",
+      "Le calcul quantique"
+     ],
+     "bonne": 0,
+     "explication": "Un réacteur crée une dépendance de plusieurs décennies (combustible, maintenance, normes) : c'est un choix géopolitique.",
+     "extrait": "agreed to cooperate on the deployment of US nuclear reactor technology in Vietnam, including small modular reactors",
+     "ou": "10e paragraphe",
+     "trad": "sont convenus de coopérer au déploiement au Vietnam de la technologie nucléaire américaine, y compris de petits réacteurs modulaires"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel était le déficit américain de biens avec le Vietnam en 2025 ?",
+     "choix": [
+      "178,3 milliards de dollars",
+      "19,2 milliards de dollars",
+      "500 milliards de dollars",
+      "916 millions de dollars"
+     ],
+     "bonne": 0,
+     "explication": "C'est ce déficit que Trump dit vouloir effacer ; 19,2 milliards est la valeur des contrats annoncés, très inférieure.",
+     "extrait": "The US recorded a $178.3bn goods trade deficit with Vietnam in 2025",
+     "ou": "11e paragraphe",
+     "trad": "Les États-Unis ont enregistré en 2025 un déficit commercial de biens de 178,3 milliards de dollars avec le Vietnam"
+    },
+    {
+     "type": "vf",
+     "q": "L'Inde a ouvert sans réserve tout son marché agricole aux États-Unis.",
+     "vrai": false,
+     "explication": "New Delhi conserve des protections sur les produits sensibles : un pays au marché convoité peut négocier des exceptions.",
+     "extrait": "retaining trade protections for dairy, meat, poultry, corn, ethanol and genetically modified foods",
+     "ou": "18e paragraphe",
+     "trad": "conservant des protections commerciales pour les produits laitiers, la viande, la volaille, le maïs, l'éthanol et les aliments génétiquement modifiés"
+    },
+    {
+     "type": "qcm",
+     "q": "Que montre l'évolution des droits américains sur les produits indiens ?",
+     "choix": [
+      "On impose un choc, puis sa réduction est présentée comme une concession",
+      "Les droits suivent automatiquement l'inflation",
+      "L'Inde a obtenu un retour au libre-échange complet",
+      "Les États-Unis appliquent une décision de l'OMC"
+     ],
+     "bonne": 0,
+     "explication": "Monter à 50 % puis redescendre à 18 % déplace le point de référence : le partenaire paie pour revenir à un niveau encore élevé.",
+     "extrait": "Trump raised tariffs on Indian goods to 50% last year, before cutting them to 18%",
+     "ou": "15e paragraphe",
+     "trad": "Trump a porté les droits sur les produits indiens à 50 % l'an dernier, avant de les ramener à 18 %"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Accord intérimaire",
+     "alias": [
+      "accord provisoire"
+     ],
+     "def": "Accord commercial partiel, conclu avant un traité complet, qui engage vite mais laisse des points essentiels à négocier.",
+     "exemple": "Les textes signés avec l'Inde et le Vietnam à Miami.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Ancrage tarifaire",
+     "alias": [
+      "ancrage"
+     ],
+     "def": "Tactique de négociation qui fixe d'abord un niveau très élevé pour faire paraître modéré le niveau final.",
+     "exemple": "Droits sur l'Inde portés à 50 %, puis ramenés à 18 %.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Droits de douane réciproques",
+     "alias": [
+      "droits reciproques",
+      "tarif",
+      "droits de douane"
+     ],
+     "def": "Droits imposés par Washington pays par pays, au nom du rééquilibrage des échanges.",
+     "theme": "eco"
+    },
+    {
+     "terme": "USTR",
+     "alias": [
+      "ustr",
+      "jamieson greer",
+      "greer"
+     ],
+     "def": "Représentant américain au commerce, chargé des négociations ; le poste est occupé par Jamieson Greer.",
+     "theme": "eco"
+    },
+    {
+     "terme": "G20",
+     "alias": [
+      "g20"
+     ],
+     "def": "Forum réunissant dix-neuf grandes économies, l'Union européenne et l'Union africaine.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Petit réacteur modulaire",
+     "alias": [
+      "smr",
+      "petits reacteurs modulaires"
+     ],
+     "def": "Réacteur nucléaire de puissance réduite, conçu pour être fabriqué en série.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Déficit commercial",
+     "alias": [
+      "deficit"
+     ],
+     "def": "Situation d'un pays qui importe plus qu'il n'exporte avec un partenaire donné.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Boeing",
+     "alias": [
+      "boeing"
+     ],
+     "def": "Avionneur américain, principal concurrent d'Airbus.",
+     "theme": "eco"
+    },
+    {
+     "terme": "To Lam",
+     "alias": [
+      "to lam"
+     ],
+     "def": "Dirigeant du Vietnam, signataire de l'accord au G20.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "À Niamey, l'Iran et les trois États de l'AES s'engagent dans un partenariat de sécurité et de défense",
+   "source": "Madar (Mauritanie), d'après l'Agence nigérienne de presse",
+   "url": "https://fr.madar.mr/actualites/sahel/niger-niamey-aes-iran-foreign-ministers-joint-communique-araghchi-tehran-2027-20261214",
+   "date_evt": "2026-12-14",
+   "date_pub": "14 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en français",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "hyb",
+   "zone": "Afrique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média régional mauritanien qui rapporte le communiqué conjoint d'après l'agence de presse nigérienne : c'est un B limite, retenu parce que le contenu du communiqué est recoupé par la presse burkinabè et par un comparateur de seize médias. Ce qui est sûr, c'est ce que les quatre États déclarent ; leur capacité à le réaliser ne l'est pas. Dans des pays où la presse est contrainte, lis ces textes comme un affichage.",
+   "recoupe": [
+    {
+     "source": "Minute.bf (Burkina Faso)",
+     "url": "https://www.minute.bf/diplomatie-la-confederation-aes-et-liran-scellent-un-partenariat-strategique-dans-plusieurs-domaines/"
+    },
+    {
+     "source": "NewsCord, comparaison de seize médias",
+     "url": "https://newscord.org/article/iran-and-confederation-of-sahel-states-agree-strategic-security-and-defense-part--Story_20261214_1stTehranSahel4waysu5776888d"
+    },
+    {
+     "source": "DNE Africa, contexte uranium",
+     "url": "https://africa.dailynewsegypt.com/sahel-alliance-iran-niger/"
+    }
+   ],
+   "resume": "Le 14 décembre à Niamey, les ministres des Affaires étrangères du Burkina Faso, du Mali, du Niger et de l'Iran ont tenu leur première réunion et annoncé un partenariat dans la sécurité et la défense, avec un comité de suivi et un rendez-vous à Téhéran en 2027. Deux isolements se rejoignent : l'Iran cherche des soutiens diplomatiques, les juntes sahéliennes des partenaires sans conditions politiques.",
+   "pourquoi": "Le Sahel que la France a quitté ne reste pas vide, et l'Iran y entre le jour même où l'Europe le sanctionne. L'événement est moins lourd que les précédents, car il s'agit encore de promesses, mais sa portée peut être durable.",
+   "regard": "Cherche ce qui n'est pas dans le texte : aucun montant, aucune livraison d'armes, aucune mention de l'uranium nigérien. Un média avait évoqué en 2024 un projet de livraison de 300 tonnes de concentré d'uranium ; Niamey a démenti et rien n'a été confirmé. Retiens la question, pas la rumeur.",
+   "france": "Orano, qui a perdu le contrôle opérationnel de ses mines au Niger, voit s'élargir le cercle des partenaires possibles de Niamey dans un secteur minier explicitement cité. Pour Paris, l'enjeu immédiat est surtout diplomatique : trois voix acquises à Téhéran dans les enceintes internationales, et un espace de renseignement qui se referme.",
+   "acteurs": [
+    {
+     "acteur": "Iran (Abbas Araghchi)",
+     "veut": "Rompre son isolement, gagner des voix à l'ONU et des débouchés malgré les sanctions."
+    },
+    {
+     "acteur": "Juntes de l'AES",
+     "veut": "Diversifier leurs soutiens face aux djihadistes et afficher leur souveraineté face à Paris et à Washington."
+    },
+    {
+     "acteur": "Niger",
+     "veut": "Attirer raffinage, formation et investissements, en valorisant son sous-sol."
+    },
+    {
+     "acteur": "Russie, partenaire déjà installé",
+     "veut": "Conserver sa place de premier partenaire sécuritaire ; elle n'est pas citée dans l'article."
+    }
+   ],
+   "dossiers": [
+    "iran"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel pays préside actuellement la Confédération et a coprésidé la réunion ?",
+     "choix": [
+      "Le Burkina Faso",
+      "Le Mali",
+      "Le Niger",
+      "L'Iran"
+     ],
+     "bonne": 0,
+     "explication": "La réunion se tenait au Niger, mais c'est le ministre burkinabè qui l'a coprésidée avec son homologue iranien.",
+     "extrait": "coprésidée par le ministre burkinabè des Affaires étrangères, Karamoko Jean-Marie Traoré",
+     "ou": "2e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel engagement militaire précis figure dans le communiqué ?",
+     "choix": [
+      "Renforcer la force unifiée de la Confédération",
+      "Installer une base iranienne au Niger",
+      "Livrer des drones avant 2027",
+      "Créer une garantie de défense mutuelle avec l'Iran"
+     ],
+     "bonne": 0,
+     "explication": "Le soutien à la force unifiée est le seul point concret, sans calendrier ni moyens chiffrés.",
+     "extrait": "de renforcer les capacités opérationnelles de la force unifiée de la Confédération",
+     "ou": "3e paragraphe"
+    },
+    {
+     "type": "court",
+     "q": "Dans quelle ville se tiendra la deuxième réunion, en 2027 ?",
+     "reponses": [
+      "Téhéran",
+      "teheran"
+     ],
+     "explication": "Le choix de Téhéran institutionnalise le format : il ne s'agit plus d'une simple visite.",
+     "extrait": "tenir la deuxième réunion des ministres des Affaires étrangères de l'AES et de l'Iran à Téhéran en 2027",
+     "ou": "5e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Des accords économiques définitifs ont été signés à l'issue de la réunion.",
+     "vrai": false,
+     "explication": "Les parties ont seulement convenu de continuer à discuter : distingue toujours l'intention du contrat.",
+     "extrait": "sont convenus de poursuivre les interactions en vue de conclure des accords",
+     "ou": "4e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel organe doit transformer les déclarations en actes ?",
+     "choix": [
+      "Un comité technique de suivi",
+      "Un état-major commun",
+      "Un fonds d'investissement",
+      "Un secrétariat de l'ONU"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'indicateur à surveiller : si le comité se réunit et publie, le partenariat existe ; sinon, il reste un affichage.",
+     "extrait": "de mettre en place un comité technique de suivi des engagements",
+     "ou": "5e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Que gagne l'Iran à voir le communiqué privilégier la diplomatie contre « les sanctions » ?",
+     "choix": [
+      "Des soutiens politiques contre son isolement international",
+      "La levée immédiate des sanctions de l'ONU",
+      "Un accès garanti à l'uranium nigérien",
+      "L'entrée dans la Confédération"
+     ],
+     "bonne": 0,
+     "explication": "Trois États reprennent le récit de Téhéran : c'est un gain diplomatique, même sans effet matériel immédiat.",
+     "extrait": "privilégier la voie diplomatique plutôt que les actions militaires et les sanctions",
+     "ou": "3e paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Alignement des isolés",
+     "alias": [
+      "coalition des isoles"
+     ],
+     "def": "Rapprochement d'États sous sanctions ou en rupture diplomatique, qui échangent surtout du soutien politique faute de moyens matériels importants.",
+     "exemple": "L'Iran et les États de l'AES à Niamey, le 14 décembre 2026.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Déclaration d'intention",
+     "alias": [
+      "affichage diplomatique"
+     ],
+     "def": "Engagement public sans obligation juridique précise, ni budget, ni calendrier ; il se juge à ses suites.",
+     "exemple": "Le partenariat AES-Iran, confié à un comité technique.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "AES",
+     "alias": [
+      "aes",
+      "confederation des etats du sahel",
+      "alliance des etats du sahel"
+     ],
+     "def": "Confédération formée par le Burkina Faso, le Mali et le Niger, trois régimes militaires qui ont quitté la CEDEAO.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Force unifiée",
+     "alias": [
+      "force unifiee",
+      "fu-aes"
+     ],
+     "def": "Force militaire commune des trois États de l'AES, destinée à la lutte contre les groupes armés.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Abbas Araghchi",
+     "alias": [
+      "araghchi"
+     ],
+     "def": "Ministre iranien des Affaires étrangères.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Mesures coercitives unilatérales",
+     "alias": [
+      "mesures coercitives"
+     ],
+     "def": "Expression employée par les États visés pour dénoncer les sanctions adoptées sans mandat de l'ONU.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CEDEAO",
+     "alias": [
+      "cedeao"
+     ],
+     "def": "Communauté économique des États de l'Afrique de l'Ouest, quittée par les trois pays de l'AES.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Orano",
+     "alias": [
+      "orano"
+     ],
+     "def": "Groupe français du cycle du combustible nucléaire, historiquement présent au Niger.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Concentré d'uranium",
+     "alias": [
+      "yellowcake",
+      "uranium"
+     ],
+     "def": "Poudre obtenue après traitement du minerai, avant conversion et enrichissement.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Stockage de gaz : Engie cède 30 % de Storengy France à la Caisse des dépôts",
+   "source": "AFP (via Connaissance des Énergies)",
+   "url": "https://www.connaissancedesenergies.org/afp/engie-cede-30-de-storengy-france-valorise-a-49-milliards-deuros-a-la-caisse-des-depots-261214",
+   "date_evt": "2026-12-14",
+   "date_pub": "14 déc.",
+   "rattrapage": false,
+   "duree": "2 min, en français",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche AFP éditée par un média spécialisé, concordante avec le communiqué d'Engie et une dépêche Reuters. Les données financières viennent toutefois toutes d'Engie, partie à l'opération ; aucun des textes lus ne donne le point de vue de la Caisse des dépôts. Le caractère « stratégique » de l'actif est la formule du vendeur.",
+   "recoupe": [
+    {
+     "source": "Engie, communiqué du 14 décembre",
+     "url": "https://newsroom.engie.com/actualites/le-groupe-engie-cede-30-de-storengy-france-au-groupe-caisse-des-depots-b4e26-ff316.html"
+    },
+    {
+     "source": "Boursorama avec Reuters",
+     "url": "https://www.boursorama.com/bourse/actualites/engie-cede-30-de-storengy-france-a-caisse-des-depots-91422dd0e1ce1683018bd6a5987582bf"
+    }
+   ],
+   "resume": "Engie vend à la Caisse des dépôts 30 % de Storengy France, qui exploite plus des trois quarts des capacités françaises de stockage souterrain de gaz, sur la base d'une valeur d'entreprise de 4,9 milliards d'euros. Un actif vital trouve un actionnaire public plutôt qu'un fonds étranger, pendant qu'Engie dégage des moyens pour son expansion britannique.",
+   "pourquoi": "C'est la moins spectaculaire des six lectures, mais c'est de la vraie sécurité économique : qui entre au capital d'une infrastructure critique, et pourquoi. Apprends à lire une cession comme un acte de souveraineté autant que de finance.",
+   "regard": "Le récit officiel parle de souveraineté ; la mécanique parle de désendettement. La cession entre dans un programme dont la plus grande part finance le rachat d'un réseau électrique britannique : l'argent public français soutient indirectement une expansion à l'étranger. Ce n'est pas un scandale, c'est une question à poser.",
+   "france": "Le contrôle de Storengy France reste à Engie et le nouvel entrant est un bras financier public : l'opération n'ouvre donc pas la porte à une influence étrangère. Le dossier à surveiller est la régulation des stockages, qui fixe la rentabilité de l'actif et donc l'intérêt futur des investisseurs.",
+   "acteurs": [
+    {
+     "acteur": "Engie",
+     "veut": "Réduire sa dette et financer sa croissance dans les réseaux régulés, sans perdre le contrôle."
+    },
+    {
+     "acteur": "Caisse des dépôts",
+     "veut": "Obtenir un rendement régulier et ancrer dans le giron public une infrastructure critique."
+    },
+    {
+     "acteur": "État français",
+     "veut": "Garantir la sécurité d'approvisionnement sans nationaliser."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien de sites Storengy France exploite-t-elle ?",
+     "reponses": [
+      "11",
+      "onze",
+      "11 sites"
+     ],
+     "explication": "Onze sites régulés : une infrastructure concentrée, donc un point de passage obligé de la sécurité gazière.",
+     "extrait": "exploite 11 sites régulés et représente plus de 75",
+     "ou": "1er paragraphe après le chapeau"
+    },
+    {
+     "type": "vf",
+     "q": "Après l'opération, la Caisse des dépôts partagera à égalité le contrôle de Storengy France.",
+     "vrai": false,
+     "explication": "Engie garde seul le contrôle : une participation de 30 % donne de l'influence, pas la direction.",
+     "extrait": "conservera le contrôle exclusif de Storengy France",
+     "ou": "1er paragraphe après le chapeau"
+    },
+    {
+     "type": "qcm",
+     "q": "Que financent 4 milliards d'euros du programme de cessions d'Engie ?",
+     "choix": [
+      "L'acquisition de UK Power Networks",
+      "La construction de réacteurs EPR2",
+      "Le rachat de Storengy Allemagne",
+      "Un dividende exceptionnel"
+     ],
+     "bonne": 0,
+     "explication": "La vente d'une part d'actif français accompagne une expansion dans les réseaux britanniques.",
+     "extrait": "doivent financer l'acquisition de UK Power Networks",
+     "ou": "4e paragraphe après le chapeau"
+    },
+    {
+     "type": "qcm",
+     "q": "Quand l'opération doit-elle être finalisée ?",
+     "choix": [
+      "Avant la fin du premier semestre 2027",
+      "Avant la fin de 2026",
+      "Au début de 2028",
+      "Elle est déjà finalisée"
+     ],
+     "bonne": 0,
+     "explication": "Un accord signé n'est pas une opération conclue : note toujours la date de finalisation.",
+     "extrait": "devrait être finalisée avant la fin du premier semestre 2027",
+     "ou": "1er paragraphe après le chapeau"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le stockage souterrain de gaz est-il un actif stratégique ?",
+     "choix": [
+      "Il garantit l'approvisionnement quand les importations ou la demande varient",
+      "Il permet à la France d'exporter son propre gaz",
+      "Il remplace les centrales nucléaires",
+      "Il fixe le prix mondial du gaz"
+     ],
+     "bonne": 0,
+     "explication": "Le stock amortit les chocs : le perdre, c'est dépendre en temps réel des fournisseurs.",
+     "extrait": "dont les stockages sont essentiels à la sécurité d'approvisionnement",
+     "ou": "3e paragraphe après le chapeau"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Base d'actifs régulés",
+     "alias": [
+      "bar",
+      "rab"
+     ],
+     "def": "Valeur des actifs d'une infrastructure retenue par le régulateur pour calculer la rémunération de son exploitant.",
+     "exemple": "Storengy France est valorisée 7,5 % au-dessus de cette base.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Actionnariat public de long terme",
+     "alias": [
+      "capital patient"
+     ],
+     "def": "Présence d'un investisseur public stable au capital d'un actif critique, qui sécurise sans nationaliser.",
+     "exemple": "La Caisse des dépôts à hauteur de 30 % chez Storengy France.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Storengy France",
+     "alias": [
+      "storengy"
+     ],
+     "def": "Filiale d'Engie, premier opérateur français de stockage souterrain de gaz naturel.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Caisse des dépôts",
+     "alias": [
+      "cdc",
+      "caisse des depots"
+     ],
+     "def": "Institution financière publique française, investisseur de long terme dans l'intérêt général.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Valeur d'entreprise",
+     "alias": [
+      "valeur d'entreprise"
+     ],
+     "def": "Valeur totale d'une activité, dette comprise ; elle diffère du prix payé pour les seules actions.",
+     "theme": "eco"
+    },
+    {
+     "terme": "UK Power Networks",
+     "alias": [
+      "uk power networks"
+     ],
+     "def": "Distributeur d'électricité britannique dont Engie a finalisé l'acquisition en 2026.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Contrôle exclusif",
+     "alias": [
+      "controle exclusif"
+     ],
+     "def": "Pouvoir d'un seul actionnaire de décider de la stratégie d'une société.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Infrastructure régulée",
+     "alias": [
+      "sites regules",
+      "actif regule"
+     ],
+     "def": "Équipement dont les tarifs ou les revenus sont encadrés par une autorité publique.",
+     "theme": "jur"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Cyber War Will Not Take Place",
+   "auteur": "Thomas Rid",
+   "annee": "2013 (article en 2012)",
+   "type": "Livre",
+   "url": "https://blogs.lse.ac.uk/politicsandpolicy/book-review-cyber-war-will-not-take-place/",
+   "courant": "guerre",
+   "nat": "cyber",
+   "fiabilite": "B",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Thèse d'un chercheur reconnu, donc une interprétation et non un fait : elle est cotée 3. Le lien mène à une recension de la London School of Economics, qui cite le livre page par page et le critique ; le livre lui-même n'a pas été relu pour cette veille.",
+   "recoupe": [
+    {
+     "source": "MIT, notice de l'article de 2012",
+     "url": "https://gssd.mit.edu/node/61897"
+    }
+   ],
+   "resume": "Rid soutient que la « cyberguerre » n'a jamais eu lieu et n'aura probablement pas lieu. Reprenant Clausewitz, il rappelle qu'un acte de guerre est violent, instrumental et politique, ce qu'aucune attaque informatique connue ne réunit à ses yeux. Il y voit plutôt des formes nouvelles de trois pratiques anciennes : le sabotage, l'espionnage et la subversion.",
+   "pourquoi": "Il éclaire directement la lecture n° 1 : faut-il parler de guerre quand des frigos français brûlent ? En copie, sers-t'en pour qualifier l'affaire de sabotage sous le seuil, puis discute sa limite : ici, le code a bien provoqué des incendies.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle est la thèse centrale de Rid ?",
+     "choix": [
+      "La cyberguerre n'a pas eu lieu et n'a pas lieu",
+      "La cyberguerre a remplacé la guerre classique",
+      "Seuls les États-Unis peuvent mener une cyberguerre",
+      "La cyberguerre a commencé en 2010"
+     ],
+     "bonne": 0,
+     "explication": "Le titre est une thèse : le mot « guerre » est mal employé pour les attaques connues.",
+     "extrait": "cyber war has never happened in the past, it does not occur in the present",
+     "ou": "4e paragraphe",
+     "trad": "la cyberguerre n'a jamais eu lieu dans le passé, elle n'a pas lieu dans le présent",
+     "source_reponse": "la recension du livre par Julia Muravska (LSE)"
+    },
+    {
+     "type": "qcm",
+     "q": "À quelles trois activités anciennes ramène-t-il les cyberattaques politiques ?",
+     "choix": [
+      "Sabotage, espionnage, subversion",
+      "Blocus, siège, razzia",
+      "Propagande, corruption, chantage",
+      "Dissuasion, coercition, occupation"
+     ],
+     "bonne": 0,
+     "explication": "Cette grille est très utile en copie : classe chaque attaque dans l'une des trois catégories.",
+     "extrait": "as old as human conflict itself: sabotage, espionage, and subversion",
+     "ou": "4e paragraphe",
+     "trad": "aussi anciennes que le conflit humain lui-même : le sabotage, l'espionnage et la subversion",
+     "source_reponse": "la recension du livre par Julia Muravska (LSE)"
+    },
+    {
+     "type": "court",
+     "q": "De quel théoricien Rid reprend-il la définition de la guerre ?",
+     "reponses": [
+      "Clausewitz",
+      "carl von clausewitz"
+     ],
+     "explication": "La guerre comme acte de force pour contraindre l'adversaire : c'est Clausewitz, dans De la guerre.",
+     "extrait": "an act of force to compel the enemy to do our will",
+     "ou": "5e paragraphe",
+     "trad": "un acte de force pour contraindre l'ennemi à faire notre volonté",
+     "source_reponse": "la recension du livre par Julia Muravska (LSE)"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Rid, les cyberarmes connues sont plus puissantes qu'on ne le croit.",
+     "vrai": false,
+     "explication": "Il pense l'inverse : leur puissance réelle est surestimée.",
+     "extrait": "publicly known cyber weapons have far less firepower than is commonly assumed",
+     "ou": "6e paragraphe",
+     "trad": "les cyberarmes publiquement connues ont bien moins de puissance de feu qu'on ne le suppose généralement",
+     "source_reponse": "la recension du livre par Julia Muravska (LSE)"
+    },
+    {
+     "type": "qcm",
+     "q": "Dans l'affaire des supermarchés, quel raisonnement suit la logique de Rid ?",
+     "choix": [
+      "C'est un sabotage politique, ni crime ordinaire ni guerre",
+      "C'est une guerre, car un État est impliqué",
+      "C'est un simple crime, car il y a des pertes financières",
+      "Ce n'est rien, car il n'y a pas eu de morts"
+     ],
+     "bonne": 0,
+     "explication": "Rid place les attaques politiques entre le crime et la guerre : c'est précisément la zone où répondent les sanctions.",
+     "extrait": "all known political cyber offenses are neither common crime nor common war",
+     "ou": "2e paragraphe",
+     "trad": "toutes les cyberattaques politiques connues ne sont ni un crime ordinaire ni une guerre ordinaire",
+     "source_reponse": "la recension du livre par Julia Muravska (LSE)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Triptyque sabotage, espionnage, subversion",
+     "alias": [
+      "triptyque de rid"
+     ],
+     "def": "Grille de Thomas Rid qui classe les cyberattaques politiques selon leur but : endommager, renseigner ou saper l'autorité.",
+     "exemple": "Les frigos de 700 supermarchés relèvent du sabotage.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Thomas Rid",
+     "alias": [
+      "rid"
+     ],
+     "def": "Politologue allemand, spécialiste du renseignement et des conflits numériques.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Clausewitz",
+     "alias": [
+      "clausewitz"
+     ],
+     "def": "Officier et théoricien prussien (1780-1831), auteur de De la guerre.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Subversion",
+     "alias": [
+      "subversion"
+     ],
+     "def": "Action visant à saper l'autorité ou la confiance dans un ordre établi.",
+     "theme": "info"
+    },
+    {
+     "terme": "Cyberarme",
+     "alias": [
+      "cyber-arme",
+      "cyberarmes"
+     ],
+     "def": "Code conçu ou utilisé pour menacer ou causer un dommage à des systèmes, des structures ou des personnes.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Instrumental",
+     "alias": [
+      "instrumental"
+     ],
+     "def": "Se dit d'un acte qui sert de moyen pour atteindre une fin.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Recension",
+     "alias": [
+      "recension"
+     ],
+     "def": "Compte rendu critique d'un ouvrage.",
+     "theme": "methode"
+    }
+   ]
+  },
+  {
+   "titre": "The Power of Positive Sanctions",
+   "auteur": "David A. Baldwin",
+   "annee": "1971",
+   "type": "Article",
+   "url": "https://dbaldwin.scholar.princeton.edu/document/13",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "B",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Article universitaire publié dans World Politics, la référence sur ce sujet ; c'est une construction théorique, cotée 3. Les pages 19 à 32 environ ont été lues dans le texte, la fin seulement à travers un résumé.",
+   "recoupe": [
+    {
+     "source": "Scilit, notice et résumé",
+     "url": "https://scilit.com/publications/e57257bb0ed5cb69971eb01a3f3990c5"
+    }
+   ],
+   "resume": "Baldwin reproche à la science politique de réduire le pouvoir à la menace et à la punition, en négligeant la récompense. Une sanction est positive ou négative selon ce que la cible attendait au départ, et non selon ce que dit celui qui agit. Promesses et menaces n'ont pas les mêmes coûts : la promesse coûte surtout quand elle réussit, la menace surtout quand elle échoue.",
+   "pourquoi": "C'est la clé de la lecture n° 2 : libérer Sindlhauser est-il un cadeau, ou l'arrêt d'une punition que Pékin avait lui-même créée ? En écrit de concours, utilise la notion de point de référence pour démonter une fausse concession, chinoise comme américaine.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel défaut Baldwin reproche-t-il aux études sur le pouvoir ?",
+     "choix": [
+      "Elles se concentrent sur les sanctions négatives",
+      "Elles ignorent les armées",
+      "Elles surestiment les récompenses",
+      "Elles refusent toute définition"
+     ],
+     "bonne": 0,
+     "explication": "Le pouvoir passe aussi par la promesse et la récompense, angle mort de la littérature.",
+     "extrait": "Most of their discussions of power have focused on severe negative sanctions.",
+     "ou": "p. 19",
+     "trad": "La plupart de leurs analyses du pouvoir se sont concentrées sur des sanctions négatives sévères.",
+     "source_reponse": "l'article original de Baldwin (PDF de Princeton)"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment définit-il une sanction positive ?",
+     "choix": [
+      "Une récompense réelle ou promise",
+      "Une sanction approuvée par l'ONU",
+      "Une punition efficace",
+      "Une menace qui n'est pas exécutée"
+     ],
+     "bonne": 0,
+     "explication": "« Positif » ne veut pas dire « réussi » : il s'agit d'une récompense, effective ou promise.",
+     "extrait": "Positive sanctions are defined as actual or promised rewards to B",
+     "ou": "p. 23",
+     "trad": "Les sanctions positives sont définies comme des récompenses réelles ou promises à B",
+     "source_reponse": "l'article original de Baldwin (PDF de Princeton)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que faut-il établir pour distinguer récompense et punition ?",
+     "choix": [
+      "Ce que la cible attendait au moment où commence la tentative d'influence",
+      "L'intention déclarée de celui qui agit",
+      "Le montant en dollars",
+      "L'avis d'un arbitre neutre"
+     ],
+     "bonne": 0,
+     "explication": "Tout dépend du point de référence de la cible : il peut être manipulé en créant d'abord une menace.",
+     "extrait": "one must establish B's baseline of expectations at the moment A's influence attempt begins",
+     "ou": "p. 23",
+     "trad": "il faut établir le niveau d'attente de B au moment où commence la tentative d'influence de A",
+     "source_reponse": "l'article original de Baldwin (PDF de Princeton)"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Baldwin, les menaces coûtent surtout cher lorsqu'elles échouent.",
+     "vrai": true,
+     "explication": "Une menace qui échoue doit être exécutée ; une promesse qui réussit doit être payée.",
+     "extrait": "promises tend to cost more when they succeed, while threats tend to cost more when they fail",
+     "ou": "p. 28",
+     "trad": "les promesses tendent à coûter davantage quand elles réussissent, les menaces quand elles échouent",
+     "source_reponse": "l'article original de Baldwin (PDF de Princeton)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel exemple s'applique le mieux au retrait de Sindlhauser de la liste chinoise ?",
+     "choix": [
+      "Cesser de faire tanguer la barque n'est pas une carotte",
+      "Le miel attire plus de mouches que le vinaigre",
+      "L'aide étrangère américaine est toujours généreuse",
+      "Promettre sans jamais payer"
+     ],
+     "bonne": 0,
+     "explication": "Arrêter une nuisance que l'on a soi-même créée n'est pas un cadeau : le point de référence reste l'avant-juillet.",
+     "extrait": "A's offer to stop tipping the boat if B will row is unlikely to be perceived by B as a carrot",
+     "ou": "p. 25",
+     "trad": "l'offre de A de cesser de faire tanguer la barque si B rame a peu de chances d'être perçue par B comme une carotte",
+     "source_reponse": "l'article original de Baldwin (PDF de Princeton)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Sanction positive",
+     "alias": [
+      "sanctions positives",
+      "recompense"
+     ],
+     "def": "Récompense réelle ou promise, utilisée pour influencer le comportement d'un acteur, par opposition à la sanction négative qui prive ou menace.",
+     "exemple": "L'accès rendu aux exportations chinoises, si l'on part de la situation d'après juillet 2026.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Point de référence des attentes",
+     "alias": [
+      "baseline"
+     ],
+     "def": "Situation que la cible juge normale au départ ; elle détermine si un geste est vécu comme un gain ou une perte.",
+     "exemple": "Des droits ramenés de 50 % à 18 % paraissent une faveur si l'on oublie le niveau antérieur.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "David A. Baldwin",
+     "alias": [
+      "baldwin"
+     ],
+     "def": "Politologue américain, spécialiste du pouvoir et de la puissance économique.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Sanction négative",
+     "alias": [
+      "sanctions negatives"
+     ],
+     "def": "Privation réelle ou menace de privation par rapport à ce que la cible attendait.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "A et B",
+     "alias": [
+      "acteur a",
+      "acteur b"
+     ],
+     "def": "Convention d'écriture : A cherche à influencer, B est la cible.",
+     "theme": "methode"
+    },
+    {
+     "terme": "World Politics",
+     "alias": [
+      "world politics"
+     ],
+     "def": "Revue universitaire américaine de relations internationales.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Promesse",
+     "alias": [
+      "promesses"
+     ],
+     "def": "Engagement conditionnel de récompenser.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Menace",
+     "alias": [
+      "menaces"
+     ],
+     "def": "Engagement conditionnel de punir.",
+     "theme": "pensee"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "15 déc.",
+   "evenement": "Dîner Trump-Xi à Doral, en clôture du G20",
+   "pourquoi": "Prolongation attendue de la trêve tarifaire ; la Maison-Blanche n'annonce pas de percée.",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit/"
+  },
+  {
+   "date": "16 déc.",
+   "evenement": "Signature prévue de l'accord de libre-échange UE-Inde à Bruxelles",
+   "pourquoi": "À comparer avec l'accord intérimaire signé par l'Inde à Miami.",
+   "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
+  },
+  {
+   "date": "17 déc.",
+   "evenement": "Publication attendue au Journal officiel du 22e paquet de sanctions contre la Russie",
+   "pourquoi": "L'approbation du 14 décembre est politique ; seul le texte publié fait foi.",
+   "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
+  },
+  {
+   "date": "17-18 déc.",
+   "evenement": "Conseil européen à Bruxelles",
+   "pourquoi": "Dernier sommet des dirigeants européens de l'année.",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/press-briefing-european-council-meeting-of-17-18-december-2026/"
+  }
+ ]
+}
