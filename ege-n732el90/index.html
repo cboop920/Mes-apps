@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charly Cornet · Portfolio EGE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f7fb,#11141c);--ink:light-dark(#1b2340,#eef0f7);--mut:light-dark(#5d6585,#a8afc8);--card:light-dark(#ffffff,#1a1f2c);--edge:light-dark(#e3e6f0,#2b3245);
+--sky:light-dark(#e8f1ff,#16243b);--skyA:light-dark(#2f6fe4,#8db4ff);
+--peach:light-dark(#fff1e7,#33241a);--peachA:light-dark(#d9652a,#ffb27f);
+--mint:light-dark(#e6f7ee,#132c22);--mintA:light-dark(#178a57,#7fdcae);
+--lav:light-dark(#f1ecff,#241e3b);--lavA:light-dark(#6a4fd6,#b8a6ff);
+--rose:light-dark(#fdedf2,#341b25);--roseA:light-dark(#cf3f69,#ff9bb8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--skyA);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.map{position:relative;max-width:1280px;margin:0 auto;padding:32px 20px 56px;display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+#wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+#wires path{fill:none;stroke-width:2.5;stroke-linecap:round;opacity:.55}
+.node{position:relative;border-radius:22px;padding:22px}
+.node>h2{font-size:23px;font-weight:800;display:flex;align-items:center;gap:10px}
+.node>h2 i{width:12px;height:12px;border-radius:50%;flex:none}
+.node>.lead{color:var(--mut);font-size:15px;margin:4px 0 18px}
+.core{background:var(--card);border:1px solid var(--edge);box-shadow:0 10px 30px rgba(27,35,64,.08);text-align:center;padding:34px 26px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.core h1{font-size:clamp(34px,4vw,48px);font-weight:800}
+.core .role{align-self:center;background:var(--sky);color:var(--skyA);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.core p{margin:0;color:var(--mut);font-size:15px}
+.core .school{font-size:13.5px;color:var(--mut);border-top:1px solid var(--edge);padding-top:12px;margin-top:4px}
+.ring{width:70px;height:70px;margin:0 auto;border-radius:50%;background:conic-gradient(var(--skyA) 0 20%,var(--peachA) 0 40%,var(--mintA) 0 60%,var(--lavA) 0 80%,var(--roseA) 0);display:grid;place-items:center}
+.ring b{width:52px;height:52px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-weight:800;font-size:20px}
+@media(min-width:1000px){
+ .map{grid-template-columns:minmax(0,1.15fr) minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:"outils core lect" "outils info lect" "outils info eng" "renc renc renc";column-gap:54px;row-gap:30px}
+ #wires{display:block}
+ .outils{grid-area:outils}.core{grid-area:core}.lect{grid-area:lect}.info{grid-area:info}.eng{grid-area:eng}.renc{grid-area:renc}
+}
+</style>
+<main class="map" id="map">
+<svg id="wires" aria-hidden="true"></svg>
+
+<section class="node core" id="core">
+  <div class="ring"><b>CC</b></div>
+  <h1>Charly Cornet</h1>
+  <span class="role">Candidat au Master 1 RensIE</span>
+  <p>Ce que je construis, ce que je lis, et les personnes qui m’ont aidé à préparer ce projet.</p>
+  <p class="school">Master 1 Renseignement et intelligence économique · École de Guerre Économique</p>
+</section>
+
+<style>
+.outils{background:var(--sky)}.outils>h2 i{background:var(--skyA)}
+.apps{display:grid;gap:12px}
+.app{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start;padding:14px;border-radius:16px;background:var(--card)}
+.app img{width:64px;height:64px;border-radius:15px;object-fit:cover;background:#fff;box-shadow:0 2px 6px rgba(27,35,64,.12)}
+.app img.fit{object-fit:contain;padding:4px}
+.app h3{font-size:17px;font-weight:800;margin-bottom:4px}
+.app p{margin:0;font-size:14.5px;line-height:1.5}
+.demo{display:inline-flex;align-items:center;gap:6px;margin-top:10px;min-height:40px;padding:8px 16px;border-radius:999px;background:var(--skyA);color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+@media(prefers-color-scheme:dark){.demo{color:#0d1630}}
+:root[data-theme=light] .demo{color:#fff}:root[data-theme=dark] .demo{color:#0d1630}
+.demo:hover{filter:brightness(1.07)}
+.demo svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.2}
+</style>
+<section class="node outils" id="outils">
+  <h2><i></i>Mes outils</h2>
+  <p class="lead">Conçus avec l’intelligence artificielle, utilisés chaque jour. Chaque démo s’ouvre en lecture seule.</p>
+  <div class="apps" id="apps"></div>
+</section>
+
+<style>
+.lect{background:var(--peach)}.lect>h2 i{background:var(--peachA)}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.book{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:block;border-radius:12px;padding:6px;transition:background .15s}
+.book:hover{background:var(--card)}
+.book:focus-visible{outline:3px solid var(--peachA);outline-offset:2px}
+.book .cv{position:relative}
+.book img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;box-shadow:0 6px 14px rgba(27,35,64,.18)}
+.book .tag{position:absolute;left:6px;bottom:6px;display:inline-flex;align-items:center;gap:4px;background:var(--card);color:var(--peachA);font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.book .tag svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.2}
+.book b{display:block;font-size:13.5px;line-height:1.3;margin-top:8px}
+.book span.a{display:block;font-size:12.5px;color:var(--mut)}
+.book .now{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:700;color:var(--peachA)}
+</style>
+<section class="node lect" id="lect">
+  <h2><i></i>Mes lectures depuis septembre</h2>
+  <p class="lead">Cliquez sur un livre pour lire mon commentaire.</p>
+  <div class="books" id="books"></div>
+</section>
+
+<style>
+.info{background:var(--mint)}.info>h2 i{background:var(--mintA)}
+.sub{font-weight:700;font-size:15px;margin:16px 0 8px}
+.sub:first-of-type{margin-top:0}
+.tile{display:flex;align-items:center;justify-content:center;height:70px;padding:10px 16px;border-radius:14px;background:#fff;border:1px solid var(--edge)}
+.tile img{max-height:42px;width:auto;object-fit:contain}
+.osint{height:auto;padding:16px 26px}
+.osint img{max-height:none;width:100%;max-width:300px}
+.logos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.li{display:flex;align-items:center;gap:8px;font:700 20px "Plus Jakarta Sans",sans-serif;color:#0a66c2}
+.li i{display:grid;place-items:center;width:30px;height:30px;border-radius:6px;background:#0a66c2;color:#fff;font-style:normal;font-size:17px}
+.obx{display:flex;align-items:center;gap:6px;white-space:nowrap;font:800 15px "Plus Jakarta Sans",sans-serif;color:#111;letter-spacing:.02em}
+.obx i{display:grid;place-items:center;width:30px;height:30px;border:3px solid #111;border-radius:4px;font-style:normal;font-size:11px}
+.info p.t{margin:12px 0 0;font-size:14.5px}
+</style>
+<section class="node info" id="info">
+  <h2><i></i>Mon quotidien</h2>
+  <p class="lead">Ce que je fais chaque jour pour me former au renseignement.</p>
+  <p class="sub">Je pratique l’OSINT</p>
+  <div class="tile osint"><img src="img/osintopia.png" alt="Osintopia"></div>
+  <p class="sub">Comment je m’informe</p>
+  <div class="logos">
+    <div class="tile"><img src="img/lesechos.png" alt="Les Echos"></div>
+    <div class="tile"><img src="img/portail-ie.png" alt="Portail de l’IE"></div>
+    <div class="tile"><img src="img/io.png" alt="Intelligence Online"></div>
+    <div class="tile"><span class="obx"><i>OB</i>Open Box TV</span></div>
+    <div class="tile" style="grid-column:1/-1"><span class="li"><i>in</i>LinkedIn</span></div>
+  </div>
+  <p class="t">Sur LinkedIn, je suis notamment les publications de la DGSE et de la DGSI.</p>
+</section>
+
+<style>
+.eng{background:var(--lav)}.eng>h2 i{background:var(--lavA)}
+.eng .ih{padding:14px;height:auto}
+.eng .ih img{max-height:84px}
+.note{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--card);border-left:4px solid var(--lavA)}
+.note small{display:block;font-size:12.5px;font-weight:700;color:var(--lavA);margin-bottom:4px}
+.note p{margin:0;font-size:15px;font-weight:600;line-height:1.45}
+</style>
+<section class="node eng" id="eng">
+  <h2><i></i>Mon engagement</h2>
+  <p class="lead">Engagement associatif au sein des Jeunes IHEDN.</p>
+  <div class="tile ih"><img src="img/ihedn.png" alt="Les Jeunes IHEDN"></div>
+  <div class="note"><small>Note en cours de rédaction</small><p>Porteur du projet de note « Diviser pour affaiblir : la stratégie cognitive russe face à l’opinion publique française »</p></div>
+</section>
+
+<style>
+.renc{background:var(--rose)}.renc>h2 i{background:var(--roseA)}
+.renc .lead{max-width:80ch;font-size:16px;color:var(--ink)}
+.ppl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.p{padding:14px 16px;border-radius:14px;background:var(--card);display:flex;gap:12px;align-items:flex-start}
+.p .av{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--rose);color:var(--roseA);font-weight:800;font-size:14px}
+.p b{display:block;font-size:15.5px}
+.p span{font-size:13.5px;color:var(--mut);line-height:1.4}
+</style>
+<section class="node renc" id="renc">
+  <h2><i></i>Les rencontres qui ont conforté mon projet</h2>
+  <p class="lead">Avant de candidater, j’ai confronté mon projet à des étudiants, des enseignants et des professionnels, et j’ai assisté à la soirée portes ouvertes de l’EGE le 25 novembre 2026.</p>
+  <div class="ppl" id="ppl"></div>
+</section>
+</main>
+
+<style>
+dialog{border:0;padding:0;border-radius:22px;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(27,35,64,.45)}
+.dlg{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:26px}
+@media(max-width:620px){.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-width:180px;margin:0 auto}}
+.dlg img{width:100%;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.dlg h3{font-size:24px;font-weight:800;margin-right:36px}
+.dlg .a{color:var(--mut);font-size:14.5px;margin:6px 0 14px}
+.dlg .c{background:var(--peach);border-radius:14px;padding:16px 18px;font-size:15.5px;line-height:1.6;white-space:pre-line}
+.dlg .c small{display:block;font-weight:700;color:var(--peachA);font-size:12.5px;margin-bottom:6px}
+.dlg .none{color:var(--mut);font-style:italic}
+.x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--bg);cursor:pointer;font-size:22px;line-height:1}
+.ed{margin-top:14px;display:grid;gap:8px}
+.ed textarea{width:100%;min-height:150px;font:16px/1.5 "Plus Jakarta Sans",sans-serif;padding:12px;border-radius:12px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);resize:vertical}
+.ed .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{min-height:42px;padding:8px 16px;border-radius:999px;border:0;background:var(--peachA);color:#fff;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--edge)}
+.ed .msg{font-size:13.5px;color:var(--mut)}
+</style>
+<dialog id="dlg" aria-labelledby="dT"><div style="position:relative">
+  <button class="x" id="dX" aria-label="Fermer">×</button>
+  <div class="dlg"><img id="dI" alt=""><div><h3 id="dT"></h3><p class="a" id="dA"></p><div id="dC"></div><div id="dE"></div></div></div>
+</div></dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arrow='<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const bubble='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>';
+
+const APPS=[
+ ["img/veille.png","","Veille IE","Une veille quotidienne que j’ai conçue avec l’intelligence artificielle, centrée sur les enjeux qui touchent la France, de l’énergie aux ingérences étrangères. Chaque source y est évaluée selon la grille de l’Amirauté, pour ne retenir que des informations fiables.","veille/","Voir la démo"],
+ ["img/atlas.jpg","","Atlas des rapports de force géo-économiques","Un atlas interactif qui analyse chaque territoire selon une grille permanente en six dimensions, avec des sources cotées selon la grille de l’Amirauté utilisée dans le renseignement. Sa première fiche, consacrée à l’Iran, représente plus de trois mois de travail en autonomie.","atlas/","Ouvrir la fiche Iran"],
+ ["img/timematters.png","","TIME MATTERS","L’application de planification que j’ai conçue pour organiser mes journées entre les cours, la veille, le sport et mes projets.","time-matters/","Voir la démo"],
+ ["img/getlean.png","fit","Get Lean","Elle accompagne mon projet sportif au quotidien, et jusque dans la cuisine, car je cuisine beaucoup.","get-lean/","Voir la démo"]];
+$('apps').innerHTML=APPS.map(([i,c,t,d,u,l])=>`<article class="app"><img class="${c}" src="${i}" alt="Logo de ${esc(t)}"><div><h3>${esc(t)}</h3><p>${esc(d)}</p><a class="demo" href="${u}" target="_blank" rel="noopener">${arrow}${esc(l)}</a></div></article>`).join('');
+
+const BOOKS=[
+ {id:"harbulot",img:"livre-harbulot",t:"La guerre économique au XXIe siècle",a:"Christian Harbulot",
+  c:"Premier ouvrage que j’ai lu sur la guerre économique. Je cherchais à en saisir les fondamentaux et les enjeux de fond pour notre souveraineté nationale, qui s’érode progressivement. Cette lecture a éveillé ma conscience de ces enjeux et m’a conduit à poursuivre immédiatement avec un deuxième ouvrage."},
+ {id:"dugoin",img:"livre-dugoin",s:"Géopolitique de l’ingérence russe",t:"Géopolitique de l’ingérence russe. La stratégie du chaos",a:"Christine Dugoin-Clément",
+  c:"J’ai choisi cet ouvrage pour son actualité. Des deepfakes aux campagnes de désinformation en Afrique, en passant par les opérations de déstabilisation visant l’Europe et ses alliés, il analyse une guerre hybride qui ne fait que commencer. Il apporte un vocabulaire précis et éclaire des mécanismes qui façonnent notre monde à notre insu, à commencer par ceux de la désinformation.\n\nCette lecture m’a appris à aborder l’actualité avec un recul critique constant et à ne jamais baisser la garde.\n\nLe parcours de l’autrice a également guidé mon choix : elle est chercheuse à la chaire Risques de l’IAE Paris-Sorbonne, à l’Observatoire de l’intelligence artificielle de Paris 1 Panthéon-Sorbonne et au Centre de recherche de la Gendarmerie nationale."},
+ {id:"poutine",img:"livre-poutine",t:"La fortune de Poutine",a:"Yvonnick Denoël (scénario) et Gildas Java (dessin)",
+  c:"Bande dessinée d’enquête consacrée au système KGB, qui a survécu à la chute du communisme. Elle retrace comment ses hommes, associés à la mafia russe, se sont approprié l’économie russe, dans ce que l’ouvrage qualifie de plus grand hold-up de l’histoire. Selon les services secrets occidentaux cités dans le livre, Vladimir Poutine en serait le bénéficiaire ultime, avec une fortune estimée entre 150 et 250 milliards d’euros.\n\nLe scénario est signé Yvonnick Denoël, spécialiste du renseignement, auteur notamment du Livre noir de la CIA, des Guerres secrètes du Mossad et des Espions du Vatican."},
+ {id:"chiragian",img:"livre-chiragian",t:"La Dette de sang",a:"Archavir Chiragian, présentation de Gérard Chaliand",now:true,
+  c:"Lecture entreprise par curiosité, à la suite de l’émission d’Alain Juillet sur Open Box TV, « L’Arménie en danger, un pays tiraillé par des enjeux géopolitiques majeurs », dont l’invité était Tigran Yegavian."},
+ {id:"gogol",img:"livre-gogol",t:"La Perspective Nevski",a:"Nicolas Gogol, édition bilingue russe-français",
+  c:"Lecture en édition bilingue, destinée à renforcer ma fluidité en russe."},
+ {id:"lacroix",img:"livre-lacroix",t:"Marxisme, existentialisme, personnalisme",a:"Jean Lacroix",
+  c:"Lecture menée sans aucune visée politique. Mon objectif était de comprendre en profondeur l’idéologie qui a façonné l’histoire de la Russie, premier grand État à adopter officiellement le marxisme, sous la forme du marxisme-léninisme, avec l’URSS."}];
+const C={};BOOKS.forEach(b=>C[b.id]=b.c);
+function paintBooks(){$('books').innerHTML=BOOKS.map(b=>`<button class="book" data-id="${b.id}" aria-label="${esc(b.t)} : ouvrir le commentaire"><div class="cv"><img src="img/${b.img}.jpg" alt="" loading="lazy">${C[b.id]?`<span class="tag">${bubble}Commentaire</span>`:''}</div><b>${esc(b.s||b.t)}</b><span class="a">${esc(b.a.split(',')[0].split(' (')[0])}</span>${b.now?'<span class="now">En cours de lecture</span>':''}</button>`).join('')}
+paintBooks();
+
+let db=null,owner=false,cur=null;
+function openBook(id){const b=BOOKS.find(x=>x.id===id);cur=b;
+  $('dI').src=`img/${b.img}.jpg`;$('dI').alt=`Couverture : ${b.t}`;$('dT').textContent=b.t;$('dA').textContent=b.a+(b.now?' · en cours de lecture':'');
+  const c=$('dC');c.innerHTML='';
+  if(C[id]){c.className='c';const s=document.createElement('small');s.textContent='Mon commentaire';c.append(s,document.createTextNode(C[id]))}
+  else{c.className='none';c.textContent='Pas encore de commentaire.'}
+  $('dE').innerHTML=owner?`<div class="ed"><textarea id="eT" aria-label="Mon commentaire"></textarea><div class="row"><button class="btn" id="eS">Enregistrer</button><button class="btn ghost" id="eD">Supprimer le commentaire</button><span class="msg" id="eM">Visible par tous les visiteurs. Seul vous pouvez modifier.</span></div></div>`:'';
+  if(owner){$('eT').value=C[id]||'';$('eS').onclick=()=>save($('eT').value.trim());$('eD').onclick=()=>save('')}
+  $('dlg').showModal()}
+async function save(text){if(!db||!cur)return;const m=$('eM');m.textContent='Enregistrement…';
+  try{await db.doc('comments/'+cur.id).set({text,updated:Date.now()});C[cur.id]=text;paintBooks();openBookRefresh();m.textContent='Enregistré.'}catch(e){m.textContent='Impossible d’enregistrer pour le moment.'}}
+function openBookRefresh(){const id=cur.id;$('dlg').close();openBook(id)}
+$('books').addEventListener('click',e=>{const b=e.target.closest('.book');if(b)openBook(b.dataset.id)});
+$('dX').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+
+const PPL=[
+ ["Ram Divedi","Professeur à l’École de Guerre Économique"],
+ ["Lisa Rousseau","Étudiante en M2 SIE"],
+ ["Thomas Mesnil","Étudiant en bachelor à l’EGE"],
+ ["Anthony Bécuwe","Diplômé de l’EPITA, cybersécurité chez Orange"],
+ ["Ludivine Piron","Responsable adjointe du Pôle Guerre informationnelle et cognitive et RSIC"]];
+$('ppl').innerHTML=PPL.map(([n,r])=>`<div class="p"><span class="av">${esc(n.split(' ').map(w=>w[0]).join(''))}</span><div><b>${esc(n)}</b><span>${esc(r)}</span></div></div>`).join('');
+
+const map=$('map'),svg=$('wires');
+const COL={outils:'--skyA',lect:'--peachA',info:'--mintA',eng:'--lavA'};
+function draw(){
+  if(getComputedStyle(svg).display==='none')return;
+  const M=map.getBoundingClientRect(),c=$('core').getBoundingClientRect(),cs=getComputedStyle(document.documentElement);
+  const cx=c.left+c.width/2-M.left,cy=c.top+c.height/2-M.top;
+  svg.setAttribute('viewBox',`0 0 ${M.width} ${M.height}`);
+  svg.innerHTML=Object.keys(COL).map(id=>{
+    const r=$(id).getBoundingClientRect(),col=cs.getPropertyValue(COL[id]).trim()||'#999';
+    let x,y,sx,sy,d;
+    if(r.right<c.left){x=r.right-M.left;y=r.top-M.top+60;sx=c.left-M.left;sy=cy;d=`M${sx},${sy} C${(sx+x)/2},${sy} ${(sx+x)/2},${y} ${x},${y}`}
+    else if(r.left>c.right){x=r.left-M.left;y=r.top-M.top+60;sx=c.right-M.left;sy=cy;d=`M${sx},${sy} C${(sx+x)/2},${sy} ${(sx+x)/2},${y} ${x},${y}`}
+    else{x=cx;y=r.top-M.top;sx=cx;sy=c.bottom-M.top;d=`M${sx},${sy} L${x},${y}`}
+    return `<path d="${d}" stroke="${col}"/><circle cx="${x}" cy="${y}" r="6" fill="${col}"/>`}).join('');
+}
+const ro=new ResizeObserver(draw);ro.observe(map);addEventListener('load',draw);
+
+(async()=>{try{if(!window.claude||!window.claude.use)return;
+  const [d,u]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
+  db=d;owner=u?((await u.isOwner())??false):false;
+  if(!db)return;
+  const q=await db.collection('comments').get();
+  q.docs.forEach(s=>{const v=s.data();if(v&&typeof v.text==='string'&&BOOKS.some(b=>b.id===s.id))C[s.id]=v.text});
+  paintBooks()}catch(e){}})();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Veille IE — démo</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Veille IE">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f3d30">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un quotidien d'analyse, calme et exigeant, qui t'interroge après chaque lecture.
+   IDEA: le billet de banque et la chancellerie : vert d'encre fiduciaire, or des sceaux, guillochis, papier des traités.
+   PICTURE: le bandeau vert guilloché en tête, puis l'article à la une sur un fond flouté teinté par sa nature de conflit.
+   COLOUR+TYPE: vert billet dominant, or en soutien, rouge de sceau en accent ; Source Serif 4 et Inter.
+   LAYOUT: colonne de 700px, bandeau plein écran, lectures numérotées par importance, navigation en bas. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f4ef,#0b1411);--card:light-dark(#fff,#121d19);--ink:light-dark(#0f1f1a,#e8efe9);--mut:light-dark(#5d6a64,#94a69e);--line:light-dark(#e1e5dd,#22302a);--red:light-dark(#14533f,#2f8f6c);--green:#0f3d30;--gold:light-dark(#9c7a2c,#d6b260);--seal:#b3202f;--slate:light-dark(#14533f,#7fc8a7);--pale:light-dark(#e7eee8,#17241f);--ok:light-dark(#137a5a,#5fd1a6);--bad:light-dark(#b3202f,#ff8a80);--sh:light-dark(0 1px 2px #0f1f1a0d,0 8px 24px -10px #0f1f1a29,0 0 #0000)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.14;margin:0;text-wrap:balance}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.col{max-width:700px;margin:0 auto;padding:0 18px}
+.mut{color:var(--mut)}.sm{font-size:14px}
+svg.i{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.fr{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,#2f5d8a 8%,var(--card));font-size:15px}
+.fr b{display:inline-flex;align-items:center;gap:6px;margin-right:4px}.fr b::before{content:"";width:18px;height:12px;border-radius:2px;background:linear-gradient(90deg,#1f3f8a 33%,#fff 33% 66%,#c8102e 66%);box-shadow:0 0 0 1px var(--line)}
+details.act2{margin-top:10px;font-size:14px}details.act2 summary{cursor:pointer;color:var(--mut);font-weight:600;min-height:32px;display:flex;align-items:center}
+.who{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 12px;padding:8px 0 0}.who b{font-weight:600}
+.dtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.dtag{font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px;color:#fff;background:var(--c)}
+.atl{margin-top:10px;border:1.5px dashed var(--gold);border-radius:12px;padding:10px 14px;font-size:14px}.atl b{color:var(--gold)}
+.cpy{border:0;background:var(--pale);border-radius:99px;min-height:36px;padding:0 12px;font-weight:600;font-size:13px;margin-top:8px}
+.cotme{display:inline-flex;align-items:center;gap:8px;margin-top:12px;border:1.5px dashed var(--line);background:none;border-radius:99px;min-height:38px;padding:0 14px;font-size:14px;font-weight:600;color:var(--mut)}
+.cmp{font-size:13px;font-weight:600;margin-top:6px}.cmp.y{color:var(--ok)}.cmp.m{color:var(--gold)}.cmp.n{color:var(--bad)}
+.grid6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.grid6 button{min-height:62px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);display:grid;place-items:center;align-content:center;gap:2px;padding:4px 2px}
+.grid6 button b{font:700 22px/1 "Source Serif 4",serif}.grid6 button small{font-size:10px;line-height:1.15;color:var(--mut);text-align:center;overflow-wrap:anywhere;hyphens:auto}
+.grid6 button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}.grid6 button[aria-pressed=true] small{color:#ffffffcc}
+.grid6 button.ref{box-shadow:0 0 0 3px var(--gold)}
+.dgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.dt{text-align:left;border:0;border-radius:16px;padding:16px;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 16%,var(--card)),var(--card) 70%);box-shadow:var(--sh);display:grid;gap:6px;min-height:118px}
+.dt b{font:700 19px/1.15 "Source Serif 4",serif}.dt .n{font:700 30px/1 "Source Serif 4",serif;color:var(--c)}.dt small{font-size:12px;color:var(--mut)}
+.tl{margin-top:10px}.ev{position:relative;padding:0 0 18px 22px;border-left:2px solid var(--line);margin-left:6px}
+.ev::before{content:"";position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2.5px solid var(--c)}
+.ev .d{font-size:13px;font-weight:700;color:var(--gold)}.ev h4{font:700 18px/1.2 "Source Serif 4",serif;margin:2px 0 4px}.ev h4 a{text-decoration:none}.ev p{margin:4px 0;font-size:15px}
+.card2{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:16px;margin-top:14px}.card2 h3{font-size:21px;margin-bottom:6px}.card2 p{margin:6px 0}
+.card2 ul{margin:6px 0;padding-left:18px}
+.nlist button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:14px 0;align-items:center}
+.nlist b{font:700 18px "Source Serif 4",serif}
+.ed label{display:grid;gap:4px;font-weight:600;font-size:14px}.ed label small{font-weight:400;color:var(--mut)}
+.ed textarea.in{min-height:110px}
+.meter{display:grid;gap:6px;position:sticky;top:64px;z-index:1;background:var(--bg);padding:8px 0}
+.meter .t{display:flex;justify-content:space-between;font-size:13px;font-weight:600}
+.meter .b{height:8px;border-radius:8px;background:var(--line);position:relative;overflow:hidden}.meter .b i{display:block;height:100%;border-radius:8px;transition:width .3s}
+.meter .b::after{content:"";position:absolute;left:66.6%;right:0;top:0;bottom:0;border-left:2px solid var(--ok);border-right:0;opacity:.6}
+.rev{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:16px}.rev .sc{font:700 44px/1 "Source Serif 4",serif;color:var(--gold)}
+</style>
+<style>.demo-banner{display:block;text-align:center;background:#1d2733;color:#fff;font:600 12.5px/1 Inter,system-ui,sans-serif;padding:8px 16px}</style></head>
+<body>
+
+<style>
+.top{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 85% 0%,#1d6a50 0%,var(--green) 55%,#0a2a21 100%);color:#f2efe2;padding-top:env(safe-area-inset-top)}
+.guil{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.guil g{fill:none;stroke:#e8d9a8;stroke-width:.6}
+.top .col{position:relative}
+.bar{display:flex;align-items:center;gap:10px;min-height:64px}
+.logo{width:40px;height:40px;border-radius:11px;object-fit:cover;box-shadow:0 0 0 1.5px #e8d9a8aa;background:#fff}
+.wm{font:700 23px/1 "Source Serif 4",serif;letter-spacing:-.01em}.wm span{color:#e8c872}
+.sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 11px;border-radius:99px;font-size:14px;font-weight:700;white-space:nowrap;background:#ffffff1f;color:#f2efe2}
+.pill.fl{background:#ffffff26}.pill.fl svg{color:#ff9d8f}
+.ib{width:40px;height:40px;border-radius:99px;border:0;background:#e8c872;color:#0f3d30;display:grid;place-items:center}
+.dl{padding:10px 0 4px}.dl b{display:block;font:700 clamp(30px,8vw,40px)/1.05 "Source Serif 4",serif;letter-spacing:-.01em}
+.dl span{font-size:14px;color:#e8d9a8}
+.prog{height:4px;background:#ffffff26;border-radius:4px;margin:14px 0 20px;overflow:hidden}.prog i{display:block;height:100%;background:#e8c872;border-radius:4px;transition:width .6s}
+@media(max-width:400px){.pill.xp{display:none}}
+</style>
+<div class="demo-banner">Démonstration · lecture seule · rien n’est enregistré</div><header class="top"><svg class="guil" viewBox="0 0 700 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g transform="translate(600,70)" opacity=".22"><ellipse rx="210" ry="70" transform="rotate(0)"/><ellipse rx="210" ry="70" transform="rotate(5)"/><ellipse rx="210" ry="70" transform="rotate(10)"/><ellipse rx="210" ry="70" transform="rotate(15)"/><ellipse rx="210" ry="70" transform="rotate(20)"/><ellipse rx="210" ry="70" transform="rotate(25)"/><ellipse rx="210" ry="70" transform="rotate(30)"/><ellipse rx="210" ry="70" transform="rotate(35)"/><ellipse rx="210" ry="70" transform="rotate(40)"/><ellipse rx="210" ry="70" transform="rotate(45)"/><ellipse rx="210" ry="70" transform="rotate(50)"/><ellipse rx="210" ry="70" transform="rotate(55)"/><ellipse rx="210" ry="70" transform="rotate(60)"/><ellipse rx="210" ry="70" transform="rotate(65)"/><ellipse rx="210" ry="70" transform="rotate(70)"/><ellipse rx="210" ry="70" transform="rotate(75)"/><ellipse rx="210" ry="70" transform="rotate(80)"/><ellipse rx="210" ry="70" transform="rotate(85)"/><ellipse rx="210" ry="70" transform="rotate(90)"/><ellipse rx="210" ry="70" transform="rotate(95)"/><ellipse rx="210" ry="70" transform="rotate(100)"/><ellipse rx="210" ry="70" transform="rotate(105)"/><ellipse rx="210" ry="70" transform="rotate(110)"/><ellipse rx="210" ry="70" transform="rotate(115)"/><ellipse rx="210" ry="70" transform="rotate(120)"/><ellipse rx="210" ry="70" transform="rotate(125)"/><ellipse rx="210" ry="70" transform="rotate(130)"/><ellipse rx="210" ry="70" transform="rotate(135)"/><ellipse rx="210" ry="70" transform="rotate(140)"/><ellipse rx="210" ry="70" transform="rotate(145)"/><ellipse rx="210" ry="70" transform="rotate(150)"/><ellipse rx="210" ry="70" transform="rotate(155)"/><ellipse rx="210" ry="70" transform="rotate(160)"/><ellipse rx="210" ry="70" transform="rotate(165)"/><ellipse rx="210" ry="70" transform="rotate(170)"/><ellipse rx="210" ry="70" transform="rotate(175)"/></g><g transform="translate(600,70)" opacity=".14"><circle r="18"/><circle r="32"/><circle r="46"/><circle r="60"/><circle r="74"/><circle r="88"/><circle r="102"/><circle r="116"/><circle r="130"/><circle r="144"/><circle r="158"/><circle r="172"/><circle r="186"/><circle r="200"/><circle r="214"/><circle r="228"/><circle r="242"/><circle r="256"/></g><g transform="translate(70,230)" opacity=".13"><ellipse rx="30" ry="150"/><ellipse rx="70" ry="150"/><ellipse rx="110" ry="150"/><ellipse rx="150" ry="150"/><line x1="-160" y1="0" x2="160" y2="0"/><line x1="-150" y1="-60" x2="150" y2="-60"/><line x1="-150" y1="60" x2="150" y2="60"/></g></svg><div class="col">
+  <div class="bar"><img class="logo" src="icon-180.png" alt=""><span class="wm">Veille <span>IE</span></span><span class="sp"></span>
+    <span class="pill fl"><svg class="i" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-5-5-7-5-12-3 2-5 5-5 8-1-1-2-2-2-4-2 2-2 5-2 8 0 4 3 7 7 7z"/></svg><span id="stk">0</span></span><span class="pill xp" id="xp">0 XP</span>
+    <button class="ib" id="sBtn" aria-label="Chercher ou expliquer une notion"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></div>
+  <div class="dl"><b id="date"></b><span id="cnt"></span></div>
+  <div class="prog"><i id="prog" style="width:0"></i></div>
+</div></header>
+
+<style>
+main{padding-top:4px}.view{display:none}.view.on{display:block}
+.edito{position:relative;margin:22px 0 0;padding:18px 20px 18px 54px;background:var(--card);border-radius:16px;box-shadow:var(--sh);font:500 19px/1.5 "Source Serif 4",serif;text-wrap:pretty}
+.edito::before{content:"“";position:absolute;left:16px;top:6px;font:700 56px/1 "Source Serif 4",serif;color:var(--gold)}
+.edito small{display:block;font:600 13px Inter;color:var(--mut);margin-bottom:4px}
+.banner{background:var(--pale);border-radius:12px;padding:10px 14px;margin-top:18px;font-size:14px}.banner a{font-weight:600}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:34px 0 6px}
+.sh h2{font-size:27px}.sh h2::before{content:"";display:block;width:28px;height:3px;border-radius:3px;background:var(--gold);margin-bottom:10px}.sh span{font-size:13px;color:var(--mut);white-space:nowrap}
+.it{display:grid;grid-template-columns:46px minmax(0,1fr);gap:4px 12px;padding:22px 0;border-bottom:1px solid var(--line);animation:rise .5s both;animation-delay:calc(var(--d)*60ms)}
+.num{font:700 40px/0.9 "Source Serif 4",serif;color:var(--gold);padding-top:6px}
+.it.lead{grid-template-columns:minmax(0,1fr);background:var(--card);border:0;border-radius:18px;box-shadow:var(--sh);padding:22px 20px;margin-top:10px}
+.it.lead .num{display:none}.lead .tag1{display:inline-flex;gap:6px;align-items:center;font:700 13px Inter;color:#fff;background:var(--seal);border-radius:99px;padding:3px 10px;margin-bottom:10px;width:max-content}
+.it.lead h3{font-size:clamp(25px,5.6vw,31px)}
+.it.small .num{font-size:32px;color:var(--slate)}
+.it.lead{position:relative;overflow:hidden;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 18%,var(--card)) 0%,var(--card) 72%)}
+.it.lead::after{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 32%,transparent),transparent 70%);filter:blur(6px);pointer-events:none}
+.it.lead>div{position:relative;z-index:1}
+.kick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:600;color:var(--mut)}
+.nat{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:2px 10px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,var(--bg))}.nat i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.it h3{font-size:clamp(21px,4.6vw,24px);margin:8px 0 4px}.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+.src{font-size:14px;color:var(--mut);margin:0}
+.sum{margin:10px 0 0}.why{margin:8px 0 0;font-size:15px;color:var(--mut)}.why b{color:var(--ink)}
+.prof{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--gold);background:color-mix(in srgb,var(--gold) 9%,transparent);border-radius:0 10px 10px 0;font-size:15px}.prof b{color:var(--gold)}
+.old{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--seal) 14%,transparent);color:var(--seal);font:700 11px Inter;letter-spacing:.02em;vertical-align:middle}
+details.cot{margin-top:12px;font-size:14px}details.cot summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;color:var(--mut);min-height:32px}
+details.cot summary::-webkit-details-marker{display:none}
+.stamp{font:700 13px "Source Serif 4",serif;border:1.5px solid currentColor;padding:0 6px;border-radius:5px;color:var(--slate)}
+.stamp.warn{color:#b7791f}.stamp.bad{color:var(--bad)}
+.cotb{background:var(--pale);border-radius:12px;padding:10px 14px;margin-top:6px}.cotb ul{margin:6px 0 0;padding-left:18px}
+.nts{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;font-size:13px;color:var(--mut)}
+.nts button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:3px 10px;font-size:13px;font-weight:600;min-height:30px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.lnk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:99px;font-weight:600;font-size:15px;text-decoration:none}
+.go{min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px}
+.lead .go{background:var(--red);color:#fff}
+.ok{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ok);font-weight:700;font-size:15px}
+.redo{border:0;background:none;color:var(--mut);text-decoration:underline;min-height:44px;font-size:14px}
+.ag{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.ag p{margin:0}.ag b{color:var(--gold)}
+.empty{padding:40px 0;color:var(--mut);text-align:center}
+</style>
+<main class="col">
+<section class="view" id="v-jour"></section>
+
+<style>
+.nh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px}
+.nh h2{font-size:32px}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.qall{min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--red);color:#fff;font-weight:600}
+.qadd{min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:99px;background:none;font-weight:600}
+.qall:disabled{opacity:.4;cursor:default}
+.srch{width:100%;min-height:48px;border:1px solid var(--line);border-radius:14px;padding:0 16px;background:var(--card);font-size:16px;margin-top:16px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.tile{display:grid;gap:6px;text-align:left;border:0;border-radius:16px;padding:16px;background:color-mix(in srgb,var(--c) 9%,var(--card));min-height:122px;animation:rise .4s both;animation-delay:calc(var(--d)*40ms);transition:transform .15s}
+.tile:hover{transform:translateY(-2px)}
+.tile b{font:700 19px/1.15 "Source Serif 4",serif}.tile .n{font:700 30px/1 "Source Serif 4",serif;color:var(--c)}
+.mb{height:4px;border-radius:4px;background:color-mix(in srgb,var(--c) 20%,var(--bg))}.mb i{display:block;height:100%;border-radius:4px;background:var(--c)}
+.tile small{font-size:13px;color:var(--mut)}
+.back{border:0;background:none;font-weight:600;min-height:44px;padding:0;display:inline-flex;gap:6px;align-items:center;margin-top:14px}
+.nt{padding:16px 0;border-bottom:1px solid var(--line)}.nt h3{font-size:20px;margin:4px 0}.nt p{margin:4px 0}
+.dots{display:inline-flex;gap:3px;vertical-align:middle}.dots i{width:12px;height:4px;border-radius:2px;background:var(--line)}.dots i.f{background:var(--ok)}
+.rm{border:0;background:none;color:var(--mut);font-size:13px;text-decoration:underline;min-height:36px;padding:0}
+.src2{font-size:12px;font-weight:600;color:var(--mut)}
+@media(max-width:380px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view" id="v-notions"></section>
+
+<style>
+.arc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:16px 0}
+.arc b{font:700 18px "Source Serif 4",serif}.arc:hover b{color:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:20px}
+.stats div{background:var(--card);border-radius:14px;box-shadow:var(--sh);padding:14px 8px;text-align:center}.stats b{display:block;font:700 clamp(22px,6vw,30px) "Source Serif 4",serif}.stats span{font-size:12px;color:var(--mut)}
+@media(max-width:480px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="view" id="v-dossiers"></section>
+<section class="view" id="v-notes"></section>
+
+<style>
+.me h2{font-size:32px;margin-top:24px}.me h3{font-size:21px;margin:28px 0 6px}.me p{margin:6px 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0 0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font:700 26px/1 "Source Serif 4",serif;color:var(--gold)}
+table.am{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.am td{padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}.am td:nth-child(odd){font:700 15px "Source Serif 4",serif;width:2em;color:var(--slate)}
+</style>
+<section class="view me" id="v-methode">
+  <h2>Méthode</h2>
+  <p class="mut">Comment cette veille est construite, chaque matin.</p>
+  <ol class="steps">
+    <li><div><b>Orientation.</b> La veille suit en priorité quatre dossiers : l'Iran, l'énergie et les matières critiques, l'agroalimentaire, les ingérences en France. Chaque article dit ce qu'il change pour la France et ses entreprises.</div></li>
+    <li><div><b>Balayage.</b> Sources officielles (Élysée, Bercy, SGDSN, Commission, Conseil de l'UE, ONU, OTAN, autorités américaines et chinoises), agences et presse de référence (AFP, Reuters, Le Monde, Les Echos, Financial Times) et think tanks (IFRI, IRIS, FRS, IRSEM, ECFR, CSIS, Carnegie, ISW), mais aussi sources primaires : Journal officiel, EUR-Lex, Federal Register, communiqués chinois et russes lus dans leur langue, registres d'entreprises. Sept natures de conflit sont couvertes : armé, économique, juridique, informationnel et cognitif, cyber, normatif et technologique, hybride.</div></li>
+    <li><div><b>Sélection.</b> Une info n'entre que si elle éclaire un rapport de force : intérêts en jeu, leviers, dépendances, ce qui se dit officiellement et ce qui se joue officieusement.</div></li>
+    <li><div><b>Lecture intégrale.</b> Chaque article est lu en entier avant d'être résumé. Un article inaccessible (paywall, blocage) est écarté.</div></li>
+    <li><div><b>Cotation et recoupement.</b> Chaque contenu reçoit une cotation de l'Amirauté et, si possible, une seconde source indépendante. Seuls les contenus cotés A ou B en source, 1 ou 2 en crédibilité, sont retenus. Une opinion d'expert est signalée comme telle. Je cote chaque lecture à l'aveugle avant de voir la cotation de référence : le taux d'accord mesure ma progression.</div></li>
+    <li><div><b>Classement.</b> Les lectures du jour sont ordonnées de la plus importante à la moins importante pour l'analyste. Les lectures complémentaires suivent la même logique de pertinence.</div></li>
+    <li><div><b>Contrôle de compréhension.</b> Après chaque lecture, un quiz d'au moins cinq questions (QCM, réponse courte, vrai ou faux) vérifie le fait clé, le mécanisme et l'enjeu. Tout mot inconnu peut être expliqué et ajouté aux révisions pendant le quiz.</div></li>
+    <li><div><b>Capitalisation.</b> Les notions rencontrées, ou ajoutées à la main, sont classées par thème et révisées par répétition espacée : une notion bien sue revient après 1, 2, 4, 8 puis 16 jours.</div></li>
+    <li><div><b>Production.</b> Chaque semaine, une note d'analyse d'une page, écrite par moi, pour un décideur français.</div></li>
+    <li><div><b>Fond.</b> Quand l'actualité est moins dense, des lectures complémentaires (économistes, stratèges, théoriciens de l'information) relient l'actu aux grands textes.</div></li>
+  </ol>
+  <h3>La grille de l'Amirauté</h3>
+  <table class="am"><tr><td>A</td><td>Totalement fiable : institution, texte officiel</td><td>1</td><td>Confirmée par une autre source indépendante</td></tr><tr><td>B</td><td>Généralement fiable : agence, presse de référence, think tank</td><td>2</td><td>Probablement vraie</td></tr><tr><td>C</td><td>Plutôt fiable</td><td>3</td><td>Possiblement vraie, ou opinion</td></tr><tr><td>D</td><td>Pas toujours fiable</td><td>4</td><td>Douteuse</td></tr><tr><td>E</td><td>Peu sûre</td><td>5</td><td>Improbable</td></tr><tr><td>F</td><td>Fiabilité inconnue</td><td>6</td><td>Invérifiable</td></tr></table>
+  <h3>Répartition du travail</h3>
+  <p>La collecte, la lecture, la cotation et la préparation des questions sont faites chaque matin par Claude, l'assistant d'Anthropic, selon un cahier des charges que j'ai défini. Les définitions demandées en cours de lecture sont aussi rédigées par Claude. L'apprentissage, la vérification et l'analyse sont les miens.</p>
+  <div class="stats" id="mStats"></div>
+</section>
+</main>
+
+<style>
+nav.nav{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav.nav div{max-width:700px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav.nav a{display:grid;justify-items:center;gap:2px;padding:9px 2px 10px;font-size:11px;font-weight:600;color:var(--mut);text-decoration:none}
+nav.nav a[aria-current=page]{color:var(--red)}
+</style>
+<nav class="nav" aria-label="Sections"><div>
+  <a href="#jour" data-v="jour"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 0 1-2-2zM17 8h3v10a2 2 0 0 1-2 2M8 8h5M8 12h5M8 16h3"/></svg>Aujourd'hui</a>
+  <a href="#dossiers" data-v="dossiers"><svg class="i" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Dossiers</a>
+  <a href="#notes" data-v="notes"><svg class="i" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg>Notes</a>
+  <a href="#notions" data-v="notions"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Notions</a>
+  <a href="#methode" data-v="methode"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Méthode</a>
+</div></nav>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:10;background:var(--bg);overflow-y:auto;display:none;animation:rise .25s ease-out}.sheet.on{display:block}
+.shH{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;gap:14px;padding:10px 18px;border-bottom:1px solid var(--line);z-index:2}
+.shH button{width:44px;height:44px;border:0;border-radius:99px;background:var(--pale);font-size:24px;flex:none;line-height:1}
+.segs{flex:1;display:flex;gap:4px}.segs i{flex:1;height:5px;border-radius:5px;background:var(--line)}.segs i.d{background:var(--gold)}.segs i.c{background:var(--ink)}
+.shB{max-width:700px;margin:0 auto;padding:24px 18px 60px;display:grid;gap:12px}
+.qcard{background:var(--card);border-radius:18px;box-shadow:var(--sh);padding:20px}
+.qcard h2{font-size:clamp(21px,5vw,26px);font-weight:600;line-height:1.3}
+.kind{font-size:13px;font-weight:600;color:var(--mut);margin:0 0 8px}
+.opt{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:left;min-height:56px;padding:10px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);font-size:16px;transition:border-color .15s}
+.opt .L{width:32px;height:32px;border-radius:99px;display:grid;place-items:center;background:var(--pale);font-weight:700;font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--ink)}.opt.y{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--card))}.opt.y .L{background:var(--ok);color:#fff}
+.opt.n{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 9%,var(--card))}.opt.n .L{background:var(--bad);color:#fff}
+.vf{display:grid;grid-template-columns:1fr 1fr;gap:10px}.vf .opt{grid-template-columns:minmax(0,1fr);text-align:center;font-weight:600}
+.in{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;background:var(--card);font-size:17px}
+textarea.in{min-height:96px;line-height:1.5;resize:vertical}
+.proof{margin-top:10px;padding:12px 16px;border-radius:14px;background:var(--card);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent)}.proof .kind{margin:0 0 6px}.proof blockquote{margin:0;font:500 16px/1.45 "Source Serif 4",serif;border-left:3px solid var(--gold);padding-left:10px}.proof a{display:inline-flex;gap:6px;align-items:center;margin-top:8px;font-weight:600;font-size:14px}
+.fb{border-radius:14px;padding:12px 16px;font-size:15px;background:var(--pale)}.fb.y{background:color-mix(in srgb,var(--ok) 12%,var(--card))}.fb.n{background:color-mix(in srgb,var(--bad) 10%,var(--card))}
+.big{font:700 72px "Source Serif 4",serif;text-align:center;color:var(--gold);margin:20px 0 0}
+.pri{min-height:52px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:600;width:100%}
+.sec2{min-height:46px;border:1.5px solid var(--line);border-radius:99px;background:none;font-weight:600;width:100%}
+.wbtn{justify-self:start;display:inline-flex;align-items:center;gap:6px;border:0;background:var(--pale);border-radius:99px;min-height:38px;padding:0 14px;font-size:14px;font-weight:600;margin-top:12px}
+.wbtn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tw{cursor:pointer;border-radius:5px;padding:0 1px;transition:background .1s}.picking .tw{background:color-mix(in srgb,var(--red) 7%,transparent);box-shadow:0 1px 0 color-mix(in srgb,var(--red) 40%,transparent)}
+.tw.sel{background:var(--red)!important;color:#fff}
+.hint{font-size:13px;color:var(--mut);margin:8px 0 0}
+</style>
+<div class="sheet" id="sh" role="dialog" aria-modal="true"><div class="shH"><button id="shX" aria-label="Fermer">×</button><div class="segs" id="segs"></div></div><div class="shB" id="shB"></div></div>
+
+<style>
+.ex{position:fixed;inset:0;z-index:20;display:none;align-items:flex-end;justify-content:center;background:#0006;animation:rise .2s}
+.ex.on{display:flex}
+.exB{width:100%;max-width:640px;max-height:88vh;overflow-y:auto;background:var(--bg);border-radius:22px 22px 0 0;padding:14px 18px 28px;display:grid;gap:12px;box-shadow:0 -10px 40px #0003}
+.grab{width:44px;height:5px;border-radius:5px;background:var(--line);justify-self:center}
+.exH{display:flex;align-items:center;justify-content:space-between;gap:10px}.exH h3{font-size:22px}
+.exH button{width:40px;height:40px;border:0;border-radius:99px;background:var(--pale);font-size:22px;flex:none}
+.res{display:grid;gap:2px}.res button{text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:12px 2px;min-height:48px}
+.res b{font:700 17px "Source Serif 4",serif}
+.def{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:16px;display:grid;gap:8px}
+.def h3{font-size:24px}.def p{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);font-size:14px;font-weight:600}
+.chips button i{width:8px;height:8px;border-radius:50%}
+.chips button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.sug{font-size:11px;font-weight:700;color:var(--red);margin-left:2px}.chips button[aria-pressed=true] .sug{color:#ffb4ad}
+.load{display:flex;align-items:center;gap:10px;color:var(--mut);padding:10px 0}.load::before{content:"";width:18px;height:18px;border-radius:50%;border:2.5px solid var(--line);border-top-color:var(--red);animation:spin .8s linear infinite}
+.err{color:var(--bad);font-size:14px;margin:0}
+</style>
+<div class="ex" id="ex"><div class="exB" id="exB" role="dialog" aria-modal="true" aria-label="Notion"></div></div>
+
+<script>
+{
+const NAT={arme:["Armé","#b5413a"],eco:["Économique","#2f5d8a"],jur:["Juridique","#6b4f9a"],info:["Informationnel et cognitif","#c27c1a"],cyber:["Cyber","#1f8a7a"],norm:["Normatif et technologique","#4a7fa8"],hyb:["Hybride","#6b7186"]};
+const THEMES=Object.assign({},NAT,{methode:["Méthodes d'analyse","#14533f"],pensee:["Penseurs et théories","#9c7a2c"]});
+const COUR={guerre:"Guerre économique",compet:"Compétitivité",secu:"Sécurité économique",diplo:"Diplomatie économique"};
+const FIA={A:"source totalement fiable",B:"source généralement fiable",C:"source plutôt fiable",D:"source pas toujours fiable",E:"source peu sûre",F:"fiabilité inconnue"},CRE={1:"info confirmée",2:"info probablement vraie",3:"info possible ou opinion",4:"info douteuse",5:"info improbable",6:"info invérifiable"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const fmt=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const pd=s=>{const[a,b,c]=String(s).split("-").map(Number);return new Date(a,(b||1)-1,c||1)};
+const add=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return fmt(d)};
+const TODAY=()=>fmt(new Date());
+const long=s=>{const t=pd(s).toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});return t.charAt(0).toUpperCase()+t.slice(1)};
+const short=s=>pd(s).toLocaleDateString("fr-FR",{day:"numeric",month:"short"});
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const url=u=>/^https:\/\//.test(u||"")?u:"";
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+function lev(a,b){if(!a.length)return b.length;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]}
+function match(ans,list){const a=norm(ans);if(!a)return false;return(list||[]).some(x=>{const b=norm(x);if(!b)return false;if(a===b)return true;if(b.length>=4&&(a.includes(b)||(b.includes(a)&&a.length>=b.length*.6)))return true;return lev(a,b)<=Math.floor(b.length/6)})}
+const ICO={check:'<path d="M5 12l5 5 9-11"/>',ext:'<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',back:'<path d="M15 18l-6-6 6-6"/>',bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/>',plus:'<path d="M12 5v14M5 12h14"/>'};
+const ico=k=>`<svg class="i" viewBox="0 0 24 24">${ICO[k]}</svg>`;
+const natTag=k=>NAT[k]?`<span class="nat" style="--c:${NAT[k][1]}"><i></i>${NAT[k][0]}</span>`:"";
+
+/* ---------- état ---------- */
+const LS="briefIE.v1";
+const blank=()=>({v:5,xp:0,days:{},done:{},notions:{},lex:{},cot:{},notes:[],qOk:0,qN:0,updated:0});
+let S=blank();
+let ref=null,busy=false,again=false,tm=null,BRIEFS=[],cur=null;
+function save(){S.updated=Date.now()}
+async function flush(){return;if(busy){again=true;return}busy=true;try{await ref.set(JSON.parse(JSON.stringify(S)))}catch(e){}busy=false;if(again){again=false;flush()}}
+function gain(x){S.xp+=x;S.days[TODAY()]=(S.days[TODAY()]||0)+x}
+function streak(){let d=TODAY(),n=0;if(!S.days[d])d=add(d,-1);while(S.days[d]){n++;d=add(d,-1)}return n}
+const nid=t=>"n_"+norm(t).replace(/ /g,"-").slice(0,48);
+const themeOf=n=>THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:"eco";
+function findNotion(term){const t=norm(term);if(!t)return null;return Object.entries(S.notions).find(([id,n])=>norm(n.terme)===t||(n.alias||[]).some(a=>norm(a)===t))||null}
+
+function shape(B){const feed=Array.isArray(B.lectures)?B.lectures.map((a,i)=>({k:"a"+i,a})):[...(B.lire||[]).map((a,i)=>({k:"l"+i,a})),...(B.regarder||[]).map((a,i)=>({k:"r"+i,a:Object.assign({format:"Vidéo"},a)}))];
+  const comp=(B.complements||[]).map((a,i)=>({k:"c"+i,a}));return{feed,comp,all:feed.concat(comp)}}
+function absorb(B){let ch=false;const {all}=shape(B);const list=(B.notions||[]).concat(...all.map(x=>Array.isArray(x.a.notions)?x.a.notions:[]));
+  list.forEach(n=>{if(!n||!n.terme)return;const id=nid(n.terme);if(S.notions[id]||(S.removed||[]).includes(id))return;S.notions[id]={terme:String(n.terme),def:String(n.def||""),ex:String(n.exemple||""),nat:n.nat,theme:n.theme,alias:Array.isArray(n.alias)?n.alias.map(String):[],date:B.date,src:"veille",b:0,due:B.date};ch=true});if(ch)save()}
+const dk=(B,k)=>B.date+":"+k;
+
+/* ---------- aujourd'hui ---------- */
+function cot(a){const f=String(a.fiabilite||"").toUpperCase().slice(0,1),c=String(a.credibilite||"").slice(0,1);if(!f||!c)return"";
+  const cls="AB".includes(f)&&+c<=2?"":"ABC".includes(f)&&+c<=3?"warn":"bad",rc=(a.recoupe||[]).filter(r=>r&&r.source);
+  return `<details class="cot"><summary><span class="stamp ${cls}">${esc(f+c)}</span>${esc(FIA[f]||"")}, ${esc(CRE[c]||"")}${a.opinion?" · opinion d'expert":""}</summary><div class="cotb">${esc(a.qualif)}${rc.length?`<ul>${rc.map(r=>`<li>Recoupé par ${url(r.url)?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)}</li>`).join("")}</ul>`:""}</div></details>`}
+const DOSS={iran:["Iran","#b5413a"],energie:["Énergie et matières critiques","#9c7a2c"],agro:["Agroalimentaire","#4f7a3a"],ingerence:["Ingérences en France","#c27c1a"]};
+const DIMS=["Fondements de la puissance","Acteurs et intérêts","Stratégies de conquête et d'influence","Dépendances et vulnérabilités","Rapports de force et conflits d'intérêts","Perspectives de puissance"];
+const fc=a=>{const f=String(a.fiabilite||"").toUpperCase().slice(0,1),c=String(a.credibilite||"").slice(0,1);return f&&c?f+c:""};
+function cmpTxt(m,r){if(m===r)return["y","Ta cotation : "+m+" · identique à la référence"];if(m[0]===r[0]||m[1]===r[1])return["m","Ta cotation : "+m+" · "+(m[0]===r[0]?"même fiabilité":"même crédibilité")+", écart sur l'autre critère"];return["n","Ta cotation : "+m+" · écart avec la référence"]}
+function cotBlock(B,x){const a=x.a,r=fc(a);if(!r)return"";const mine=S.cot[dk(B,x.k)];
+  if(!mine)return `<button class="cotme" data-ct="${x.k}">${ico("bulb")} Coter cette source avant de voir la cotation</button>`;
+  const[c,t]=cmpTxt(mine.m,r);return cot(a)+`<p class="cmp ${c}">${esc(t)}</p>`}
+function extras(a){let h="";
+  if(a.france)h+=`<p class="fr"><b>Et pour la France ?</b>${esc(a.france)}</p>`;
+  const ac=(a.acteurs||[]).filter(v=>v&&v.acteur);if(ac.length)h+=`<details class="act2"><summary>Qui veut quoi · ${ac.length} acteurs</summary><div class="who">${ac.map(v=>`<b>${esc(v.acteur)}</b><span>${esc(v.veut||v.interet||"")}</span>`).join("")}</div></details>`;
+  const ds=(a.dossiers||[]).filter(d=>DOSS[d]);if(ds.length)h+=`<div class="dtags">${ds.map(d=>`<a class="dtag" href="#dossiers" data-dg="${d}" style="--c:${DOSS[d][1]};text-decoration:none">${DOSS[d][0]}</a>`).join("")}</div>`;
+  return h}
+function itemHTML(B,x,i,small){const a=x.a,res=S.done[dk(B,x.k)],hasQ=Array.isArray(a.quiz)&&a.quiz.length,u=url(a.url),lead=!small&&i===0;
+  const kick=[natTag(a.nat),COUR[a.courant]?esc(COUR[a.courant]):"",a.format&&a.format!=="Article"?esc(a.format):"",a.type&&small?esc(a.type):""].filter(Boolean).join(" ");
+  const src=small?[a.auteur,a.annee].filter(Boolean).map(esc).join(", "):[a.source,a.date_pub,a.quand,a.duree].filter(Boolean).map(esc).join(" · ");
+  const age=(!small&&a.date_evt&&B.date)?Math.round((pd(B.date)-pd(a.date_evt))/864e5):0,stale=!small&&(a.rattrapage||age>1);
+  const oldTag=stale?`<span class="old">${a.rattrapage?"Rattrapage":"Info du "+esc(short(a.date_evt))}</span>`:"";
+  const nts=(a.notions||[]).filter(n=>n&&n.terme);
+  return `<article class="it${small?" small":""}${lead?" lead":""}" style="--d:${i};--c:${(NAT[a.nat]||NAT.hyb)[1]}"><div class="num">${i+1}</div><div>
+  ${lead?`<span class="tag1">À la une</span>`:""}<div class="kick">${kick}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h3><p class="src">${src}${oldTag}</p>
+  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${a.regard?`<p class="prof"><b>Le regard du prof.</b> ${esc(a.regard)}</p>`:""}${extras(a)}${cotBlock(B,x)}
+  ${nts.length?`<div class="nts">Notions : ${nts.map(n=>`<button data-xp="${esc(n.terme)}">${esc(n.terme)}</button>`).join("")}</div>`:""}
+  <div class="act">${u?`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${small?"Ouvrir":a.format&&a.format!=="Article"?"Écouter ou regarder":"Lire l'article"} ${ico("ext")}</a>`:""}
+  ${res?`<span class="ok">${ico("check")} ${res.n?`Compris · ${res.s}/${res.n}`:"Fait"}</span>${hasQ?`<button class="redo" data-q="${x.k}">refaire le quiz</button>`:""}`:`<button class="go" data-q="${x.k}">${hasQ?"J'ai lu · quiz":"Marquer comme lu"}</button>`}</div></div></article>`}
+function renderJour(){const V=$("#v-jour"),B=cur;
+  $("#stk").textContent=streak()+" j";$("#xp").textContent=S.xp+" XP";
+  if(!B){$("#date").textContent=long(TODAY());$("#cnt").textContent="";$("#prog").style.width="0";V.innerHTML=`<p class="empty">Ta veille arrive ici chaque matin vers 7 h.</p>`;return}
+  const {feed,comp}=shape(B),d=feed.filter(x=>S.done[dk(B,x.k)]).length;
+  $("#date").textContent=long(B.date);$("#cnt").textContent=`${d} sur ${feed.length} lue${feed.length>1?"s":""}`;$("#prog").style.width=(feed.length?d/feed.length*100:0)+"%";
+  V.innerHTML=(BRIEFS[0]&&B!==BRIEFS[0]?`<div class="banner">Tu consultes la veille du ${esc(short(B.date))} · <a href="#jour" id="toNew">revenir à la plus récente</a></div>`:"")+
+  (B.edito?`<div class="edito"><small>Le mot du professeur</small>${esc(B.edito)}</div>`:"")+
+  `<div class="sh"><h2>Les lectures du jour</h2><span>par ordre d'importance</span></div>`+feed.map((x,i)=>itemHTML(B,x,i,false)).join("")+
+  (comp.length?`<div class="sh"><h2>Si tu as du temps</h2><span>lectures de fond</span></div>`+comp.map((x,i)=>itemHTML(B,x,i,true)).join(""):"")+
+  ((B.agenda||[]).length?`<div class="sh"><h2>À venir</h2></div>`+B.agenda.map(g=>`<div class="ag"><b>${esc(g.date)}</b><div><p>${url(g.url)?`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.evenement)}</a>`:esc(g.evenement)}</p><p class="sm mut">${esc(g.pourquoi)}</p></div></div>`).join(""):"");
+  const t=$("#toNew");if(t)t.onclick=e=>{e.preventDefault();cur=BRIEFS[0];renderAll();window.scrollTo(0,0)}}
+$("#v-jour").addEventListener("click",e=>{const t=e.target.closest("[data-ct]"),g=e.target.closest("[data-dg]");
+  if(g){openDoss=g.dataset.dg;return}
+  if(t&&cur){e.stopImmediatePropagation();const x=shape(cur).all.find(i=>i.k===t.dataset.ct);if(x)coter(cur,x,null)}},true);
+function coter(B,x,then){const a=x.a,r=fc(a),key=dk(B,x.k);let f="",c="";
+  const L={A:"totalement fiable",B:"généralement fiable",C:"plutôt fiable",D:"pas toujours fiable",E:"peu sûre",F:"inconnue"},N={1:"confirmée",2:"probable",3:"possible ou opinion",4:"douteuse",5:"improbable",6:"invérifiable"};
+  $("#segs").innerHTML="";
+  open(`<div class="qcard"><p class="kind">Ta cotation, avant de voir la référence</p><h2>${esc(a.titre)}</h2><p class="sm mut" style="margin:6px 0 0">${esc(a.source||[a.auteur,a.annee].filter(Boolean).join(", "))}</p></div>
+  <b>Fiabilité de la source</b><p class="hint" style="margin:0">Qui parle ? Une institution, un média de référence, un acteur intéressé ?</p><div class="grid6" id="gF">${Object.entries(L).map(([k,v])=>`<button data-f="${k}" aria-pressed="false"><b>${k}</b><small>${v}</small></button>`).join("")}</div>
+  <b>Crédibilité de l'information</b><p class="hint" style="margin:0">Est-elle confirmée par une autre source indépendante ?</p><div class="grid6" id="gC">${Object.entries(N).map(([k,v])=>`<button data-c="${k}" aria-pressed="false"><b>${k}</b><small>${v}</small></button>`).join("")}</div>
+  <button class="pri" id="cGo" disabled>Révéler la cotation de référence</button><div id="cRes"></div>`);
+  const upd=()=>{$("#cGo").disabled=!(f&&c)};
+  $("#gF").onclick=e=>{const b=e.target.closest("[data-f]");if(!b)return;f=b.dataset.f;$("#gF").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));upd()};
+  $("#gC").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;c=b.dataset.c;$("#gC").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));upd()};
+  $("#cGo").onclick=()=>{const m=f+c,[k,t]=cmpTxt(m,r),first=!S.cot[key];S.cot[key]={m,r,d:TODAY()};if(first){gain(m===r?8:k==="m"?4:1)}save();
+    $("#gF").querySelector(`[data-f="${r[0]}"]`).classList.add("ref");$("#gC").querySelector(`[data-c="${r[1]}"]`).classList.add("ref");$("#cGo").remove();
+    $("#cRes").innerHTML=`<div class="fb ${k==="n"?"n":"y"}"><b>Référence : ${esc(r)}</b> · <span class="cmp ${k}">${esc(t)}</span><p style="margin:8px 0 0">${esc(a.qualif||"")}</p></div><button class="pri" id="cNx" style="margin-top:10px">${then?"Passer au quiz":"Fermer"}</button>`;
+    $("#cNx").onclick=()=>{renderAll();if(then)then();else close()}}}
+$("#v-jour").onclick=e=>{const b=e.target.closest("[data-q]"),n=e.target.closest("[data-xp]");
+  if(n){explain(n.dataset.xp,"");return}
+  if(!b||!cur)return;const B=cur,x=shape(B).all.find(i=>i.k===b.dataset.q);if(!x)return;
+  const go=()=>startQuiz(B,x);if(fc(x.a)&&!S.cot[dk(B,x.k)])coter(B,x,go);else go()};
+function startQuiz(B,x){const qs=topUp(B,x),k=dk(B,x.k),u0=url(x.a.url);qs.forEach(q=>{q._u=u0;q._src=x.a.source||x.a.auteur||""});
+  if(!qs.length){if(!S.done[k]){gain(5);S.done[k]={s:0,n:0,xp:5};save();renderAll()}return}
+  runQuiz(x.a.titre,qs,(s,xp)=>{const prev=S.done[k],bonus=prev?0:xp+5;if(bonus)gain(bonus);S.done[k]={s,n:qs.length,xp:prev?prev.xp:bonus};save();renderAll();return bonus})}
+
+/* ---------- explication d'une notion (Claude) ---------- */
+const exE=$("#ex"),exB=$("#exB");
+function exOpen(h){exB.innerHTML=`<div class="grab"></div>`+h;exE.classList.add("on")}
+function exClose(){exE.classList.remove("on")}
+exE.onclick=e=>{if(e.target===exE)exClose()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(exE.classList.contains("on"))exClose();else if(sh.classList.contains("on"))close()}});
+let sp=null;
+async function getSample(){return null;try{sp=window.claude&&window.claude.use?await window.claude.use("sample"):null}catch(e){sp=null}return sp}
+async function askClaude(term,ctx){const s=await getSample();if(!s)throw{code:"not_granted"};
+  const prompt=`Tu es professeur d'intelligence économique (niveau master, préparation au concours de l'École de Guerre Économique). Un étudiant demande ce que signifie : « ${term} ».${ctx?`\nIl l'a rencontré ici : « ${ctx} »`:""}
+Explique clairement et rigoureusement, en français. Si c'est une institution ou un acteur (ex. « la Commission »), explique ce que c'est et son rôle dans ce contexte. Si l'expression est un dispositif précis (ex. un « paquet » de mesures), explique ce que le mot désigne en général et ce qu'il recouvre ici, sans inventer de détail que tu ne connais pas.
+Réponds uniquement en JSON : {"terme":"forme canonique en français","def":"2 à 3 phrases","exemple":"un exemple concret et exact, idéalement lié au contexte","theme":"une clé parmi arme, eco, jur, info, cyber, norm, hyb, methode, pensee","raison":"une phrase : pourquoi ce thème","alias":["sigles ou synonymes, en minuscules sans accents"]}
+Thèmes : arme = conflits armés et défense ; eco = économie, commerce, industrie, énergie, finance ; jur = droit, institutions juridiques, sanctions, normes légales ; info = information, influence, désinformation, perception ; cyber ; norm = normes techniques et technologies ; hyb = stratégies hybrides et zones grises ; methode = méthodes d'analyse et de renseignement ; pensee = penseurs et théories.`;
+  let r;try{r=await s.json(prompt,{modelTier:"default"})}catch(e){if(e&&e.code&&e.code!=="invalid_json")throw e;const t=await s(prompt,{modelTier:"default"});r=JSON.parse(t.text.replace(/^[^{]*/,"").replace(/[^}]*$/,""))}
+  return{terme:String(r.terme||term),def:String(r.def||""),ex:String(r.exemple||""),theme:THEMES[r.theme]?r.theme:"eco",raison:String(r.raison||""),alias:Array.isArray(r.alias)?r.alias.map(String).slice(0,6):[]}}
+function themeChips(sel,sug){return `<div class="chips" id="thC">${Object.entries(THEMES).map(([k,T])=>`<button type="button" data-th="${k}" aria-pressed="${k===sel}"><i style="background:${T[1]}"></i>${esc(T[0])}${k===sug?`<span class="sug">suggéré</span>`:""}</button>`).join("")}</div>`}
+function defCard(d,{editable,existing}){return `<div class="def">${existing?`<p class="src2">${esc(THEMES[themeOf(d)][0])} · dans tes notions</p>`:`<p class="src2">${d.src==="lexique"?"Lexique de ta veille":"Définition rédigée par Claude"}</p>`}
+  <h3>${esc(d.terme)}</h3>${editable?`<textarea class="in" id="exDef" aria-label="Définition">${esc(d.def)}</textarea>`:`<p>${esc(d.def)}</p>`}${d.ex?`<p class="sm mut"><b>Exemple.</b> ${esc(d.ex)}</p>`:""}</div>`}
+const KW={arme:["arme","militaire","armee","missile","drone","frappe","front","offensive","otan","defense","guerre","munition","troupe","naval","nucleaire","dissuasion"],eco:["commerce","commercial","export","import","excedent","deficit","tarif","douane","prix","marche","industrie","investissement","energie","gaz","petrole","metaux","terres rares","cobalt","dollar","monnaie","banque","croissance","pib","subvention","surcapacite","chaine"],jur:["loi","droit","sanction","reglement","directive","tribunal","juridique","extraterritorial","traite","accord","convention","commission","conseil","parlement","cour","ofac","proces","contentieux"],info:["information","desinformation","influence","propagande","recit","narratif","opinion","media","manipulation","perception","cognitif","ingerence","viginum","faux"],cyber:["cyber","piratage","hacker","ransomware","logiciel","donnees","serveur","cloud","rancon","malveillant","numerique"],norm:["norme","standard","technologie","semi conducteur","puce","ia","intelligence artificielle","5g","brevet","espace","satellite","quantique"],hyb:["hybride","zone grise","proxy","procuration","sabotage","milice","clandestin"],methode:["analyse","renseignement","veille","source","cotation","hypothese","signal","osint","methode","biais"],pensee:["theorie","doctrine","ecole","auteur","pensee","penseur","philosophe","economiste"]};
+function guessTheme(txt){const t=" "+norm(txt)+" ";let best="eco",sc=0;for(const[k,ws]of Object.entries(KW)){const v=ws.reduce((a,w)=>a+(t.includes(" "+w)?1:0),0);if(v>sc){sc=v;best=k}}return best}
+function lexicon(){const L=[];BRIEFS.forEach(B=>{const{all}=shape(B);(B.lexique||[]).concat(...all.map(x=>x.a.lexique||[]),...all.map(x=>x.a.notions||[]),B.notions||[]).forEach(e=>{if(e&&e.terme&&e.def)L.push(e)})});return L}
+function lexHit(term){const t=norm(term);if(!t)return null;const L=lexicon();
+  const e=L.find(e=>norm(e.terme)===t||(e.alias||[]).some(a=>norm(a)===t))||L.find(e=>{const k=norm(e.terme);return k.length>3&&(t.includes(k)||(k.includes(t)&&t.length>=k.length*.6))})||L.find(e=>lev(norm(e.terme),t)<=Math.floor(t.length/6));
+  if(e)return{terme:String(e.terme),def:String(e.def),ex:String(e.exemple||""),theme:THEMES[e.theme]?e.theme:THEMES[e.nat]?e.nat:guessTheme(e.terme+" "+e.def),alias:Array.isArray(e.alias)?e.alias:[],src:"lexique"};
+  return S.lex[t]||null}
+async function explain(term,ctx){term=String(term||"").trim();if(!term)return;
+  const lx=!findNotion(term)&&lexHit(term);if(lx){showDef(lx,term,ctx);return}
+  const hit=findNotion(term);
+  if(hit){const [id,n]=hit;exOpen(`<div class="exH"><h3>Notion</h3><button id="exX" aria-label="Fermer">×</button></div>${defCard(n,{existing:true})}<button class="sec2" id="exMore">Demander une explication plus complète à Claude</button>`);
+    $("#exX").onclick=exClose;$("#exMore").onclick=()=>fetchShow(term,ctx,true);return}
+  fetchShow(term,ctx,false)}
+let SPC;async function canAsk(){if(SPC!==undefined)return SPC;SPC=!!(await getSample());return SPC}
+function manual(term,ctx,msg){const q=`Explique-moi la notion « ${term} »${ctx?` dans ce contexte : « ${ctx} »`:""}, en 3 phrases, niveau master en intelligence économique, avec un exemple.`,g=guessTheme(term+" "+(ctx||""));
+  exOpen(`<div class="exH"><h3>${term?`« ${esc(term)} »`:"Ma notion"}</h3><button id="exX" aria-label="Fermer">×</button></div>${msg?`<p class="err">${esc(msg)}</p>`:""}
+  ${term?`<div class="def"><p>Ce mot n'est pas encore dans le lexique de ta veille.</p><a class="pri" href="https://claude.ai/new?q=${encodeURIComponent(q)}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none">${ico("bulb")} Demander à Claude</a><p class="hint">Claude s'ouvre avec la question déjà posée. Colle ensuite sa définition ci-dessous.</p></div>`:""}
+  <input class="in" id="mT" value="${esc(term)}" placeholder="La notion" aria-label="Notion"><textarea class="in" id="mD" placeholder="Sa définition" aria-label="Définition"></textarea>
+  <b style="font-size:15px">Thème</b>${themeChips(g,g)}<p class="hint">Thème suggéré d'après les mots ; il s'ajuste quand tu écris la définition.</p><button class="pri" id="mAdd">${ico("plus")} Ajouter à mes notions</button>`);
+  $("#exX").onclick=exClose;let th=g,touched=false;const setTh=k=>{th=k;$("#thC").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.th===k))};
+  $("#thC").onclick=e=>{const b=e.target.closest("[data-th]");if(b){touched=true;setTh(b.dataset.th)}};
+  $("#mD").oninput=$("#mT").oninput=()=>{if(!touched)setTh(guessTheme($("#mT").value+" "+$("#mD").value))};
+  $("#mAdd").onclick=()=>{const t=$("#mT").value.trim(),d=$("#mD").value.trim();if(!t||!d){(t?$("#mD"):$("#mT")).focus();return}const id=nid(t);S.notions[id]={terme:t,def:d,ex:"",theme:th,alias:[],date:TODAY(),src:"ajout",b:0,due:add(TODAY(),1)};S.removed=(S.removed||[]).filter(x=>x!==id);gain(3);save();renderAll();
+    exOpen(`<div class="exH"><h3>Ajoutée</h3><button id="exX" aria-label="Fermer">×</button></div><p><b>${esc(t)}</b> rejoint le thème <b style="color:${THEMES[th][1]}">${esc(THEMES[th][0])}</b>.</p><button class="pri" id="exOk">Continuer</button>`);$("#exX").onclick=exClose;$("#exOk").onclick=exClose};if(!term)$("#mT").focus()}
+async function fetchShow(term,ctx,force){const key=norm(term);
+  if(!(await canAsk())){manual(term,ctx,"");return}
+  exOpen(`<div class="exH"><h3>« ${esc(term)} »</h3><button id="exX" aria-label="Fermer">×</button></div><div class="load">Claude rédige la définition…</div>`);$("#exX").onclick=exClose;
+  let d=!force&&S.lex[key];
+  if(!d){try{d=await askClaude(term,ctx);S.lex[key]=d;save()}catch(e){manual(term,ctx,e&&e.code==="rate_limited"?"Trop de demandes d'un coup, réessaie dans une minute.":"");return}}
+  showDef(d,term,ctx)}
+function showDef(d,term,ctx){
+  const has=findNotion(d.terme)||findNotion(term);
+  exOpen(`<div class="exH"><h3>Notion</h3><button id="exX" aria-label="Fermer">×</button></div>${defCard(d,{editable:!has})}
+  ${has?`<p class="sm mut">Déjà dans tes notions.</p>`:`<b style="font-size:15px">Ajouter à mes révisions, dans le thème :</b>${themeChips(d.theme,d.theme)}${d.raison?`<p class="hint">${esc(d.raison)}</p>`:""}<button class="pri" id="exAdd">${ico("plus")} Ajouter à mes notions</button>`}`);
+  $("#exX").onclick=exClose;if(d.src==="lexique"&&!has){const m=document.createElement("button");m.className="sec2";m.textContent="Pas clair ? Demander à Claude";m.onclick=()=>fetchShow(term,ctx,true);exB.appendChild(m)}if(has)return;
+  let th=d.theme;$("#thC").onclick=e=>{const b=e.target.closest("[data-th]");if(!b)return;th=b.dataset.th;$("#thC").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
+  $("#exAdd").onclick=()=>{const id=nid(d.terme);S.notions[id]={terme:d.terme,def:$("#exDef").value.trim()||d.def,ex:d.ex,theme:th,alias:d.alias,date:TODAY(),src:"ajout",b:0,due:add(TODAY(),1)};S.removed=(S.removed||[]).filter(x=>x!==id);gain(3);save();renderAll();
+    exOpen(`<div class="exH"><h3>Ajoutée</h3><button id="exX" aria-label="Fermer">×</button></div><p><b>${esc(d.terme)}</b> rejoint le thème <b style="color:${THEMES[th][1]}">${esc(THEMES[th][0])}</b>. Elle reviendra dans tes révisions dès demain.</p><button class="pri" id="exOk">Continuer</button>`);$("#exX").onclick=exClose;$("#exOk").onclick=exClose}}
+
+/* recherche globale */
+function openSearch(){exOpen(`<div class="exH"><h3>Chercher, expliquer, ajouter</h3><button id="exX" aria-label="Fermer">×</button></div>
+  <input class="in" id="gq" type="search" placeholder="Une notion, un sigle, un acteur…" autocomplete="off" aria-label="Notion à chercher">
+  <div class="res" id="gRes"></div><button class="pri" id="gAsk" disabled>${ico("bulb")} Expliquer</button><button class="sec2" id="gOwn">${ico("plus")} Ajouter ma propre notion</button><p class="hint">Cherche d'abord dans tes notions et dans le lexique de tes veilles, puis demande à Claude.</p>`);$("#gOwn").onclick=()=>manual("","","");
+  $("#exX").onclick=exClose;const q=$("#gq");q.focus();
+  const upd=()=>{const t=norm(q.value);$("#gAsk").disabled=!t;$("#gAsk").innerHTML=`${ico("bulb")} ${t?`Expliquer « ${esc(q.value.trim())} »`:"Expliquer"}`;
+    const L=t?Object.entries(S.notions).filter(([,n])=>norm(n.terme+" "+(n.alias||[]).join(" ")+" "+n.def).includes(t)).slice(0,6):[];
+    $("#gRes").innerHTML=L.map(([id,n])=>`<button data-gn="${esc(n.terme)}"><b>${esc(n.terme)}</b><br><span class="sm mut">${esc(THEMES[themeOf(n)][0])}</span></button>`).join("")};
+  q.oninput=upd;q.onkeydown=e=>{if(e.key==="Enter"&&q.value.trim())explain(q.value,"")};
+  $("#gAsk").onclick=()=>{if(q.value.trim())explain(q.value.trim(),"")};
+  $("#gRes").onclick=e=>{const b=e.target.closest("[data-gn]");if(b)explain(b.dataset.gn,"")}}
+$("#sBtn").onclick=openSearch;
+
+/* au moins 5 questions par lecture : on complète avec les notions, la nature, le courant et la cotation */
+function topUp(B,x){const a=x.a,qs=(a.quiz||[]).filter(q=>q&&q.q).slice();if(!qs.length||qs.length>=5)return qs;
+  const pool=Object.values(S.notions).map(n=>n.terme),others=t=>shuf(pool.filter(p=>norm(p)!==norm(t))).slice(0,3);
+  (a.notions||[]).forEach(n=>{if(qs.length>=5||!n||!n.terme||!n.def)return;const o=others(n.terme);if(o.length>=2)qs.push({_auto:1,type:"qcm",q:`Quelle notion de cette lecture correspond à : « ${n.def} »`,choix:[n.terme,...o],bonne:0,explication:n.exemple||""});else qs.push({_auto:1,type:"court",q:`Quelle notion de cette lecture correspond à : « ${n.def} »`,reponses:[n.terme,...(n.alias||[])],explication:n.exemple||""})});
+  if(qs.length<5&&NAT[a.nat])qs.push({_auto:1,type:"qcm",q:"Quelle nature de conflit cette lecture illustre-t-elle d'abord ?",choix:[NAT[a.nat][0],...shuf(Object.keys(NAT).filter(k=>k!==a.nat)).slice(0,3).map(k=>NAT[k][0])],bonne:0,explication:a.pourquoi||""});
+  if(qs.length<5&&COUR[a.courant])qs.push({_auto:1,type:"qcm",q:"À quel courant de l'intelligence économique se rattache surtout cette lecture ?",choix:[COUR[a.courant],...Object.keys(COUR).filter(k=>k!==a.courant).map(k=>COUR[k])],bonne:0,explication:a.pourquoi||""});
+  const f=String(a.fiabilite||"").toUpperCase().slice(0,1),c=String(a.credibilite||"").slice(0,1);
+  if(qs.length<5&&f&&c){const alt=shuf(["A1","A2","B1","B2","B3","C2","C3"].filter(v=>v!==f+c)).slice(0,3);qs.push({_auto:1,type:"qcm",q:"Quelle cotation de l'Amirauté cette lecture a-t-elle reçue ?",choix:[f+c,...alt],bonne:0,explication:a.qualif||""})}
+  return qs.slice(0,Math.max(5,(a.quiz||[]).length))}
+
+/* ---------- quiz ---------- */
+const sh=$("#sh"),shB=$("#shB");
+function open(h){shB.innerHTML=h;sh.classList.add("on");sh.scrollTop=0;document.body.style.overflow="hidden"}
+function close(){sh.classList.remove("on");document.body.style.overflow=""}
+$("#shX").onclick=close;
+const words=t=>esc(t).split(/(\s+)/).map(w=>/\S/.test(w)?`<span class="tw">${w}</span>`:w).join("");
+const clean=w=>w.replace(/&#39;|&quot;|&amp;/g,m=>({"&#39;":"'","&quot;":'"',"&amp;":"&"})[m]).replace(/^[«»"“”(\[]+|[»"“”),.;:!?\]]+$/g,"").replace(/^(l|d|qu|n|s|c|j|m|t)['’]/i,"");
+const encF=t=>encodeURIComponent(t).replace(/-/g,"%2D").replace(/,/g,"%2C");
+function frag(t){const w=String(t).replace(/[«»“”"…]/g,"").replace(/\s+/g," ").trim().split(" ");if(!w[0])return"";return "#:~:text="+(w.length>10?encF(w.slice(0,5).join(" "))+","+encF(w.slice(-4).join(" ")):encF(w.join(" ")))}
+function proof(q){if(!q||q._auto)return"";const u=q._u,src=q.source_reponse||q._src||"l'article";
+  if(q.extrait)return `<div class="proof"><p class="kind">Dans ${q.source_reponse?esc(q.source_reponse):"l'article"}${q.ou?" · "+esc(q.ou):""}</p><blockquote>« ${words(q.extrait)} »</blockquote>${q.trad?`<p class="sm mut" style="margin:6px 0 0">${words(q.trad)}</p>`:""}${u&&!q.source_reponse?`<a href="${esc(u+frag(q.extrait))}" target="_blank" rel="noopener">Voir le passage dans l'article ${ico("ext")}</a>`:""}</div>`;
+  return u?`<div class="proof"><p class="sm mut" style="margin:0">Cette question date d'avant les extraits cités. <a href="${esc(u)}" target="_blank" rel="noopener">Relire l'article ${ico("ext")}</a></p></div>`:""}
+function runQuiz(title,qs,end,each){let i=0,s=0;const segs=$("#segs");
+  const paint=()=>{segs.innerHTML=qs.map((_,k)=>`<i class="${k<i?"d":k===i?"c":""}"></i>`).join("")};
+  const after=(ok,why,good)=>{if(ok)s++;S.qN++;if(ok)S.qOk++;if(each)each(qs[i],ok);
+    $("#fb").innerHTML=`<div class="fb ${ok?"y":"n"}"><b>${ok?"Juste.":"Pas tout à fait."}</b> ${good&&!ok?`Réponse attendue : <b>${words(good)}</b>. `:""}<span class="wz">${words(why||"")}</span></div>${ok?"":proof(qs[i])}${!ok&&qs[i].type==="court"?`<button class="sec2" id="ovr" style="margin-top:10px">Ma réponse était juste, la compter</button>`:""}<button class="wbtn" id="wb2" aria-pressed="false" style="margin-top:10px">${ico("bulb")} Un mot de la correction à éclaircir ?</button><div id="wpan2"></div><button class="pri" id="nx" style="margin-top:10px">${i+1<qs.length?"Question suivante":"Voir le résultat"}</button>`;
+    $("#nx").onclick=()=>{i++;step()};$("#wb2").onclick=()=>pickMode(qs[i].q+" "+(why||"")+" "+(qs[i].extrait||""),"wb2","wpan2");const o=$("#ovr");if(o)o.onclick=()=>{s++;S.qOk++;if(each)each(qs[i],true);o.remove();$("#fb .fb b").textContent="Compté juste."}};
+  const step=()=>{paint();shB.classList.remove("picking");if(i>=qs.length){const got=end(s,s*10);open(`<p class="kind" style="text-align:center">${esc(title)}</p><p class="big">${s}/${qs.length}</p><p class="mut" style="text-align:center;margin:0">${s===qs.length?"Sans faute. ":""}${got?`+${got} XP`:"Déjà validé : ta mémoire, elle, a gagné."}</p><button class="pri" id="qe" style="margin-top:18px">Continuer ma lecture</button>`);$("#qe").onclick=close;return}
+    const q=qs[i],t=q.type||"qcm",lab={qcm:"QCM",court:"Réponse courte",vf:"Vrai ou faux"}[t]||"QCM";let body;
+    if(t==="court")body=`<form id="cf"><input class="in" id="ca" autocomplete="off" placeholder="Ta réponse, en quelques mots"><button class="pri" style="margin-top:10px">Valider</button></form>`;
+    else if(t==="vf")body=`<div class="vf"><button class="opt" data-v="1">Vrai</button><button class="opt" data-v="0">Faux</button></div>`;
+    else body=shuf((q.choix||[]).map((c,k)=>[c,k])).map((c,n)=>`<button class="opt" data-k="${c[1]}"><span class="L">${"ABCDEF"[n]}</span><span>${esc(c[0])}</span></button>`).join("");
+    open(`<div class="qcard"><p class="kind">${esc(title)} · ${lab} · ${i+1}/${qs.length}</p><h2 class="wz">${words(q.q)}</h2>
+      <button class="wbtn" id="wb" aria-pressed="false">${ico("bulb")} Un mot à éclaircir ?</button><div id="wpan"></div></div>${body}<div id="fb"></div>`);
+    $("#wb").onclick=()=>pickMode(q.q);
+    if(t==="court"){const f=$("#cf");f.onsubmit=e=>{e.preventDefault();const v=$("#ca").value;if(!v.trim())return;$("#ca").disabled=true;f.querySelector("button").remove();const acc=q.reponses||[];after(match(v,acc),q.explication,acc[0])}}
+    else shB.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{let ok;
+      if(t==="vf"){ok=(b.dataset.v==="1")===!!q.vrai;shB.querySelectorAll(".opt").forEach(o=>{o.disabled=true;if((o.dataset.v==="1")===!!q.vrai)o.classList.add("y")})}
+      else{const g=+(q.bonne||0);ok=+b.dataset.k===g;shB.querySelectorAll(".opt").forEach(o=>{o.disabled=true;if(+o.dataset.k===g)o.classList.add("y")})}
+      if(!ok)b.classList.add("n");after(ok,q.explication,"")})};
+  function pickMode(ctx,bid="wb",pid="wpan"){const wb=$("#"+bid),on=wb.getAttribute("aria-pressed")!=="true";wb.setAttribute("aria-pressed",on);shB.classList.toggle("picking",on);
+    const [ob,op]=bid==="wb"?["wb2","wpan2"]:["wb","wpan"];if($("#"+ob)){$("#"+ob).setAttribute("aria-pressed","false");$("#"+op).innerHTML=""}
+    if(!on){shB.querySelectorAll(".tw.sel").forEach(x=>x.classList.remove("sel"));$("#"+pid).innerHTML="";return}
+    $("#"+pid).innerHTML=`<p class="hint">${bid==="wb2"?"Touche le ou les mots de la correction ou de l'extrait à expliquer, ou écris-les.":"Touche le ou les mots de la question (ou de la correction) à expliquer, ou écris-les."}</p><input class="in" id="wsel" placeholder="ex. excédent commercial" style="margin-top:8px"><button class="pri" id="wgo" style="margin-top:8px">${ico("bulb")} Expliquer</button>`;
+    const inp=$("#wsel");
+    const sync=()=>{inp.value=[...shB.querySelectorAll(".tw.sel")].map(x=>clean(x.innerHTML)).filter(Boolean).join(" ")};
+    shB.onclick=e=>{const w=e.target.closest(".tw");if(!w||!shB.classList.contains("picking"))return;w.classList.toggle("sel");sync()};
+    $("#wgo").onclick=()=>{if(inp.value.trim())explain(inp.value.trim(),ctx)};inp.onkeydown=e=>{if(e.key==="Enter"&&inp.value.trim())explain(inp.value.trim(),ctx)}}
+  shB.classList.remove("picking");step()}
+
+/* ---------- notions ---------- */
+let openTheme=null,armed=null;const INT=[1,2,4,8,16,32];
+function notionQuiz(entries,title){if(!entries.length)return;const d=TODAY();const pool=Object.entries(S.notions);
+  let pick=shuf(entries.filter(([,n])=>n.due<=d));if(pick.length<8)pick=pick.concat(shuf(entries.filter(([,n])=>n.due>d)).sort((a,b)=>a[1].b-b[1].b));pick=pick.slice(0,8);
+  const qs=pick.map(([id,n],k)=>{const others=shuf(pool.filter(([o])=>o!==id)).slice(0,3);
+    if(others.length>=2&&k%2===0)return{type:"qcm",q:`Quelle notion correspond à : « ${n.def} »`,choix:[n.terme,...others.map(o=>o[1].terme)],bonne:0,explication:n.ex,_id:id};
+    return{type:"court",q:`Quel terme désigne : « ${n.def} »`,reponses:[n.terme,...(n.alias||[])],explication:n.ex,_id:id}});
+  runQuiz(title,qs,(s,xp)=>{const x=Math.round(xp/2);gain(x);save();renderAll();return x},(q,ok)=>{const n=S.notions[q._id];if(!n)return;n.b=ok?Math.min(n.b+1,5):0;n.due=add(TODAY(),ok?INT[Math.max(n.b-1,0)]:1)})}
+function renderNotions(){const V=$("#v-notions"),all=Object.entries(S.notions),d=TODAY(),q=V.querySelector("#nq"),t=q?norm(q.value):"";
+  const ntHTML=([id,n])=>`<div class="nt"><span class="dots" title="Maîtrise ${n.b}/5">${[1,2,3,4,5].map(k=>`<i class="${k<=n.b?"f":""}"></i>`).join("")}</span> <span class="sm mut">${n.date?esc(short(n.date)):""}${n.src==="ajout"?" · ajoutée par toi":""}</span><h3>${esc(n.terme)}</h3><p>${esc(n.def)}</p>${n.ex?`<p class="sm mut">${esc(n.ex)}</p>`:""}<button class="rm" data-rm="${esc(id)}">${armed===id?"Confirmer le retrait":"Retirer"}</button></div>`;
+  if(openTheme){const T=THEMES[openTheme],L=all.filter(([,n])=>themeOf(n)===openTheme).sort((a,b)=>a[1].terme.localeCompare(b[1].terme,"fr"));
+    V.innerHTML=`<button class="back" id="nBack">${ico("back")} Tous les thèmes</button><div class="nh"><h2 style="color:${T[1]}">${esc(T[0])}</h2><button class="qall" id="nTQ" ${L.length?"":"disabled"}>Quiz de ce thème</button></div><p class="sm mut">${L.length} notion${L.length>1?"s":""} · ${L.filter(([,n])=>n.due<=d).length} à réviser aujourd'hui</p>${L.map(ntHTML).join("")||`<p class="empty">Aucune notion dans ce thème pour l'instant.</p>`}`;
+    $("#nBack").onclick=()=>{openTheme=null;renderNotions();window.scrollTo(0,0)};$("#nTQ").onclick=()=>notionQuiz(L,"Quiz · "+T[0]);return}
+  const due=all.filter(([,n])=>n.due<=d).length;
+  V.innerHTML=`<div class="nh"><div><h2>Notions</h2><p class="sm mut" style="margin:4px 0 0">${all.length} notion${all.length>1?"s":""} · ${due} à réviser aujourd'hui</p></div><div class="btns"><button class="qadd" id="nAdd">${ico("plus")} Ajouter</button><button class="qall" id="nAll" ${all.length?"":"disabled"}>Quiz général</button></div></div>
+  <input class="srch" id="nq" type="search" placeholder="Chercher dans mes notions…" aria-label="Chercher dans mes notions" value="${esc(q?q.value:"")}">
+  <div>${t?(all.filter(([,n])=>norm(n.terme+" "+n.def).includes(t)).map(ntHTML).join("")||`<p class="empty">Aucune notion ne correspond. <button class="redo" id="nAsk">Demander à Claude</button></p>`):`<div class="tiles">${Object.entries(THEMES).map(([k,T],i)=>{const L=all.filter(([,n])=>themeOf(n)===k),m=L.length?L.reduce((s,[,n])=>s+n.b,0)/(L.length*5):0;return `<button class="tile" data-t="${k}" style="--c:${T[1]};--d:${i}"><span class="n">${L.length}</span><b>${esc(T[0])}</b><span class="mb"><i style="width:${Math.round(m*100)}%"></i></span><small>${L.length?`${Math.round(m*100)} % maîtrisé`:"vide pour l'instant"}</small></button>`}).join("")}</div>`}</div>`;
+  const inp=$("#nq");inp.oninput=()=>{const pos=inp.selectionStart;renderNotions();const n2=$("#nq");n2.focus();try{n2.setSelectionRange(pos,pos)}catch(e){}};
+  $("#nAll").onclick=()=>notionQuiz(all,"Quiz général");$("#nAdd").onclick=openSearch;const na=$("#nAsk");if(na)na.onclick=()=>fetchShow(inp.value.trim(),"",false);
+  V.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{openTheme=b.dataset.t;renderNotions();window.scrollTo(0,0)})}
+$("#v-notions").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(!b)return;const id=b.dataset.rm;if(armed!==id){armed=id;renderNotions();return}delete S.notions[id];S.removed=(S.removed||[]).concat(id);armed=null;save();renderAll()});
+
+/* ---------- archives et méthode ---------- */
+/* ---------- dossiers suivis ---------- */
+let openDoss=null;
+function cotStats(){const v=Object.values(S.cot||{});if(!v.length)return null;const ex=v.filter(o=>o.m===o.r).length,fl=v.filter(o=>o.m[0]===o.r[0]).length,cr=v.filter(o=>o.m[1]===o.r[1]).length;return{n:v.length,ex:Math.round(ex/v.length*100),f:Math.round(fl/v.length*100),c:Math.round(cr/v.length*100)}}
+function dossItems(d){const out=[];BRIEFS.forEach(B=>shape(B).all.forEach(x=>{if((x.a.dossiers||[]).includes(d))out.push({B,x})}));return out}
+function renderDoss(){const V=$("#v-dossiers"),acc=S.qN?Math.round(S.qOk/S.qN*100):0,cs=cotStats();
+  const stats=`<div class="stats"><div><b>${streak()}</b><span>jours d'affilée</span></div><div><b>${Object.keys(S.done).length}</b><span>lectures validées</span></div><div><b>${cs?cs.ex+" %":"—"}</b><span>cotations identiques</span></div><div><b>${acc} %</b><span>bonnes réponses</span></div></div>`;
+  $("#mStats").innerHTML=`<div><b>${Object.keys(S.days).length}</b><span>jours de veille</span></div><div><b>${Object.keys(S.done).length}</b><span>lectures validées</span></div><div><b>${cs?cs.ex+" %":"—"}</b><span>cotations identiques à la référence</span></div><div><b>${(S.notes||[]).filter(n=>sig(n)>=1500).length}</b><span>notes d'analyse</span></div>`;
+  if(openDoss&&DOSS[openDoss]){const D=DOSS[openDoss],L=dossItems(openDoss);
+    const atlas=openDoss==="iran"?L.filter(o=>o.x.a.atlas&&o.x.a.atlas.texte):[];
+    V.innerHTML=`<button class="back" id="dB">${ico("back")} Tous les dossiers</button><div class="nh"><h2 style="color:${D[1]}">${esc(D[0])}</h2></div><p class="sm mut">${L.length} lecture${L.length>1?"s":""}, de la plus récente à la plus ancienne.</p>
+    ${atlas.length?`<div class="card2"><h3>Pour ton atlas</h3><p class="sm mut">Propositions rangées selon ta grille à six dimensions. À relire et reformuler avant de les intégrer : la veille ne touche jamais à ta fiche.</p>${atlas.map(({B,x},i)=>`<div class="atl"><b>${esc(short(B.date))} · Dimension ${esc(x.a.atlas.dimension)} : ${esc(DIMS[(+x.a.atlas.dimension||1)-1]||"")}</b><p style="margin:6px 0">${esc(x.a.atlas.texte)}</p>${x.a.atlas.sources?`<p class="sm mut" style="margin:0"><i>${esc(x.a.atlas.sources)}</i></p>`:""}<button class="cpy" data-cp="${i}">Copier</button></div>`).join("")}</div>`:""}
+    <div class="tl" style="--c:${D[1]}">${L.map(({B,x})=>{const a=x.a,u=url(a.url);return `<div class="ev"><span class="d">${esc(short(B.date))}</span><h4>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h4><p class="mut">${esc(a.resume)}</p>${a.france?`<p class="fr" style="font-size:14px"><b>Et pour la France ?</b>${esc(a.france)}</p>`:""}</div>`}).join("")||`<p class="empty">Rien encore dans ce dossier : il se remplit avec les prochaines veilles.</p>`}</div>`;
+    $("#dB").onclick=()=>{openDoss=null;renderDoss();scrollTo(0,0)};
+    V.querySelectorAll("[data-cp]").forEach(b=>b.onclick=async()=>{const o=atlas[+b.dataset.cp].x.a.atlas;try{await navigator.clipboard.writeText(o.texte+(o.sources?"\n\n"+o.sources:""));b.textContent="Copié"}catch(e){b.textContent="Copie impossible"}});return}
+  V.innerHTML=`<div class="nh"><h2>Dossiers suivis</h2></div><p class="sm mut">Les sujets que ta veille suit jour après jour, pour voir les signaux s'accumuler.</p>
+  <div class="dgrid">${Object.entries(DOSS).map(([k,D])=>{const L=dossItems(k);return `<button class="dt" data-d="${k}" style="--c:${D[1]}"><span class="n">${L.length}</span><b>${esc(D[0])}</b><small>${L.length?"dernière info : "+esc(short(L[0].B.date)):"se remplit dès la prochaine veille"}</small></button>`}).join("")}</div>
+  ${stats}${cs?`<p class="sm mut">Cotation à l'aveugle : ${cs.n} lectures cotées, fiabilité juste à ${cs.f} %, crédibilité juste à ${cs.c} %.</p>`:""}
+  <div class="nh"><h2 style="font-size:24px">Toutes les veilles</h2></div>${BRIEFS.map((B,k)=>{const{feed}=shape(B),d=feed.filter(x=>S.done[dk(B,x.k)]).length;return `<button class="arc" data-a="${k}"><span><b>${esc(long(B.date))}</b><br><span class="sm mut">${esc(String(B.edito||"").slice(0,110))}${String(B.edito||"").length>110?"…":""}</span></span><span class="sm" style="font-weight:700">${d}/${feed.length}</span></button>`}).join("")||`<p class="empty">Tes veilles s'afficheront ici.</p>`}`;
+  V.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{openDoss=b.dataset.d;renderDoss();scrollTo(0,0)});
+  V.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{cur=BRIEFS[+b.dataset.a];location.hash="jour";renderAll();scrollTo(0,0)})}
+
+/* ---------- note d'analyse hebdomadaire ---------- */
+const NF=[["titre","Titre","Une phrase qui annonce ta conclusion",0],["commanditaire","Pour qui","ex. Direction de la stratégie d'un groupe agroalimentaire français",0],["question","La question posée","La question précise à laquelle la note répond",0],["resume","Résumé pour le décideur","3 à 5 lignes : la réponse d'abord (≈ 500 signes)",1],["faits","Les faits","Ce qui est établi, daté et sourcé",1],["analyse","L'analyse","Acteurs, intérêts, leviers, rapports de force ; ce qui est sûr et ce qui est hypothèse",1],["france","Et pour la France","Ce que ça change pour l'État ou l'entreprise commanditaire",1],["reco","Recommandations","2 ou 3 actions concrètes, avec un signal à surveiller",1],["sources","Sources","Une par ligne, avec sa cotation",0]];
+const sig=n=>NF.filter(f=>f[3]).reduce((t,f)=>t+String(n[f[0]]||"").length,0);
+function noteText(n){return NF.map(([k,l])=>n[k]?`${l.toUpperCase()}\n${n[k]}`:"").filter(Boolean).join("\n\n")}
+function renderNotes(){const V=$("#v-notes"),sub=BRIEFS.find(B=>B.note_semaine&&B.note_semaine.question),wk=monday(TODAY()),done=(S.notes||[]).some(n=>n.wk===wk&&sig(n)>=1500);
+  V.innerHTML=`<div class="nh"><div><h2>Note de la semaine</h2><p class="sm mut" style="margin:4px 0 0">${done?"Note de cette semaine écrite. Bravo.":"Une note d'analyse d'une page, écrite par toi, pour un décideur français."}</p></div><button class="qall" id="nNew">${ico("plus")} Nouvelle note</button></div>
+  ${sub?`<div class="card2"><h3>Sujet proposé</h3><p><b>Pour :</b> ${esc(sub.note_semaine.commanditaire||"")}</p><p><b>Question :</b> ${esc(sub.note_semaine.question)}</p>${(sub.note_semaine.pistes||[]).length?`<ul>${sub.note_semaine.pistes.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}<button class="pri" id="nSub">Écrire sur ce sujet</button></div>`:""}
+  <div class="card2"><h3>Le format attendu</h3><p>Une page, soit <b>3 000 à 4 500 signes</b> espaces compris, sources à part. Un décideur la lit en trois minutes. En dessous de 1 500 signes c'est une brève, au-delà de 6 000 c'est déjà une étude.</p><p>Elle répond à <b>une question précise, posée par un commanditaire</b>, et donne la réponse dès le résumé. Les faits sont séparés des hypothèses, les sources cotées, et la note finit sur des recommandations et un signal à surveiller.</p><p class="sm mut">C'est le standard des notes professionnelles en intelligence économique, et non une règle officielle d'admission à l'EGE.</p></div>
+  <div class="nlist" style="margin-top:8px">${(S.notes||[]).slice().sort((a,b)=>b.id-a.id).map(n=>`<button data-n="${n.id}"><span><b>${esc(n.titre||"Note sans titre")}</b><br><span class="sm mut">${esc(short(n.date))} · ${sig(n)} signes${n.rev?` · relue : ${esc(n.rev.note)}`:""}</span></span>${ico("ext")}</button>`).join("")||`<p class="empty">Ta première note t'attend.</p>`}</div>`;
+  $("#nNew").onclick=()=>editNote(newNote({}));const ns=$("#nSub");if(ns)ns.onclick=()=>editNote(newNote({commanditaire:sub.note_semaine.commanditaire||"",question:sub.note_semaine.question}));
+  V.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{const n=S.notes.find(x=>String(x.id)===b.dataset.n);if(n)editNote(n)})}
+function newNote(o){const n=Object.assign({id:Date.now(),date:TODAY(),wk:monday(TODAY())},o);S.notes=(S.notes||[]).concat(n);save();return n}
+function editNote(n){$("#segs").innerHTML="";let armedDel=false,t;
+  open(`<div class="ed" style="display:grid;gap:12px"><p class="kind">Note d'analyse · ${esc(short(n.date))}</p><div class="meter"><div class="t"><span id="mC"></span><span class="mut">cible : 3 000 à 4 500</span></div><div class="b"><i id="mB"></i></div></div>
+  ${NF.map(([k,l,h,c])=>`<label>${esc(l)}<small>${esc(h)}</small>${k==="titre"||k==="commanditaire"?`<input class="in" data-f="${k}" value="${esc(n[k]||"")}">`:`<textarea class="in" data-f="${k}" ${k==="question"?'style="min-height:70px"':""}>${esc(n[k]||"")}</textarea>`}</label>`).join("")}
+  <div id="rv"></div><button class="pri" id="eRev">${ico("bulb")} Faire relire par Claude</button><button class="sec2" id="eCp">Copier la note</button><button class="sec2" id="eDel" style="color:var(--bad)">Supprimer</button></div>`);
+  const meter=()=>{const v=sig(n),p=Math.min(100,v/4500*100);$("#mC").textContent=v+" signes";$("#mB").style.width=p+"%";$("#mB").style.background=v>=3000&&v<=4500?"var(--ok)":v>4500?"var(--bad)":"var(--gold)"};meter();
+  if(n.rev)showRev(n.rev);
+  shB.querySelectorAll("[data-f]").forEach(el=>el.oninput=()=>{n[el.dataset.f]=el.value;meter();clearTimeout(t);t=setTimeout(()=>{save();renderNotes()},600)});
+  $("#eCp").onclick=async()=>{try{await navigator.clipboard.writeText(noteText(n));$("#eCp").textContent="Copiée"}catch(e){$("#eCp").textContent="Copie impossible"}};
+  $("#eDel").onclick=()=>{if(!armedDel){armedDel=true;$("#eDel").textContent="Confirmer la suppression";return}S.notes=S.notes.filter(x=>x!==n);save();renderNotes();close()};
+  $("#eRev").onclick=()=>reviewNote(n)}
+function showRev(r){$("#rv").innerHTML=`<div class="rev"><span class="sc">${esc(r.note)}</span><p><b>Points forts.</b> ${esc(r.forces)}</p><p><b>À corriger.</b> ${esc(r.faiblesses)}</p>${(r.conseils||[]).length?`<ul>${r.conseils.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}</div>`}
+const REVQ=n=>`Tu es un professionnel de l'intelligence économique depuis plus de quinze ans et tu recrutes pour l'École de Guerre Économique. Évalue sans complaisance cette note d'analyse d'un étudiant. Critères : réponse claire à la question du commanditaire dès le résumé, séparation des faits et des hypothèses, qualité et cotation des sources, analyse des acteurs et des rapports de force, angle France, recommandations actionnables, concision (cible 3 000 à 4 500 signes), style. Signale toute erreur factuelle.\n\n${noteText(n)}`;
+async function reviewNote(n){if(sig(n)<400){$("#rv").innerHTML=`<p class="err">Écris d'abord l'essentiel de ta note.</p>`;return}
+  if(!(await canAsk())){$("#rv").innerHTML=`<p class="err">Démonstration : la relecture par Claude est désactivée.</p>`;return;$("#rv").innerHTML=`<div class="rev"><p>Ta note et la consigne de relecture sont copiées. Claude s'ouvre : colle-les dans la conversation.</p><a class="pri" href="https://claude.ai/new" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Ouvrir Claude</a></div>`;return}
+  $("#rv").innerHTML=`<div class="load">Claude relit ta note…</div>`;const s=await getSample();
+  const pr=REVQ(n)+`\n\nRéponds uniquement en JSON : {"note":"x/20","forces":"2 phrases","faiblesses":"2 phrases","conseils":["3 conseils concrets"]}`;
+  try{let r;try{r=await s.json(pr,{modelTier:"default"})}catch(e){if(e&&e.code&&e.code!=="invalid_json")throw e;const t=await s(pr,{modelTier:"default"});r=JSON.parse(t.text.replace(/^[^{]*/,"").replace(/[^}]*$/,""))}
+    n.rev={note:String(r.note||""),forces:String(r.forces||""),faiblesses:String(r.faiblesses||""),conseils:Array.isArray(r.conseils)?r.conseils.map(String):[]};gain(15);save();renderNotes();showRev(n.rev)}
+  catch(e){$("#rv").innerHTML=`<p class="err">${e&&e.code==="rate_limited"?"Trop de demandes, réessaie dans une minute.":"Relecture impossible pour le moment."}</p>`}}
+const monday=s=>{const d=pd(s),k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);return fmt(d)};
+
+function renderAll(){renderJour();renderNotions();renderDoss();renderNotes()}
+const VIEWS=["jour","dossiers","notes","notions","methode"];
+function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:"jour";VIEWS.forEach(x=>$("#v-"+x).classList.toggle("on",x===v));if(v==="dossiers")renderDoss();if(v==="notes")renderNotes();document.querySelectorAll("nav.nav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);renderAll();route();
+
+(async()=>{try{const r=await fetch("briefs.json");BRIEFS=(await r.json()).filter(b=>b&&b.date);BRIEFS.forEach(absorb);cur=BRIEFS[0]||null}catch(e){}renderAll()})();
+}
+</script>
+<script>if(false&&"serviceWorker" in navigator&&!(window.claude&&window.claude.use)&&location.protocol==="https:")addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+</body>
+</html>
