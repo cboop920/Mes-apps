@@ -1,0 +1,1856 @@
+{
+ "date": "2026-12-16",
+ "edito": "Le fil rouge du jour : celui qui tient l'accès tient l'autre. Paris décide qui doit protéger ses réseaux, Meta décidait qui pouvait vérifier sa publicité, Bruxelles veut décider où partent nos déchets stratégiques, et Pékin raconte le premier ce que Washington lui aurait promis. Pour chaque texte, pose-toi deux questions : qui ouvre ou ferme la porte, et qui parle en son nom ?",
+ "lectures": [
+  {
+   "titre": "Loi Résilience : le Parlement adopte définitivement NIS 2, des milliers d'entités passent sous l'œil de l'ANSSI",
+   "source": "Solutions Numériques & Cybersécurité",
+   "url": "https://www.solutions-numeriques.com/nis2-la-loi-resilience-definitivement-adoptee-15-000-organisations-concernees/",
+   "date_evt": "2026-12-15",
+   "date_pub": "15 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en français",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Presse professionnelle spécialisée ; le vote est confirmé par le scrutin public n° 263 du Sénat et par la Banque des Territoires. Le nombre d'entités reste une estimation et diverge selon les sources : environ 15 000 ici, plus de 18 000 pour la Banque des Territoires.",
+   "recoupe": [
+    {
+     "source": "Sénat, scrutin public n° 263 du 15 décembre 2026",
+     "url": "https://www.senat.fr/scrutin-public/2026/scr2026-263.html"
+    },
+    {
+     "source": "Banque des Territoires (Localtis)",
+     "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
+    },
+    {
+     "source": "IT for Business, analyse article par article",
+     "url": "https://www.itforbusiness.fr/loi-resilience-nis-2-adopte-ce-qui-sapplique-111195"
+    }
+   ],
+   "resume": "Le 15 décembre, le Sénat a définitivement adopté, par 342 voix contre une, la loi qui transpose les directives NIS 2 et REC et le volet DORA, plus de deux ans après l'échéance européenne. La cybersécurité cesse d'être l'affaire de quelque 500 opérateurs pour devenir une obligation légale, sanctionnée, dans 18 secteurs de l'économie.",
+   "pourquoi": "C'est le texte que le SGDSN attendait : il fixe qui doit se protéger en France, et à quel prix. Les autres lectures du jour racontent des annonces ; celle-ci change le droit, et pour longtemps.",
+   "regard": "Le vote n'est pas la fin de la bataille : un sénateur a compté 36 renvois à des décrets, et c'est là que se fixeront le périmètre réel et le calendrier, loin des caméras. Note aussi ce qui a disparu en commission mixte : l'interdiction d'affaiblir le chiffrement des messageries. Lis toujours un texte par ce qu'on en a retiré.",
+   "france": "Une entreprise d'un secteur visé peut être concernée dès 50 salariés, sous-traitance comprise : les donneurs d'ordre vont répercuter leurs exigences sur leurs fournisseurs. L'amende peut atteindre 10 millions d'euros ou 2 % du chiffre d'affaires mondial, tandis que l'État et les collectivités échappent à la sanction financière.",
+   "acteurs": [
+    {
+     "acteur": "ANSSI",
+     "veut": "Étendre son autorité à tout le tissu économique, avec un contrôle qui monte en charge progressivement pour ne pas braquer les assujettis."
+    },
+    {
+     "acteur": "Commission européenne",
+     "veut": "Obtenir enfin la transposition, après avoir saisi la Cour de justice en juillet 2026."
+    },
+    {
+     "acteur": "Ministère de l'Intérieur et services de renseignement",
+     "veut": "Éviter qu'une protection trop large du chiffrement ne gêne leurs techniques d'enquête."
+    },
+    {
+     "acteur": "Entreprises et collectivités",
+     "veut": "Gagner du temps et limiter le coût de la mise en conformité au moment des décrets."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien de sénateurs ont voté contre le texte ?",
+     "reponses": [
+      "un",
+      "1",
+      "une voix",
+      "un seul"
+     ],
+     "explication": "342 voix contre une : le consensus est presque total sur le principe, les désaccords sont renvoyés aux décrets.",
+     "extrait": "par 342 voix contre une",
+     "ou": "Section « C'est définitivement adopté », 1er paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "À partir de quelle taille une entreprise d'un secteur visé est-elle concernée ?",
+     "choix": [
+      "50 salariés",
+      "10 salariés",
+      "500 salariés",
+      "1 000 salariés"
+     ],
+     "bonne": 0,
+     "explication": "Le seuil descend jusqu'à l'entreprise moyenne ; le chiffre d'affaires compte aussi.",
+     "extrait": "une entreprise est concernée dès 50 salariés",
+     "ou": "Section « 24 heures pour donner l'alerte », 1er paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Sous quel délai un incident important doit-il être signalé une première fois à l'ANSSI ?",
+     "choix": [
+      "24 heures",
+      "72 heures",
+      "Une semaine",
+      "Un mois"
+     ],
+     "bonne": 0,
+     "explication": "Alerte en 24 heures, puis notification intermédiaire à 72 heures et rapport final : l'État veut voir l'attaque pendant qu'elle se déroule.",
+     "extrait": "Un incident important devra être signalé à l’ANSSI sous 24 heures après sa découverte",
+     "ou": "Section « 24 heures pour donner l'alerte », 2e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "La France a transposé NIS 2 dans les délais prévus par l'Union européenne.",
+     "vrai": false,
+     "explication": "L'échéance était le 17 octobre 2024 : le retard dépasse deux ans et a valu à Paris une saisine de la Cour de justice.",
+     "extrait": "La France devait transposer NIS 2 avant le 17 octobre 2024.",
+     "ou": "Section « Un long chemin vers le vote », 1er paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Que visait l'article 16 bis, supprimé du texte final ?",
+     "choix": [
+      "Interdire d'affaiblir le chiffrement des messageries",
+      "Créer une taxe sur les rançons",
+      "Obliger à héberger les données en France",
+      "Fusionner l'ANSSI et la DGSI"
+     ],
+     "bonne": 0,
+     "explication": "Sa suppression laisse ouverte la question des portes dérobées : c'est le point politique le plus sensible du texte.",
+     "extrait": "la suppression de l’article 16 bis, qui visait à interdire d’affaiblir le chiffrement des messageries",
+     "ou": "Section « Un long chemin vers le vote », 2e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi un responsable de la sûreté doit-il suivre ce dossier après le vote ?",
+     "choix": [
+      "Parce que les mesures précises dépendent de décrets encore à prendre",
+      "Parce que l'Assemblée doit revoter le texte",
+      "Parce que la loi ne vise que les administrations",
+      "Parce que les contrôles commencent dès le lendemain"
+     ],
+     "bonne": 0,
+     "explication": "La loi pose le cadre ; les décrets fixent le contenu. C'est donc maintenant que l'influence des filières s'exerce.",
+     "extrait": "Après la promulgation, les décrets préciseront les mesures, et les contrôles monteront en charge sur deux ans.",
+     "ou": "Section « Un long chemin vers le vote », 3e paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Entité essentielle et entité importante",
+     "alias": [
+      "entite essentielle",
+      "entite importante"
+     ],
+     "def": "Deux catégories créées par NIS 2 : elles partagent des obligations de cybersécurité, mais la première, plus grande ou plus critique, encourt des sanctions plus lourdes.",
+     "exemple": "10 millions d'euros ou 2 % du chiffre d'affaires mondial pour une entité essentielle, 7 millions ou 1,4 % pour une entité importante.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Surtransposition et renvoi au décret",
+     "alias": [
+      "renvoi au decret",
+      "surtransposition"
+     ],
+     "def": "Une directive laisse à l'État une marge : il peut aller au-delà (surtransposition) ou reporter les détails à des décrets. Dans les deux cas, l'influence se joue dans les textes d'application.",
+     "exemple": "Les mesures de sécurité de la loi Résilience seront précisées par décret, après le vote.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "NIS 2",
+     "alias": [
+      "nis2",
+      "nis 2"
+     ],
+     "def": "Directive européenne de 2022 qui impose un niveau commun de cybersécurité à de nombreux secteurs. Elle succède à une première directive au champ bien plus étroit.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "ANSSI",
+     "alias": [
+      "anssi"
+     ],
+     "def": "Agence nationale de la sécurité des systèmes d'information, rattachée au SGDSN : autorité nationale de cybersécurité et de cyberdéfense.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "REC",
+     "alias": [
+      "directive rec"
+     ],
+     "def": "Directive européenne de 2022 sur la résilience des entités critiques, centrée sur la continuité des services essentiels face à tous les risques.",
+     "theme": "jur"
+    },
+    {
+     "terme": "DORA",
+     "alias": [
+      "dora"
+     ],
+     "def": "Cadre européen sur la résilience numérique du secteur financier : banques, assurances et leurs prestataires.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Commission mixte paritaire",
+     "alias": [
+      "cmp"
+     ],
+     "def": "Sept députés et sept sénateurs chargés de trouver un texte commun quand les deux chambres sont en désaccord.",
+     "theme": "jur"
+    },
+    {
+     "terme": "SGDSN",
+     "alias": [
+      "sgdsn"
+     ],
+     "def": "Secrétariat général de la défense et de la sécurité nationale, service du Premier ministre qui coordonne la sécurité de l'État.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Porte dérobée",
+     "alias": [
+      "backdoor",
+      "portes derobees"
+     ],
+     "def": "Accès caché à un système ou à un chiffrement, qui peut servir aux autorités mais aussi à un attaquant.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Promulgation",
+     "alias": [
+      "promulguer"
+     ],
+     "def": "Acte par lequel le président de la République rend la loi exécutoire, dans les quinze jours sauf saisine du Conseil constitutionnel.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Meta condamné à 275 millions d'euros pour avoir fermé sa porte à Adloox, un vérificateur publicitaire français",
+   "source": "Silicon.fr",
+   "url": "https://www.silicon.fr/business-1367/l-autorite-de-la-concurrence-inflige-275-millions-e-a-meta-231171",
+   "date_evt": "2026-12-15",
+   "date_pub": "15 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en français",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "jur",
+   "zone": "France et États-Unis",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média professionnel établi, qui s'appuie sur la décision 26-D-11 de l'Autorité de la concurrence ; le montant, la durée et la plaignante sont confirmés par plusieurs titres. La sanction est un fait ; la qualification d'abus peut encore être contestée en appel, et le communiqué de l'Autorité n'a pas pu être relu directement.",
+   "recoupe": [
+    {
+     "source": "Économie Matin",
+     "url": "https://www.economiematin.fr/meta-amende-275-millions-adloox-publicite"
+    },
+    {
+     "source": "Presse-citron",
+     "url": "https://www.presse-citron.net/particuliere-gravite-pourquoi-la-france-condamne-meta-a-une-amende-de-275-millions-deuros/"
+    },
+    {
+     "source": "Upside, mise en perspective financière",
+     "url": "https://www.upside24.com/articles/meta-amende-275-millions-autorite-concurrence-adloox"
+    }
+   ],
+   "resume": "L'Autorité de la concurrence sanctionne Meta pour avoir verrouillé l'accès à la vérification publicitaire sur Facebook et Instagram, au détriment d'Adloox, exclu d'octobre 2016 à août 2022. L'affaire montre comment une plateforme peut affaiblir un fournisseur européen sans le racheter ni l'attaquer, simplement en ne lui ouvrant pas ses données.",
+   "pourquoi": "C'est un cas d'école de guerre économique : une grande plateforme, une petite entreprise française, et un courriel interne où l'on mesure d'avance que le refus risque de la tuer. Place-la juste après la loi, car elle montre à la fois la force du droit et sa lenteur.",
+   "regard": "Regarde le calendrier plutôt que le montant : exclusion dès 2016, plainte en 2022, sanction fin 2026. Entre-temps Adloox a licencié, puis a été reprise en juin 2026 par Peer39 ; l'amende ira à l'État, pas à elle. Le droit a donné raison à une entreprise qui n'est plus indépendante, et l'équivalent de moins de onze heures de ventes ne dissuadera guère Meta.",
+   "france": "Pour les annonceurs français, l'enjeu est de pouvoir contrôler un budget publicitaire sans s'en remettre au vendeur de l'espace. Pour une PME technologique, la leçon est de garder les preuves du refus d'accès et de demander vite des mesures conservatoires ; Adloox peut désormais s'appuyer sur la décision pour réclamer réparation devant un juge.",
+   "acteurs": [
+    {
+     "acteur": "Autorité de la concurrence",
+     "veut": "Faire jurisprudence sur l'accès aux données des plateformes et prouver qu'elle agit sans attendre Bruxelles."
+    },
+    {
+     "acteur": "Meta",
+     "veut": "Garder la main sur la mesure de sa propre publicité et éviter qu'un précédent français ne s'étende."
+    },
+    {
+     "acteur": "Adloox, devenue P39 France",
+     "veut": "Faire reconnaître le préjudice et obtenir un accès durable aux données."
+    },
+    {
+     "acteur": "Grands vérificateurs américains (DoubleVerify, IAS)",
+     "veut": "Conserver l'avance prise pendant les années où le programme fonctionnait sur invitation."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que reproche l'Autorité de la concurrence à Meta ?",
+     "choix": [
+      "Un abus de position dominante",
+      "Une entente sur les prix avec Google",
+      "Une fraude fiscale",
+      "Un vol de brevets"
+     ],
+     "bonne": 0,
+     "explication": "Être dominant n'est pas interdit ; c'est l'usage de cette position pour évincer un acteur qui l'est.",
+     "extrait": "pour abus de position dominante",
+     "ou": "Introduction"
+    },
+    {
+     "type": "court",
+     "q": "Quelle part du marché français de la publicité affichée sur les médias sociaux Meta détient-il, au moins (en %) ?",
+     "reponses": [
+      "60",
+      "60 %",
+      "plus de 60",
+      "plus de 60 %"
+     ],
+     "explication": "Cette part fonde la position dominante, donc la responsabilité particulière de Meta.",
+     "extrait": "Meta détient plus de 60 % du marché français de la publicité en ligne affichée sur les médias sociaux",
+     "ou": "Section « Plus de 60 % de la publicité sociale en France », 1er paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment un vérificateur entrait-il dans le programme de Meta jusqu'en janvier 2023 ?",
+     "choix": [
+      "Sur invitation de Meta",
+      "Par appel d'offres public",
+      "Par agrément de l'État",
+      "Par tirage au sort"
+     ],
+     "bonne": 0,
+     "explication": "Aucun critère publié : l'accès dépendait de la volonté du propriétaire de la plateforme.",
+     "extrait": "Jusqu'en janvier 2023, Meta intégrait un vérificateur sur invitation",
+     "ou": "Section « Plus de 60 % de la publicité sociale en France », 2e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Meta a refusé d'intégrer Adloox pendant près de six ans.",
+     "vrai": true,
+     "explication": "D'octobre 2016 à août 2022 : assez pour casser la croissance d'une jeune entreprise.",
+     "extrait": "entre octobre 2016 et août 2022",
+     "ou": "Section « Plus de 60 % de la publicité sociale en France », 4e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le courriel interne de 2017 pèse-t-il si lourd ?",
+     "choix": [
+      "Il montre que Meta mesurait l'effet de son refus sur Adloox",
+      "Il prouve qu'Adloox a piraté Meta",
+      "Il propose de racheter Adloox",
+      "Il annonce la fermeture d'Instagram"
+     ],
+     "bonne": 0,
+     "explication": "Il nourrit le caractère délibéré des pratiques. En veille comme en contentieux, un document interne vaut souvent plus qu'une déclaration.",
+     "extrait": "cela risque de tuer leur activité",
+     "ou": "Section « Plus de 60 % de la publicité sociale en France », 5e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'Autorité parle-t-elle d'une particulière gravité ?",
+     "choix": [
+      "À cause du caractère délibéré et de la durée des pratiques",
+      "À cause du nombre d'utilisateurs français",
+      "Parce que Meta est une entreprise américaine",
+      "Parce qu'Adloox travaillait pour l'État"
+     ],
+     "bonne": 0,
+     "explication": "Deux critères juridiques classiques, l'intention et la durée, et non la nationalité de l'entreprise.",
+     "extrait": "du fait de leur caractère délibéré et de leur durée",
+     "ou": "Section « Le DMA et le DSA en toile de fond », 1er paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Abus de position dominante",
+     "alias": [
+      "abus de position",
+      "position dominante"
+     ],
+     "def": "Fait, pour une entreprise qui domine un marché, d'utiliser cette puissance pour évincer ou exploiter d'autres acteurs. La domination est licite, l'abus ne l'est pas.",
+     "exemple": "Meta, avec plus de 60 % du marché, impose à Adloox un refus d'accès jugé discriminatoire.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Mesures conservatoires",
+     "alias": [
+      "mesure conservatoire",
+      "mesures d'urgence"
+     ],
+     "def": "Injonctions provisoires prononcées avant la décision finale, quand une atteinte grave et immédiate menace un marché ou une entreprise.",
+     "exemple": "Celles du 4 mai 2023 ont conduit Meta à revoir ses critères et à intégrer Adloox.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Autorité de la concurrence",
+     "alias": [
+      "autorite"
+     ],
+     "def": "Autorité administrative indépendante française qui sanctionne les ententes et les abus et contrôle les concentrations.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Vérification publicitaire",
+     "alias": [
+      "verificateur",
+      "verification"
+     ],
+     "def": "Contrôle par un tiers qu'une publicité a bien été vue par des humains, sans fraude et dans un contexte convenable.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Adloox",
+     "alias": [
+      "p39 france"
+     ],
+     "def": "Entreprise française de vérification publicitaire, plaignante dans l'affaire ; reprise en 2026 par Peer39, elle s'appelle désormais P39 France.",
+     "theme": "eco"
+    },
+    {
+     "terme": "DSA",
+     "alias": [
+      "dsa"
+     ],
+     "def": "Règlement européen sur les services numériques : il encadre la responsabilité des plateformes sur les contenus et la publicité.",
+     "theme": "norm"
+    },
+    {
+     "terme": "DMA",
+     "alias": [
+      "dma"
+     ],
+     "def": "Règlement européen sur les marchés numériques : il impose des obligations d'ouverture aux très grandes plateformes.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Publicité display",
+     "alias": [
+      "display"
+     ],
+     "def": "Publicité sous forme d'images, de bannières ou de vidéos affichées dans une page ou un fil d'actualité.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Annonceur",
+     "alias": [
+      "annonceurs"
+     ],
+     "def": "Entreprise qui achète de l'espace publicitaire pour promouvoir ses produits.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Économie circulaire : Bruxelles veut pouvoir retenir en Europe les déchets riches en matières critiques",
+   "source": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/14004/1/european-commission-focuses-on-recycling-to-secure-supplies-of-critical-raw-materials",
+   "date_evt": "2026-12-15",
+   "date_pub": "15 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Agence de presse spécialisée sur l'Union européenne ; le paquet et ses chiffres sont confirmés par la Commission. Attention, les gains annoncés sont des estimations de la Commission, et le texte n'est qu'une proposition que le Parlement et le Conseil doivent encore examiner.",
+   "recoupe": [
+    {
+     "source": "Commission européenne, 15 décembre 2026",
+     "url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en"
+    },
+    {
+     "source": "L'Appel, analyse des intérêts en présence",
+     "url": "https://www.lappelfrance.fr/2026/12/15/lunion-europeenne-renforce-son-controle-sur-le-marche-des-dechets-et-prepare-la-regulation-des-exportations-de-ferraille/"
+    }
+   ],
+   "resume": "La Commission a présenté le 15 décembre un paquet sur l'économie circulaire qui lui permettrait de restreindre l'exportation de déchets contenant des matières premières critiques, et qui vise la récupération de 280 000 tonnes par an. Derrière le langage écologique, Bruxelles traite le déchet comme un stock stratégique.",
+   "pourquoi": "Après la loi et le juge, voici la matière : l'Europe n'a guère de mines, mais elle a des déchets, et elle les laisse partir. C'est un instrument de sécurité économique déguisé en texte vert, et Paris l'a poussé.",
+   "regard": "Cherche qui tient le robinet : sidérurgistes et producteurs d'aluminium réclament des contrôles stricts, dix recycleurs s'y opposent, car une restriction à l'export fait baisser le prix de leur ferraille. La France et l'Italie avaient déposé une proposition commune le 3 décembre. Derrière chaque « souveraineté », demande-toi qui paie la matière moins cher.",
+   "france": "Le texte reprend une demande franco-italienne sur la ferraille, les aimants permanents et les matières critiques. Les aciéristes installés en France y gagneraient une ferraille plus abondante ; des recycleurs et ferrailleurs comme Derichebourg ou Galloo pourraient perdre des débouchés hors d'Europe. L'effet dépendra du compromis final.",
+   "acteurs": [
+    {
+     "acteur": "Commission européenne (Stéphane Séjourné, Jessika Roswall)",
+     "veut": "Réduire la dépendance extérieure sans ouvrir de nouvelles mines, et décider elle-même des restrictions."
+    },
+    {
+     "acteur": "France et Italie",
+     "veut": "Garder en Europe la ferraille et les aimants, au bénéfice de leurs industries."
+    },
+    {
+     "acteur": "Sidérurgie et aluminium européens (EUROFER, European Aluminium)",
+     "veut": "Obtenir une matière recyclée abondante et bon marché."
+    },
+    {
+     "acteur": "Recycleurs (Galloo, Stena Recycling, EMR…)",
+     "veut": "Continuer à vendre au plus offrant, y compris hors de l'Union."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel taux de matières recyclées la Commission espère-t-elle atteindre d'ici 2030 ?",
+     "choix": [
+      "24 %, contre 12 % aujourd'hui",
+      "50 %, contre 24 % aujourd'hui",
+      "12 %, contre 6 % aujourd'hui",
+      "60 %, contre 30 % aujourd'hui"
+     ],
+     "bonne": 0,
+     "explication": "Un doublement espéré, mais sans nouvel objectif contraignant : méfie-toi de la différence entre espérer et imposer.",
+     "extrait": "It hopes to reach 24% by 2030, up from 12% at present.",
+     "ou": "4e paragraphe",
+     "trad": "Elle espère atteindre 24 % d'ici 2030, contre 12 % actuellement."
+    },
+    {
+     "type": "court",
+     "q": "Quelle part de ses matières premières critiques l'Union importe-t-elle, au moins (en %) ?",
+     "reponses": [
+      "60",
+      "60 %",
+      "plus de 60",
+      "plus de 60 %"
+     ],
+     "explication": "La dépendance monte à environ 90 % pour les terres rares : c'est le vrai moteur du texte.",
+     "extrait": "The EU imports more than 60% of the critical raw materials it needs",
+     "ou": "12e paragraphe",
+     "trad": "L'UE importe plus de 60 % des matières premières critiques dont elle a besoin"
+    },
+    {
+     "type": "vf",
+     "q": "Les restrictions à l'exportation s'appliqueraient automatiquement à tous les déchets.",
+     "vrai": false,
+     "explication": "Elles seraient ciblées et soumises à conditions, ce qui ménage l'OMC et les recycleurs.",
+     "extrait": "Export restrictions would remain targeted and conditional.",
+     "ou": "10e paragraphe",
+     "trad": "Les restrictions à l'exportation resteraient ciblées et conditionnelles."
+    },
+    {
+     "type": "qcm",
+     "q": "À quelle condition la Commission pourrait-elle restreindre ces exportations ?",
+     "choix": [
+      "Si le recyclage en Europe aide à prévenir des pénuries",
+      "Si un État membre organise un référendum",
+      "Si le prix du pétrole dépasse un seuil",
+      "Si la Chine donne son accord"
+     ],
+     "bonne": 0,
+     "explication": "Le critère est la sécurité d'approvisionnement, non l'environnement : le vocabulaire trahit l'objectif.",
+     "extrait": "if recycling it in Europe helps prevent shortages",
+     "ou": "10e paragraphe",
+     "trad": "si son recyclage en Europe aide à prévenir des pénuries"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi ne faut-il pas écrire que la mesure est en vigueur ?",
+     "choix": [
+      "Le Parlement et le Conseil doivent encore examiner les propositions",
+      "La Cour de justice l'a annulée",
+      "Elle n'existe que dans un brouillon non publié",
+      "Les États-Unis ont mis leur veto"
+     ],
+     "bonne": 0,
+     "explication": "Proposition, accord, adoption, entrée en application : situer un texte européen dans ce cycle est un réflexe d'analyste.",
+     "extrait": "The proposals must still be examined by the European Parliament and the Council of the EU.",
+     "ou": "2e paragraphe",
+     "trad": "Les propositions doivent encore être examinées par le Parlement européen et le Conseil de l'UE."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel lien ce paquet a-t-il avec la sécurité économique ?",
+     "choix": [
+      "Réduire la dépendance aux importations de matières critiques est l'une de ses priorités",
+      "Il crée une armée européenne du recyclage",
+      "Il sanctionne directement la Chine",
+      "Il interdit l'extraction minière en Europe"
+     ],
+     "bonne": 0,
+     "explication": "Le recyclage devient une source d'approvisionnement domestique, donc un amortisseur en cas d'embargo.",
+     "extrait": "reducing the EU’s dependence on imports of critical raw materials",
+     "ou": "5e paragraphe",
+     "trad": "réduire la dépendance de l'UE aux importations de matières premières critiques"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Mine urbaine",
+     "alias": [
+      "urban mining",
+      "mines urbaines"
+     ],
+     "def": "Gisement de métaux contenu dans les objets, bâtiments et déchets d'un territoire, que l'on peut exploiter par le recyclage.",
+     "exemple": "Les 700 millions de téléphones inutilisés recensés par la Commission dans les foyers européens.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Restriction à l'exportation d'intrants",
+     "alias": [
+      "restriction a l'exportation"
+     ],
+     "def": "Mesure qui retient une matière sur le territoire. Elle protège l'approvisionnement et abaisse le coût pour les transformateurs, aux dépens des vendeurs.",
+     "exemple": "Le projet de retenir en Europe les déchets riches en matières critiques, réclamé par les sidérurgistes et contesté par des recycleurs.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Matières premières critiques",
+     "alias": [
+      "matieres critiques"
+     ],
+     "def": "Matières importantes pour l'économie et dont l'approvisionnement est jugé risqué : terres rares, gallium, lithium, etc.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Terres rares",
+     "alias": [
+      "terres rares"
+     ],
+     "def": "Famille de dix-sept métaux utilisés notamment dans les aimants des moteurs, des éoliennes et des armements.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Responsabilité élargie du producteur",
+     "alias": [
+      "rep",
+      "epr"
+     ],
+     "def": "Principe qui fait payer au fabricant la fin de vie de ses produits, souvent par une contribution versée à un éco-organisme.",
+     "theme": "norm"
+    },
+    {
+     "terme": "DEEE",
+     "alias": [
+      "weee",
+      "deee"
+     ],
+     "def": "Déchets d'équipements électriques et électroniques : téléphones, ordinateurs, électroménager.",
+     "theme": "eco"
+    },
+    {
+     "terme": "EUROFER",
+     "alias": [
+      "eurofer"
+     ],
+     "def": "Association européenne de la sidérurgie, qui défend les producteurs d'acier à Bruxelles.",
+     "theme": "info"
+    },
+    {
+     "terme": "Aimant permanent",
+     "alias": [
+      "aimants permanents"
+     ],
+     "def": "Aimant puissant, souvent à base de terres rares, présent dans les moteurs électriques, les éoliennes et les missiles.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Sortie du statut de déchet",
+     "alias": [
+      "end-of-waste"
+     ],
+     "def": "Règles qui fixent quand une matière recyclée cesse d'être un déchet et peut circuler comme un produit.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Dîner Trump-Xi : Pékin annonce une coopération sur les puces, la Maison-Blanche ne confirme pas",
+   "source": "Associated Press (via The Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261216/trump-gives-xi-vip-treatment-at-g20-but-little-substance-followed-meetings",
+   "date_evt": "2026-12-15",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "norm",
+   "zone": "Amériques et Chine",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche d'une grande agence, transparente sur ses sources. Le dîner est un fait confirmé ; la promesse sur les puces ne repose que sur les médias d'État chinois, sans confirmation immédiate de Washington, d'où une cotation 2 et non 1.",
+   "recoupe": [
+    {
+     "source": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+    },
+    {
+     "source": "Chip Dispatch, analyse du compte rendu de Xinhua",
+     "url": "https://chipdispatch.com/articles/trump-tells-xi-us-open-to-exporting-more-chips-to-china"
+    }
+   ],
+   "resume": "Donald Trump et Xi Jinping ont dîné environ deux heures et demie à Doral le 15 décembre ; la télévision d'État chinoise affirme que le président américain est prêt à exporter davantage de puces vers la Chine. Aucun accord formel n'a suivi, alors que le Congrès cherche au contraire à durcir les contrôles et que la trêve commerciale expire le mois prochain.",
+   "pourquoi": "L'équilibre technologique mondial se joue là, et l'Europe n'était pas à table. Elle passe après le droit et la matière parce qu'il n'y a pour l'instant qu'une parole, et une parole rapportée par un seul camp.",
+   "regard": "Remarque qui parle, et à quel moment : Pékin publie le premier et inscrit dans le récit une promesse que Washington devra confirmer ou démentir. Le compte rendu chinois ne cite ni entreprise, ni modèle de puce, ni règle, et ne dit rien de la trêve tarifaire. Un compte rendu officiel est un acte d'influence avant d'être une information.",
+   "france": "L'impact est indirect. Les industriels européens des semi-conducteurs, dont STMicroelectronics et Soitec, vivent avec des règles américaines qu'ils ne négocient pas : une détente peut rouvrir des ventes, un durcissement du Congrès peut les fermer. Aucune entreprise française n'est citée dans l'article.",
+   "acteurs": [
+    {
+     "acteur": "Xi Jinping",
+     "veut": "Obtenir des puces et du temps, et faire acter publiquement une relation « stable » entre égaux."
+    },
+    {
+     "acteur": "Donald Trump",
+     "veut": "Afficher une relation personnelle et vendre américain, sans s'engager par écrit."
+    },
+    {
+     "acteur": "Élus du Congrès favorables à la fermeté",
+     "veut": "Inscrire les restrictions dans la loi pour que la Maison-Blanche ne puisse pas les négocier."
+    },
+    {
+     "acteur": "Nvidia",
+     "veut": "Retrouver un accès stable au marché chinois malgré les affaires de contrebande."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qui affirme que Trump est prêt à exporter davantage de puces vers la Chine ?",
+     "choix": [
+      "La télévision d'État chinoise CCTV",
+      "La Maison-Blanche",
+      "Nvidia",
+      "Le Congrès américain"
+     ],
+     "bonne": 0,
+     "explication": "La source est partie prenante : l'information est utile, mais elle sert d'abord celui qui la diffuse.",
+     "extrait": "CCTV also reported that Trump said he was willing to export more chips to China",
+     "ou": "8e paragraphe",
+     "trad": "CCTV a aussi rapporté que Trump s'était dit prêt à exporter davantage de puces vers la Chine"
+    },
+    {
+     "type": "vf",
+     "q": "La Maison-Blanche a immédiatement confirmé cette déclaration.",
+     "vrai": false,
+     "explication": "L'absence de confirmation est ici une information en soi.",
+     "extrait": "though there was no immediate confirmation from the White House.",
+     "ou": "8e paragraphe",
+     "trad": "bien qu'il n'y ait pas eu de confirmation immédiate de la Maison-Blanche."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de temps le dîner et les échanges ont-ils duré ?",
+     "choix": [
+      "Environ deux heures et demie",
+      "Trente minutes",
+      "Une heure",
+      "Cinq heures"
+     ],
+     "bonne": 0,
+     "explication": "Un long échange et très peu de résultats publiés : l'écart entre les deux est à surveiller.",
+     "extrait": "lasted about two and a half hours, according to the White House.",
+     "ou": "3e paragraphe",
+     "trad": "ont duré environ deux heures et demie, selon la Maison-Blanche."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle échéance menace la relation commerciale ?",
+     "choix": [
+      "L'expiration de la trêve commerciale le mois prochain",
+      "La fin du mandat de Xi Jinping",
+      "L'entrée de Taïwan à l'ONU",
+      "Le sommet de l'OTAN"
+     ],
+     "bonne": 0,
+     "explication": "Sa prolongation est le seul résultat concret attendu : c'est elle qu'il faut guetter.",
+     "extrait": "a possible extension of a trade truce set to expire next month",
+     "ou": "10e paragraphe",
+     "trad": "une possible prolongation d'une trêve commerciale qui doit expirer le mois prochain"
+    },
+    {
+     "type": "qcm",
+     "q": "Que gagne Pékin, selon un ancien diplomate américain, à soigner la relation personnelle avec Trump ?",
+     "choix": [
+      "Elle arrête ou adoucit des mesures dures de Washington",
+      "Elle lui garantit le contrôle de Taïwan",
+      "Elle lui permet d'acheter Nvidia",
+      "Elle supprime tous les droits de douane"
+     ],
+     "bonne": 0,
+     "explication": "L'accès au décideur devient un levier contre le reste de l'appareil d'État : c'est de l'influence au sommet.",
+     "extrait": "has stopped or softened hawkish moves by Washington",
+     "ou": "19e paragraphe",
+     "trad": "a arrêté ou adouci des mesures dures de Washington"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la promesse sur les puces reste-t-elle fragile ?",
+     "choix": [
+      "Des élus américains cherchent à limiter l'accès de la Chine aux puces avancées",
+      "La Chine refuse d'acheter des puces",
+      "Taïwan a fermé ses usines",
+      "L'Union européenne a opposé son veto"
+     ],
+     "bonne": 0,
+     "explication": "Parole présidentielle et volonté du Congrès divergent : ne confonds pas un dirigeant et un État.",
+     "extrait": "With new efforts by American lawmakers to curb",
+     "ou": "26e paragraphe",
+     "trad": "Avec de nouveaux efforts des élus américains pour limiter"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Compte rendu diplomatique",
+     "alias": [
+      "readout",
+      "compte rendu officiel"
+     ],
+     "def": "Résumé d'un entretien publié par une seule partie, qui choisit ce qu'elle montre et ce qu'elle tait. On compare toujours les deux versions.",
+     "exemple": "Pékin annonce une coopération sur les puces ; Washington ne confirme pas dans l'immédiat.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "CCTV",
+     "alias": [
+      "cctv"
+     ],
+     "def": "Télévision centrale de Chine, média d'État placé sous l'autorité du Parti communiste.",
+     "theme": "info"
+    },
+    {
+     "terme": "Trêve commerciale",
+     "alias": [
+      "treve"
+     ],
+     "def": "Suspension provisoire de droits de douane ou de restrictions entre deux pays, sans règlement du fond du différend.",
+     "theme": "eco"
+    },
+    {
+     "terme": "G20",
+     "alias": [
+      "g20"
+     ],
+     "def": "Forum des grandes économies mondiales ; le sommet de 2026 s'est tenu à Doral, près de Miami.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Nvidia",
+     "alias": [
+      "nvidia"
+     ],
+     "def": "Entreprise américaine dominante dans les processeurs graphiques utilisés pour l'intelligence artificielle.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Puces avancées",
+     "alias": [
+      "puces",
+      "semi-conducteurs"
+     ],
+     "def": "Circuits intégrés les plus performants, soumis à des contrôles américains à l'exportation vers la Chine.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Faucon",
+     "alias": [
+      "hawks",
+      "hawkish",
+      "faucons"
+     ],
+     "def": "Responsable partisan d'une ligne dure face à un adversaire.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Megaspeed",
+     "alias": [
+      "megaspeed"
+     ],
+     "def": "Société de cloud établie à Singapour, citée dans une affaire américaine de contrebande de puces Nvidia vers la Chine.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Ormuz : un méthanier qatari touché, et deux versions contradictoires de l'attaque",
+   "source": "Reuters (via Baird Maritime)",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/projectile-hits-outbound-lng-tanker-in-strait-of-hormuz-sparks-fire",
+   "date_evt": "2026-12-14",
+   "date_pub": "15 déc.",
+   "rattrapage": false,
+   "duree": "2 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche d'agence fondée sur l'autorité maritime britannique et sur l'armateur, qui confirme le choc et les dégâts. Le navire touché dans la soirée du 14 a été signalé publiquement le 15 au matin. Le rapprochement entre l'alerte britannique et ce navire est très probable, mais la dépêche ne l'écrit pas noir sur blanc. L'origine du tir n'est pas établie ; la thèse iranienne des mines reste une affirmation intéressée.",
+   "recoupe": [
+    {
+     "source": "Nakilat, communiqué de l'armateur",
+     "url": "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"
+    },
+    {
+     "source": "Tasnim (agence iranienne) : le « plan de deux jours » d'Araghtchi",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/15/3773680/fm-iran-ready-to-reopen-hormuz-if-us-honors-commitments"
+    },
+    {
+     "source": "The Defense Post : l'ordre de frapper les navires américains",
+     "url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
+    }
+   ],
+   "resume": "Le méthanier qatari Al Kharsaah a été touché dans le détroit d'Ormuz par un projectile que personne n'a identifié, avec un incendie en salle des machines mais sans blessé ; les Gardiens de la révolution parlent, eux, de mines. L'épisode survient alors que Téhéran dit avoir ordonné de briser le blocus américain et propose, le même 15 décembre, de rouvrir le détroit en deux jours sous conditions.",
+   "pourquoi": "Un méthanier du Qatar, c'est le chauffage de l'Europe en plein mois de décembre. Le sujet revient souvent, mais le fait est neuf et sérieux ; je le mets au cinquième rang parce que le marché pétrolier, lui, n'a pas paniqué ce jour-là.",
+   "regard": "Compare les mots : « projectile » chez les Britanniques, « objet » chez l'armateur, « mines » chez les Iraniens. Chacun choisit un terme qui engage une responsabilité différente, car une mine n'a pas de tireur désigné. Et le Brent a reculé d'environ 2 % le 15 décembre, à son plus bas depuis quatre mois : le marché regarde l'excédent d'offre plus que la menace.",
+   "france": "TotalEnergies est partenaire des grands projets gaziers du Qatar et a conclu un contrat de long terme pour livrer du gaz qatari en France. Chaque navire touché renchérit l'assurance et le fret ; le risque immédiat est un surcoût plutôt qu'une pénurie, tant que d'autres fournisseurs compensent.",
+   "acteurs": [
+    {
+     "acteur": "Gardiens de la révolution",
+     "veut": "Rendre le détroit coûteux pour tous sans signer les attaques, afin de peser sur la levée du blocus."
+    },
+    {
+     "acteur": "Téhéran, diplomatie (Abbas Araghtchi)",
+     "veut": "Se présenter comme celui qui offre la réouverture, à condition que Washington cède en premier."
+    },
+    {
+     "acteur": "Qatar (Nakilat)",
+     "veut": "Continuer d'exporter son gaz sans désigner de coupable."
+    },
+    {
+     "acteur": "États-Unis",
+     "veut": "Maintenir le blocus des ports iraniens tout en garantissant le passage des autres navires."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "energie"
+   ],
+   "atlas": {
+    "dimension": 5,
+    "texte": "Le détroit d'Ormuz reste à la fin de 2026 le principal levier de l'Iran dans son rapport de force avec les États-Unis, qui maintiennent un blocus naval de ses ports depuis juillet. Téhéran y combine pression et offre de négociation. D'un côté, le secrétaire du Conseil suprême de sécurité nationale a déclaré à la mi-décembre que l'armée avait reçu l'ordre de briser ce blocus, tandis qu'un méthanier qatari était touché le 14 décembre dans le détroit par un projectile non identifié, les Gardiens de la révolution invoquant pour leur part des mines navales. De l'autre, le ministre des Affaires étrangères a proposé le 15 décembre une réouverture en deux jours, à condition que Washington remplisse d'abord ses engagements. Cette ambiguïté accroît le risque supporté par les pays tiers, au premier rang desquels le Qatar, sans que la responsabilité iranienne soit établie pour chaque incident.",
+    "sources": "Reuters via Baird Maritime, 15 décembre 2026 ; Nakilat, communiqué du 14 décembre 2026 ; The Defense Post, 15 décembre 2026 ; Tasnim, 15 décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel type de navire a été touché ?",
+     "choix": [
+      "Un méthanier transportant du gaz naturel liquéfié",
+      "Un porte-conteneurs",
+      "Un destroyer américain",
+      "Un câblier"
+     ],
+     "bonne": 0,
+     "explication": "Le gaz, pas seulement le pétrole : l'Europe est directement cliente de cette route.",
+     "extrait": "An outbound liquefied natural gas tanker was struck by an unidentified projectile in the Strait of Hormuz",
+     "ou": "1er paragraphe",
+     "trad": "Un méthanier sortant a été touché par un projectile non identifié dans le détroit d'Ormuz"
+    },
+    {
+     "type": "vf",
+     "q": "L'origine du projectile a été officiellement établie.",
+     "vrai": false,
+     "explication": "L'autorité maritime britannique parle d'un projectile non identifié : n'attribue jamais plus vite que tes sources.",
+     "extrait": "was struck by an unidentified projectile",
+     "ou": "1er paragraphe",
+     "trad": "a été touché par un projectile non identifié"
+    },
+    {
+     "type": "court",
+     "q": "Près de quelle localité d'Oman l'incident s'est-il produit ?",
+     "reponses": [
+      "Khasab",
+      "khassab"
+     ],
+     "explication": "À 11 milles nautiques à l'ouest de Khasab, à l'endroit où le détroit se resserre.",
+     "extrait": "The incident occurred 11 nautical miles west of Oman's Khasab, UKMTO said",
+     "ou": "2e paragraphe",
+     "trad": "L'incident s'est produit à 11 milles nautiques à l'ouest de Khasab, à Oman, selon l'UKMTO"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui exploite le navire Al Kharsaah ?",
+     "choix": [
+      "La compagnie qatarie Nakilat",
+      "TotalEnergies",
+      "La marine iranienne",
+      "Un armateur grec"
+     ],
+     "bonne": 0,
+     "explication": "Le Qatar subit l'attaque d'un conflit auquel il n'est pas partie : c'est la logique de la pression par les tiers.",
+     "extrait": "Qatar Gas Transport Company (Nakilat) said on Tuesday that one of its vessels, Al Kharsaah, was hit",
+     "ou": "3e paragraphe",
+     "trad": "La Qatar Gas Transport Company (Nakilat) a déclaré mardi que l'un de ses navires, Al Kharsaah, avait été touché"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle version donnent les Gardiens de la révolution ?",
+     "choix": [
+      "Deux pétroliers ou méthaniers auraient heurté des mines navales",
+      "Un sous-marin américain aurait tiré",
+      "Un incendie accidentel se serait déclaré",
+      "Aucun navire n'aurait été touché"
+     ],
+     "bonne": 0,
+     "explication": "La mine dilue la responsabilité : elle frappe sans que l'on désigne un tireur.",
+     "extrait": "navy said two tankers caught fire overnight after striking naval mines",
+     "ou": "4e paragraphe",
+     "trad": "la marine des Gardiens a déclaré que deux navires-citernes avaient pris feu dans la nuit après avoir heurté des mines navales"
+    },
+    {
+     "type": "qcm",
+     "q": "Que montre la multiplication des incidents signalés par l'UKMTO ce jour-là ?",
+     "choix": [
+      "Que le risque pèse sur tout le trafic, pas sur un seul navire",
+      "Que le détroit est totalement fermé",
+      "Que seuls les navires américains sont visés",
+      "Que l'Iran a reconnu les tirs"
+     ],
+     "bonne": 0,
+     "explication": "Un autre navire a été touché et a pu continuer : le but est d'user la confiance des armateurs et des assureurs.",
+     "extrait": "In a separate report, UKMTO said a tanker transiting the Strait of Hormuz was struck",
+     "ou": "5e paragraphe",
+     "trad": "Dans un autre signalement, l'UKMTO a indiqué qu'un navire-citerne traversant le détroit d'Ormuz avait été touché"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Pression par les tiers",
+     "alias": [
+      "pression indirecte"
+     ],
+     "def": "Stratégie qui fait supporter un coût à des acteurs extérieurs au conflit pour qu'ils poussent l'adversaire à céder.",
+     "exemple": "Un navire qatari touché à Ormuz, au moment où l'Iran réclame la levée du blocus américain.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "UKMTO",
+     "alias": [
+      "ukmto"
+     ],
+     "def": "Centre de la marine britannique qui reçoit et diffuse les alertes de sécurité des navires marchands au Moyen-Orient.",
+     "theme": "arme"
+    },
+    {
+     "terme": "GNL",
+     "alias": [
+      "gnl",
+      "gaz naturel liquefie"
+     ],
+     "def": "Gaz refroidi à environ moins 160 °C pour être transporté par bateau.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Méthanier",
+     "alias": [
+      "methaniers"
+     ],
+     "def": "Navire spécialisé dans le transport de gaz naturel liquéfié.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Nakilat",
+     "alias": [
+      "nakilat"
+     ],
+     "def": "Compagnie qatarie de transport maritime de gaz, propriétaire ou copropriétaire d'une grande flotte de méthaniers.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Gardiens de la révolution",
+     "alias": [
+      "pasdarans",
+      "cgri",
+      "irgc"
+     ],
+     "def": "Force militaire idéologique iranienne, distincte de l'armée régulière, avec sa propre marine.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Blocus naval",
+     "alias": [
+      "blocus"
+     ],
+     "def": "Opération militaire qui empêche les navires d'entrer dans des ports ou d'en sortir.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Brent",
+     "alias": [
+      "brent"
+     ],
+     "def": "Pétrole de la mer du Nord dont le cours sert de référence mondiale.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Mille nautique",
+     "alias": [
+      "milles nautiques"
+     ],
+     "def": "Unité de distance en mer, soit 1 852 mètres.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Voitures de 2035 : le Parlement européen abandonne le zéro émission et récompense l'acier et l'électrique « made in Europe »",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban",
+   "date_evt": "2026-12-15",
+   "date_pub": "15 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média européen de référence ; le vote est confirmé par plusieurs titres. Le chiffre de 87,5 % mérite une précision : des médias automobiles expliquent que l'objectif voté est de 95 %, dont 7,5 points peuvent venir de l'acier bas carbone européen. Ce n'est qu'un mandat de négociation, pas encore la loi.",
+   "recoupe": [
+    {
+     "source": "Journal de l'Automobile",
+     "url": "https://journalauto.com/industrie/industrie-automobile-le-parlement-europeen-confirme-lassouplissement-des-objectifs-co2-pour-2035/"
+    },
+    {
+     "source": "L'Automobiliste, détail du calcul",
+     "url": "https://lautomobiliste.fr/16/12/2026/voitures-thermiques-2035-vote-parlement-europeen/"
+    },
+    {
+     "source": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14004/14/car-co2-emissions-european-parliament-adopts-negotiating-mandate-that-relaxes-emissions-reduction-targets"
+    }
+   ],
+   "resume": "Par 363 voix contre 189, les eurodéputés ont voté le 15 décembre un assouplissement de l'objectif qui interdisait de fait les voitures neuves thermiques en 2035. La norme environnementale devient aussi un outil industriel, avec des bonus pour l'acier européen bas carbone et des véhicules électriques produits dans l'Union.",
+   "pourquoi": "L'Europe revient sur une norme phare au moment où elle se durcit sur les matières et les dépendances : les deux votes racontent la même hésitation entre climat et industrie. Le sixième rang se justifie, car rien n'est encore négocié avec les États.",
+   "regard": "Méfie-toi du chiffre repris sans son mode de calcul : 87,5 % et 95 % décrivent le même vote, selon qu'on déduit ou non le crédit acier. L'essentiel se cache dans ces crédits, qui réintroduisent une préférence européenne au cœur d'un texte climatique. Une norme ne dit pas seulement ce qui est permis, elle désigne qui vendra.",
+   "france": "Renault et Stellantis gagnent en souplesse, et Renault pourrait profiter du bonus prévu pour les petites électriques produites en Europe. Les investissements français dans les batteries y perdent en visibilité : moins la date est ferme, plus il est difficile de rentabiliser une usine face aux constructeurs chinois.",
+   "acteurs": [
+    {
+     "acteur": "Droite européenne (PPE, Massimiliano Salini)",
+     "veut": "Défendre la neutralité technologique et l'industrie automobile traditionnelle."
+    },
+    {
+     "acteur": "Constructeurs et équipementiers",
+     "veut": "Amortir plus longtemps les moteurs thermiques et échapper aux pénalités."
+    },
+    {
+     "acteur": "Sidérurgistes européens",
+     "veut": "Faire financer l'acier bas carbone par la demande automobile."
+    },
+    {
+     "acteur": "Verts européens",
+     "veut": "Garder un cap clair vers l'électrique, qu'ils jugent seul capable de répondre à la concurrence."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien de voix a recueillies la position du Parlement ?",
+     "reponses": [
+      "363",
+      "363 voix"
+     ],
+     "explication": "363 pour, 189 contre, 102 abstentions : une majorité nette, construite au centre.",
+     "extrait": "The Parliament's position was approved with 363 votes in favour, 189 against and 102 abstentions.",
+     "ou": "4e paragraphe",
+     "trad": "La position du Parlement a été approuvée par 363 voix pour, 189 contre et 102 abstentions."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel secteur profite de crédits supplémentaires accordés aux constructeurs ?",
+     "choix": [
+      "La sidérurgie européenne bas carbone",
+      "L'industrie pétrolière",
+      "Les fabricants chinois de batteries",
+      "Le transport aérien"
+     ],
+     "bonne": 0,
+     "explication": "C'est de la politique industrielle glissée dans une norme climatique.",
+     "extrait": "introduces additional credits for manufacturers using low-carbon European steel",
+     "ou": "6e paragraphe",
+     "trad": "introduit des crédits supplémentaires pour les constructeurs utilisant de l'acier européen bas carbone"
+    },
+    {
+     "type": "vf",
+     "q": "La loi est désormais définitive et s'applique en l'état.",
+     "vrai": false,
+     "explication": "Le Parlement fixe sa position ; la négociation avec les États membres reste à mener.",
+     "extrait": "MEPs are now ready to negotiate the law's final details with EU member states",
+     "ou": "Section « EU governments also seek weaker targets »",
+     "trad": "Les eurodéputés sont désormais prêts à négocier les détails finaux de la loi avec les États membres"
+    },
+    {
+     "type": "qcm",
+     "q": "Que change le texte pour les moteurs à combustion après 2035 ?",
+     "choix": [
+      "Il maintient une souplesse au-delà de l'échéance",
+      "Il les interdit totalement dès 2030",
+      "Il les rend obligatoires",
+      "Il ne les mentionne pas"
+     ],
+     "bonne": 0,
+     "explication": "L'interdiction de fait disparaît au profit d'un objectif moins strict.",
+     "extrait": "The law opens the door to continued flexibility for combustion engine technologies",
+     "ou": "6e paragraphe",
+     "trad": "La loi ouvre la porte à une flexibilité prolongée pour les technologies de moteurs à combustion"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui prend la présidence du Conseil au 1er janvier et héritera du dossier ?",
+     "choix": [
+      "La Lituanie",
+      "La France",
+      "L'Italie",
+      "La Pologne"
+     ],
+     "bonne": 0,
+     "explication": "Savoir qui préside le Conseil, c'est savoir qui tient l'agenda de la négociation.",
+     "extrait": "the incoming Lithuanian Council Presidency",
+     "ou": "Section « EU governments also seek weaker targets »",
+     "trad": "la future présidence lituanienne du Conseil"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est l'effet attendu des crédits liés à la production en Europe ?",
+     "choix": [
+      "Inciter les constructeurs à localiser leur production dans l'Union",
+      "Réduire le prix du pétrole",
+      "Favoriser les importations chinoises",
+      "Supprimer la voiture électrique"
+     ],
+     "bonne": 0,
+     "explication": "Le bonus oriente l'investissement sans droit de douane visible : c'est un usage offensif de la norme.",
+     "extrait": "manufacturers would receive additional credits for producing electric vehicles in Europe",
+     "ou": "Section « EU governments also seek weaker targets »",
+     "trad": "les constructeurs recevraient des crédits supplémentaires pour la production de véhicules électriques en Europe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Neutralité technologique",
+     "alias": [
+      "neutralite technologique"
+     ],
+     "def": "Principe selon lequel une norme fixe un résultat à atteindre sans imposer la technologie. Il sert souvent d'argument aux filières établies.",
+     "exemple": "Le rapporteur Salini défend la place de toutes les technologies face au tout-électrique.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Préférence européenne par la norme",
+     "alias": [
+      "preference europeenne"
+     ],
+     "def": "Avantage donné à la production locale non par un droit de douane, mais par les critères d'une règle technique.",
+     "exemple": "Des crédits d'émissions pour l'acier bas carbone et les voitures électriques fabriqués en Europe.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "PPE",
+     "alias": [
+      "ppe",
+      "epp"
+     ],
+     "def": "Parti populaire européen, principal groupe de droite et de centre droit au Parlement européen.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Trilogue",
+     "alias": [
+      "trilogues"
+     ],
+     "def": "Négociation entre le Parlement, le Conseil et la Commission pour fixer le texte final d'une loi européenne.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Crédit d'émissions",
+     "alias": [
+      "credits",
+      "super credits"
+     ],
+     "def": "Bonus comptable qui aide un constructeur à atteindre son objectif moyen de CO2.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Acier bas carbone",
+     "alias": [
+      "acier vert"
+     ],
+     "def": "Acier produit avec peu d'émissions, par exemple au four électrique ou à l'hydrogène.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Présidence du Conseil",
+     "alias": [
+      "presidence tournante"
+     ],
+     "def": "Fonction exercée six mois par chaque État membre, qui organise les négociations entre gouvernements.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Carburants renouvelables",
+     "alias": [
+      "veef"
+     ],
+     "def": "Carburants issus de sources renouvelables ; le texte créerait une catégorie pour les véhicules qui n'utilisent qu'eux.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Rapporteur",
+     "alias": [
+      "rapporteur"
+     ],
+     "def": "Élu chargé de préparer la position du Parlement sur un texte et de la défendre en négociation.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Sahel : l'Union européenne contourne les juntes et mise sur la Mauritanie et le Tchad",
+   "source": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/eu-affairs/2451682/eu-launches-major-sahel-defence-initiative-to-counter-extremism-organised-crime",
+   "date_evt": "2026-12-15",
+   "date_pub": "15 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "arme",
+   "zone": "Afrique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média bruxellois reconnu, qui suit de près le communiqué du Conseil de l'UE. La création de l'initiative est un fait ; ses effectifs et son budget ne sont pas précisés, et son déploiement exige une nouvelle décision. L'idée d'un contournement des juntes est notre lecture.",
+   "recoupe": [
+    {
+     "source": "Conseil de l'UE, liste des communiqués (15 décembre)",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/"
+    },
+    {
+     "source": "Impact.sn, analyse du silence sur l'AES",
+     "url": "https://www.impact.sn/Sahel-L-UE-sur-un-cap-securitaire-le-dialogue-avec-l-AES-en-suspens_a60260.html"
+    }
+   ],
+   "resume": "Le Conseil de l'Union européenne a créé le 15 décembre l'EUSDI Sahel, une initiative civile et militaire de formation, d'équipement et de conseil en Mauritanie et au Tchad. L'Europe tente de reprendre pied dans la région par ses marges, au lendemain d'un rapprochement de défense entre l'Iran et le Mali, le Burkina Faso et le Niger.",
+   "pourquoi": "Relis-la avec celle d'hier sur Niamey : en deux jours, deux offres de sécurité rivales pour le même espace. Elle ferme la marche parce que rien n'est encore déployé.",
+   "regard": "Le signal est dans l'absence : selon la presse africaine, le Mali, le Burkina Faso et le Niger n'ont pas été évoqués en conférence de presse. Interroge aussi l'ordre des objectifs, terrorisme, trafics, puis migrations : il dit autant ce que l'Europe craint chez elle que ce que demandent ses partenaires.",
+   "france": "Paris a retiré ses troupes du Sahel puis du Tchad au début de 2025 ; un cadre européen lui permet de rester présente sans drapeau français en première ligne. Pour les entreprises de défense et de formation, il peut en sortir des marchés d'équipement, encore hypothétiques faute de budget publié.",
+   "acteurs": [
+    {
+     "acteur": "Union européenne",
+     "veut": "Rester un partenaire de sécurité au Sahel et limiter les départs migratoires."
+    },
+    {
+     "acteur": "Mauritanie et Tchad",
+     "veut": "Monnayer leur position d'interlocuteurs disponibles contre des équipements et de la formation."
+    },
+    {
+     "acteur": "Alliance des États du Sahel (Mali, Burkina Faso, Niger)",
+     "veut": "Diversifier ses appuis, de Moscou à Téhéran, sans revenir sous conditions européennes."
+    },
+    {
+     "acteur": "France",
+     "veut": "Conserver une influence par l'Europe après la fin de ses bases."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Dans quels pays l'initiative sera-t-elle mise en place ?",
+     "choix": [
+      "La Mauritanie et le Tchad",
+      "Le Mali et le Niger",
+      "Le Sénégal et le Bénin",
+      "Le Nigeria et le Cameroun"
+     ],
+     "bonne": 0,
+     "explication": "Deux pays encore ouverts à la coopération européenne, aux deux bouts du Sahel.",
+     "extrait": "a new security and defence initiative in Mauritania and Chad",
+     "ou": "1er paragraphe",
+     "trad": "une nouvelle initiative de sécurité et de défense en Mauritanie et au Tchad"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle institution l'a approuvée mardi ?",
+     "choix": [
+      "Le Conseil de l'Union européenne",
+      "Le Parlement européen",
+      "La Cour de justice",
+      "La Banque centrale européenne"
+     ],
+     "bonne": 0,
+     "explication": "La politique étrangère et de défense relève des États membres réunis au Conseil.",
+     "extrait": "was approved by the Council of the EU on Tuesday.",
+     "ou": "2e paragraphe",
+     "trad": "a été approuvée mardi par le Conseil de l'UE."
+    },
+    {
+     "type": "vf",
+     "q": "L'initiative est purement militaire.",
+     "vrai": false,
+     "explication": "Elle combine un volet civil et un volet militaire, une marque de fabrique européenne.",
+     "extrait": "the initiative would have both civilian and military",
+     "ou": "6e paragraphe",
+     "trad": "l'initiative comporterait à la fois des volets civils et militaires"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel contenu concret est prévu pour les forces partenaires ?",
+     "choix": [
+      "De la formation et de l'équipement",
+      "Des frappes aériennes européennes",
+      "Des bases permanentes de 10 000 soldats",
+      "Une monnaie commune"
+     ],
+     "bonne": 0,
+     "explication": "L'Union agit par les forces locales et non à leur place.",
+     "extrait": "EUSDI Sahel will include training and equipping security and defence forces",
+     "ou": "5e paragraphe",
+     "trad": "L'EUSDI Sahel comprendra la formation et l'équipement des forces de sécurité et de défense"
+    },
+    {
+     "type": "vf",
+     "q": "Les équipes européennes sont déjà déployées.",
+     "vrai": false,
+     "explication": "La planification continue : entre décider et déployer, il peut s'écouler des mois.",
+     "extrait": "Operational planning will continue before any deployment",
+     "ou": "7e paragraphe",
+     "trad": "La planification opérationnelle se poursuivra avant tout déploiement"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel intérêt européen direct se lit dans les objectifs ?",
+     "choix": [
+      "Prévenir l'immigration irrégulière et le trafic de migrants",
+      "Ouvrir des mines d'uranium",
+      "Créer une zone de libre-échange",
+      "Remplacer l'ONU"
+     ],
+     "bonne": 0,
+     "explication": "L'aide à la sécurité sert aussi une préoccupation intérieure : repère toujours l'intérêt du donateur.",
+     "extrait": "support efforts to prevent irregular migration and counter migrant smuggling",
+     "ou": "4e paragraphe",
+     "trad": "soutenir les efforts visant à prévenir la migration irrégulière et à lutter contre le trafic de migrants"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Politique de sécurité et de défense commune",
+     "alias": [
+      "psdc"
+     ],
+     "def": "Volet de la politique étrangère de l'Union qui permet des missions civiles et militaires, décidées par les États membres.",
+     "exemple": "L'EUSDI Sahel, créée pour la Mauritanie et le Tchad.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "EUSDI Sahel",
+     "alias": [
+      "eusdi"
+     ],
+     "def": "Initiative de sécurité et de défense de l'Union européenne en soutien aux pays du Sahel, créée en décembre 2026.",
+     "theme": "arme"
+    },
+    {
+     "terme": "AES",
+     "alias": [
+      "aes",
+      "alliance des etats du sahel"
+     ],
+     "def": "Alliance réunissant le Mali, le Burkina Faso et le Niger, dirigés par des juntes militaires.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Conseil de l'Union européenne",
+     "alias": [
+      "conseil de l'ue"
+     ],
+     "def": "Institution qui réunit les ministres des États membres et adopte les décisions de politique étrangère.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CEDEAO",
+     "alias": [
+      "cedeao",
+      "ecowas"
+     ],
+     "def": "Communauté économique des États de l'Afrique de l'Ouest, que les trois pays de l'AES ont quittée.",
+     "theme": "eco"
+    },
+    {
+     "terme": "CEEAC",
+     "alias": [
+      "ceeac",
+      "eccas"
+     ],
+     "def": "Communauté économique des États de l'Afrique centrale, dont le Tchad est membre.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Sahel",
+     "alias": [
+      "sahel"
+     ],
+     "def": "Bande semi-aride au sud du Sahara, de la Mauritanie au Tchad et au-delà.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Junte",
+     "alias": [
+      "juntes"
+     ],
+     "def": "Gouvernement formé par des militaires arrivés au pouvoir par la force.",
+     "theme": "arme"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Normal Accidents: Living with High-Risk Technologies",
+   "auteur": "Charles Perrow",
+   "annee": "1984 (édition augmentée en 1999)",
+   "type": "Livre",
+   "url": "https://people.ohio.edu/piccard/entropy/perrow.html",
+   "courant": "secu",
+   "nat": "cyber",
+   "fiabilite": "B",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Thèse d'un sociologue reconnu de Yale, donc une interprétation, cotée 3. Le lien mène à une recension universitaire détaillée ; le livre lui-même n'a pas été relu pour cette veille.",
+   "recoupe": [
+    {
+     "source": "Princeton University Press, notice de l'édition augmentée",
+     "url": "https://press.princeton.edu/isbn/9780691004129"
+    }
+   ],
+   "resume": "Perrow soutient que, dans certains systèmes à haut risque, l'accident grave est « normal », au sens d'inévitable. Deux propriétés l'expliquent : des interactions complexes, que personne ne peut toutes prévoir, et un couplage serré, qui propage la panne avant qu'on puisse réagir. Ajouter des dispositifs de sécurité peut même créer de nouvelles sources de défaillance.",
+   "pourquoi": "Il explique pourquoi la lecture n° 1 parle de résilience et non de protection : si la panne est inévitable, il faut savoir l'encaisser et la signaler vite. En copie, sers-t'en pour justifier l'alerte en 24 heures, puis nuance : une cyberattaque a un auteur, l'accident de Perrow n'en a pas.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment Perrow décrit-il un système à interactions complexes ?",
+     "choix": [
+      "Des défaillances distinctes peuvent s'y combiner de façon imprévue",
+      "Il compte beaucoup d'employés",
+      "Il est géré par plusieurs États",
+      "Il coûte cher à construire"
+     ],
+     "bonne": 0,
+     "explication": "La surprise vient de la combinaison, pas de chaque panne prise à part.",
+     "extrait": "two or more discrete failures can interact in unexpected ways",
+     "ou": "Introduction",
+     "trad": "deux défaillances distinctes ou plus peuvent interagir de manière inattendue",
+     "source_reponse": "recension universitaire mise en ligne par l'Ohio University"
+    },
+    {
+     "type": "qcm",
+     "q": "Que signifie un couplage serré ?",
+     "choix": [
+      "Les composants agissent vite et fortement les uns sur les autres",
+      "Les entreprises sont fusionnées",
+      "Les câbles sont mal isolés",
+      "Les équipes travaillent dans le même bureau"
+     ],
+     "bonne": 0,
+     "explication": "Dans un système serré, il n'y a pas de marge pour arrêter la propagation.",
+     "extrait": "The sub-components of a tightly coupled system have prompt and major impacts on each other.",
+     "ou": "Introduction",
+     "trad": "Les sous-composants d'un système fortement couplé ont des effets rapides et importants les uns sur les autres.",
+     "source_reponse": "recension universitaire mise en ligne par l'Ohio University"
+    },
+    {
+     "type": "court",
+     "q": "Combien de défaillances distinctes se sont combinées à Three Mile Island ?",
+     "reponses": [
+      "quatre",
+      "4"
+     ],
+     "explication": "Quatre pannes, toutes dans les treize premières secondes : aucun opérateur ne pouvait suivre.",
+     "extrait": "was a system accident, involving four distinct failures whose interaction was catastrophic.",
+     "ou": "Section sur Three Mile Island, 1er paragraphe",
+     "trad": "fut un accident de système, impliquant quatre défaillances distinctes dont l'interaction fut catastrophique.",
+     "source_reponse": "recension universitaire mise en ligne par l'Ohio University"
+    },
+    {
+     "type": "vf",
+     "q": "Les dispositifs de sécurité ne peuvent que réduire le risque.",
+     "vrai": false,
+     "explication": "Ils ajoutent de la complexité et peuvent tomber en panne à leur tour.",
+     "extrait": "These devices themselves become sources of failures.",
+     "ou": "Section « Complex and Linear Interactions »",
+     "trad": "Ces dispositifs deviennent eux-mêmes des sources de défaillances.",
+     "source_reponse": "recension universitaire mise en ligne par l'Ohio University"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle leçon en tirer pour une loi sur les infrastructures critiques ?",
+     "choix": [
+      "Préparer la réaction et la continuité, pas seulement la prévention",
+      "Supprimer tous les contrôles",
+      "Interdire les technologies numériques",
+      "Laisser les opérateurs improviser seuls"
+     ],
+     "bonne": 0,
+     "explication": "Si l'intervention peut aggraver la panne, il faut des procédures et des exercices préparés à l'avance.",
+     "extrait": "Tight coupling also raises the odds that operator intervention will make things worse",
+     "ou": "Introduction",
+     "trad": "Le couplage serré augmente aussi le risque que l'intervention de l'opérateur aggrave les choses",
+     "source_reponse": "recension universitaire mise en ligne par l'Ohio University"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Accident normal",
+     "alias": [
+      "accident de systeme"
+     ],
+     "def": "Accident inévitable à terme dans un système à la fois complexe et fortement couplé, selon Charles Perrow.",
+     "exemple": "Three Mile Island, où quatre défaillances se combinent en quelques secondes.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Couplage serré",
+     "alias": [
+      "couplage"
+     ],
+     "def": "Propriété d'un système où un événement en entraîne aussitôt un autre, sans délai ni marge.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Interactions complexes",
+     "alias": [
+      "complexite interactive"
+     ],
+     "def": "Liens non prévus ou difficiles à voir entre les éléments d'un système.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Three Mile Island",
+     "alias": [
+      "tmi"
+     ],
+     "def": "Centrale nucléaire de Pennsylvanie, théâtre en 1979 d'une fusion partielle du cœur.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Résilience",
+     "alias": [
+      "resilience"
+     ],
+     "def": "Capacité à absorber un choc, à continuer de fonctionner et à revenir à la normale.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Redondance",
+     "alias": [
+      "redondant"
+     ],
+     "def": "Doublement d'un équipement pour qu'un secours prenne le relais en cas de panne.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Charles Perrow",
+     "alias": [
+      "perrow"
+     ],
+     "def": "Sociologue américain des organisations (1925-2019), professeur à Yale.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "Amazon's Antitrust Paradox",
+   "auteur": "Lina M. Khan",
+   "annee": "2017",
+   "type": "Article",
+   "url": "https://www.yalelawjournal.org/note/amazons-antitrust-paradox",
+   "courant": "compet",
+   "nat": "jur",
+   "fiabilite": "B",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Revue juridique de référence, texte intégral en accès libre. C'est une thèse militante et débattue, donc cotée 3 ; le résumé et une partie du texte ont été lus pour cette veille, pas l'ensemble.",
+   "recoupe": [
+    {
+     "source": "SSRN, notice de l'article",
+     "url": "https://papers.ssrn.com/abstract=2911742"
+    }
+   ],
+   "resume": "Khan soutient que le droit américain de la concurrence, centré sur les prix payés à court terme, ne voit pas la puissance des plateformes. Amazon peut préférer la croissance au profit, contrôler une infrastructure dont dépendent ses rivaux et exploiter les données qu'elle recueille sur eux. Elle propose deux voies : revenir à une concurrence attentive aux structures, ou imposer aux plateformes des obligations de service public.",
+   "pourquoi": "C'est la théorie derrière l'affaire Meta : le propriétaire de l'infrastructure décide qui peut travailler dessus. En copie, oppose la preuve par les prix, invisible ici, à la preuve par l'accès ; ajoute que Khan a ensuite présidé la Federal Trade Commission, donc qu'une thèse peut devenir une politique.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment Khan résume-t-elle le critère dominant qu'elle critique ?",
+     "choix": [
+      "Un bien-être du consommateur réduit aux effets de prix à court terme",
+      "La protection des salariés",
+      "La défense nationale",
+      "L'égalité entre les États"
+     ],
+     "bonne": 0,
+     "explication": "Si l'on ne regarde que le prix, une plateforme gratuite ou bon marché semble toujours inoffensive.",
+     "extrait": "defined as short-term price effects",
+     "ou": "Résumé, 2e paragraphe",
+     "trad": "défini comme les effets de prix à court terme",
+     "source_reponse": "article original de Lina Khan, Yale Law Journal"
+    },
+    {
+     "type": "qcm",
+     "q": "Que contrôlent les plateformes intégrées, selon elle ?",
+     "choix": [
+      "L'infrastructure dont dépendent leurs rivaux",
+      "Les tribunaux",
+      "La monnaie",
+      "Les frontières"
+     ],
+     "bonne": 0,
+     "explication": "C'est le cœur du pouvoir de plateforme, et exactement la position de Meta face à Adloox.",
+     "extrait": "control the essential infrastructure on which their rivals depend",
+     "ou": "Résumé, 2e paragraphe",
+     "trad": "contrôler l'infrastructure essentielle dont dépendent leurs rivaux",
+     "source_reponse": "article original de Lina Khan, Yale Law Journal"
+    },
+    {
+     "type": "vf",
+     "q": "Khan juge les prix prédateurs irrationnels pour une plateforme.",
+     "vrai": false,
+     "explication": "Elle soutient l'inverse : quand les investisseurs récompensent la croissance, vendre à perte devient logique.",
+     "extrait": "predatory pricing becomes highly rational",
+     "ou": "Résumé, 2e paragraphe",
+     "trad": "la prédation par les prix devient hautement rationnelle",
+     "source_reponse": "article original de Lina Khan, Yale Law Journal"
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi servent les données recueillies sur les entreprises clientes ?",
+     "choix": [
+      "À les affaiblir en tant que concurrentes",
+      "À calculer leurs impôts",
+      "À les protéger des pirates",
+      "À financer la recherche publique"
+     ],
+     "bonne": 0,
+     "explication": "Le fournisseur devient un informateur malgré lui : c'est un sujet de renseignement économique.",
+     "extrait": "to undermine them as competitors",
+     "ou": "Résumé, 2e paragraphe",
+     "trad": "pour les affaiblir en tant que concurrentes",
+     "source_reponse": "article original de Lina Khan, Yale Law Journal"
+    },
+    {
+     "type": "qcm",
+     "q": "Que doit promouvoir le droit de la concurrence, selon Khan ?",
+     "choix": [
+      "Des marchés concurrentiels",
+      "Les prix les plus bas, à tout prix",
+      "Les champions nationaux",
+      "La fin des entreprises privées"
+     ],
+     "bonne": 0,
+     "explication": "Elle déplace l'attention du résultat vers la structure du marché, ce qui change toute l'analyse d'un cas comme Meta.",
+     "extrait": "should promote not welfare but competitive markets.",
+     "ou": "Partie II, 2e paragraphe",
+     "trad": "devraient promouvoir non le bien-être, mais des marchés concurrentiels.",
+     "source_reponse": "article original de Lina Khan, Yale Law Journal"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Pouvoir d'infrastructure privée",
+     "alias": [
+      "pouvoir de plateforme"
+     ],
+     "def": "Capacité d'une entreprise à fixer les conditions d'activité des autres parce qu'elle possède le lieu ou le système dont ils dépendent.",
+     "exemple": "Amazon pour les vendeurs, Meta pour les vérificateurs publicitaires.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Antitrust",
+     "alias": [
+      "antitrust"
+     ],
+     "def": "Nom américain du droit de la concurrence.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Prix prédateurs",
+     "alias": [
+      "predation",
+      "prix predateur"
+     ],
+     "def": "Vente à perte destinée à éliminer des rivaux avant de remonter les prix.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Bien-être du consommateur",
+     "alias": [
+      "consumer welfare"
+     ],
+     "def": "Critère dominant du droit américain de la concurrence depuis la fin des années 1970, souvent réduit au prix.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Intégration verticale",
+     "alias": [
+      "integration"
+     ],
+     "def": "Réunion dans une même entreprise de plusieurs étapes d'une chaîne de production ou de distribution.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Federal Trade Commission",
+     "alias": [
+      "ftc"
+     ],
+     "def": "Agence américaine chargée de la concurrence et de la protection des consommateurs, présidée par Lina Khan de 2021 à 2025.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Common carrier",
+     "alias": [
+      "transporteur public"
+     ],
+     "def": "Statut qui oblige une infrastructure privée à servir tous les clients sans discrimination.",
+     "theme": "jur"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "16 déc.",
+   "evenement": "Conseil européen à Bruxelles et rencontre des dirigeants avec Narendra Modi",
+   "pourquoi": "Le sommet a lieu dès aujourd'hui : la discussion budgétaire prévue les 17 et 18 a été reportée à janvier. Signature attendue de l'accord de libre-échange UE-Inde.",
+   "url": "https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-14-au-20-decembre-2026/"
+  },
+  {
+   "date": "17 déc.",
+   "evenement": "Les ambassadeurs des Vingt-Sept examinent la position du Conseil sur le CO2 des voitures",
+   "pourquoi": "C'est le feu vert nécessaire avant la négociation avec le Parlement.",
+   "url": "https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban"
+  },
+  {
+   "date": "17 déc.",
+   "evenement": "Dernière décision de taux de la BCE en 2026",
+   "pourquoi": "Plusieurs économistes attendent une hausse d'un quart de point, qui pèserait sur le coût de la dette française.",
+   "url": "https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-14-au-20-decembre-2026/"
+  },
+  {
+   "date": "vers le 30 déc.",
+   "evenement": "Date limite attendue pour la publication de la loi Résilience au Journal officiel",
+   "pourquoi": "Sauf saisine du Conseil constitutionnel ; la bataille des décrets commencera ensuite.",
+   "url": "https://www.itforbusiness.fr/loi-resilience-nis-2-adopte-ce-qui-sapplique-111195"
+  }
+ ]
+}
