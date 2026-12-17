@@ -329,7 +329,7 @@ function itemHTML(B,x,i,small){const a=x.a,res=S.done[dk(B,x.k)],hasQ=Array.isAr
   const nts=(a.notions||[]).filter(n=>n&&n.terme);
   return `<article class="it${small?" small":""}${lead?" lead":""}" style="--d:${i};--c:${(NAT[a.nat]||NAT.hyb)[1]}"><div class="num">${i+1}</div><div>
   ${lead?`<span class="tag1">À la une</span>`:""}<div class="kick">${kick}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titre)}</a>`:esc(a.titre)}</h3><p class="src">${src}${oldTag}</p>
-  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${a.regard?`<p class="prof"><b>Le regard du prof.</b> ${esc(a.regard)}</p>`:""}${extras(a)}${cotBlock(B,x)}
+  <p class="sum">${esc(a.resume)}</p>${a.pourquoi?`<p class="why"><b>Pourquoi c'est là.</b> ${esc(a.pourquoi)}</p>`:""}${a.regard?`<p class="prof"><b>Le non-dit.</b> ${esc(a.regard)}</p>`:""}${extras(a)}${cotBlock(B,x)}
   ${nts.length?`<div class="nts">Notions : ${nts.map(n=>`<button data-xp="${esc(n.terme)}">${esc(n.terme)}</button>`).join("")}</div>`:""}
   <div class="act">${u?`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${small?"Ouvrir":a.format&&a.format!=="Article"?"Écouter ou regarder":"Lire l'article"} ${ico("ext")}</a>`:""}
   ${res?`<span class="ok">${ico("check")} ${res.n?`Compris · ${res.s}/${res.n}`:"Fait"}</span>${hasQ?`<button class="redo" data-q="${x.k}">refaire le quiz</button>`:""}`:`<button class="go" data-q="${x.k}">${hasQ?"J'ai lu · quiz":"Marquer comme lu"}</button>`}</div></div></article>`}
