@@ -1346,9 +1346,8 @@ const h0=decodeURIComponent(location.hash.slice(1));if(bySlug[h0])setTimeout(()=
 <script>
 setInterval(function(){var n=document.getElementById('dbn'),r=document.getElementById('reader'),bk=document.getElementById('book');if(!n||!r)return;
 var open=r.classList.contains('on'),cover=bk&&bk.classList.contains('closed');
-if(!open){n.classList.remove('off');n.innerHTML='Démonstration · version limitée, en lecture seule · cliquez sur l’<b>Iran</b>'}
-else if(cover){n.classList.remove('off');n.innerHTML='Fiche <b>Iran</b> · cliquez sur la couverture pour l’ouvrir, puis sur une page pour la tourner'}
-else n.classList.add('off');var g=document.getElementById('dgo');if(g)g.classList.toggle('off',open)},250);
+var M1='Démonstration · version limitée, en lecture seule · cliquez sur l’<b>Iran</b>',M2='Fiche <b>Iran</b> · cliquez sur la couverture pour l’ouvrir, puis sur une page pour la tourner';
+var want=!open?M1:(cover?M2:null);if(want===null){if(!n.classList.contains('off'))n.classList.add('off')}else{if(n.dataset.m!==want){n.innerHTML=want;n.dataset.m=want}if(n.classList.contains('off'))n.classList.remove('off')}var g=document.getElementById('dgo');if(g&&g.classList.contains('off')!==open)g.classList.toggle('off',open)},250);
 document.getElementById('dgo').onclick=function(){openBook(bySlug['iran'])};
 </script>
 </body></html>
