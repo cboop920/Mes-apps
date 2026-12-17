@@ -1,0 +1,1927 @@
+{
+ "date": "2026-12-17",
+ "edito": "Le fil rouge du jour : qui fixe les conditions du passage ? New Delhi fait payer l'entrée de son marché, Téhéran prétend délivrer le droit de traverser Ormuz, Moscou rend une usine pour mieux choisir qui l'achètera. Retiens la leçon de méthode : une signature n'est pas une entrée en vigueur, une annonce n'est pas un fait, et une victoire au tribunal peut renforcer le perdant.",
+ "lectures": [
+  {
+   "titre": "L'UE et l'Inde signent leur accord de libre-échange : un marché de deux milliards de personnes, mais rien n'entre encore en vigueur",
+   "source": "Conseil de l'UE, communiqué conjoint UE-Inde",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
+   "date_evt": "2026-12-16",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en anglais",
+   "format": "Document officiel",
+   "courant": "diplo",
+   "nat": "eco",
+   "zone": "Europe et Indo-Pacifique",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Texte officiel signé des deux parties : la signature et les chiffres de couverture sont des faits, recoupés par la presse. Le ton, lui, est celui d'un communiqué négocié : il ne dit pas ce qui bloque, et les gains annoncés ailleurs (environ 4 milliards d'euros de droits économisés par an) sont des estimations de la Commission.",
+   "recoupe": [
+    {
+     "source": "Libnanews, ce que la signature change et ne change pas",
+     "url": "https://libnanews.com/libre-echange-lue-et-linde-signent-leur-accord/"
+    },
+    {
+     "source": "Euronews, direct du sommet européen",
+     "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+    },
+    {
+     "source": "Vinabox, calendrier tarifaire détaillé du vin",
+     "url": "https://www.vinabox.fr/actu/filiere-business/accord-ue-inde-vin-droits-douane-150-20-30-pourcent/"
+    },
+    {
+     "source": "Ministère de l'Europe et des Affaires étrangères, fiche Inde (février 2026)",
+     "url": "https://www.diplomatie.gouv.fr/IMG/pdf/fichepays_inde_20260225_1127_cle86b951.pdf"
+    }
+   ],
+   "resume": "Le 16 décembre à Bruxelles, António Costa, Ursula von der Leyen et Narendra Modi ont signé l'accord qui doit libéraliser les échanges pour plus de 96 % des exportations européennes et plus de 99 % des exportations indiennes. L'enjeu dépasse les droits de douane : l'Europe cherche un grand partenaire hors du face-à-face entre Washington et Pékin, et l'Inde vend cher son accès.",
+   "pourquoi": "C'est l'événement du jour qui déplace le plus un rapport de force pour l'Europe : après le G20 de Miami, elle montre qu'elle peut encore conclure seule un accord de cette taille. Retiens la date, mais surtout ce qui manque au texte.",
+   "regard": "Lis le communiqué à l'envers : taxe carbone aux frontières, indications géographiques, protection des investissements sont renvoyées à des dialogues ou à des négociations ultérieures. Et méfie-toi de la vitrine : la presse titre sur le vin, or la France en a expédié directement pour environ 5 millions d'euros en Inde en 2025, contre près de 2,9 milliards pour l'aéronautique et le spatial.",
+   "france": "La France a exporté environ 6,6 milliards d'euros vers l'Inde en 2025, dont 44 % d'aéronautique et de spatial : Airbus, Safran ou Dassault y jouent plus gros que les vignerons. Rien ne change au guichet des douanes avant l'approbation du Parlement européen ; pour les vins, la baisse serait étalée sur huit ans et exclurait les bouteilles d'entrée de gamme.",
+   "acteurs": [
+    {
+     "acteur": "Commission européenne",
+     "veut": "Prouver que l'Europe diversifie ses débouchés sans Washington, et obtenir vite le vote du Parlement."
+    },
+    {
+     "acteur": "Narendra Modi",
+     "veut": "Ouvrir le marché européen à son industrie, n'ouvrir le sien que sous quota pour l'automobile, et desserrer la contrainte du carbone aux frontières."
+    },
+    {
+     "acteur": "Parlement européen",
+     "veut": "Monnayer son approbation, attendue au premier semestre 2027, contre des garanties."
+    },
+    {
+     "acteur": "Filières exportatrices (aéronautique, machines, automobile, vins)",
+     "veut": "Verrouiller les préférences avant leurs concurrents américains et britanniques."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle part des exportations européennes vers l'Inde l'accord doit-il libéraliser ?",
+     "choix": [
+      "Plus de 96 %",
+      "Environ 50 %",
+      "Plus de 75 %",
+      "La totalité"
+     ],
+     "bonne": 0,
+     "explication": "Plus de 96 % dans ce sens, plus de 99 % dans l'autre : la couverture est large, mais pas totale.",
+     "extrait": "It will liberalise trade for over 96% of EU exports to India and over 99% of Indian exports to the EU.",
+     "ou": "2e paragraphe",
+     "trad": "Il libéralisera les échanges pour plus de 96 % des exportations de l'UE vers l'Inde et plus de 99 % des exportations indiennes vers l'UE."
+    },
+    {
+     "type": "court",
+     "q": "Dans quelle ville les négociations s'étaient-elles conclues en janvier 2026 ?",
+     "reponses": [
+      "New Delhi",
+      "delhi",
+      "new dehli"
+     ],
+     "explication": "Conclure, signer et appliquer sont trois étapes différentes : près de onze mois séparent ici les deux premières.",
+     "extrait": "following the conclusion of negotiations in New Delhi on 27 January 2026",
+     "ou": "2e paragraphe",
+     "trad": "à la suite de la conclusion des négociations à New Delhi le 27 janvier 2026"
+    },
+    {
+     "type": "qcm",
+     "q": "Que prévoit le texte au sujet de la taxe carbone européenne aux frontières (MACF, CBAM en anglais) ?",
+     "choix": [
+      "L'ouverture d'un dialogue de haut niveau",
+      "L'exemption complète de l'Inde",
+      "Sa suppression en 2027",
+      "Son doublement pour l'acier indien"
+     ],
+     "bonne": 0,
+     "explication": "Un dialogue n'est pas une concession, mais c'est déjà une porte ouverte : New Delhi en fait une condition politique.",
+     "extrait": "a high-level dialogue on the Carbon Border Adjustment Mechanism (CBAM)",
+     "ou": "Liste à puces, 1er point",
+     "trad": "un dialogue de haut niveau sur le mécanisme d'ajustement carbone aux frontières (MACF)"
+    },
+    {
+     "type": "vf",
+     "q": "La protection des indications géographiques est déjà réglée par l'accord signé.",
+     "vrai": false,
+     "explication": "Elle fait l'objet d'un accord distinct, encore en négociation : un point sensible pour les appellations françaises.",
+     "extrait": "reaffirmed their commitment to advance negotiations on an Agreement on Geographical Indications",
+     "ou": "7e paragraphe",
+     "trad": "ont réaffirmé leur engagement à faire avancer les négociations d'un accord sur les indications géographiques"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle coopération militaire le document mentionne-t-il ?",
+     "choix": [
+      "Un cadre commun entre l'opération ATALANTA et la marine indienne",
+      "Une alliance de défense mutuelle",
+      "Une base européenne à Mumbai",
+      "La vente de sous-marins français"
+     ],
+     "bonne": 0,
+     "explication": "Le commerce sert de véhicule à la sécurité maritime : les deux partenaires protègent les mêmes routes dans l'océan Indien.",
+     "extrait": "Common Operational Framework Document between EUNAVFOR Operation ATALANTA and the Indian Navy",
+     "ou": "6e paragraphe",
+     "trad": "document-cadre opérationnel commun entre l'opération ATALANTA de l'EUNAVFOR et la marine indienne"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi une entreprise française qui veut investir en Inde ne peut-elle pas s'appuyer seulement sur cet accord ?",
+     "choix": [
+      "Parce que la protection des investissements se négocie encore à part",
+      "Parce que l'Inde interdit tout capital étranger",
+      "Parce que l'accord ne vaut que pour l'Allemagne",
+      "Parce que l'accord expire en 2027"
+     ],
+     "bonne": 0,
+     "explication": "Vendre et investir sont deux risques différents : sans accord de protection, l'investisseur garde un risque juridique.",
+     "extrait": "an early conclusion of negotiations on the Investment Protection Agreement",
+     "ou": "7e paragraphe",
+     "trad": "une conclusion rapide des négociations sur l'accord de protection des investissements"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Règles d'origine",
+     "alias": [
+      "regle d'origine",
+      "origine preferentielle"
+     ],
+     "def": "Critères qui déterminent la « nationalité » économique d'un produit. Seuls les biens qui les respectent profitent du tarif réduit d'un accord.",
+     "exemple": "Faire transiter une marchandise par l'Inde ou par un port européen ne suffit pas à lui donner droit au tarif préférentiel.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Application provisoire",
+     "alias": [
+      "application provisoire"
+     ],
+     "def": "Mise en œuvre anticipée d'un accord international, en tout ou partie, avant la fin de toutes les ratifications.",
+     "exemple": "La Commission viserait une application provisoire de l'accord UE-Inde autour de l'été 2027.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Accord de libre-échange",
+     "alias": [
+      "ale",
+      "libre-echange"
+     ],
+     "def": "Traité par lequel des pays réduisent ou suppriment entre eux droits de douane et autres obstacles au commerce.",
+     "theme": "eco"
+    },
+    {
+     "terme": "MACF (CBAM)",
+     "alias": [
+      "cbam",
+      "macf"
+     ],
+     "def": "Mécanisme d'ajustement carbone aux frontières : l'importateur paie pour le carbone émis lors de la fabrication de certains produits, comme l'acier ou l'aluminium.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Indication géographique",
+     "alias": [
+      "indications geographiques",
+      "ig"
+     ],
+     "def": "Nom protégé qui lie un produit à son territoire, comme champagne ou roquefort.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Accord de protection des investissements",
+     "alias": [
+      "protection des investissements"
+     ],
+     "def": "Traité qui garantit les investisseurs étrangers contre l'expropriation ou un traitement injuste.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Opération ATALANTA",
+     "alias": [
+      "atalanta",
+      "eunavfor"
+     ],
+     "def": "Opération navale de l'Union européenne contre la piraterie et pour la sécurité maritime dans l'océan Indien occidental.",
+     "theme": "arme"
+    },
+    {
+     "terme": "António Costa",
+     "alias": [
+      "costa"
+     ],
+     "def": "Président du Conseil européen, l'institution qui réunit les chefs d'État ou de gouvernement des Vingt-Sept.",
+     "theme": "info"
+    },
+    {
+     "terme": "Narendra Modi",
+     "alias": [
+      "modi"
+     ],
+     "def": "Premier ministre de l'Inde depuis 2014.",
+     "theme": "info"
+    },
+    {
+     "terme": "Droit de douane",
+     "alias": [
+      "droits de douane",
+      "tarif"
+     ],
+     "def": "Taxe prélevée sur une marchandise importée.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Conseil commerce et technologie",
+     "alias": [
+      "ttc"
+     ],
+     "def": "Enceinte de dialogue entre l'UE et l'Inde sur le commerce, les technologies et les chaînes de valeur stratégiques.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "Ormuz : l'Iran dit que quatre pétroliers brûlent et proclame une « nouvelle phase de gestion » du détroit",
+   "source": "Reuters, repris par WNCY",
+   "url": "https://wncy.com/2026/12/16/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management/",
+   "date_evt": "2026-12-16",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche d'une grande agence, qui précise ne pas avoir pu vérifier les incendies. Ce qui est établi, c'est la déclaration des Gardiens de la révolution ; le nombre de navires touchés et la cause (mines) restent une affirmation iranienne, que le démenti américain sur le déminage fragilise.",
+   "recoupe": [
+    {
+     "source": "Seoul Economic Daily, menaces de frappes préventives",
+     "url": "https://en.sedaily.com/world/2026/12/16/iran-moves-to-shut-hormuz-again-warns-of-strikes-on-us-ships"
+    },
+    {
+     "source": "CTOL, effets sur le pétrole, le fret et l'assurance",
+     "url": "https://www.ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/"
+    },
+    {
+     "source": "Profile News, synthèse du 16 décembre",
+     "url": "https://www.profilenews.com/en/daily-report-december-16-2026/"
+    }
+   ],
+   "resume": "Le 16 décembre, la marine des Gardiens de la révolution a affirmé que quatre pétroliers étaient en feu dans le détroit et annoncé un nouveau régime de surveillance et de contrôle du trafic. Qu'elle soit exacte ou non, l'annonce a un effet réel : le Brent a gagné environ 3,6 %, à un peu plus de 86 dollars, dans une séance aussi portée par la baisse des stocks américains.",
+   "pourquoi": "Hier, un méthanier isolé ; aujourd'hui, une doctrine de contrôle énoncée publiquement. C'est ce passage de l'incident à la règle qui justifie la deuxième place.",
+   "regard": "Ne compte pas les navires, lis le vocabulaire : « gestion », « surveillance », « responsabilité des armateurs », c'est celui d'une administration, pas d'un assaillant. Téhéran tente de se faire reconnaître comme l'autorité qui délivre le droit de passage. Et note qui rapporte : une seule source, partie au conflit, sur des faits que Reuters ne confirme pas.",
+   "france": "L'effet est surtout indirect : prix du brut, fret et surprimes d'assurance, donc facture énergétique et coûts de CMA CGM ou de TotalEnergies. Un courtier cité dans la presse évoquait des surprimes de 7,5 à 12,5 % de la valeur du navire par passage, contre moins de 0,3 % avant la guerre.",
+   "acteurs": [
+    {
+     "acteur": "Gardiens de la révolution (Iran)",
+     "veut": "Transformer une capacité de nuisance en droit de regard permanent sur le trafic."
+    },
+    {
+     "acteur": "États-Unis (CENTCOM)",
+     "veut": "Maintenir le blocus des ports iraniens tout en garantissant que les routes sont ouvertes et déminées."
+    },
+    {
+     "acteur": "Armateurs et assureurs",
+     "veut": "Savoir à qui obéir, et qui paiera en cas de dommage."
+    },
+    {
+     "acteur": "Monarchies du Golfe",
+     "veut": "Exporter malgré tout, quitte à transborder hors du détroit."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "energie"
+   ],
+   "atlas": {
+    "dimension": 3,
+    "texte": "À la mi-décembre 2026, la stratégie iranienne dans le détroit d'Ormuz glisse de la perturbation vers la revendication d'une autorité. Le 16 décembre, la marine des Gardiens de la révolution a annoncé une « nouvelle phase de gestion, de surveillance intelligente et de contrôle du trafic maritime », en faisant peser sur les armateurs et les capitaines la responsabilité du respect de ses règles, tandis qu'un responsable militaire présentait l'interdiction de tout passage sans autorisation comme la première étape pour briser le blocus américain des ports iraniens, rétabli en juillet. La déclaration accompagnait l'annonce de quatre pétroliers en feu, que Reuters n'a pas pu vérifier, et le commandement américain assure que les principales routes ont été déminées. L'intérêt de cette posture est de produire un effet économique même lorsque les faits restent incertains : le risque perçu renchérit l'assurance et le pétrole. Sa limite est qu'une autorité proclamée ne vaut que si les navires s'y soumettent.",
+    "sources": "Reuters (repris par WNCY), « Iran says oil tankers on fire in Hormuz, announces new 'phase of management' », 16 décembre 2026 ; Seoul Economic Daily, « Iran Moves to Shut Hormuz Again, Warns of Strikes on U.S. Ships », 16 décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "vf",
+     "q": "Reuters a confirmé de façon indépendante que quatre pétroliers brûlaient.",
+     "vrai": false,
+     "explication": "L'agence rapporte une affirmation, elle ne la valide pas : c'est toute la différence entre la fiabilité d'une source et la crédibilité d'une information.",
+     "extrait": "Reuters could not independently verify the report.",
+     "ou": "2e paragraphe",
+     "trad": "Reuters n'a pas pu vérifier cette information de manière indépendante."
+    },
+    {
+     "type": "qcm",
+     "q": "Selon les Gardiens, que faisaient deux des pétroliers au moment des explosions ?",
+     "choix": [
+      "Ils transféraient du brut de navire à navire",
+      "Ils étaient à quai en Iran",
+      "Ils transportaient du gaz liquéfié",
+      "Ils escortaient un porte-avions"
+     ],
+     "bonne": 0,
+     "explication": "Ces transbordements permettent de faire sortir le pétrole sans exposer tous les navires au détroit : les viser touche le contournement.",
+     "extrait": "Two of the tankers suffered explosions while conducting ship-to-ship (STS) crude oil transfers",
+     "ou": "4e paragraphe",
+     "trad": "Deux des pétroliers ont subi des explosions pendant des transferts de pétrole brut de navire à navire"
+    },
+    {
+     "type": "qcm",
+     "q": "Que répond le commandement américain à l'explication par les mines ?",
+     "choix": [
+      "Les principales routes ont été déminées plus tôt dans l'année",
+      "Il n'y a jamais eu de mines",
+      "Les mines sont israéliennes",
+      "Le détroit est fermé à tous"
+     ],
+     "bonne": 0,
+     "explication": "Deux récits incompatibles : soit des mines ont été reposées, soit la cause est ailleurs. L'article ne tranche pas.",
+     "extrait": "were cleared of sea mines by US forces earlier this year",
+     "ou": "3e paragraphe (citation de l'armée américaine)",
+     "trad": "ont été déminées par les forces américaines plus tôt cette année"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur qui l'Iran fait-il peser la responsabilité du respect de ses règles ?",
+     "choix": [
+      "Les propriétaires et les capitaines des navires",
+      "Les Nations unies",
+      "Les pays acheteurs de pétrole",
+      "Les assureurs de Londres"
+     ],
+     "bonne": 0,
+     "explication": "En s'adressant directement aux armateurs, Téhéran contourne les États et vise le maillon qui supporte le risque.",
+     "extrait": "Responsibility for compliance with regulations and safety requirements lies with the owners and captains of the vessels",
+     "ou": "8e paragraphe (déclaration des Gardiens)",
+     "trad": "La responsabilité du respect des règles et des exigences de sécurité incombe aux propriétaires et aux capitaines des navires"
+    },
+    {
+     "type": "court",
+     "q": "Combien de pétroliers étaient en feu selon les Gardiens de la révolution ?",
+     "reponses": [
+      "quatre",
+      "4"
+     ],
+     "explication": "Deux à l'est, lors de transbordements, et deux à l'ouest, par des mines, selon leur récit.",
+     "extrait": "four oil tankers were on fire in the strategic Strait of Hormuz",
+     "ou": "1er paragraphe",
+     "trad": "quatre pétroliers étaient en feu dans le détroit stratégique d'Ormuz"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi faut-il accueillir cette annonce avec prudence ?",
+     "choix": [
+      "L'Iran a déjà annoncé plusieurs incidents semblables en invoquant des mines",
+      "Reuters est une source peu fiable",
+      "Aucun navire ne passe plus par Ormuz",
+      "L'annonce vient d'un compte anonyme"
+     ],
+     "bonne": 0,
+     "explication": "La répétition d'un même récit par une partie au conflit est un indice : il peut s'agir de faits, de communication, ou des deux.",
+     "extrait": "Iran has been repeatedly announcing similar incidents in the strait, saying the ships had hit naval mines.",
+     "ou": "2e paragraphe",
+     "trad": "L'Iran a annoncé à plusieurs reprises des incidents similaires dans le détroit, affirmant que les navires avaient heurté des mines marines."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Transbordement de navire à navire",
+     "alias": [
+      "sts",
+      "ship-to-ship",
+      "transbordement"
+     ],
+     "def": "Transfert d'une cargaison entre deux navires en mer. Légal, il sert aussi à contourner une zone dangereuse ou à brouiller l'origine d'un pétrole sanctionné.",
+     "exemple": "Au moins vingt paires de pétroliers repérées par satellite dans le golfe d'Oman, selon la presse spécialisée.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Revendication d'autorité par l'usage",
+     "alias": [
+      "fait accompli normatif"
+     ],
+     "def": "Stratégie qui consiste à énoncer des règles et à les faire respecter en pratique pour obtenir une reconnaissance que le droit ne donne pas.",
+     "exemple": "L'Iran annonce une « phase de gestion » d'un détroit international.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Gardiens de la révolution",
+     "alias": [
+      "cgri",
+      "irgc",
+      "pasdaran"
+     ],
+     "def": "Force armée idéologique iranienne, distincte de l'armée régulière, dotée de sa propre marine.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Détroit d'Ormuz",
+     "alias": [
+      "ormuz",
+      "hormuz"
+     ],
+     "def": "Passage entre l'Iran et Oman qui relie le golfe Persique au golfe d'Oman, voie majeure du pétrole et du gaz liquéfié.",
+     "theme": "eco"
+    },
+    {
+     "terme": "CENTCOM",
+     "alias": [
+      "centcom"
+     ],
+     "def": "Commandement militaire américain chargé du Moyen-Orient.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Brent",
+     "alias": [
+      "brent"
+     ],
+     "def": "Pétrole de la mer du Nord dont le cours sert de référence mondiale.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Mine marine",
+     "alias": [
+      "mines marines",
+      "mine navale"
+     ],
+     "def": "Engin explosif posé ou dérivant en mer, qui se déclenche à l'approche ou au contact d'un navire.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Blocus naval",
+     "alias": [
+      "blocus"
+     ],
+     "def": "Interdiction, par la force, de l'accès maritime à un territoire ou à ses ports.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Fret",
+     "alias": [
+      "fret"
+     ],
+     "def": "Prix du transport d'une marchandise, et par extension la marchandise elle-même.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Nvidia/Run:ai : le juge européen annule le renvoi à Bruxelles, mais confirme que les petites acquisitions peuvent être contrôlées",
+   "source": "Tribunal de l'Union européenne, communiqué n° 182/26",
+   "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+   "date_evt": "2026-12-16",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais (PDF)",
+   "format": "Document officiel",
+   "courant": "compet",
+   "nat": "jur",
+   "zone": "Europe",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Source primaire : le service de presse de la juridiction elle-même ; seul l'arrêt, plus long, fait foi. Le dispositif est un fait recoupé par la presse ; l'ampleur du revers pour Bruxelles est une interprétation, et les commentateurs divergent.",
+   "recoupe": [
+    {
+     "source": "Clubic, récit détaillé en français",
+     "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html"
+    },
+    {
+     "source": "Reuters, repris par Global Banking & Finance",
+     "url": "https://www.globalbankingandfinance.com/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai/"
+    }
+   ],
+   "resume": "Le Tribunal annule la décision par laquelle la Commission avait accepté d'examiner le rachat de la start-up Run:ai, parce que l'Italie l'avait saisie trop tard. Sur le fond, il donne pourtant raison à Bruxelles : un État qui dispose d'un pouvoir d'évocation peut lui transmettre une opération située sous tous les seuils.",
+   "pourquoi": "La presse titre « Nvidia gagne ». Ton professeur te demande de lire l'arrêt : l'entreprise gagne l'affaire, la Commission garde l'outil, à condition d'être rapide.",
+   "regard": "L'arrêt déplace la bataille du droit vers le renseignement : le délai part du jour où l'autorité en sait assez, pas de celui où l'entreprise notifie. Surveiller les petites acquisitions technologiques devient donc une course contre la montre. Question à te poser : qui, dans un État, est payé pour les voir passer ?",
+   "france": "La France a relevé ses seuils de contrôle par la loi du 26 mai 2026, et un pouvoir d'évocation y était encore à l'état de projet en septembre. Si rien n'a changé depuis, le rachat d'une pépite française peu rentable, dans l'IA par exemple, échapperait plus facilement au contrôle de concurrence ; il resterait le filtrage des investissements étrangers.",
+   "acteurs": [
+    {
+     "acteur": "Nvidia",
+     "veut": "Faire reconnaître que le renvoi lui a coûté du temps et de l'argent, et décourager les suivants."
+    },
+    {
+     "acteur": "Commission européenne",
+     "veut": "Conserver la possibilité d'examiner les rachats de jeunes pousses par les géants."
+    },
+    {
+     "acteur": "Autorité italienne (AGCM)",
+     "veut": "Garder un pouvoir d'évocation utile malgré un délai désormais plus court en pratique."
+    },
+    {
+     "acteur": "Grands acquéreurs technologiques",
+     "veut": "Obtenir de la prévisibilité, donc des seuils et des délais stricts."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Pourquoi la décision de la Commission est-elle annulée ?",
+     "choix": [
+      "La demande italienne était hors délai",
+      "Run:ai n'était pas européenne",
+      "Nvidia n'avait pas été entendue",
+      "Le prix payé était trop faible"
+     ],
+     "bonne": 0,
+     "explication": "C'est une annulation de procédure : l'outil survit, son usage tardif est sanctionné.",
+     "extrait": "the General Court annuls the Commission’s decision to accept the Italian authority’s referral request",
+     "ou": "4e paragraphe",
+     "trad": "le Tribunal annule la décision de la Commission d'accepter la demande de renvoi de l'autorité italienne"
+    },
+    {
+     "type": "court",
+     "q": "De combien de jours ouvrables l'autorité nationale dispose-t-elle pour demander le renvoi ?",
+     "reponses": [
+      "15",
+      "quinze",
+      "15 jours",
+      "quinze jours"
+     ],
+     "explication": "Quinze jours, comptés ici à partir des informations reçues de la Commission, et non de la notification de Nvidia.",
+     "extrait": "The time limit of 15 working days therefore began to run from that date, and not from the notification",
+     "ou": "10e paragraphe",
+     "trad": "Le délai de 15 jours ouvrables a donc commencé à courir à cette date, et non à celle de la notification"
+    },
+    {
+     "type": "vf",
+     "q": "Le chiffre d'affaires des entreprises dépassait les seuils européens de notification.",
+     "vrai": false,
+     "explication": "C'est tout l'intérêt de l'affaire : une cible stratégique peut peser très peu en chiffre d'affaires.",
+     "extrait": "As the turnover of the undertakings concerned did not reach the thresholds set by the EU Merger Regulation",
+     "ou": "1er paragraphe",
+     "trad": "Comme le chiffre d'affaires des entreprises concernées n'atteignait pas les seuils fixés par le règlement européen sur les concentrations"
+    },
+    {
+     "type": "qcm",
+     "q": "Que dit le Tribunal des seuils de chiffre d'affaires face à ce type de rachat ?",
+     "choix": [
+      "Ils sont mal adaptés pour les repérer",
+      "Ils sont le seul critère légal",
+      "Ils doivent être supprimés",
+      "Ils sont trop bas"
+     ],
+     "bonne": 0,
+     "explication": "Le juge valide l'idée que la valeur d'une start-up ne se lit pas dans ses ventes.",
+     "extrait": "Turnover thresholds are ill-suited to capture such concentrations.",
+     "ou": "7e paragraphe",
+     "trad": "Les seuils de chiffre d'affaires sont mal adaptés pour saisir de telles concentrations."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Nvidia pouvait-elle encore agir alors que le rachat avait été autorisé ?",
+     "choix": [
+      "Le renvoi avait retardé l'opération et entraîné des coûts",
+      "Le rachat avait été annulé entre-temps",
+      "L'Italie l'y avait obligée",
+      "La Commission avait infligé une amende"
+     ],
+     "bonne": 0,
+     "explication": "Le temps perdu a une valeur : il peut fonder une demande d'indemnisation.",
+     "extrait": "the referral delayed the transaction and gave rise to additional costs",
+     "ou": "5e paragraphe",
+     "trad": "le renvoi a retardé l'opération et entraîné des coûts supplémentaires"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle conséquence pratique pour les autorités de concurrence ?",
+     "choix": [
+      "Elles doivent réagir dès qu'elles ont assez d'informations",
+      "Elles peuvent attendre la notification",
+      "Elles ne peuvent plus contrôler les start-up",
+      "Elles doivent demander l'accord de l'acquéreur"
+     ],
+     "bonne": 0,
+     "explication": "L'autorité ne choisit pas son point de départ : la veille devient une condition de l'action.",
+     "extrait": "The starting point of that time limit cannot depend upon a discretionary choice of a competent national authority",
+     "ou": "9e paragraphe",
+     "trad": "Le point de départ de ce délai ne peut pas dépendre d'un choix discrétionnaire de l'autorité nationale compétente"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Pouvoir d'évocation",
+     "alias": [
+      "evocation",
+      "call-in"
+     ],
+     "def": "Faculté pour une autorité d'examiner une opération qui échappe aux seuils de notification obligatoire, lorsqu'elle peut menacer la concurrence.",
+     "exemple": "L'autorité italienne l'a utilisé pour se saisir du rachat de Run:ai.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Acquisition prédatrice",
+     "alias": [
+      "killer acquisition"
+     ],
+     "def": "Rachat d'une jeune entreprise prometteuse par un acteur dominant, qui peut neutraliser un futur concurrent avant qu'il n'atteigne une taille visible.",
+     "exemple": "Une start-up à faible chiffre d'affaires mais à technologie clé.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Tribunal de l'Union européenne",
+     "alias": [
+      "tribunal de l'ue",
+      "general court"
+     ],
+     "def": "Juridiction de première instance de l'UE à Luxembourg. Ses arrêts peuvent être contestés devant la Cour de justice, sur les seules questions de droit.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Renvoi (contrôle des concentrations)",
+     "alias": [
+      "article 22",
+      "renvoi"
+     ],
+     "def": "Mécanisme par lequel un État membre demande à la Commission d'examiner une fusion à sa place.",
+     "theme": "jur"
+    },
+    {
+     "terme": "AGCM",
+     "alias": [
+      "agcm"
+     ],
+     "def": "Autorité italienne de la concurrence et du marché.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Run:ai",
+     "alias": [
+      "runai",
+      "run ai"
+     ],
+     "def": "Start-up israélienne dont les logiciels optimisent l'usage des processeurs graphiques pour l'IA.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Nvidia",
+     "alias": [
+      "nvidia"
+     ],
+     "def": "Entreprise américaine qui domine le marché des processeurs utilisés pour l'intelligence artificielle.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Concentration",
+     "alias": [
+      "concentrations"
+     ],
+     "def": "En droit, fusion ou prise de contrôle d'une entreprise par une autre.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Illumina/Grail",
+     "alias": [
+      "illumina"
+     ],
+     "def": "Arrêt de la Cour de justice de 2024 qui interdit à Bruxelles d'accepter le renvoi d'une opération que l'État demandeur ne pouvait pas contrôler lui-même.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Processeur graphique (GPU)",
+     "alias": [
+      "gpu"
+     ],
+     "def": "Puce spécialisée dans le calcul parallèle, devenue essentielle à l'IA.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "Cloud : Thales prend les clés de trois centres de données de Google à Berlin et vend à l'Allemagne une souveraineté sous licence",
+   "source": "S3NS (groupe Thales), communiqué",
+   "url": "https://www.s3ns.io/en/news/european-cloud-germany",
+   "date_evt": "2026-12-16",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "norm",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Communiqué de l'entreprise, donc partie intéressée : le lancement, la structure et le calendrier sont confirmés par Reuters. L'isolement juridique et technique, lui, est une promesse : les mesures ne seront achevées qu'au premier trimestre 2027 et les certifications ne sont pas encore obtenues.",
+   "recoupe": [
+    {
+     "source": "Reuters, repris par KFGO",
+     "url": "https://kfgo.com/2026/12/16/french-defence-firm-thales-launches-german-cloud-platform/"
+    },
+    {
+     "source": "Reuters, repris par Boursorama",
+     "url": "https://boursorama.com/bourse/actualites/l-entreprise-francaise-de-defense-thales-lance-une-plateforme-cloud-en-allemagne-10ffe09518ef89ff67476c475b2aa9a6"
+    }
+   ],
+   "resume": "La filiale allemande de Thales exploitera trois centres de données isolés dans la région de Berlin, avec la technologie de Google Cloud mais sans accès de Google aux données une fois les mesures achevées. Un industriel français de défense exporte ainsi chez le voisin son modèle de cloud protégé, au moment où l'Europe cherche à sortir de la tutelle juridique américaine.",
+   "pourquoi": "C'est un mouvement français offensif, et il pose la question que tout directeur de la sûreté se pose : peut-on être souverain avec la technologie d'un autre ?",
+   "regard": "Distingue trois souverainetés : les données, l'exploitation et la technologie. Thales offre les deux premières, pas la troisième : si Washington limitait un jour l'exportation des mises à jour, la plateforme vieillirait sur place. Note aussi le verbe choisi, « designed to help » : le communiqué promet une aide contre les lois extraterritoriales, pas une immunité.",
+   "france": "Pour Thales, l'Allemagne est un marché public et industriel majeur, et un moyen de peser sur la future norme européenne du cloud. La contrepartie : des acteurs français qui misent sur leur propre technologie, comme OVHcloud ou Scaleway, voient l'offre hybride franco-américaine gagner du terrain.",
+   "acteurs": [
+    {
+     "acteur": "Thales",
+     "veut": "Devenir l'opérateur de confiance des administrations européennes, au-delà de la France."
+    },
+    {
+     "acteur": "Google Cloud",
+     "veut": "Garder l'accès au secteur public européen en cédant l'exploitation, pas la technologie."
+    },
+    {
+     "acteur": "Autorités allemandes (BSI, ministère du Numérique)",
+     "veut": "Réduire la dépendance sans renoncer aux services américains les plus avancés."
+    },
+    {
+     "acteur": "Fournisseurs européens de cloud",
+     "veut": "Faire admettre que la souveraineté suppose aussi une technologie européenne."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "À qui appartient S3NS en Allemagne ?",
+     "choix": [
+      "À Thales Allemagne, à 100 %",
+      "À Google Cloud, à 100 %",
+      "À l'État allemand",
+      "À parts égales à Thales et Google"
+     ],
+     "bonne": 0,
+     "explication": "La propriété du capital est le premier critère pour savoir quel droit s'applique à l'opérateur.",
+     "extrait": "A wholly owned subsidiary of Thales Germany",
+     "ou": "1er point du chapeau",
+     "trad": "Une filiale détenue à 100 % par Thales Allemagne"
+    },
+    {
+     "type": "court",
+     "q": "Combien de centres de données l'entreprise va-t-elle exploiter ?",
+     "reponses": [
+      "trois",
+      "3"
+     ],
+     "explication": "Ils sont isolés et situés dans la région de Berlin.",
+     "extrait": "will operate three isolated data centres in the Berlin region",
+     "ou": "1er point du chapeau",
+     "trad": "exploitera trois centres de données isolés dans la région de Berlin"
+    },
+    {
+     "type": "qcm",
+     "q": "Contre quel risque juridique l'offre prétend-elle aider les clients ?",
+     "choix": [
+      "Les lois à portée extraterritoriale",
+      "Les faillites d'hébergeurs",
+      "Les brevets chinois",
+      "Le droit du travail allemand"
+     ],
+     "bonne": 0,
+     "explication": "Une loi américaine peut viser des données détenues par une entreprise américaine même hors des États-Unis.",
+     "extrait": "shield it from extraterritorial laws",
+     "ou": "2e point du chapeau",
+     "trad": "les protéger des lois extraterritoriales"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui contrôle les mises à jour logicielles avant leur déploiement ?",
+     "choix": [
+      "Thales",
+      "Google seul",
+      "L'ANSSI",
+      "Chaque client"
+     ],
+     "bonne": 0,
+     "explication": "C'est le verrou technique du modèle : la technologie vient de Google, mais elle ne passe pas sans examen.",
+     "extrait": "Software updates will be independently vetted, audited and approved by Thales prior to deployment",
+     "ou": "6e paragraphe",
+     "trad": "Les mises à jour logicielles seront vérifiées, auditées et approuvées de façon indépendante par Thales avant leur déploiement"
+    },
+    {
+     "type": "vf",
+     "q": "L'offre allemande est déjà certifiée ISO/IEC 27001 et C5.",
+     "vrai": false,
+     "explication": "Les certifications sont attendues d'ici au premier trimestre 2027 : pour l'instant, la sécurité est annoncée, pas attestée.",
+     "extrait": "ISO/IEC 27001 and BSI C5 certifications are due for completion by the first quarter of 2027",
+     "ou": "7e paragraphe",
+     "trad": "Les certifications ISO/IEC 27001 et BSI C5 doivent être achevées d'ici au premier trimestre 2027"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle dépendance subsiste malgré ce montage ?",
+     "choix": [
+      "La dépendance à la technologie de Google",
+      "La dépendance à l'électricité russe",
+      "La dépendance aux centres de données irlandais",
+      "Aucune"
+     ],
+     "bonne": 0,
+     "explication": "L'exploitation est européenne, le moteur reste américain : c'est le compromis central de l'offre.",
+     "extrait": "three isolated data centres in the Berlin region, using Google Cloud technology",
+     "ou": "1er point du chapeau",
+     "trad": "trois centres de données isolés dans la région de Berlin, utilisant la technologie Google Cloud"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Extraterritorialité du droit",
+     "alias": [
+      "extraterritorialite",
+      "lois extraterritoriales"
+     ],
+     "def": "Application par un État de ses lois à des personnes ou à des données situées hors de son territoire, souvent grâce à un lien de nationalité, de monnaie ou de technologie.",
+     "exemple": "Le CLOUD Act permet à la justice américaine de demander à un fournisseur américain des données stockées à l'étranger.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Souveraineté par l'opérateur",
+     "alias": [
+      "cloud de confiance"
+     ],
+     "def": "Modèle où une entreprise nationale exploite et contrôle une technologie étrangère, sans la maîtriser à la source.",
+     "exemple": "Thales exploite, Google fournit.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "S3NS",
+     "alias": [
+      "s3ns"
+     ],
+     "def": "Marque de cloud de confiance de Thales, fondée sur la technologie de Google Cloud, présente en France puis en Allemagne.",
+     "theme": "norm"
+    },
+    {
+     "terme": "BSI",
+     "alias": [
+      "bsi"
+     ],
+     "def": "Office fédéral allemand de la sécurité informatique, équivalent de l'ANSSI.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "C5",
+     "alias": [
+      "bsi c5"
+     ],
+     "def": "Catalogue d'exigences du BSI pour la sécurité des services de cloud.",
+     "theme": "norm"
+    },
+    {
+     "terme": "C3A",
+     "alias": [
+      "c3a"
+     ],
+     "def": "Nouveau catalogue de critères de souveraineté du BSI, sur lequel l'entreprise dit s'être déjà autoévaluée.",
+     "theme": "norm"
+    },
+    {
+     "terme": "SecNumCloud",
+     "alias": [
+      "secnumcloud"
+     ],
+     "def": "Qualification de l'ANSSI pour les services de cloud, qui comprend des exigences de protection contre les lois non européennes.",
+     "theme": "norm"
+    },
+    {
+     "terme": "KRITIS",
+     "alias": [
+      "kritis"
+     ],
+     "def": "Terme allemand pour les infrastructures critiques : énergie, santé, transports, eau.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Centre de données",
+     "alias": [
+      "data center",
+      "centres de donnees"
+     ],
+     "def": "Bâtiment qui abrite les serveurs où sont stockées et traitées des données.",
+     "theme": "norm"
+    },
+    {
+     "terme": "ISO/IEC 27001",
+     "alias": [
+      "iso 27001"
+     ],
+     "def": "Norme internationale de gestion de la sécurité de l'information.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "Russie : Poutine rend Akzo Nobel à ses propriétaires, sans doute pour mieux organiser la vente",
+   "source": "Kommersant",
+   "url": "https://www.kommersant.ru/doc/9186835",
+   "date_evt": "2026-12-16",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en russe",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "jur",
+   "zone": "Russie et espace post-soviétique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Grand quotidien économique russe, sérieux mais soumis à la censure de guerre. Le décret est confirmé par Izvestia et publié au portail officiel ; l'idée qu'il prépare une vente est l'analyse du journal et de deux avocats, pas un fait, et aucun acheteur n'est nommé.",
+   "recoupe": [
+    {
+     "source": "Izvestia, contenu du décret",
+     "url": "https://iz.ru/2220607/2026-12-16/putin-iskliuchil-aktivy-akzo-nobel-iz-perechnia-vremennogo-upravleniia"
+    },
+    {
+     "source": "Ekho, sur les sommes versées à l'armée (d'après Bloomberg)",
+     "url": "https://echofm.online/news/553760"
+    }
+   ],
+   "resume": "Un décret du 16 décembre met fin à l'administration temporaire imposée en juillet aux filiales russes du fabricant néerlandais de peintures. Le précédent Danone suggère la suite : on rend l'actif au propriétaire juste le temps qu'il signe la cession.",
+   "pourquoi": "Derrière une brève de peinture, tu tiens le mode d'emploi de la prédation légale : saisir, gérer, rendre, faire vendre. La source est en russe : va la lire, c'est là que le mécanisme est le mieux décrit.",
+   "regard": "Le temps de l'administration est un audit offert au repreneur : selon un avocat cité, il ne serait pas étonnant que l'acheteur soit l'ancien gestionnaire ou un proche. Recoupe ensuite avec un média en exil : d'après Bloomberg, cité par Ekho, les filiales ont versé environ 2 milliards de roubles à l'armée quand leur propriétaire n'en avait plus le contrôle.",
+   "france": "Danone a servi de précédent, et tout groupe français encore présent en Russie est exposé au même scénario. Deux leçons pour une direction des risques : provisionner l'actif à une valeur proche de zéro, et documenter la perte de contrôle, car la réputation reste engagée même quand la gestion ne l'est plus.",
+   "acteurs": [
+    {
+     "acteur": "Kremlin",
+     "veut": "Récompenser des acheteurs loyaux sans assumer le coût juridique d'une nationalisation."
+    },
+    {
+     "acteur": "Akzo Nobel",
+     "veut": "Sortir de Russie en récupérant une partie des 60 millions d'euros auxquels il évalue encore ses parts."
+    },
+    {
+     "acteur": "Développement des actifs de construction (RSA), ancien gestionnaire",
+     "veut": "Rester en bonne place pour la suite, selon les avocats cités."
+    },
+    {
+     "acteur": "Autres groupes occidentaux",
+     "veut": "Savoir si la restitution est une issue ou un piège."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qu'annonce généralement la fin d'une administration temporaire, selon Kommersant ?",
+     "choix": [
+      "La vente de l'activité",
+      "La faillite de l'entreprise",
+      "Le retour durable du propriétaire",
+      "Une nationalisation"
+     ],
+     "bonne": 0,
+     "explication": "La restitution est une étape technique : seul le propriétaire légal peut signer la cession.",
+     "extrait": "Прекращение временного управления, как правило, предшествует продаже бизнеса.",
+     "ou": "5e paragraphe",
+     "trad": "La fin de l'administration temporaire précède, en règle générale, la vente de l'entreprise."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel groupe français sert de précédent ?",
+     "choix": [
+      "Danone",
+      "Renault",
+      "Auchan",
+      "TotalEnergies"
+     ],
+     "bonne": 0,
+     "explication": "Administration levée en mars 2024, vente annoncée en mai : la mécanique est la même.",
+     "extrait": "Так, в структурах Danone оно было отменено в марте 2024 года",
+     "ou": "5e paragraphe",
+     "trad": "Ainsi, dans les structures de Danone, elle a été levée en mars 2024"
+    },
+    {
+     "type": "court",
+     "q": "À combien de millions d'euros Akzo Nobel évalue-t-il ses parts dans ses sociétés russes ?",
+     "reponses": [
+      "60",
+      "60 millions",
+      "soixante"
+     ],
+     "explication": "Une valeur modeste, pour un ensemble dont une usine domine la production russe de peintures en poudre.",
+     "extrait": "Нидерландская компания оценила стоимость долей в компаниях в России в €60 млн.",
+     "ou": "Chapeau",
+     "trad": "La société néerlandaise a évalué ses parts dans ses sociétés en Russie à 60 millions d'euros."
+    },
+    {
+     "type": "vf",
+     "q": "Au troisième trimestre, Akzo Nobel comptait garder ses actifs russes sur le long terme.",
+     "vrai": false,
+     "explication": "Ils étaient déjà classés comme destinés à la vente : le décret débloque une sortie voulue, il ne la provoque pas.",
+     "extrait": "На конец третьего квартала доли в структурах в РФ были классифицированы как предназначенные для продажи",
+     "ou": "4e paragraphe",
+     "trad": "À la fin du troisième trimestre, les parts dans les structures russes étaient classées comme destinées à la vente"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui, d'après un avocat cité, pourrait acheter sans surprise ?",
+     "choix": [
+      "L'ancien administrateur temporaire ou une société liée",
+      "Un concurrent américain",
+      "L'État néerlandais",
+      "Danone"
+     ],
+     "bonne": 0,
+     "explication": "Celui qui a géré l'entreprise connaît ses comptes et ses clients : l'asymétrie d'information joue pour lui.",
+     "extrait": "неудивительно, если покупателем окажется компания, исполнявшая функцию временного управляющего",
+     "ou": "6e paragraphe",
+     "trad": "il ne serait pas étonnant que l'acheteur soit la société qui exerçait la fonction d'administrateur temporaire"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi cet actif intéresse-t-il un repreneur russe ?",
+     "choix": [
+      "Son usine est la première du pays pour les peintures en poudre",
+      "Il possède des mines de lithium",
+      "Il contrôle un port",
+      "Il fabrique des armes"
+     ],
+     "bonne": 0,
+     "explication": "Un leader industriel, évalué bas, vendu par un propriétaire pressé : c'est la définition d'une bonne affaire politique.",
+     "extrait": "Завод «Акзо Нобель Лакокраска» в Орехово-Зуево занимает первое место по производству порошковых красок в России",
+     "ou": "3e paragraphe",
+     "trad": "L'usine « Akzo Nobel Lakokraska » d'Orekhovo-Zouïevo est la première de Russie pour la production de peintures en poudre"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Administration temporaire d'actifs",
+     "alias": [
+      "administration temporaire",
+      "gestion temporaire"
+     ],
+     "def": "Régime russe créé en 2023 qui transfère par décret la gestion d'une société étrangère à un tiers, sans changer formellement de propriétaire.",
+     "exemple": "Danone et Carlsberg en 2023, Akzo Nobel en juillet 2026.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Vente sous contrainte",
+     "alias": [
+      "cession forcee"
+     ],
+     "def": "Cession dont le prix, le calendrier ou l'acheteur sont dictés par un rapport de force, et non par le marché.",
+     "exemple": "Un groupe étranger qui ne peut vendre qu'à un acquéreur agréé par le pouvoir.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Akzo Nobel",
+     "alias": [
+      "akzonobel",
+      "akzo"
+     ],
+     "def": "Groupe néerlandais de peintures et revêtements, propriétaire notamment de la marque Dulux.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Kommersant",
+     "alias": [
+      "kommersant"
+     ],
+     "def": "Quotidien économique et politique russe de référence.",
+     "theme": "info"
+    },
+    {
+     "terme": "Peinture en poudre",
+     "alias": [
+      "peintures en poudre"
+     ],
+     "def": "Revêtement industriel appliqué à sec puis cuit, utilisé sur les métaux.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Décret présidentiel",
+     "alias": [
+      "oukase",
+      "decret"
+     ],
+     "def": "Acte du président russe, d'application immédiate dès sa publication.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Nationalisation",
+     "alias": [
+      "nationaliser"
+     ],
+     "def": "Transfert à l'État de la propriété d'une entreprise, en principe avec une indemnisation.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Asymétrie d'information",
+     "alias": [
+      "asymetrie"
+     ],
+     "def": "Situation où une partie en sait plus que l'autre sur la valeur réelle d'un bien ou d'un contrat.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Ariston",
+     "alias": [
+      "ariston"
+     ],
+     "def": "Groupe italien de chauffage, présenté par le journal comme l'exception : il a repris et conservé le contrôle de sa filiale russe.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Le ministère américain de la Justice piraté : l'IA attaque à grande échelle une faille déjà corrigée",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "date_evt": "2026-12-16",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Amériques",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média spécialisé reconnu ; l'intrusion est confirmée par le ministère lui-même. Le vol de données sur des policiers fédéraux repose en revanche sur une source anonyme de Forbes, et les bilans chiffrés viennent d'entreprises de cybersécurité qui vendent des solutions et ne comptent pas la même chose.",
+   "recoupe": [
+    {
+     "source": "Engadget, d'après Politico et Forbes",
+     "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/"
+    },
+    {
+     "source": "CERT-FR, alerte CERTFR-2026-ALE-020",
+     "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020"
+    }
+   ],
+   "resume": "Le 16 décembre, le ministère de la Justice a confirmé la compromission de son système d'alerte interne, dans la vague qui exploite la faille NemesIIS des serveurs web de Microsoft. L'intrusion a été découverte parce que les attaquants avaient laissé exposés les journaux d'un outil de piratage dopé à l'IA.",
+   "pourquoi": "Le 12 décembre, tu lisais que le Maryland décrétait l'urgence. Le fait nouveau est double : un ministère régalien est touché, et la même faille vise des serveurs en France.",
+   "regard": "Personne n'est accusé, et c'est le plus intéressant : résiste à la tentation d'écrire « la Russie » ou « la Chine ». Retiens surtout le calendrier : correctif le 8 décembre, exploitation massive dans les jours qui suivent. L'IA ne crée pas la faille, elle réduit le temps dont dispose le défenseur.",
+   "france": "Le CERT-FR a constaté dès le 10 décembre des tentatives d'exploitation en France. Corriger ne suffit pas : si les clés du serveur ont pu être volées, il faut les renouveler, sinon l'intrus peut revenir. C'est un cas d'école pour les milliers d'entités que vise la loi Résilience votée mardi.",
+   "acteurs": [
+    {
+     "acteur": "Attaquants non identifiés",
+     "veut": "Compromettre le plus de serveurs possible avant la pose des correctifs."
+    },
+    {
+     "acteur": "Ministère américain de la Justice",
+     "veut": "Minimiser : système ancien, déjà en cours de retrait."
+    },
+    {
+     "acteur": "Entreprises de cybersécurité (Gambit, Huntress, SOCRadar)",
+     "veut": "Alerter, mais aussi démontrer la valeur de leurs outils."
+    },
+    {
+     "acteur": "Microsoft",
+     "veut": "Rappeler que le correctif existait, et détourner le débat de la sécurité de ses produits."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que permet la faille NemesIIS à un attaquant ?",
+     "choix": [
+      "Exécuter du code avec une seule requête, sans s'authentifier",
+      "Lire les courriels chiffrés",
+      "Couper l'électricité",
+      "Cloner une carte bancaire"
+     ],
+     "bonne": 0,
+     "explication": "Pas de mot de passe, une seule requête : c'est ce qui rend l'automatisation si efficace.",
+     "extrait": "allows unauthenticated attackers to execute code on vulnerable servers using a single malicious HTTP request",
+     "ou": "2e paragraphe",
+     "trad": "permet à des attaquants non authentifiés d'exécuter du code sur des serveurs vulnérables avec une seule requête HTTP malveillante"
+    },
+    {
+     "type": "vf",
+     "q": "Aucun correctif n'existait quand la vague d'attaques s'est déployée.",
+     "vrai": false,
+     "explication": "Microsoft l'avait publié le 8 décembre : le problème est le délai d'application.",
+     "extrait": "Microsoft patched the vulnerability on December 8, but threat actors have since exploited it in widespread attacks.",
+     "ou": "2e paragraphe",
+     "trad": "Microsoft a corrigé la vulnérabilité le 8 décembre, mais des attaquants l'exploitent depuis dans des attaques de grande ampleur."
+    },
+    {
+     "type": "qcm",
+     "q": "Comment l'intrusion au ministère a-t-elle été découverte ?",
+     "choix": [
+      "Les attaquants ont exposé par erreur les journaux de leur outil",
+      "Un employé l'a dénoncée",
+      "Microsoft a prévenu le ministère",
+      "Les pirates ont demandé une rançon"
+     ],
+     "bonne": 0,
+     "explication": "Les erreurs de l'adversaire sont une source : c'est souvent ainsi que progresse l'attribution.",
+     "extrait": "discovered the breach after the threat actors mistakenly exposed logs from ARTEX",
+     "ou": "3e paragraphe",
+     "trad": "a découvert l'intrusion après que les attaquants ont exposé par erreur des journaux d'ARTEX"
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi sert le système compromis ?",
+     "choix": [
+      "À prévenir le personnel du ministère en cas d'urgence",
+      "À gérer les casiers judiciaires",
+      "À diffuser les alertes météo",
+      "À payer les magistrats"
+     ],
+     "bonne": 0,
+     "explication": "Un système jugé secondaire peut contenir des données sensibles : ici, des coordonnées d'agents.",
+     "extrait": "The compromised system is used to notify Justice Department personnel during emergencies",
+     "ou": "4e paragraphe",
+     "trad": "Le système compromis sert à prévenir le personnel du ministère de la Justice lors des urgences"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel argument le ministère avance-t-il pour relativiser ?",
+     "choix": [
+      "Le système était ancien et déjà en cours de retrait",
+      "Aucun système n'a été touché",
+      "L'attaque venait d'un exercice",
+      "Les données étaient chiffrées"
+     ],
+     "bonne": 0,
+     "explication": "Argument à double tranchant : un système en fin de vie est souvent le moins surveillé.",
+     "extrait": "confirmed that the incident affected a legacy system that was already being decommissioned",
+     "ou": "7e paragraphe",
+     "trad": "a confirmé que l'incident touchait un ancien système déjà en cours de retrait"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi cette affaire intéresse-t-elle bien au-delà d'un ministère ?",
+     "choix": [
+      "Des milliers d'organisations ont été touchées par la même faille",
+      "Elle ne concerne que Washington",
+      "Elle prouve la responsabilité d'un État",
+      "Elle met fin à Microsoft IIS"
+     ],
+     "bonne": 0,
+     "explication": "Le bilan cité par Huntress montre une exposition commune : le fournisseur partagé devient un risque systémique.",
+     "extrait": "attacks exploiting NemesIIS had impacted at least 3,395 servers across 3,066 organizations",
+     "ou": "15e paragraphe",
+     "trad": "les attaques exploitant NemesIIS avaient touché au moins 3 395 serveurs dans 3 066 organisations"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Fenêtre d'exposition",
+     "alias": [
+      "delai de correction",
+      "patch gap"
+     ],
+     "def": "Temps qui sépare la publication d'un correctif de son installation effective. L'attaquant y exploite une faille devenue publique.",
+     "exemple": "NemesIIS : correctif le 8 décembre, exploitation active signalée en France dès le 10.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Système hérité",
+     "alias": [
+      "legacy",
+      "systeme ancien"
+     ],
+     "def": "Équipement ou logiciel ancien, encore en service, souvent mal entretenu et moins surveillé que les systèmes récents.",
+     "exemple": "Le système d'alerte du ministère, en cours de retrait mais encore connecté.",
+     "theme": "cyber"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "NemesIIS",
+     "alias": [
+      "cve-2026-142748"
+     ],
+     "def": "Surnom de la faille critique CVE-2026-142748, qui touche ASP.NET sur les serveurs Windows.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "IIS",
+     "alias": [
+      "microsoft iis"
+     ],
+     "def": "Logiciel de serveur web de Microsoft.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "ARTEX",
+     "alias": [
+      "artex"
+     ],
+     "def": "Outil de test d'intrusion fondé sur l'IA, détourné par des attaquants.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Test d'intrusion",
+     "alias": [
+      "pentest"
+     ],
+     "def": "Attaque simulée et autorisée d'un système pour en trouver les faiblesses.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Journaux (logs)",
+     "alias": [
+      "logs",
+      "journaux"
+     ],
+     "def": "Enregistrements automatiques de l'activité d'un système, essentiels à l'enquête.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "CERT-FR",
+     "alias": [
+      "cert-fr",
+      "certfr"
+     ],
+     "def": "Centre gouvernemental français de veille et de réponse aux attaques informatiques, au sein de l'ANSSI.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Correctif",
+     "alias": [
+      "patch"
+     ],
+     "def": "Mise à jour logicielle qui répare une faille.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Attribution",
+     "alias": [
+      "attribuer"
+     ],
+     "def": "Désignation, technique ou politique, de l'auteur d'une cyberattaque.",
+     "theme": "cyber"
+    }
+   ]
+  },
+  {
+   "titre": "Puces et IA : Taïwan et le Japon signent un accord-cadre économique malgré les représailles de Pékin",
+   "source": "AFP, reprise par The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261216/taiwan-japan-sign-economic-pact-covering-semiconductors-ai",
+   "date_evt": "2026-12-16",
+   "date_pub": "16 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "eco",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche d'agence, confirmée par Reuters et par l'agence taïwanaise CNA. La signature est un fait ; la portée est présentée par le gouvernement taïwanais, sans réaction japonaise ni chinoise citée, et les médias hésitent entre « accord » et « arrangement ».",
+   "recoupe": [
+    {
+     "source": "Focus Taiwan (CNA), signataires et contenu",
+     "url": "https://focustaiwan.tw/business/202612160019"
+    },
+    {
+     "source": "Reuters, repris par WHTC",
+     "url": "https://whtc.com/2026/12/16/taiwan-says-it-has-signed-economic-framework-agreement-with-japan/"
+    }
+   ],
+   "resume": "Le 16 décembre à Tokyo, Taïwan et le Japon ont signé un cadre de coopération sur les semi-conducteurs, l'IA et la solidité des chaînes d'approvisionnement. Tokyo, déjà visé par des restrictions commerciales chinoises, resserre ses liens avec l'île sans la reconnaître officiellement.",
+   "pourquoi": "C'est l'autre accord du jour : même logique que l'UE et l'Inde, se lier entre partenaires pour moins dépendre d'un géant. Compare les deux, tu tiens un plan de dissertation.",
+   "regard": "Regarde qui signe : pas des ministres, mais les deux organismes qui remplacent des ambassades. Le flou est la condition de l'accord : il permet à Tokyo de dire qu'il n'a rien changé, à Taipei de dire qu'il a un traité de plus. Le mot exact, « arrangement » pour l'agence taïwanaise, vaut une analyse.",
+   "france": "L'impact est indirect. L'axe Tokyo-Taipei associe les usines de puces aux fabricants d'équipements et de chimie : les industriels européens du secteur, comme STMicroelectronics ou Soitec, font face à un bloc mieux intégré, mais la France gagne aussi des fournisseurs moins exposés à un chantage.",
+   "acteurs": [
+    {
+     "acteur": "Taïwan",
+     "veut": "Accumuler des accords, même modestes, pour exister comme partenaire malgré l'isolement diplomatique."
+    },
+    {
+     "acteur": "Japon",
+     "veut": "Sécuriser ses puces et montrer que la pression chinoise ne paie pas, sans rompre avec Pékin."
+    },
+    {
+     "acteur": "Chine",
+     "veut": "Empêcher que des accords économiques deviennent une reconnaissance de fait."
+    },
+    {
+     "acteur": "États-Unis et Royaume-Uni",
+     "veut": "Voir se tisser un réseau d'accords parallèles au leur."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Quel a été le montant du commerce entre Taïwan et le Japon en 2025, en milliards de dollars ?",
+     "reponses": [
+      "84,9",
+      "84.9",
+      "85",
+      "84,9 milliards"
+     ],
+     "explication": "Près de 85 milliards de dollars : l'accord encadre une relation déjà dense, il ne la crée pas.",
+     "extrait": "Bilateral trade totalled $84.9 billion in 2025",
+     "ou": "2e paragraphe",
+     "trad": "Le commerce bilatéral s'est élevé à 84,9 milliards de dollars en 2025"
+    },
+    {
+     "type": "vf",
+     "q": "Le Japon reconnaît officiellement Taïwan comme un État.",
+     "vrai": false,
+     "explication": "Il reconnaît la Chine populaire et entretient avec l'île des liens officieux.",
+     "extrait": "Japan diplomatically recognizes China rather than Taiwan but maintains unofficial ties with the island.",
+     "ou": "6e paragraphe",
+     "trad": "Le Japon reconnaît diplomatiquement la Chine plutôt que Taïwan, mais entretient des liens officieux avec l'île."
+    },
+    {
+     "type": "qcm",
+     "q": "Comment la Chine avait-elle riposté aux propos de la Première ministre japonaise sur Taïwan ?",
+     "choix": [
+      "Restrictions commerciales et mise en garde aux voyageurs",
+      "Rupture des relations diplomatiques",
+      "Blocus du port de Tokyo",
+      "Expulsion des entreprises taïwanaises"
+     ],
+     "bonne": 0,
+     "explication": "Commerce et tourisme : deux leviers de coercition réversibles, qui permettent de doser la pression.",
+     "extrait": "China retaliated with trade restrictions and warned its citizens against travelling to Japan.",
+     "ou": "8e paragraphe",
+     "trad": "La Chine a riposté par des restrictions commerciales et a déconseillé à ses citoyens de se rendre au Japon."
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'importe Taïwan, qui montre sa propre dépendance ?",
+     "choix": [
+      "Des équipements et produits chimiques pour fabriquer des puces",
+      "Du pétrole et du gaz",
+      "Des avions de chasse",
+      "Des céréales"
+     ],
+     "bonne": 0,
+     "explication": "Taïwan vend des puces mais achète de quoi les fabriquer : la dépendance est réciproque, donc l'accord tient.",
+     "extrait": "importing semiconductor manufacturing equipment and chemicals used in electronics, as well as cars",
+     "ou": "10e paragraphe",
+     "trad": "important des équipements de fabrication de semi-conducteurs et des produits chimiques utilisés en électronique, ainsi que des voitures"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi un simple accord économique est-il politiquement sensible ?",
+     "choix": [
+      "Pékin s'oppose aux échanges de Taïwan avec d'autres pays",
+      "Il crée une monnaie commune",
+      "Il prévoit l'envoi de troupes",
+      "Il exclut les États-Unis"
+     ],
+     "bonne": 0,
+     "explication": "Pour Pékin, chaque signature peut ressembler à une reconnaissance : l'économie devient un terrain de souveraineté.",
+     "extrait": "China claims Taiwan as part of its territory and opposes the self-governed island's participation",
+     "ou": "5e paragraphe",
+     "trad": "La Chine revendique Taïwan comme faisant partie de son territoire et s'oppose à la participation de l'île autonome"
+    },
+    {
+     "type": "qcm",
+     "q": "Dans quelle série cet accord s'inscrit-il pour Taïwan ?",
+     "choix": [
+      "Après des accords avec les États-Unis et le Royaume-Uni",
+      "Après un accord avec la Corée du Nord",
+      "Après son entrée à l'ONU",
+      "Après un accord avec Pékin"
+     ],
+     "bonne": 0,
+     "explication": "La stratégie est cumulative : faire nombre, puisqu'un grand traité est hors de portée.",
+     "extrait": "following previous deals with the United States and the United Kingdom",
+     "ou": "3e paragraphe",
+     "trad": "à la suite d'accords antérieurs avec les États-Unis et le Royaume-Uni"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Diplomatie officieuse",
+     "alias": [
+      "relations officieuses",
+      "quasi-diplomatie"
+     ],
+     "def": "Relations conduites par des organismes non étatiques en apparence, faute de reconnaissance officielle entre deux gouvernements.",
+     "exemple": "L'accord de Tokyo est signé par les deux associations qui représentent Taïwan et le Japon.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Semi-conducteur",
+     "alias": [
+      "puce",
+      "semi-conducteurs"
+     ],
+     "def": "Composant électronique à la base des processeurs et des mémoires.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Accord-cadre",
+     "alias": [
+      "accord cadre"
+     ],
+     "def": "Texte qui fixe des objectifs et une méthode, et renvoie les engagements précis à plus tard.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Sanae Takaichi",
+     "alias": [
+      "takaichi"
+     ],
+     "def": "Première ministre du Japon, dont les propos sur Taïwan ont tendu les relations avec Pékin.",
+     "theme": "info"
+    },
+    {
+     "terme": "Chaîne d'approvisionnement",
+     "alias": [
+      "supply chain"
+     ],
+     "def": "Ensemble des étapes et fournisseurs nécessaires pour fabriquer et livrer un produit.",
+     "theme": "eco"
+    },
+    {
+     "terme": "APEC",
+     "alias": [
+      "apec"
+     ],
+     "def": "Forum de coopération économique Asie-Pacifique, qui réunit 21 économies, dont la Chine et Taïwan sous le nom de Taipei chinois.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Office taïwanais des négociations commerciales",
+     "alias": [
+      "otn"
+     ],
+     "def": "Service du gouvernement taïwanais qui conduit les discussions commerciales.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Des traités de commerce (La Richesse des nations, livre IV, chapitre 6)",
+   "auteur": "Adam Smith",
+   "annee": "1776",
+   "type": "Livre",
+   "url": "https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book04/ch06.htm",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "A",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Texte original, lu dans une édition numérique en anglais : source de première main sur la pensée de Smith. C'est une thèse, donc cotée 3 ; son bilan du traité de Methuen est d'ailleurs discuté par les historiens.",
+   "recoupe": [
+    {
+     "source": "Standard Ebooks, même chapitre",
+     "url": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations/text/chapter-4-6"
+    }
+   ],
+   "resume": "Smith juge qu'un traité accordant une préférence à un seul pays profite d'abord aux marchands et aux industriels du pays favorisé, qui y gagnent une sorte de monopole. Le pays qui accorde la faveur achète souvent plus cher que si tous les vendeurs étaient en concurrence. Son exemple est le traité de Methuen de 1703, qui échangeait l'entrée des lainages anglais au Portugal contre un droit réduit d'un tiers sur les vins portugais par rapport aux vins français.",
+   "pourquoi": "Il y a trois siècles, on négociait déjà du vin contre de l'industrie : c'est la lecture n° 1 en miniature. En copie, sers-t'en pour demander qui, dans l'accord UE-Inde, gagne la préférence et qui la paie, puis nuance : l'accord actuel est réciproque et bien plus large qu'un échange vin contre lainages.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qui profite d'abord d'un traité de faveur, selon Smith ?",
+     "choix": [
+      "Les marchands et industriels du pays favorisé",
+      "Les consommateurs du pays qui accorde la faveur",
+      "Les États tiers",
+      "Les agriculteurs des deux pays"
+     ],
+     "bonne": 0,
+     "explication": "La préférence écarte les concurrents : elle crée une rente pour ceux qui en bénéficient.",
+     "extrait": "Those merchants and manufacturers enjoy a sort of monopoly in the country which is so indulgent to them.",
+     "ou": "1er paragraphe",
+     "trad": "Ces marchands et manufacturiers jouissent d'une sorte de monopole dans le pays qui se montre si indulgent envers eux.",
+     "source_reponse": "texte original de Smith (Marxists Internet Archive)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le pays qui accorde la faveur y perd-il ?",
+     "choix": [
+      "Il crée contre lui-même un monopole au profit d'un étranger",
+      "Il perd son armée",
+      "Il doit fermer ses ports",
+      "Il ne peut plus exporter"
+     ],
+     "bonne": 0,
+     "explication": "Moins de concurrence signifie des importations plus chères pour ses habitants.",
+     "extrait": "A monopoly is thus granted against them to a foreign nation",
+     "ou": "2e paragraphe",
+     "trad": "Un monopole est ainsi accordé contre eux à une nation étrangère",
+     "source_reponse": "texte original de Smith (Marxists Internet Archive)"
+    },
+    {
+     "type": "court",
+     "q": "Dans le traité de Methuen, quel produit portugais entrait en Grande-Bretagne à droit réduit ?",
+     "reponses": [
+      "le vin",
+      "vin",
+      "les vins",
+      "vins"
+     ],
+     "explication": "Contre lui, le Portugal rouvrait son marché aux lainages britanniques.",
+     "extrait": "admit the wines of the growth of Portugal into Britain",
+     "ou": "Article II du traité",
+     "trad": "admettre en Grande-Bretagne les vins du cru du Portugal",
+     "source_reponse": "texte original de Smith (Marxists Internet Archive)"
+    },
+    {
+     "type": "qcm",
+     "q": "De combien le droit sur les vins portugais était-il réduit ?",
+     "choix": [
+      "D'un tiers",
+      "De moitié",
+      "D'un dixième",
+      "En totalité"
+     ],
+     "bonne": 0,
+     "explication": "La comparaison se faisait avec les vins de France : la préférence visait un concurrent précis.",
+     "extrait": "deducting or abating a third part of the custom or duty",
+     "ou": "Article II du traité",
+     "trad": "en déduisant ou en rabattant un tiers du droit de douane",
+     "source_reponse": "texte original de Smith (Marxists Internet Archive)"
+    },
+    {
+     "type": "vf",
+     "q": "Smith estime que les conditions du traité de Methuen favorisaient surtout la Grande-Bretagne.",
+     "vrai": false,
+     "explication": "Il va contre l'opinion de son temps, qui louait le traité pour l'or qu'il rapportait.",
+     "extrait": "So far this treaty, therefore, is evidently advantageous to Portugal, and disadvantageous to Great Britain.",
+     "ou": "7e paragraphe",
+     "trad": "Jusqu'ici, ce traité est donc évidemment avantageux pour le Portugal et désavantageux pour la Grande-Bretagne.",
+     "source_reponse": "texte original de Smith (Marxists Internet Archive)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle idée mercantiliste Smith tourne-t-il en dérision ?",
+     "choix": [
+      "L'obsession de la balance commerciale",
+      "La division du travail",
+      "La liberté des mers",
+      "L'impôt sur le revenu"
+     ],
+     "bonne": 0,
+     "explication": "Question utile aujourd'hui : un excédent commercial dit-il vraiment qui gagne ?",
+     "extrait": "that most insignificant object of modern policy, the balance of trade",
+     "ou": "Vers le 13e paragraphe",
+     "trad": "cet objet le plus insignifiant de la politique moderne, la balance du commerce",
+     "source_reponse": "texte original de Smith (Marxists Internet Archive)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Préférence commerciale",
+     "alias": [
+      "traitement preferentiel",
+      "preference tarifaire"
+     ],
+     "def": "Avantage douanier réservé à un partenaire. Il ouvre un marché au bénéficiaire et désavantage du même coup les concurrents exclus.",
+     "exemple": "Un tiers de droits en moins pour le vin portugais que pour le vin français en 1703.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Traité de Methuen",
+     "alias": [
+      "methuen"
+     ],
+     "def": "Accord de 1703 entre l'Angleterre et le Portugal : lainages contre vins.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Mercantilisme",
+     "alias": [
+      "mercantiliste"
+     ],
+     "def": "Doctrine qui mesure la richesse d'un État à son stock de métaux précieux et à son excédent commercial.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Balance commerciale",
+     "alias": [
+      "balance du commerce"
+     ],
+     "def": "Différence entre la valeur des exportations et celle des importations d'un pays.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Monopole",
+     "alias": [
+      "monopole"
+     ],
+     "def": "Situation où un seul vendeur contrôle un marché et peut y fixer ses prix.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Adam Smith",
+     "alias": [
+      "smith"
+     ],
+     "def": "Philosophe et économiste écossais (1723-1790), figure fondatrice de l'économie politique.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Rente",
+     "alias": [
+      "rente"
+     ],
+     "def": "Gain obtenu grâce à une position protégée plutôt qu'à un effort productif.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Some Principles of Maritime Strategy, 2e partie, chapitre 1 : la maîtrise de la mer",
+   "auteur": "Julian S. Corbett",
+   "annee": "1911",
+   "type": "Livre",
+   "url": "https://gutenberg.org/files/15076/15076-h/15076-h.htm",
+   "courant": "guerre",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Texte original du domaine public, lu pour ce chapitre seulement. C'est une théorie stratégique, donc cotée 3 ; elle se lit utilement contre Mahan, plus attaché à la bataille décisive.",
+   "recoupe": [
+    {
+     "source": "Project Gutenberg, notice de l'ouvrage",
+     "url": "https://www.gutenberg.org/ebooks/15076"
+    }
+   ],
+   "resume": "Corbett soutient que la mer ne se conquiert pas, car on ne peut ni la posséder ni y vivre : l'enjeu est le contrôle des communications maritimes. L'état normal n'est donc pas une mer dominée, mais une mer disputée. La maîtrise peut être locale ou temporaire, et le plus faible peut en priver l'adversaire sans l'obtenir lui-même.",
+   "pourquoi": "C'est la meilleure clé pour la lecture n° 2 : l'Iran n'a pas besoin de dominer Ormuz, il lui suffit d'empêcher que le passage soit tenu pour sûr. En copie, oppose la maîtrise à l'interdiction, et ajoute ce que Corbett ne pouvait pas prévoir : l'assureur, qui ferme une route sans tirer un coup de canon.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle est, pour Corbett, la situation normale en mer ?",
+     "choix": [
+      "Une mer que personne ne maîtrise",
+      "Une mer dominée par la première flotte",
+      "Une mer partagée par traité",
+      "Une mer fermée au commerce"
+     ],
+     "bonne": 0,
+     "explication": "La maîtrise est une exception à conquérir et à entretenir.",
+     "extrait": "the normal position is not a commanded sea, but an uncommanded sea",
+     "ou": "2e partie, chapitre 1, p. 91",
+     "trad": "la situation normale n'est pas une mer maîtrisée, mais une mer non maîtrisée",
+     "source_reponse": "texte original de Corbett (Project Gutenberg)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que signifie réellement « maîtriser la mer » ?",
+     "choix": [
+      "Contrôler les communications maritimes",
+      "Occuper les fonds marins",
+      "Couler toute la flotte ennemie",
+      "Posséder les ports du monde"
+     ],
+     "bonne": 0,
+     "explication": "L'objet est le passage, commercial ou militaire, pas l'espace lui-même.",
+     "extrait": "means nothing but the control of maritime communications, whether for commercial or military purposes.",
+     "ou": "2e partie, chapitre 1, p. 94",
+     "trad": "ne signifie rien d'autre que le contrôle des communications maritimes, à des fins commerciales ou militaires.",
+     "source_reponse": "texte original de Corbett (Project Gutenberg)"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Corbett, on peut conquérir la mer comme un territoire.",
+     "vrai": false,
+     "explication": "Sans propriété possible, la logique terrestre de la conquête ne s'applique pas.",
+     "extrait": "You cannot conquer sea because it is not susceptible of ownership, at least outside territorial waters.",
+     "ou": "2e partie, chapitre 1, p. 93",
+     "trad": "On ne peut pas conquérir la mer parce qu'elle n'est pas susceptible d'appropriation, du moins hors des eaux territoriales.",
+     "source_reponse": "texte original de Corbett (Project Gutenberg)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi celui qui perd la maîtrise ne la donne-t-il pas forcément à l'autre ?",
+     "choix": [
+      "Parce que la défensive stratégique peut encore en priver l'adversaire",
+      "Parce que la mer est neutre",
+      "Parce que le droit l'interdit",
+      "Parce que les flottes sont égales"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'arme du plus faible : interdire sans dominer.",
+     "extrait": "The fallacy of the idea is that it ignores the power of the strategical defensive.",
+     "ou": "2e partie, chapitre 1, p. 91",
+     "trad": "L'erreur de cette idée est d'ignorer la puissance de la défensive stratégique.",
+     "source_reponse": "texte original de Corbett (Project Gutenberg)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelles formes la maîtrise peut-elle prendre ?",
+     "choix": [
+      "Générale ou locale",
+      "Publique ou privée",
+      "Civile ou religieuse",
+      "Ancienne ou moderne"
+     ],
+     "bonne": 0,
+     "explication": "Tenir un détroit pendant quelques semaines peut suffire à changer un rapport de force.",
+     "extrait": "that is, our control may be general or local.",
+     "ou": "2e partie, chapitre 1, p. 103",
+     "trad": "c'est-à-dire que notre contrôle peut être général ou local.",
+     "source_reponse": "texte original de Corbett (Project Gutenberg)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Maîtrise de la mer",
+     "alias": [
+      "command of the sea",
+      "maitrise des mers"
+     ],
+     "def": "Chez Corbett, contrôle des communications maritimes, toujours relatif : général ou local, permanent ou temporaire.",
+     "exemple": "Les États-Unis escortent des navires à Ormuz, sans pouvoir garantir que le passage soit sans risque.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Interdiction (stratégie du faible)",
+     "alias": [
+      "deni d'acces",
+      "sea denial"
+     ],
+     "def": "Empêcher l'adversaire d'utiliser un espace sans chercher à le contrôler soi-même.",
+     "exemple": "Mines, drones ou simple menace dans un détroit.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Julian Corbett",
+     "alias": [
+      "corbett"
+     ],
+     "def": "Historien et théoricien naval britannique (1854-1922).",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Communications maritimes",
+     "alias": [
+      "lignes de communication"
+     ],
+     "def": "Routes par lesquelles circulent en mer le commerce, les troupes et le ravitaillement.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Défensive stratégique",
+     "alias": [
+      "defensive"
+     ],
+     "def": "Posture qui vise à empêcher l'adversaire d'atteindre son but, en attendant un meilleur rapport de force.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Eaux territoriales",
+     "alias": [
+      "mer territoriale"
+     ],
+     "def": "Bande de mer sur laquelle l'État côtier est souverain, jusqu'à douze milles marins aujourd'hui.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Alfred Mahan",
+     "alias": [
+      "mahan"
+     ],
+     "def": "Officier américain (1840-1914), théoricien de la puissance maritime.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Escorte",
+     "alias": [
+      "convoi"
+     ],
+     "def": "Protection de navires marchands par des bâtiments de guerre.",
+     "theme": "arme"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "17 déc.",
+   "evenement": "Dernière décision de taux de la BCE en 2026",
+   "pourquoi": "Elle pèse sur le coût de la dette française et sur l'euro, au moment où le pétrole repart à la hausse.",
+   "url": "https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-14-au-20-decembre-2026/"
+  },
+  {
+   "date": "17 déc.",
+   "evenement": "Vote possible au Conseil de sécurité sur le projet français relatif au retrait de la FINUL (Liban)",
+   "pourquoi": "Paris tient la plume : c'est un test de son influence au Levant.",
+   "url": "https://www.profilenews.com/en/daily-report-december-16-2026/"
+  },
+  {
+   "date": "29 déc.",
+   "evenement": "Entrée en vigueur des contrôles chinois à l'exportation sur les robots à pattes, leurs logiciels et leurs technologies",
+   "pourquoi": "Pékin applique à la robotique la méthode des terres rares : une licence pour chaque exportation visée.",
+   "url": "https://www.insideglobaltech.com/2026/12/16/china-announces-new-export-controls-on-certain-legged-robots-components-software-and-technology/"
+  }
+ ]
+}
