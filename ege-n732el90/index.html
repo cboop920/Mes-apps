@@ -195,9 +195,17 @@ dialog::backdrop{background:rgba(27,35,64,.45)}
   <div class="dlg"><img id="dI" alt=""><div><h3 id="dT"></h3><p class="a" id="dA"></p><div id="dC"></div><div id="dE"></div></div></div>
 </div></dialog>
 
+<style>
+#more{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:8px;border:1px solid var(--edge);background:var(--card);color:var(--ink);font:600 14px/1 "Plus Jakarta Sans",sans-serif;padding:10px 16px 10px 12px;border-radius:999px;box-shadow:0 8px 24px rgba(27,35,64,.16);cursor:pointer;transition:opacity .3s,transform .3s}
+#more svg{width:20px;height:20px;stroke:var(--skyA);fill:none;stroke-width:2.4;animation:bob 1.6s ease-in-out infinite}
+#more.hide{opacity:0;pointer-events:none;transform:translate(-50%,10px)}
+@keyframes bob{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+</style>
+<button id="more" type="button" aria-label="Voir la suite du portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>Voir la suite</button>
 <script>
 {
-const $=id=>document.getElementById(id);
+const $=
+id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const arrow='<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const bubble='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>';
@@ -274,6 +282,9 @@ const ro=new ResizeObserver(draw);ro.observe(map);addEventListener('load',draw);
   const q=await db.collection('comments').get();
   q.docs.forEach(s=>{const v=s.data();if(v&&typeof v.text==='string'&&BOOKS.some(b=>b.id===s.id))C[s.id]=v.text});
   paintBooks()}catch(e){}})();
+const mo=document.getElementById('more');const upd=()=>{const end=innerHeight+scrollY>=document.documentElement.scrollHeight-40;mo.classList.toggle('hide',scrollY>120||end)};addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+mo.onclick=()=>{const r=document.getElementById('renc');scrollTo({top:r.getBoundingClientRect().top+scrollY-20,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+
 }
 </script>
 </body>
