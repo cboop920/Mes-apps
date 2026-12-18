@@ -1,0 +1,1547 @@
+{
+ "date": "2026-12-18",
+ "edito": "Un fil rouge relie la journée : la sécurité d'approvisionnement, dans la défense comme dans l'énergie, l'agriculture et les métaux. L'Europe intègre l'industrie ukrainienne pour produire ce qui lui manque, pendant qu'à Ormuz et au Congo d'autres acteurs rappellent qu'ils peuvent couper ou renchérir les flux. Retiens la leçon d'Hamilton : la puissance se juge à ce qu'on sait produire soi-même quand le marché se ferme.",
+ "lectures": [
+  {
+   "titre": "L'UE et l'Ukraine signent un partenariat industriel de défense : l'Ukraine entre dans la fabrique européenne de l'anti-drone",
+   "source": "Commission européenne, DG Industrie de défense et espace (DEFIS)",
+   "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+   "date_evt": "2026-12-17",
+   "date_pub": "17 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Document officiel",
+   "courant": "secu",
+   "nat": "eco",
+   "zone": "Europe et Russie",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Communiqué officiel de la Commission : la signature, les montants et le transfert d'un milliard sont des faits, confirmés le jour même par la présidence ukrainienne et la presse spécialisée. Les sources ukrainiennes divergent sur la nature de ce milliard (transfert ferme selon Bruxelles, contribution « supplémentaire » d'ici fin 2027 selon LB.ua) et y ajoutent des achats en commun que le texte européen ne mentionne pas.",
+   "recoupe": [
+    {
+     "source": "The Defense Post, pacte industriel UE-Ukraine",
+     "url": "https://thedefensepost.com/2026/12/17/eu-ukraine-defense-industry-pact/"
+    },
+    {
+     "source": "LB.ua, version de la présidence ukrainienne",
+     "url": "https://en.lb.ua/news/2026/12/17/55040_ukraine_eu_sign.html"
+    },
+    {
+     "source": "UNN, ce que prévoit l'accord",
+     "url": "https://unn.ua/en/news/joint-weapons-production-and-an-additional-billion-euros-what-else-does-the-new-ukraine-eu-defense-agreement-provide-for"
+    },
+    {
+     "source": "Agence Europe, coalition anti-missile Freyja réunie à Paris",
+     "url": "https://agenceurope.eu/en/bulletin/article/14006/12/eu-and-ukraine-strengthen-strategic-partnership-in-defence-industry"
+    }
+   ],
+   "resume": "Le 17 décembre à Bruxelles, Ursula von der Leyen et Volodymyr Zelensky ont signé un protocole d'accord qui fédère les accords bilatéraux sur les drones et doit faire produire en commun, dès 2027, des moyens contre les drones et les missiles ; la Commission y adosse un milliard d'euros et verse le même jour 2,9 milliards d'aide budgétaire. L'enjeu : l'industrie ukrainienne, rodée par la guerre, devient une composante de la base industrielle européenne financée par SAFE et EDIP, avec ses concurrents et ses partenaires.",
+   "pourquoi": "C'est la décision du jour qui déplace le plus durablement un rapport de force pour l'Europe : on ne parle plus d'aider l'Ukraine, mais d'intégrer son industrie à la nôtre. Retiens le mécanisme, pas seulement le montant.",
+   "regard": "Regarde ce que chaque partie met en avant : Bruxelles parle de cadre et de synergies, Kiev de production et d'achats communs, et seul Zelensky parle du projet anti-missile Freyja. Quand les communiqués des deux signataires ne racontent pas le même accord, c'est que le partage des marchés n'est pas encore tranché.",
+   "france": "Pour MBDA, Thales ou KNDS France, l'entrée d'industriels ukrainiens moins chers et validés au combat dans les financements SAFE et EDIP est à la fois une concurrence et une chance de coentreprises. Paris, qui a accueilli le jour même la coalition Freyja, a intérêt à peser sur les règles de préférence européenne avant que les premiers contrats de 2027 ne fixent les positions.",
+   "acteurs": [
+    {
+     "acteur": "Commission européenne",
+     "veut": "Coordonner sous un seul cadre européen des accords bilatéraux sur les drones qui lui échappaient, et garder la main sur l'argent."
+    },
+    {
+     "acteur": "Volodymyr Zelensky",
+     "veut": "Financer sa production nationale avec l'argent européen et obtenir le soutien au bouclier anti-missile Freyja."
+    },
+    {
+     "acteur": "Industriels européens de défense",
+     "veut": "Accéder au savoir-faire ukrainien sans perdre leurs marchés au profit de concurrents moins chers."
+    },
+    {
+     "acteur": "Russie",
+     "veut": "Que l'aide reste ponctuelle et révocable, pas qu'elle devienne une intégration industrielle durable."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien la Commission a-t-elle versé à l'Ukraine le 17 décembre au titre de l'aide budgétaire ?",
+     "choix": [
+      "2,9 milliards d'euros",
+      "1 milliard d'euros",
+      "60 milliards d'euros",
+      "90 milliards d'euros"
+     ],
+     "bonne": 0,
+     "explication": "2,9 milliards, dont 2,2 issus du prêt de soutien : à ne pas confondre avec le milliard du partenariat industriel.",
+     "extrait": "the European Commission has disbursed €2.9 billion to Ukraine to address financing needs",
+     "ou": "1er paragraphe",
+     "trad": "la Commission européenne a versé 2,9 milliards d'euros à l'Ukraine pour couvrir ses besoins de financement"
+    },
+    {
+     "type": "court",
+     "q": "Contre quelles deux menaces le partenariat doit-il faire produire en masse des capacités éprouvées ?",
+     "reponses": [
+      "drones et missiles",
+      "drones missiles",
+      "missiles et drones",
+      "les drones et les missiles"
+     ],
+     "explication": "Le cœur industriel de l'accord est la défense anti-drones et anti-missiles, là où l'Ukraine a le plus d'expérience.",
+     "extrait": "aims to rapidly scale up the production and deployment of battle-proven capabilities to counter drones and missiles",
+     "ou": "10e paragraphe",
+     "trad": "vise à accroître rapidement la production et le déploiement de capacités éprouvées au combat pour contrer les drones et les missiles"
+    },
+    {
+     "type": "vf",
+     "q": "Le partenariat remplace les accords bilatéraux sur les drones déjà signés entre l'Ukraine et des États membres.",
+     "vrai": false,
+     "explication": "Il s'appuie sur eux et leur donne un cadre européen commun : il ne les abroge pas.",
+     "extrait": "Building on the existing bilateral drone agreements between Ukraine and EU Member States",
+     "ou": "9e paragraphe",
+     "trad": "En s'appuyant sur les accords bilatéraux existants sur les drones entre l'Ukraine et les États membres de l'UE"
+    },
+    {
+     "type": "qcm",
+     "q": "Vers quel instrument la Commission transfère-t-elle un milliard d'euros issu du prêt de soutien à l'Ukraine ?",
+     "choix": [
+      "L'instrument de soutien à l'Ukraine (USI)",
+      "La facilité pour la paix",
+      "Le Fonds européen de la défense",
+      "La Banque européenne d'investissement"
+     ],
+     "bonne": 0,
+     "explication": "Le milliard passe du prêt (UASL) à l'USI, qui doit financer la production commune.",
+     "extrait": "we will transfer €1 billion from the Ukraine Support Loan (UASL) to the Ukraine Support Instrument (USI)",
+     "ou": "12e paragraphe",
+     "trad": "nous transférerons 1 milliard d'euros du prêt de soutien à l'Ukraine (UASL) vers l'instrument de soutien à l'Ukraine (USI)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la Commission insiste-t-elle sur les « synergies » entre SAFE et EDIP ?",
+     "choix": [
+      "Pour que ces outils financent une production commune entre entreprises européennes et ukrainiennes",
+      "Pour remplacer l'OTAN",
+      "Pour réduire le budget de défense européen",
+      "Pour vendre des armes à la Russie"
+     ],
+     "bonne": 0,
+     "explication": "L'argent européen existant est réorienté pour faire travailler ensemble industriels de l'UE et d'Ukraine : c'est l'intégration industrielle, pas l'aide ponctuelle.",
+     "extrait": "By creating synergies between the existing defence instruments, like SAFE and EDIP, the EU facilitates joint production",
+     "ou": "12e paragraphe",
+     "trad": "En créant des synergies entre les instruments de défense existants, comme SAFE et EDIP, l'UE facilite la production commune"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur les 90 milliards du prêt de soutien à l'Ukraine pour 2026-2027, quelle part va à la défense ?",
+     "choix": [
+      "60 milliards",
+      "30 milliards",
+      "45 milliards",
+      "90 milliards"
+     ],
+     "bonne": 0,
+     "explication": "Deux tiers du prêt vont aux capacités et à l'industrie de défense, le reste au budget de l'État ukrainien.",
+     "extrait": "Of the €90 billion, €60 billion is for strengthening Ukraine's defence capabilities",
+     "ou": "Section Background, 16e paragraphe",
+     "trad": "Sur les 90 milliards d'euros, 60 milliards servent à renforcer les capacités de défense de l'Ukraine"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Intégration industrielle de défense",
+     "alias": [
+      "integration industrielle",
+      "base industrielle elargie"
+     ],
+     "def": "Faire d'une industrie étrangère alliée une partie de sa propre base industrielle : normes communes, financements partagés, coentreprises, et donc dépendances croisées.",
+     "exemple": "L'UE ouvre SAFE et EDIP à la production commune avec l'Ukraine au lieu de lui acheter ou de lui donner du matériel au coup par coup.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Capacité éprouvée au combat",
+     "alias": [
+      "battle-proven",
+      "combat proven"
+     ],
+     "def": "Matériel dont l'efficacité a été démontrée en conditions réelles ; c'est un argument commercial et politique décisif sur les marchés d'armement.",
+     "exemple": "Les intercepteurs de drones ukrainiens se vendent sur leur bilan au front, pas sur une fiche technique.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Protocole d'accord (MoU)",
+     "alias": [
+      "mou",
+      "memorandum of understanding",
+      "protocole d'accord"
+     ],
+     "def": "Engagement politique qui fixe un cadre et des objectifs communs, sans avoir la force juridique d'un traité.",
+     "theme": "jur"
+    },
+    {
+     "terme": "SAFE",
+     "alias": [
+      "safe",
+      "security action for europe"
+     ],
+     "def": "Instrument européen de prêts, jusqu'à 150 milliards d'euros, pour financer des achats communs d'armement par les États membres.",
+     "theme": "eco"
+    },
+    {
+     "terme": "EDIP",
+     "alias": [
+      "edip",
+      "programme europeen pour l'industrie de la defense"
+     ],
+     "def": "Programme européen pour l'industrie de la défense, qui finance la montée en cadence et la coopération des industriels.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Facilité pour l'Ukraine",
+     "alias": [
+      "ukraine facility",
+      "facilite pour l'ukraine"
+     ],
+     "def": "Instrument européen de plus de 50 milliards d'euros (2024-2027) qui verse dons et prêts à l'Ukraine contre des réformes.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Prêt de soutien à l'Ukraine (UASL)",
+     "alias": [
+      "uasl",
+      "ukraine support loan"
+     ],
+     "def": "Prêt européen de 90 milliards d'euros pour 2026-2027, dont 60 pour la défense et 30 pour le budget ukrainien.",
+     "theme": "eco"
+    },
+    {
+     "terme": "USI",
+     "alias": [
+      "usi",
+      "ukraine support instrument"
+     ],
+     "def": "Instrument de soutien à l'Ukraine, vers lequel Bruxelles transfère un milliard pour financer la production commune.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Tranche conditionnelle",
+     "alias": [
+      "tranche",
+      "versement conditionnel"
+     ],
+     "def": "Versement débloqué seulement si le pays bénéficiaire a rempli des étapes de réforme vérifiées par le Conseil.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Freyja",
+     "alias": [
+      "freyja"
+     ],
+     "def": "Projet de système d'interception anti-balistique porté par une coalition de treize pays, avec un premier essai prévu début 2027.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Base industrielle et technologique de défense (BITD)",
+     "alias": [
+      "bitd",
+      "base industrielle de defense"
+     ],
+     "def": "Ensemble des entreprises, laboratoires et sous-traitants qui conçoivent et produisent l'armement d'un pays ou d'un ensemble de pays.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Ormuz : au moins huit pétroliers frappés en 24 heures, un record depuis le début de la guerre",
+   "source": "Reuters (repris par BOE Report)",
+   "url": "https://boereport.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/",
+   "date_evt": "2026-12-17",
+   "date_pub": "17 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche Reuters fondée sur des sources de sécurité maritime anonymes et sur l'UKMTO : les incidents sont des faits, le décompte de huit et leur attribution à l'Iran viennent de ces sources. Les Gardiens de la révolution revendiquent de leur côté des navires minés, ce que Reuters ne reprend pas et que le commandement américain avait démenti quelques jours plus tôt.",
+   "recoupe": [
+    {
+     "source": "The Defense Post, les Gardiens proclament une « nouvelle phase » et évoquent des mines",
+     "url": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/"
+    },
+    {
+     "source": "Modern Diplomacy, reprise de Reuters",
+     "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/"
+    },
+    {
+     "source": "The Washington Times, quatre navires en feu",
+     "url": "https://www.washingtontimes.com/news/2026/dec/17/irgc-declares-new-era-maritime-control-4-ships-explode-strait-hormuz/"
+    }
+   ],
+   "resume": "En 24 heures, au moins huit pétroliers ont été touchés de Bassora au golfe d'Oman, dont six chargés de brut, le chiffre le plus élevé en une journée depuis février ; un autre navire a brûlé au large de Djibouti, sans revendication. L'Iran répond au blocus pétrolier américain en frappant les routes de contournement des producteurs du Golfe, pour que ceux-ci poussent Washington à lever la pression.",
+   "pourquoi": "Hier, on parlait d'une proclamation iranienne ; aujourd'hui, c'est un changement d'échelle mesurable, qui touche le pétrole que l'Europe achète. C'est le fait nouveau qui justifie de revenir sur Ormuz.",
+   "regard": "Lis la phrase de l'analyste de Dryad : plus l'Iran frappe, plus le blocus lui fait mal. L'escalade est ici un signe de faiblesse économique autant que de force militaire. Et note l'incident de Djibouti : l'absence de revendication est elle-même un message.",
+   "france": "Les cargaisons qui contournent Ormuz par le golfe d'Oman sont précisément celles dont dépendent TotalEnergies et les raffineurs européens : chaque attaque renchérit fret et assurance. CMA CGM et la Marine nationale, déjà engagées en mer Rouge, voient de nouveau le golfe d'Aden se dégrader.",
+   "acteurs": [
+    {
+     "acteur": "Gardiens de la révolution (Iran)",
+     "veut": "Rendre coûteux tout contournement d'Ormuz pour forcer la levée du blocus américain."
+    },
+    {
+     "acteur": "États-Unis",
+     "veut": "Asphyxier l'économie iranienne par le blocus pour imposer un accord, tout en escortant les flux du Golfe."
+    },
+    {
+     "acteur": "Producteurs du Golfe (Émirats, Arabie saoudite)",
+     "veut": "Continuer d'exporter par les transbordements du golfe d'Oman sans devenir des cibles prioritaires."
+    },
+    {
+     "acteur": "Houthis",
+     "veut": "Peser sur le golfe d'Aden sans avoir à revendiquer, pour éviter des représailles."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "energie"
+   ],
+   "atlas": {
+    "dimension": 5,
+    "texte": "À la mi-décembre 2026, le rapport de force autour d'Ormuz prend la forme d'un affrontement entre deux pressions économiques. Washington impose un blocus pétrolier destiné à contraindre Téhéran à un accord, tandis que l'Iran s'en prend aux routes de contournement qu'utilisent les producteurs du Golfe, notamment les transbordements de navire à navire du golfe d'Oman. Le 17 décembre, des sources de sécurité maritime dénombrent au moins huit pétroliers touchés en vingt-quatre heures, record depuis le début de la guerre en février, et les Gardiens de la révolution proclament une « nouvelle phase de gestion » du détroit. Pour plusieurs analystes, la multiplication des frappes traduit moins une position de force que l'effet croissant du blocus sur l'économie iranienne, ce qui pousse Téhéran à faire payer aux monarchies du Golfe le prix de leur alignement sur Washington.",
+    "sources": "Reuters, « Iran hits at least eight oil tankers in a day, sources say », 17 décembre 2026 ; The Defense Post, 17 décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien de pétroliers ont été frappés en 24 heures selon les sources de sécurité maritime ?",
+     "choix": [
+      "Au moins huit",
+      "Quatre",
+      "Deux",
+      "Une vingtaine"
+     ],
+     "bonne": 0,
+     "explication": "Huit au moins, contre quatre annoncés la veille par les Gardiens de la révolution : c'est le changement d'échelle.",
+     "extrait": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours,",
+     "ou": "1er paragraphe",
+     "trad": "L'Iran a frappé au moins huit pétroliers lors d'incidents au Moyen-Orient au cours des dernières 24 heures,"
+    },
+    {
+     "type": "vf",
+     "q": "Il s'agit du plus grand nombre de frappes en une journée depuis le début de la guerre en février.",
+     "vrai": true,
+     "explication": "C'est ce record qui fait de l'événement une nouveauté, et pas une simple suite de la veille.",
+     "extrait": "marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February,",
+     "ou": "1er paragraphe",
+     "trad": "soit le plus grand nombre de frappes en une seule journée depuis le début de la guerre américano-israélienne contre l'Iran en février,"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle mesure américaine l'Iran cherche-t-il à faire lever ?",
+     "choix": [
+      "Un blocus pétrolier",
+      "Un embargo sur les céréales",
+      "Le gel de ses avoirs en Europe",
+      "Une interdiction de survol"
+     ],
+     "bonne": 0,
+     "explication": "Le blocus vise à étrangler les revenus pétroliers iraniens pour imposer un accord de fin de conflit.",
+     "extrait": "Washington has imposed an oil blockade on Iran meant to pile economic pressure on Tehran",
+     "ou": "2e paragraphe",
+     "trad": "Washington a imposé un blocus pétrolier à l'Iran destiné à accroître la pression économique sur Téhéran"
+    },
+    {
+     "type": "court",
+     "q": "Près de quel port irakien deux pétroliers ont-ils été frappés par des drones ?",
+     "reponses": [
+      "Bassora",
+      "basra",
+      "bassorah"
+     ],
+     "explication": "Les frappes touchent aussi l'Irak, ce qui élargit le théâtre bien au-delà du détroit.",
+     "extrait": "Drone attacks hit two oil tankers near Iraq’s Basra port, setting one ablaze",
+     "ou": "5e paragraphe",
+     "trad": "Des attaques de drones ont touché deux pétroliers près du port irakien de Bassora, en incendiant un"
+    },
+    {
+     "type": "qcm",
+     "q": "Selon Corey Ranslem (Dryad Global), que révèle la hausse des attaques ?",
+     "choix": [
+      "Que le blocus pèse lourdement sur l'économie iranienne",
+      "Que l'Iran a gagné la guerre",
+      "Que les États-Unis ont levé le blocus",
+      "Que les Houthis ont rompu avec Téhéran"
+     ],
+     "bonne": 0,
+     "explication": "Lecture d'analyste : l'escalade est un symptôme de la douleur économique infligée par le blocus.",
+     "extrait": "The increase in attacks would indicate that the oil blockade on Iran is continuing to have substantial negative effects",
+     "ou": "10e paragraphe",
+     "trad": "La hausse des attaques indiquerait que le blocus pétrolier continue d'avoir des effets négatifs importants sur l'Iran"
+    },
+    {
+     "type": "qcm",
+     "q": "Que se passait-il dans la zone du golfe d'Oman où deux pétroliers ont été endommagés ?",
+     "choix": [
+      "Des transferts de pétrole de navire à navire",
+      "Un exercice naval de l'OTAN",
+      "Le chargement de céréales",
+      "Une opération de déminage"
+     ],
+     "bonne": 0,
+     "explication": "L'Iran vise les transbordements qui permettent aux producteurs du Golfe d'éviter le détroit.",
+     "extrait": "at least two tankers were damaged near an area where ship-to-ship oil transfers were taking place",
+     "ou": "6e paragraphe",
+     "trad": "au moins deux pétroliers ont été endommagés près d'une zone où se déroulaient des transferts de pétrole de navire à navire"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Contre-blocus",
+     "alias": [
+      "contre blocus",
+      "riposte au blocus"
+     ],
+     "def": "Réponse d'un État soumis à un blocus qui frappe à son tour les flux de ses adversaires ou de leurs alliés pour rendre le blocus trop coûteux.",
+     "exemple": "Faute de pouvoir exporter, l'Iran attaque les routes de contournement des producteurs du Golfe.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Ambiguïté d'attribution",
+     "alias": [
+      "attribution ambigue",
+      "non-revendication"
+     ],
+     "def": "Action non revendiquée dont l'auteur est soupçonné mais pas établi ; elle envoie un message tout en limitant le risque de représailles.",
+     "exemple": "L'incendie du Lilac au large de Djibouti porte la marque des Houthis, mais personne ne l'a revendiqué.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Gardiens de la révolution (CGRI)",
+     "alias": [
+      "cgri",
+      "irgc",
+      "pasdaran"
+     ],
+     "def": "Force armée idéologique de la République islamique, distincte de l'armée régulière, dotée de sa propre marine dans le Golfe.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Blocus",
+     "alias": [
+      "blocus"
+     ],
+     "def": "Interdiction imposée par la force de l'accès aux ports ou aux flux commerciaux d'un adversaire.",
+     "theme": "arme"
+    },
+    {
+     "terme": "UKMTO",
+     "alias": [
+      "ukmto"
+     ],
+     "def": "Centre britannique des opérations commerciales maritimes, qui recense et diffuse les incidents touchant les navires dans la région.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Détroit d'Ormuz",
+     "alias": [
+      "ormuz",
+      "hormuz"
+     ],
+     "def": "Passage entre le golfe Persique et le golfe d'Oman par lequel transite une part majeure du pétrole et du GNL mondiaux.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Golfe d'Oman",
+     "alias": [
+      "golfe d'oman"
+     ],
+     "def": "Mer située au-delà d'Ormuz, où les producteurs du Golfe transbordent du brut pour éviter le détroit.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Fujaïrah",
+     "alias": [
+      "fujairah",
+      "fujaira"
+     ],
+     "def": "Port émirien du golfe d'Oman, plaque tournante du stockage et du transbordement de pétrole hors du détroit.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Houthis",
+     "alias": [
+      "houthi",
+      "ansar allah"
+     ],
+     "def": "Mouvement armé yéménite soutenu par l'Iran, qui menace la navigation en mer Rouge et dans le golfe d'Aden.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Brut",
+     "alias": [
+      "petrole brut",
+      "crude"
+     ],
+     "def": "Pétrole non raffiné, tel qu'il sort du gisement.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Ardian, géant français du capital-investissement, frappé par une cyberattaque « majeure »",
+   "source": "Reuters (repris par Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/17/896296.htm",
+   "date_evt": "2026-12-17",
+   "date_pub": "17 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche Reuters qui s'appuie sur le communiqué d'Ardian, confirmé par l'AFP : l'incident et la fermeture de la plateforme client sont établis. Le vol revendiqué par le groupe WhiteArmor (581 Go, rançon de 10 millions de dollars) n'est ni confirmé ni démenti par Ardian et reste une revendication criminelle.",
+   "recoupe": [
+    {
+     "source": "CyberSIXT, reprise de l'AFP et revendications de WhiteArmor",
+     "url": "https://cybersixt.com/originals/ardian-cyberattack"
+    },
+    {
+     "source": "BreachNews, détail des données revendiquées",
+     "url": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/"
+    },
+    {
+     "source": "L'Informatique, fermeture de la plateforme Trustview",
+     "url": "https://www.linformatique.org/ardian-cyberattaque-incident-majeur-whitearmor/"
+    }
+   ],
+   "resume": "Ardian, qui gère ou conseille environ 200 milliards de dollars, a confirmé le 17 décembre un incident « majeur » touchant certains systèmes internes et coupé sa plateforme investisseurs ; un groupe d'extorsion revendique le vol des données de son outil de relation investisseurs. Au-delà de l'entreprise, ce sont les fichiers de ses clients institutionnels et de ses participations qui sont potentiellement exposés.",
+   "pourquoi": "Un fleuron français du capital-investissement, actionnaire de centaines d'entreprises, est touché au cœur de ce qui fait sa valeur : la confiance et la confidentialité. C'est le cas d'école de la semaine en cybersécurité économique.",
+   "regard": "Ne t'arrête pas à l'entreprise visée : un fonds d'investissement est un carrefour d'informations sur ses souscripteurs et sur toutes les sociétés de son portefeuille. Et remarque que la première menace concrète signalée par Ardian n'est pas le chiffrement mais les faux messages envoyés à ses clients : la fuite nourrit l'escroquerie.",
+   "france": "Assureurs, caisses de retraite et familles fortunées françaises qui investissent chez Ardian, ainsi que les entreprises de son portefeuille, doivent se préparer à des tentatives d'hameçonnage ciblé. Le parquet de Paris et la CNIL sont en première ligne ; l'affaire tombe au moment où la loi Résilience étend les obligations de cybersécurité de milliers d'entités.",
+   "acteurs": [
+    {
+     "acteur": "Ardian",
+     "veut": "Contenir l'incident et préserver la confiance de ses souscripteurs sans confirmer l'ampleur du vol."
+    },
+    {
+     "acteur": "WhiteArmor",
+     "veut": "Obtenir une rançon en menaçant de publier les données début janvier."
+    },
+    {
+     "acteur": "Investisseurs institutionnels",
+     "veut": "Savoir quelles de leurs données ont fuité pour limiter fraude et exposition."
+    },
+    {
+     "acteur": "Autorités (parquet de Paris, CNIL)",
+     "veut": "Établir les faits et faire respecter les obligations de notification."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment Ardian qualifie-t-il l'incident dans son communiqué ?",
+     "choix": [
+      "Un incident de cybersécurité majeur touchant certains systèmes internes",
+      "Une simple panne technique",
+      "Un incident mineur sans conséquence",
+      "Une attaque attribuée à un État"
+     ],
+     "bonne": 0,
+     "explication": "Ardian assume le mot « majeur » mais ne parle ni de vol ni de rançon : chaque mot du communiqué est pesé.",
+     "extrait": "Ardian confirms that it is responding to a major cybersecurity incident involving some of its internal systems,",
+     "ou": "3e paragraphe",
+     "trad": "Ardian confirme réagir à un incident de cybersécurité majeur touchant certains de ses systèmes internes,"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel montant d'actifs Ardian gère-t-il ou conseille-t-il ?",
+     "choix": [
+      "Environ 200 milliards de dollars",
+      "Environ 20 milliards de dollars",
+      "Environ 2 000 milliards de dollars",
+      "Environ 581 milliards de dollars"
+     ],
+     "bonne": 0,
+     "explication": "Un tel volume fait d'Ardian un des plus grands gérants d'actifs non cotés en Europe.",
+     "extrait": "manages and advises on about $200 billion in assets and employs more than 1,100 people.",
+     "ou": "11e paragraphe",
+     "trad": "gère et conseille environ 200 milliards de dollars d'actifs et emploie plus de 1 100 personnes."
+    },
+    {
+     "type": "vf",
+     "q": "Ardian investit principalement sur les marchés boursiers cotés.",
+     "vrai": false,
+     "explication": "Ardian investit surtout sur les marchés privés : ses données portent donc sur des entreprises non cotées, moins transparentes et plus sensibles.",
+     "extrait": "Ardian, one of the biggest alternative asset managers in France, primarily invests in private markets,",
+     "ou": "11e paragraphe",
+     "trad": "Ardian, l'un des plus grands gérants d'actifs alternatifs en France, investit principalement sur les marchés privés,"
+    },
+    {
+     "type": "qcm",
+     "q": "Contre quel risque Ardian met-il ses clients en garde sur son site ?",
+     "choix": [
+      "Des attaquants qui profitent de la situation pour les contacter",
+      "Une baisse de la valeur des fonds",
+      "Une fermeture définitive des fonds",
+      "Une enquête fiscale"
+     ],
+     "bonne": 0,
+     "explication": "La fuite de données ouvre la voie à l'usurpation : l'attaque se prolonge chez les clients.",
+     "extrait": "Ardian carried a warning on its website for clients to stay vigilant against attackers",
+     "ou": "6e paragraphe",
+     "trad": "Ardian a publié sur son site un avertissement invitant ses clients à rester vigilants face aux attaquants"
+    },
+    {
+     "type": "qcm",
+     "q": "Selon Reuters, qu'est-ce qui facilite la vague d'attaques contre les institutions financières ?",
+     "choix": [
+      "Des outils d'IA avancés qui aident à trouver les failles logicielles",
+      "La fin du chiffrement des données",
+      "La disparition des autorités de contrôle",
+      "La baisse des taux d'intérêt"
+     ],
+     "bonne": 0,
+     "explication": "L'IA abaisse le coût de la recherche de failles et permet de viser plus d'entreprises en même temps.",
+     "extrait": "as advanced AI tools make it easier for hackers to identify software vulnerabilities",
+     "ou": "2e paragraphe",
+     "trad": "car des outils d'IA avancés permettent plus facilement aux pirates d'identifier les vulnérabilités logicielles"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel constat fait le régulateur financier danois cité par Reuters ?",
+     "choix": [
+      "Moins d'un tiers des entreprises interrogées traitent le risque quantique au niveau du conseil",
+      "Toutes les banques sont prêtes",
+      "Le risque cyber diminue",
+      "Ardian n'a pas respecté la loi"
+     ],
+     "bonne": 0,
+     "explication": "Le risque cyber reste un sujet technique plus qu'un sujet de gouvernance : c'est le maillon faible.",
+     "extrait": "Fewer than a third of the companies the watchdog surveyed had addressed quantum risks at board level,",
+     "ou": "10e paragraphe",
+     "trad": "Moins d'un tiers des entreprises interrogées par le régulateur avaient traité les risques quantiques au niveau du conseil d'administration,"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Double extorsion",
+     "alias": [
+      "double extorsion",
+      "double extortion"
+     ],
+     "def": "Rançongiciel qui ne se contente plus de chiffrer les systèmes : il vole les données et menace de les publier si la victime ne paie pas.",
+     "exemple": "WhiteArmor revendique 581 Go de données d'Ardian et fixe une date de publication au 5 janvier.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Risque de concentration informationnelle",
+     "alias": [
+      "concentration informationnelle",
+      "carrefour d'information"
+     ],
+     "def": "Un acteur qui centralise des informations sur de nombreux tiers (fonds, cabinet, plateforme) devient une cible dont la compromission expose tous ces tiers à la fois.",
+     "exemple": "Le CRM d'un fonds contient les contacts de ses souscripteurs et les dossiers de toutes ses participations.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Capital-investissement",
+     "alias": [
+      "private equity",
+      "capital investissement"
+     ],
+     "def": "Activité qui consiste à prendre des participations dans des entreprises non cotées pour les développer puis les revendre.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Gérant d'actifs alternatifs",
+     "alias": [
+      "actifs alternatifs",
+      "gestion alternative"
+     ],
+     "def": "Société qui investit hors des actions et obligations cotées : non coté, infrastructures, immobilier, dette privée.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Marchés privés",
+     "alias": [
+      "marches prives",
+      "non cote"
+     ],
+     "def": "Investissements dans des titres qui ne s'échangent pas en Bourse.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Rançongiciel",
+     "alias": [
+      "ransomware",
+      "rancongiciel"
+     ],
+     "def": "Logiciel malveillant qui bloque ou vole des données et exige une rançon.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "WhiteArmor",
+     "alias": [
+      "whitearmor",
+      "white armor"
+     ],
+     "def": "Groupe cybercriminel d'extorsion qui revendique l'attaque contre Ardian et publie ses victimes sur un site de fuite.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "CRM",
+     "alias": [
+      "crm",
+      "gestion de la relation client"
+     ],
+     "def": "Logiciel de gestion de la relation client qui centralise contacts, échanges et engagements.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "KYC",
+     "alias": [
+      "kyc",
+      "connaissance du client"
+     ],
+     "def": "Dossiers « connaissance du client » exigés par la lutte anti-blanchiment : identité, actionnaires, origine des fonds.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CNIL",
+     "alias": [
+      "cnil"
+     ],
+     "def": "Commission nationale de l'informatique et des libertés, autorité française de protection des données personnelles.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Hameçonnage",
+     "alias": [
+      "phishing",
+      "hameconnage"
+     ],
+     "def": "Message frauduleux qui imite un interlocuteur de confiance pour obtenir des informations ou un paiement.",
+     "theme": "cyber"
+    }
+   ]
+  },
+  {
+   "titre": "Énergie et engrais : Bruxelles autorise les États à compenser les agriculteurs avec l'argent de la PAC, sans un euro de plus",
+   "source": "Agriland",
+   "url": "https://www.agriland.ie/farming-news/no-new-budget-in-eus-cap-energy-support-proposal/",
+   "date_evt": "2026-12-17",
+   "date_pub": "17 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média agricole spécialisé qui rend compte de la proposition de la Commission le jour même, confirmée par le texte officiel COM(2026) 697 transmis au Conseil. Les mesures sont des faits ; leur effet réel dépend du vote du Parlement et du Conseil et des choix de reprogrammation de chaque État.",
+   "recoupe": [
+    {
+     "source": "Proposition de règlement COM(2026) 697, registre du Conseil",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-17405-2026-INIT/en/pdf"
+    },
+    {
+     "source": "Agence Europe, aide aux agriculteurs face à la crise énergétique",
+     "url": "https://agenceurope.eu/en/bulletin/article/14006/21/european-commission-proposes-new-support-for-farmers-faced-with-energy-crisis"
+    }
+   ],
+   "resume": "Le 17 décembre, la Commission a proposé de modifier la PAC pour que les États puissent indemniser les agriculteurs de la hausse du carburant et de l'électricité, verser des avances plus tôt en 2027 et cofinancer davantage les investissements dans l'eau. Mais aucun budget nouveau n'est prévu : chaque État devra prendre l'argent sur ses propres enveloppes PAC, ce qui déplace la bataille vers les capitales.",
+   "pourquoi": "La guerre au Moyen-Orient se transmet aux champs européens par le prix de l'énergie et des engrais : c'est la sécurité alimentaire qui se négocie ici. Le cas montre comment Bruxelles agit vite quand elle n'a pas d'argent frais.",
+   "regard": "Le titre utile n'est pas « aide aux agriculteurs » mais « pas de budget nouveau » : la flexibilité accordée aux États est une façon de leur transférer l'arbitrage politique. Demande-toi qui perdra dans la PAC quand on prendra sur ses lignes pour payer l'énergie.",
+   "france": "Premier bénéficiaire de la PAC, la France devra choisir quelles enveloppes redéployer, sous la pression de la FNSEA et des filières grandes cultures, très dépendantes des engrais azotés importés. Le texte officiel autorise aussi davantage de surfaces irriguées en zone de stress hydrique si la consommation d'eau baisse : un sujet explosif en France après les conflits sur les réserves de substitution.",
+   "acteurs": [
+    {
+     "acteur": "Commission (Christophe Hansen)",
+     "veut": "Montrer qu'elle protège les agriculteurs sans rouvrir le budget, et faire voter vite."
+    },
+    {
+     "acteur": "États membres",
+     "veut": "Obtenir de la souplesse sans avoir à couper dans d'autres programmes agricoles."
+    },
+    {
+     "acteur": "Syndicats agricoles",
+     "veut": "Une compensation réelle et rapide des coûts d'énergie et d'engrais, plutôt qu'un simple redéploiement."
+    },
+    {
+     "acteur": "Producteurs d'engrais",
+     "veut": "Que la demande se maintienne malgré la flambée des prix du gaz."
+    }
+   ],
+   "dossiers": [
+    "agro",
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "vf",
+     "q": "La proposition s'accompagne d'un budget européen nouveau pour l'agriculture.",
+     "vrai": false,
+     "explication": "Aucun euro supplémentaire : les États redéploient leurs crédits PAC existants.",
+     "extrait": "no new budget is being made available for today's proposals",
+     "ou": "Section Energy, 8e paragraphe",
+     "trad": "aucun budget nouveau n'est mis à disposition pour les propositions d'aujourd'hui"
+    },
+    {
+     "type": "qcm",
+     "q": "D'où viendra l'argent pour compenser les agriculteurs ?",
+     "choix": [
+      "D'une reprogrammation des ressources PAC existantes des États",
+      "D'un emprunt européen nouveau",
+      "D'une taxe sur les importations",
+      "Du Fonds européen de la défense"
+     ],
+     "bonne": 0,
+     "explication": "En reprogrammant, chaque État prend sur d'autres lignes agricoles : il y aura des perdants.",
+     "extrait": "reprogram part of their existing CAP resources",
+     "ou": "Section Energy, 9e paragraphe",
+     "trad": "reprogrammer une partie de leurs ressources PAC existantes"
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de contrôles annuels la suppression de l'examen a posteriori des transactions éliminerait-elle ?",
+     "choix": [
+      "Environ 1 000",
+      "Environ 100",
+      "Environ 10 000",
+      "Environ 540"
+     ],
+     "bonne": 0,
+     "explication": "La simplification fait partie du paquet : moins de contrôles, c'est aussi moins de coûts administratifs.",
+     "extrait": "This would eliminate around 1,000 annual controls across the EU.",
+     "ou": "Section CAP, 15e paragraphe",
+     "trad": "Cela supprimerait environ 1 000 contrôles annuels dans l'UE."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel montant d'aide d'urgence le paquet engrais de juillet comprenait-il ?",
+     "choix": [
+      "540 millions d'euros",
+      "5,4 milliards d'euros",
+      "54 millions d'euros",
+      "1 milliard d'euros"
+     ],
+     "bonne": 0,
+     "explication": "La mesure de décembre prolonge une réponse déjà engagée en juillet sur la réserve de crise.",
+     "extrait": "which included €540 million in emergency reserve relief",
+     "ou": "4e paragraphe",
+     "trad": "qui comprenait 540 millions d'euros d'aide prélevés sur la réserve d'urgence"
+    },
+    {
+     "type": "court",
+     "q": "Quelle hausse de coûts le commissaire Hansen veut-il amortir grâce aux fonds de la PAC ?",
+     "reponses": [
+      "energie",
+      "couts de l'energie",
+      "cout de l energie",
+      "couts energetiques"
+     ],
+     "explication": "C'est l'élargissement clé : la PAC peut désormais compenser carburant et électricité, pas seulement les engrais.",
+     "extrait": "With our proposal today, we are providing the flexibility needed to use CAP funds to cushion rising energy costs.",
+     "ou": "Section Farmers",
+     "trad": "Avec notre proposition d'aujourd'hui, nous donnons la flexibilité nécessaire pour utiliser les fonds de la PAC afin d'amortir la hausse des coûts de l'énergie."
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui pèse sur la rentabilité des exploitations européennes selon l'article ?",
+     "choix": [
+      "La crise en cours au Moyen-Orient",
+      "La baisse de la demande chinoise",
+      "Un excès de pluie",
+      "La fin des quotas laitiers"
+     ],
+     "bonne": 0,
+     "explication": "Le choc vient de l'énergie : la guerre se transmet à l'agriculture par les intrants.",
+     "extrait": "The ongoing crisis in the Middle East has placed increasing pressure on farm profitability across the EU.",
+     "ou": "2e paragraphe",
+     "trad": "La crise en cours au Moyen-Orient pèse de plus en plus sur la rentabilité des exploitations dans l'UE."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Redéploiement à enveloppe constante",
+     "alias": [
+      "enveloppe constante",
+      "reprogrammation"
+     ],
+     "def": "Répondre à une crise en autorisant le transfert de crédits existants plutôt qu'en ajoutant de l'argent ; l'arbitrage, et le coût politique, passent à ceux qui choisissent quoi couper.",
+     "exemple": "Bruxelles laisse les États payer l'énergie des agriculteurs sur leurs propres enveloppes PAC.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Transmission d'un choc par les intrants",
+     "alias": [
+      "choc d'intrants",
+      "intrants agricoles"
+     ],
+     "def": "Un conflit lointain frappe un secteur par le prix de ce qu'il consomme (gaz, engrais, carburant) plutôt que par ses ventes.",
+     "exemple": "La guerre autour d'Ormuz renchérit le gaz, donc les engrais azotés, donc le coût d'un hectare de blé en Beauce.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "PAC",
+     "alias": [
+      "pac",
+      "cap",
+      "politique agricole commune"
+     ],
+     "def": "Politique agricole commune, premier poste du budget européen, qui finance aides aux revenus et développement rural.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Plan stratégique PAC",
+     "alias": [
+      "plan strategique",
+      "psn"
+     ],
+     "def": "Document par lequel chaque État décline la PAC sur son territoire et répartit ses crédits.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Avance (paiement direct)",
+     "alias": [
+      "avance",
+      "avances pac"
+     ],
+     "def": "Versement anticipé d'une partie des aides avant la date normale, pour soulager la trésorerie des exploitations.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Cofinancement",
+     "alias": [
+      "cofinancement",
+      "co-financement"
+     ],
+     "def": "Part d'une dépense payée par l'UE, le reste étant à la charge de l'État membre.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Réserve agricole",
+     "alias": [
+      "reserve agricole",
+      "reserve de crise"
+     ],
+     "def": "Enveloppe annuelle de la PAC mobilisable en cas de crise de marché ou de production.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Colégislateurs",
+     "alias": [
+      "colegislateurs",
+      "co-legislateurs"
+     ],
+     "def": "Parlement européen et Conseil, qui doivent tous deux approuver une proposition législative de la Commission.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Engrais azotés",
+     "alias": [
+      "engrais azotes",
+      "azote"
+     ],
+     "def": "Engrais fabriqués à partir de gaz naturel, dont le prix suit donc celui du gaz.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Christophe Hansen",
+     "alias": [
+      "hansen"
+     ],
+     "def": "Commissaire européen à l'agriculture et à l'alimentation, luxembourgeois.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Congo : le régulateur fait annuler l'appel d'offres de la plus grande mine de cuivre du pays, détenue par Ivanhoe et le chinois Zijin",
+   "source": "Reuters (repris par Mining.com.au)",
+   "url": "https://mining.com.au/congo-regulator-orders-cancellation-of-kamoa-kakula-open-pit-mining-tender/",
+   "date_evt": "2026-12-17",
+   "date_pub": "17 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "jur",
+   "zone": "Afrique",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche Reuters fondée sur une lettre du régulateur congolais datée du 16 décembre et révélée le 17 : l'ordre d'annulation est établi, les soupçons de sociétés écrans sont ceux du régulateur. Les autres articles du jour reprennent tous Reuters ; Ivanhoe se dit en règle et Zijin n'a pas réagi.",
+   "recoupe": [
+    {
+     "source": "Finimize, analyse de l'impact pour Ivanhoe",
+     "url": "https://finimize.com/content/congos-subcontracting-watchdog-put-ivanhoes-copper-plans-on-pause"
+    },
+    {
+     "source": "IUX24, reprise de Reuters",
+     "url": "https://www.iux24.com/news/congo-regulator-orders-ivanhoe-mines-to-cancel-kamoa-kakula-open-pit-mining-tender-over-local-ownership-rules-20261217/"
+    }
+   ],
+   "resume": "Le régulateur congolais de la sous-traitance ordonne à Kamoa Copper (Ivanhoe et Zijin, 39,6 % chacun, État 20 %) d'annuler l'appel d'offres de sa future mine à ciel ouvert, soupçonnant des soumissionnaires d'avoir utilisé des prête-noms congolais ; une semaine plus tôt, il exigeait déjà la fin des contrats de 213 sous-traitants. Kinshasa utilise le droit de la sous-traitance pour capter une plus grande part de la rente du cuivre, au moment où la mine tente de relancer une production revue à la baisse.",
+   "pourquoi": "Le cuivre est le métal de l'électrification et le Congo un de ses premiers producteurs : quand l'État y durcit les règles, c'est l'approvisionnement mondial et la place de la Chine qui bougent. Deux injonctions en une semaine, ce n'est plus un incident, c'est une politique.",
+   "regard": "Remarque l'arme choisie : ni nationalisation ni hausse de redevance, mais le droit de la sous-traitance, plus discret et plus difficile à contester devant un arbitre international. Et pose-toi la question : contre qui le régulateur agit-il vraiment, l'opérateur canadien, l'associé chinois, ou les intermédiaires qui captaient les marchés ?",
+   "france": "L'impact est indirect : la France n'a pas de grand acteur dans le cuivre congolais, mais Nexans, Schneider Electric ou Legrand achètent un cuivre dont le prix dépend de ces mines. Pour la stratégie européenne des matières critiques, c'est un rappel : sécuriser des métaux suppose de comprendre les politiques de contenu local des pays producteurs.",
+   "acteurs": [
+    {
+     "acteur": "ARSP (régulateur congolais)",
+     "veut": "Réserver les marchés de sous-traitance aux entreprises réellement congolaises et chasser les prête-noms."
+    },
+    {
+     "acteur": "Ivanhoe Mines",
+     "veut": "Lancer vite l'exploitation à ciel ouvert pour compenser la baisse de ses prévisions."
+    },
+    {
+     "acteur": "Zijin Mining",
+     "veut": "Protéger un actif de cuivre stratégique pour la Chine sans s'exposer publiquement."
+    },
+    {
+     "acteur": "État congolais",
+     "veut": "Capter davantage de valeur locale sur le cuivre et le cobalt."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que demande le régulateur à Kamoa Copper ?",
+     "choix": [
+      "Annuler l'appel d'offres et suspendre toute attribution de contrat",
+      "Fermer la mine",
+      "Céder la mine à l'État",
+      "Payer une amende de 100 millions"
+     ],
+     "bonne": 0,
+     "explication": "L'annulation bloque le lancement de l'exploitation à ciel ouvert.",
+     "extrait": "The regulator asked Kamoa Copper to cancel the tender and immediately suspend any contract awards.",
+     "ou": "10e paragraphe",
+     "trad": "Le régulateur a demandé à Kamoa Copper d'annuler l'appel d'offres et de suspendre immédiatement toute attribution de contrat."
+    },
+    {
+     "type": "court",
+     "q": "Quelle part de Kamoa Copper l'État congolais détient-il ?",
+     "reponses": [
+      "20 %",
+      "20",
+      "20%",
+      "vingt pour cent"
+     ],
+     "explication": "Ivanhoe et Zijin ont chacun 39,6 % : l'État n'est que minoritaire, d'où l'usage d'autres leviers.",
+     "extrait": "each with a 39.6% stake, while the Congolese government holds 20%.",
+     "ou": "5e paragraphe",
+     "trad": "chacun avec une participation de 39,6 %, tandis que le gouvernement congolais détient 20 %."
+    },
+    {
+     "type": "qcm",
+     "q": "À combien Ivanhoe a-t-il ramené sa prévision de production de cuivre pour 2027 ?",
+     "choix": [
+      "300 000 à 350 000 tonnes",
+      "380 000 à 420 000 tonnes",
+      "500 000 tonnes",
+      "213 000 tonnes"
+     ],
+     "bonne": 0,
+     "explication": "D'où l'importance de la mine à ciel ouvert, censée relancer la production.",
+     "extrait": "lowering its 2027 copper output guidance to 300,000–350,000 tonnes from a projection of 380,000–420,000 tonnes in November.",
+     "ou": "3e paragraphe",
+     "trad": "abaissant sa prévision de production de cuivre pour 2027 à 300 000-350 000 tonnes, contre 380 000-420 000 tonnes, en novembre."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de sous-traitants le régulateur avait-il ordonné d'écarter une semaine plus tôt ?",
+     "choix": [
+      "213",
+      "39",
+      "1 000",
+      "20"
+     ],
+     "bonne": 0,
+     "explication": "Deux injonctions en une semaine : la pression est systématique.",
+     "extrait": "requiring Kamoa Copper to terminate contracts with 213 subcontractors deemed ineligible under Congolese law.",
+     "ou": "Section Second challenge in a week",
+     "trad": "exigeant de Kamoa Copper qu'elle mette fin aux contrats de 213 sous-traitants jugés inéligibles au regard du droit congolais."
+    },
+    {
+     "type": "vf",
+     "q": "Une loi congolaise de 2018 impose aux compagnies minières de céder 10 % de leur capital à des nationaux.",
+     "vrai": true,
+     "explication": "Kinshasa a annoncé en juillet vouloir l'appliquer : le contenu local devient une ligne de force.",
+     "extrait": "a 2018 law requiring mining companies to transfer 10% of their equity to Congolese nationals",
+     "ou": "Section Tighter rules on local ownership",
+     "trad": "une loi de 2018 obligeant les sociétés minières à céder 10 % de leur capital à des ressortissants congolais"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi cette décision pèse-t-elle particulièrement sur Ivanhoe en ce moment ?",
+     "choix": [
+      "Elle complique sa relance de production après des prévisions revues à la baisse",
+      "Elle lui interdit d'exporter vers la Chine",
+      "Elle annule sa cotation en Bourse",
+      "Elle double ses impôts"
+     ],
+     "bonne": 0,
+     "explication": "Le calendrier compte : l'injonction tombe quand la mine a besoin de la fosse à ciel ouvert pour remonter sa production.",
+     "extrait": "potentially complicating efforts to boost production after cuts to output forecasts",
+     "ou": "1er paragraphe",
+     "trad": "ce qui risque de compliquer les efforts pour relancer la production après la baisse des prévisions"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Nationalisme de la ressource par le droit",
+     "alias": [
+      "nationalisme des ressources",
+      "resource nationalism"
+     ],
+     "def": "Stratégie d'un État producteur qui accroît sa part de la rente minière par la réglementation (sous-traitance, capital local, licences) plutôt que par l'expropriation.",
+     "exemple": "Le Congo impose que les marchés de sous-traitance aillent à des sociétés à capitaux congolais.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Société prête-nom",
+     "alias": [
+      "prete-nom",
+      "societe ecran",
+      "front company"
+     ],
+     "def": "Entreprise dont les propriétaires apparents masquent les véritables bénéficiaires, souvent pour contourner une règle de nationalité ou une sanction.",
+     "exemple": "Des soumissionnaires étrangers auraient avancé derrière des structures nominalement congolaises.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "ARSP",
+     "alias": [
+      "arsp",
+      "autorite de regulation de la sous-traitance"
+     ],
+     "def": "Autorité de régulation de la sous-traitance dans le secteur privé, en République démocratique du Congo.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Kamoa-Kakula",
+     "alias": [
+      "kamoa",
+      "kamoa kakula"
+     ],
+     "def": "Complexe cuprifère du sud-est du Congo, près de Kolwezi, parmi les plus grands au monde.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Ivanhoe Mines",
+     "alias": [
+      "ivanhoe"
+     ],
+     "def": "Groupe minier canadien, opérateur et coactionnaire de Kamoa-Kakula.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Zijin Mining",
+     "alias": [
+      "zijin"
+     ],
+     "def": "Grand groupe minier chinois, coactionnaire de Kamoa-Kakula, acteur clé de l'accès de la Chine au cuivre africain.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Appel d'offres",
+     "alias": [
+      "appel d'offres",
+      "tender"
+     ],
+     "def": "Procédure de mise en concurrence pour attribuer un marché à des prestataires.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Mine à ciel ouvert",
+     "alias": [
+      "ciel ouvert",
+      "open pit"
+     ],
+     "def": "Exploitation à la surface, par fosse, plutôt que par galeries souterraines.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Prévision de production (guidance)",
+     "alias": [
+      "guidance",
+      "prevision"
+     ],
+     "def": "Fourchette de production annoncée par une entreprise aux marchés pour une période donnée.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Sous-traitance",
+     "alias": [
+      "sous-traitance",
+      "sous traitance"
+     ],
+     "def": "Recours d'une entreprise à d'autres sociétés pour exécuter une partie de ses travaux.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Rapport sur les manufactures (Report on the Subject of Manufactures)",
+   "auteur": "Alexander Hamilton",
+   "annee": "1791",
+   "type": "Rapport",
+   "url": "https://founders.archives.gov/documents/Hamilton/01-10-02-0001-0007",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "A",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Texte original du secrétaire au Trésor des États-Unis, publié par les Archives nationales américaines. C'est un plaidoyer politique, donc une opinion, mais un texte fondateur de la pensée de la puissance industrielle.",
+   "recoupe": [
+    {
+     "source": "Archives nationales américaines, exposition sur le rapport",
+     "url": "https://prologue.blogs.archives.gov/2017/01/25/special-exhibit-alexander-hamiltons-report-on-manufactures"
+    }
+   ],
+   "resume": "Hamilton soutient qu'une jeune nation ne peut confier son approvisionnement essentiel, défense comprise, à l'étranger : sa sécurité et son indépendance dépendent de ses manufactures. Il recommande à l'État d'aider les industries naissantes, par des droits protecteurs et surtout par des primes, parce qu'elles ne peuvent concurrencer d'emblée des rivaux étrangers déjà installés. Le marché seul, dit-il, ne fera pas naître ce que la sécurité exige.",
+   "pourquoi": "C'est exactement la logique du partenariat UE-Ukraine (lecture n°1) : faire naître et financer une capacité de production de défense qu'un marché ouvert ne produirait pas seul. Dans un écrit EGE, Hamilton te permet de montrer que la « souveraineté industrielle » n'est pas une idée nouvelle, et que la prime (aujourd'hui la subvention SAFE ou EDIP) est l'outil qu'il préférait.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon Hamilton, qu'est-ce qui, outre la richesse, dépend de la prospérité des manufactures ?",
+     "choix": [
+      "L'indépendance et la sécurité du pays",
+      "Le bonheur des agriculteurs",
+      "La paix avec l'Angleterre",
+      "La valeur de la monnaie"
+     ],
+     "bonne": 0,
+     "explication": "C'est le passage clé : l'industrie est d'abord une question de sécurité nationale.",
+     "extrait": "the independence and security of a Country, appear to be materially connected with the prosperity of manufactures.",
+     "ou": "Considérations générales finales",
+     "trad": "l'indépendance et la sécurité d'un pays semblent étroitement liées à la prospérité des manufactures.",
+     "source_reponse": "texte original, Founders Online (Archives nationales américaines)"
+    },
+    {
+     "type": "court",
+     "q": "Parmi les « éléments essentiels de l'approvisionnement national », lequel relève du militaire ?",
+     "reponses": [
+      "defense",
+      "la defense"
+     ],
+     "explication": "Subsistance, logement, habillement et défense : Hamilton place l'armement dans le socle que toute nation doit maîtriser.",
+     "extrait": "These comprise the means of Subsistence habitation clothing and defence.",
+     "ou": "Considérations générales finales",
+     "trad": "Ils comprennent les moyens de subsistance, de logement, d'habillement et de défense.",
+     "source_reponse": "texte original, Founders Online (Archives nationales américaines)"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Hamilton, les droits de douane protecteurs reviennent à une prime déguisée accordée aux produits nationaux.",
+     "vrai": true,
+     "explication": "Il voit le tarif comme une subvention indirecte payée par le consommateur.",
+     "extrait": "Duties of this Nature evidently amount to a virtual bounty on the domestic fabrics",
+     "ou": "Section I, Protecting duties",
+     "trad": "Des droits de cette nature équivalent manifestement à une prime virtuelle sur les produits nationaux",
+     "source_reponse": "texte original, Founders Online (Archives nationales américaines)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel moyen d'encouragement Hamilton juge-t-il, à certains égards, le meilleur ?",
+     "choix": [
+      "Les primes en argent (pecuniary bounties)",
+      "L'interdiction de tout commerce",
+      "La guerre",
+      "La baisse des salaires"
+     ],
+     "bonne": 0,
+     "explication": "La prime aide directement l'industrie sans renchérir les importations : c'est l'ancêtre de la subvention ciblée.",
+     "extrait": "This has been found one of the most efficacious means of encouraging manufactures, and it is in some views, the best.",
+     "ou": "Section IV, Pecuniary bounties",
+     "trad": "Ce moyen s'est révélé l'un des plus efficaces pour encourager les manufactures, et c'est à certains égards le meilleur.",
+     "source_reponse": "texte original, Founders Online (Archives nationales américaines)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi, selon Hamilton, une industrie naissante a-t-elle besoin de l'aide de l'État ?",
+     "choix": [
+      "Parce qu'une concurrence à armes égales avec des nations déjà installées est le plus souvent impossible",
+      "Parce que les étrangers refusent de vendre",
+      "Parce que les ouvriers sont trop payés",
+      "Parce que la monnaie est trop forte"
+     ],
+     "bonne": 0,
+     "explication": "L'avance des concurrents établis rend la compétition inégale au départ : c'est l'argument de l'industrie naissante, que reprendra List.",
+     "extrait": "a competition upon equal terms, both as to quality and price, is in most cases impracticable.",
+     "ou": "Objections, paragraphe sur la supériorité des nations établies",
+     "trad": "une concurrence à égalité, tant en qualité qu'en prix, est dans la plupart des cas impraticable.",
+     "source_reponse": "texte original, Founders Online (Archives nationales américaines)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Industrie naissante",
+     "alias": [
+      "industrie dans l'enfance",
+      "infant industry"
+     ],
+     "def": "Argument selon lequel une industrie nouvelle doit être protégée ou subventionnée le temps de rattraper des concurrents étrangers déjà installés.",
+     "exemple": "Financer la production européenne d'intercepteurs face à des fournisseurs américains déjà dominants.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Prime (bounty)",
+     "alias": [
+      "prime",
+      "bounty"
+     ],
+     "def": "Somme versée par l'État à un producteur pour encourager une activité.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Droit protecteur",
+     "alias": [
+      "droit protecteur",
+      "protecting duty"
+     ],
+     "def": "Droit de douane destiné à protéger une production nationale de la concurrence étrangère.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Secrétaire au Trésor",
+     "alias": [
+      "tresor americain",
+      "secretary of the treasury"
+     ],
+     "def": "Ministre américain des Finances ; Hamilton fut le premier, de 1789 à 1795.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Manufactures",
+     "alias": [
+      "manufactures"
+     ],
+     "def": "Au XVIIIe siècle, ensemble des activités de transformation industrielle et artisanale.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Souveraineté industrielle",
+     "alias": [
+      "souverainete industrielle"
+     ],
+     "def": "Capacité d'un État à produire lui-même les biens dont dépendent sa sécurité et son économie.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Friedrich List",
+     "alias": [
+      "list"
+     ],
+     "def": "Économiste allemand du XIXe siècle, héritier d'Hamilton, théoricien du protectionnisme éducateur.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "Ensuring Energy Security (Assurer la sécurité énergétique)",
+   "auteur": "Daniel Yergin",
+   "annee": "2006",
+   "type": "Article",
+   "url": "https://www.foreignaffairs.com/articles/2006-03-01/ensuring-energy-security",
+   "courant": "secu",
+   "nat": "eco",
+   "fiabilite": "B",
+   "credibilite": "3",
+   "opinion": true,
+   "qualif": "Article de fond de l'historien du pétrole, prix Pulitzer, dans une revue de référence. Les principes qu'il propose sont une doctrine, donc une opinion, devenue classique dans la littérature sur la sécurité énergétique.",
+   "recoupe": [
+    {
+     "source": "Copie de l'article consultée",
+     "url": "https://taizihuang.github.io/ForeignAffairs/archive/2006-2/html/ensuring-energy-security.html"
+    }
+   ],
+   "resume": "Yergin repart de Churchill, pour qui la sûreté du pétrole tient à la variété des sources, et définit la sécurité énergétique comme la disponibilité de quantités suffisantes à un prix abordable. Il en tire quatre principes : diversifier, garder une marge de sécurité (stocks, capacités de réserve), accepter l'intégration au marché mondial plutôt que rêver d'autarcie, et partager l'information. Il insiste sur la protection de toute la chaîne d'approvisionnement, des détroits comme Ormuz aux infrastructures.",
+   "pourquoi": "Il éclaire directement la lecture n°2 : les frappes sur les pétroliers visent précisément la chaîne d'approvisionnement et les routes de contournement qu'Yergin décrit. Dans un écrit, sa grille en quatre principes te sert à juger une politique énergétique, par exemple la dépendance européenne au GNL et au brut du Golfe.",
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Selon Churchill cité par Yergin, dans quoi réside la sûreté du pétrole ?",
+     "reponses": [
+      "la variete",
+      "variete",
+      "diversification",
+      "la diversite"
+     ],
+     "explication": "« La variété et la variété seule » : la diversification des sources est le premier principe.",
+     "extrait": "\"Safety and certainty in oil,\" he said, \"lie in variety and variety alone.\"",
+     "ou": "1er paragraphe",
+     "trad": "« La sûreté et la certitude en matière de pétrole, dit-il, résident dans la variété, et dans la variété seule. »",
+     "source_reponse": "texte de l'article (copie de l'archive Foreign Affairs, mars-avril 2006)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle est la définition usuelle de la sécurité énergétique selon Yergin ?",
+     "choix": [
+      "Disposer de quantités suffisantes à des prix abordables",
+      "Produire toute son énergie soi-même",
+      "Ne plus consommer de pétrole",
+      "Contrôler militairement les détroits"
+     ],
+     "bonne": 0,
+     "explication": "La définition combine volume et prix : une énergie disponible mais inabordable n'est pas sûre.",
+     "extrait": "the usual definition of energy security is simply the availability of sufficient supplies at affordable prices",
+     "ou": "8e paragraphe",
+     "trad": "la définition usuelle de la sécurité énergétique est simplement la disponibilité d'approvisionnements suffisants à des prix abordables",
+     "source_reponse": "texte de l'article (copie de l'archive Foreign Affairs, mars-avril 2006)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est le deuxième principe de Yergin ?",
+     "choix": [
+      "La résilience, une « marge de sécurité » dans le système",
+      "L'autarcie énergétique",
+      "La nationalisation des compagnies",
+      "La baisse des taxes"
+     ],
+     "bonne": 0,
+     "explication": "Stocks stratégiques et capacités de réserve permettent d'absorber un choc comme celui d'Ormuz.",
+     "extrait": "A second principle is resilience, a \"security margin\" in the energy supply system",
+     "ou": "19e paragraphe",
+     "trad": "Un deuxième principe est la résilience, une « marge de sécurité » dans le système d'approvisionnement énergétique",
+     "source_reponse": "texte de l'article (copie de l'archive Foreign Affairs, mars-avril 2006)"
+    },
+    {
+     "type": "vf",
+     "q": "Yergin cite le détroit d'Ormuz parmi les points de passage critiques de l'approvisionnement.",
+     "vrai": true,
+     "explication": "Il range Ormuz aux côtés de Suez, Bab el-Mandeb, du Bosphore et de Malacca.",
+     "extrait": "the Strait of Hormuz, which lies at the entrance to the Persian Gulf",
+     "ou": "25e paragraphe",
+     "trad": "le détroit d'Ormuz, qui se trouve à l'entrée du golfe Persique",
+     "source_reponse": "texte de l'article (copie de l'archive Foreign Affairs, mars-avril 2006)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Yergin fait-il de la reconnaissance de l'« intégration » un principe de sécurité ?",
+     "choix": [
+      "Parce que la sécurité de chacun dépend d'un marché mondial unique, pas de l'autarcie",
+      "Parce que chaque pays doit fermer ses frontières",
+      "Parce que l'intégration supprime tout risque",
+      "Parce que les prix sont fixés par l'État"
+     ],
+     "bonne": 0,
+     "explication": "Un choc à Ormuz se transmet à tous les acheteurs via le prix mondial : on ne s'en protège pas seul.",
+     "extrait": "Hence the third principle: recognizing the reality of integration.",
+     "ou": "19e paragraphe",
+     "trad": "D'où le troisième principe : reconnaître la réalité de l'intégration.",
+     "source_reponse": "texte de l'article (copie de l'archive Foreign Affairs, mars-avril 2006)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Marge de sécurité énergétique",
+     "alias": [
+      "marge de securite",
+      "security margin",
+      "resilience energetique"
+     ],
+     "def": "Réserve de capacité (stocks stratégiques, capacités de production inutilisées, routes de rechange) qui permet d'absorber une rupture d'approvisionnement.",
+     "exemple": "Les stocks stratégiques que l'AIE peut libérer quand Ormuz est perturbé.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Sécurité énergétique",
+     "alias": [
+      "securite energetique",
+      "energy security"
+     ],
+     "def": "Capacité à disposer d'énergie en quantité suffisante, à un prix abordable et de manière fiable.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Point de passage obligé",
+     "alias": [
+      "chokepoint",
+      "goulet d'etranglement"
+     ],
+     "def": "Détroit ou canal par lequel transite une part critique des flux mondiaux, et dont la fermeture perturbe le marché.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Diversification",
+     "alias": [
+      "diversification"
+     ],
+     "def": "Multiplication des fournisseurs, des routes et des sources d'énergie pour réduire la dépendance.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Stocks stratégiques",
+     "alias": [
+      "stocks strategiques",
+      "reserve strategique"
+     ],
+     "def": "Réserves de pétrole détenues par les États pour faire face à une rupture.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Daniel Yergin",
+     "alias": [
+      "yergin"
+     ],
+     "def": "Historien et consultant américain de l'énergie, auteur de « Les Hommes du pétrole » (The Prize).",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Bab el-Mandeb",
+     "alias": [
+      "bab el mandeb"
+     ],
+     "def": "Détroit entre le Yémen et Djibouti, qui commande l'accès à la mer Rouge.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "1er janv.",
+   "evenement": "Échéance de la menace de Trump de porter à 50 % les droits sur les voitures et pièces canadiennes",
+   "pourquoi": "Washington laisse entendre un report si les négociations progressent : un test de la coercition tarifaire contre un allié.",
+   "url": "https://www.cp24.com/news/canada/2026/12/17/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/"
+  },
+  {
+   "date": "5 janv.",
+   "evenement": "Date de publication des données d'Ardian annoncée par le groupe WhiteArmor",
+   "pourquoi": "On saura si la menace d'extorsion se concrétise, et ce que contenaient les fichiers.",
+   "url": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/"
+  },
+  {
+   "date": "10 janv.",
+   "evenement": "Expiration de la trêve commerciale sino-américaine, que Pékin dit vouloir prolonger",
+   "pourquoi": "La prolongation conditionne les contrôles chinois sur les terres rares et les droits américains.",
+   "url": "https://www.koreatimes.co.kr/world/20261217/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"
+  }
+ ]
+}
