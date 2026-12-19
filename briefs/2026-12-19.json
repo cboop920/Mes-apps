@@ -1,0 +1,1717 @@
+{
+ "date": "2026-12-19",
+ "edito": "Le fil rouge du jour : la puissance s'écrit dans les règles. L'UE inscrit l'ancrage de l'Ukraine dans le droit, Washington étend son contrôle de la puce au calcul loué jusqu'à une adresse parisienne, Pékin veut écrire les normes des robots avant que le marché n'existe, et Bagdad tente de reprendre à l'Iran le monopole des armes. Retiens que celui qui fixe la règle, la norme ou le cadre juridique choisit le terrain sur lequel les autres devront se battre.",
+ "lectures": [
+  {
+   "titre": "Adhésion : l'UE ouvre à l'Ukraine et à la Moldavie les deux derniers volets de négociation, tous les chapitres sont désormais sur la table",
+   "source": "Conseil de l'Union européenne",
+   "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+   "date_evt": "2026-12-18",
+   "date_pub": "18 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Document officiel",
+   "courant": "diplo",
+   "nat": "jur",
+   "zone": "Europe et Russie",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Communiqué officiel du Conseil : l'ouverture des groupes 4 et 5 et le décompte des 33 chapitres sont des faits, confirmés par la presse ukrainienne la veille. Le texte reste muet sur le prix politique payé pour lever les réserves hongroise et slovaque, que seules les sources ukrainiennes évoquent.",
+   "recoupe": [
+    {
+     "source": "LB.ua, accord des 27 sur l'ouverture des derniers groupes",
+     "url": "https://en.lb.ua/news/2026/12/17/55026_eu_countries_agree_open_final.html"
+    },
+    {
+     "source": "Censor.net, conférence intergouvernementale du 18 décembre",
+     "url": "https://censor.net/en/news/4039169/all-eu-countries-have-agreed-to-opening-of-final-two-negotiating-clusters-for-ukraine"
+    }
+   ],
+   "resume": "Le 18 décembre, l'UE a tenu avec l'Ukraine et la Moldavie des conférences d'adhésion qui ouvrent les deux derniers groupes de chapitres, dont celui sur l'agriculture et la cohésion : les 33 chapitres sont désormais ouverts pour les deux pays, après le feu vert tardif de Budapest et de Bratislava. L'enjeu : l'ancrage de Kiev à l'Ouest devient un processus juridique engagé, et la négociation se déplace vers ce que l'Ukraine coûtera à la PAC et aux fonds de cohésion.",
+   "pourquoi": "C'est la décision du jour qui pèse le plus durablement sur le rapport de force en Europe : en pleine négociation de paix, l'UE fait de l'adhésion ukrainienne un fait juridique que Moscou ne peut pas effacer d'un trait de plume. Retiens la date et le chiffre, 33 chapitres.",
+   "regard": "Regarde l'intitulé du groupe 5 : « ressources, agriculture et cohésion ». C'est là que l'Ukraine, géant agricole, entre en collision avec les intérêts des agriculteurs français et polonais ; l'ouverture n'est qu'un début, la vraie bataille se jouera aux critères de clôture.",
+   "france": "Pour la France, premier bénéficiaire de la PAC, l'ouverture du chapitre agricole engage la négociation sur la place des céréales, du sucre et de la volaille ukrainiens dans le marché unique : un dossier que la FNSEA et les filières suivront ligne à ligne. C'est aussi un argument pour Paris, qui défend l'ancrage européen de Kiev dans les discussions sur les garanties de sécurité.",
+   "acteurs": [
+    {
+     "acteur": "Ukraine (gouvernement Zelensky)",
+     "veut": "Rendre son adhésion irréversible avant tout accord de paix, pour en faire une garantie politique face à la Russie."
+    },
+    {
+     "acteur": "Hongrie et Slovaquie",
+     "veut": "Monnayer leur feu vert : en levant leur veto au dernier moment, elles gardent la capacité de bloquer chaque clôture de chapitre."
+    },
+    {
+     "acteur": "Présidence irlandaise du Conseil",
+     "veut": "Boucler l'ouverture de tous les groupes avant la fin de son semestre et l'inscrire à son bilan."
+    },
+    {
+     "acteur": "Russie",
+     "veut": "Empêcher que l'adhésion devienne un fait accompli, et faire de la neutralité de l'Ukraine une condition de paix."
+    }
+   ],
+   "dossiers": [
+    "agro"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quels groupes de négociation ont été ouverts le 18 décembre ?",
+     "choix": [
+      "Les groupes 4 et 5",
+      "Les groupes 1 et 6",
+      "Les groupes 2 et 3",
+      "Le seul groupe 6"
+     ],
+     "bonne": 0,
+     "explication": "Le 18 décembre complète le travail : groupe 4 (agenda vert) et groupe 5 (ressources, agriculture, cohésion).",
+     "extrait": "opening negotiations on the final two clusters in each country's accession process",
+     "ou": "1er paragraphe",
+     "trad": "ouvrant les négociations sur les deux derniers groupes du processus d'adhésion de chaque pays"
+    },
+    {
+     "type": "court",
+     "q": "Combien de chapitres de négociation sont désormais ouverts pour chacun des deux pays ?",
+     "reponses": [
+      "33",
+      "trente-trois",
+      "trente trois"
+     ],
+     "explication": "Tous les chapitres du droit de l'Union, répartis en six groupes thématiques.",
+     "extrait": "covering all 33 negotiating chapters for both countries",
+     "ou": "2e paragraphe",
+     "trad": "couvrant les 33 chapitres de négociation pour les deux pays"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est l'intitulé du groupe 5 ouvert ce jour ?",
+     "choix": [
+      "Ressources, agriculture et cohésion",
+      "Fondamentaux",
+      "Relations extérieures",
+      "Marché intérieur"
+     ],
+     "bonne": 0,
+     "explication": "C'est le groupe budgétairement le plus sensible, car il touche la PAC et les fonds structurels.",
+     "extrait": "cluster 5 (resources, agriculture and cohesion).",
+     "ou": "1er paragraphe, 2e puce",
+     "trad": "groupe 5 (ressources, agriculture et cohésion)."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel groupe avait été ouvert le premier, le 15 juin 2026 ?",
+     "choix": [
+      "Le groupe 1, les fondamentaux",
+      "Le groupe 6, relations extérieures",
+      "Le groupe 4, agenda vert",
+      "Le groupe 3, compétitivité"
+     ],
+     "bonne": 0,
+     "explication": "La méthode d'élargissement impose d'ouvrir d'abord les fondamentaux (État de droit, justice), qui sont aussi les derniers clos.",
+     "extrait": "the EU opened negotiations with both countries on cluster 1 (fundamentals).",
+     "ou": "section Progress in 2026, 1er paragraphe",
+     "trad": "l'UE a ouvert les négociations avec les deux pays sur le groupe 1 (fondamentaux)."
+    },
+    {
+     "type": "vf",
+     "q": "Avec l'ouverture de tous les chapitres, l'adhésion de l'Ukraine devient automatique à une date fixée.",
+     "vrai": false,
+     "explication": "Faux : le texte rappelle que l'adhésion reste fondée sur le mérite et que les progrès seront suivis tout au long des négociations. Ouvrir n'est pas clore.",
+     "extrait": "EU accession is a merit-based process.",
+     "ou": "dernier paragraphe",
+     "trad": "L'adhésion à l'UE est un processus fondé sur le mérite."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi ouvrir tous les chapitres maintenant compte stratégiquement, au-delà du symbole ?",
+     "choix": [
+      "Parce que cela inscrit l'ancrage européen de l'Ukraine dans un processus juridique difficile à défaire pendant la négociation de paix",
+      "Parce que cela donne à l'Ukraine un droit de vote au Conseil",
+      "Parce que cela déclenche le versement automatique des aides de la PAC",
+      "Parce que cela vaut garantie de défense mutuelle"
+     ],
+     "bonne": 0,
+     "explication": "L'ouverture ne donne aucun droit immédiat, mais crée un fait accompli juridique et politique que Moscou voudrait empêcher.",
+     "extrait": "This marks further progress in Ukraine's and Moldova's paths towards EU membership.",
+     "ou": "2e paragraphe",
+     "trad": "Cela marque un nouveau progrès sur le chemin de l'Ukraine et de la Moldavie vers l'adhésion à l'UE."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Méthode d'élargissement par groupes",
+     "alias": [
+      "clusters",
+      "groupes de chapitres",
+      "methode revisee"
+     ],
+     "def": "Depuis 2020, les 33 chapitres de l'acquis sont négociés en six groupes thématiques ; les fondamentaux s'ouvrent en premier et se ferment en dernier, ce qui donne aux États membres plusieurs points de blocage.",
+     "exemple": "Ukraine et Moldavie : groupe 1 en juin, groupe 6 en juillet, groupes 2 et 3 en octobre, groupes 4 et 5 le 18 décembre 2026.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Ancrage par le droit",
+     "alias": [
+      "fait accompli juridique",
+      "irreversibilite"
+     ],
+     "def": "Stratégie qui consiste à transformer un choix politique en engagements juridiques successifs, de sorte qu'un retour en arrière coûte plus cher que la poursuite.",
+     "exemple": "L'ouverture de tous les chapitres pour Kiev avant un éventuel accord de paix avec Moscou.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Conférence d'adhésion",
+     "alias": [
+      "conference intergouvernementale",
+      "cig"
+     ],
+     "def": "Réunion entre les États membres de l'UE et un pays candidat où l'on ouvre ou clôt formellement des chapitres de négociation.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Acquis communautaire",
+     "alias": [
+      "acquis"
+     ],
+     "def": "Ensemble du droit et des politiques de l'UE qu'un candidat doit reprendre et appliquer avant d'adhérer.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Chapitre de négociation",
+     "alias": [
+      "chapitre"
+     ],
+     "def": "Domaine de l'acquis (concurrence, agriculture, énergie…) négocié séparément ; il y en a 33 dans le cadre actuel.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Groupe de chapitres (cluster)",
+     "alias": [
+      "cluster",
+      "groupe"
+     ],
+     "def": "Ensemble de chapitres regroupés par thème depuis la réforme de 2020 ; on en compte six.",
+     "theme": "jur"
+    },
+    {
+     "terme": "PAC",
+     "alias": [
+      "politique agricole commune",
+      "pac"
+     ],
+     "def": "Politique agricole de l'UE, premier poste du budget européen ; la France en est le premier bénéficiaire.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Politique de cohésion",
+     "alias": [
+      "cohesion",
+      "fonds structurels"
+     ],
+     "def": "Fonds européens qui aident les régions les moins riches ; l'entrée de l'Ukraine en redistribuerait fortement le partage.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Critères de clôture",
+     "alias": [
+      "benchmarks",
+      "criteres de cloture"
+     ],
+     "def": "Conditions précises que le candidat doit remplir pour qu'un chapitre soit fermé ; chaque État membre peut s'y opposer.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Présidence du Conseil de l'UE",
+     "alias": [
+      "presidence tournante",
+      "presidence irlandaise"
+     ],
+     "def": "État membre qui organise et préside les travaux du Conseil pendant six mois ; l'Irlande au second semestre 2026.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Puces d'IA : Washington inscrit 47 entités sur sa liste noire, dont une société domiciliée à Paris, et vise désormais le calcul loué à distance",
+   "source": "Federal Register, Bureau of Industry and Security (ministère américain du Commerce)",
+   "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "date_evt": "2026-12-18",
+   "date_pub": "18 déc.",
+   "rattrapage": false,
+   "duree": "15 min, en anglais",
+   "format": "Document officiel",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Amériques et Indo-Pacifique",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Règle officielle du BIS, en vigueur le jour même et publiée au Federal Register le 22 décembre : la liste des entités et les motifs sont des faits juridiques, repris par KPMG. Les motifs eux-mêmes sont des déterminations unilatérales du gouvernement américain, sans preuve publique.",
+   "recoupe": [
+    {
+     "source": "KPMG, synthèse de la règle",
+     "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-entity-list-additions-revisions.html"
+    },
+    {
+     "source": "CEOWORLD, 47 entrées dans 12 juridictions",
+     "url": "https://ceoworld.biz/2026/12/19/u-s-entity-list-adds-47-entries-across-12-jurisdictions/"
+    }
+   ],
+   "resume": "Le 18 décembre, le BIS a ajouté 47 entités de douze pays à son Entity List, surtout à Singapour, en Malaisie et à Taïwan, pour détournement de puces avancées et de serveurs vers la Chine, mais aussi une filiale parisienne d'un réseau de cloud et des intermédiaires qui faisaient passer des pièces d'avion vers la Russie. L'enjeu : Washington étend le contrôle de la puce physique à la puissance de calcul louée à distance, et rend tout fournisseur de cloud responsable de ses clients.",
+   "pourquoi": "Deuxième parce que c'est la règle, pas le discours, qui dessine la guerre technologique : en touchant le calcul à distance et une adresse parisienne, Washington montre que son droit d'exportation s'applique aussi en Europe. Un directeur IE de groupe du CAC 40 doit le lire ce matin.",
+   "regard": "Lis les motifs, pas seulement la liste : « super intelligence » apparaît dans le texte officiel comme finalité interdite. C'est un signal faible majeur ; l'administration américaine nomme désormais un objectif technologique chinois, ce qui permettra de justifier des contrôles bien plus larges demain.",
+   "france": "Une entité domiciliée rue Saint-Honoré, Novagate Cloud, est désormais soumise à une présomption de refus pour tout bien relevant du droit américain : tout groupe français qui lui vend du matériel ou des services cloud s'expose. Pour OVHcloud, Scaleway ou les intégrateurs français, la leçon est claire : la conformité « know your customer » sur la puissance de calcul devient une obligation de fait.",
+   "acteurs": [
+    {
+     "acteur": "Bureau of Industry and Security (BIS)",
+     "veut": "Fermer les voies de contournement des contrôles sur les puces d'IA, y compris la location de calcul, sans attendre une loi."
+    },
+    {
+     "acteur": "Chine (laboratoires et acheteurs de puces)",
+     "veut": "Continuer à accéder à la puissance de calcul américaine par des sociétés écrans en Asie du Sud-Est et ailleurs."
+    },
+    {
+     "acteur": "Singapour et Malaisie",
+     "veut": "Rester des carrefours du cloud et des centres de données sans être traités comme des pays de détournement."
+    },
+    {
+     "acteur": "Fournisseurs de cloud européens",
+     "veut": "Éviter d'être pris dans l'extraterritorialité américaine tout en gardant leurs clients asiatiques."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "À quelle date la règle entre-t-elle en vigueur ?",
+     "choix": [
+      "Le 18 décembre 2026",
+      "Le 22 décembre 2026",
+      "Le 19 janvier 2027",
+      "Le 1er janvier 2027"
+     ],
+     "bonne": 0,
+     "explication": "Effet immédiat ; le 22 décembre est la date de publication au Federal Register, le 19 janvier la fin de la clause de sauvegarde.",
+     "extrait": "This rule is effective December 18, 2026.",
+     "ou": "section DATES",
+     "trad": "Cette règle entre en vigueur le 18 décembre 2026."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle technologie le texte cite-t-il comme finalité du détournement des puces par le groupe Taïwan-Japon ?",
+     "choix": [
+      "La « super intelligence » (SI)",
+      "Les missiles hypersoniques",
+      "L'informatique quantique",
+      "Le chiffrement post-quantique"
+     ],
+     "bonne": 0,
+     "explication": "Le texte officiel nomme un objectif technologique, la super intelligence, ce qui est nouveau.",
+     "extrait": "used to develop cutting edge super intelligence (SI) technology.",
+     "ou": "section Entity List Decisions, 1er paragraphe des ajouts",
+     "trad": "utilisés pour développer une technologie de super intelligence (SI) de pointe."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle nouvelle forme d'accès est visée pour le groupe Indonésie-Malaisie-Singapour ?",
+     "choix": [
+      "La fourniture de puissance de calcul à des utilisateurs distants préoccupants",
+      "La vente de terres rares",
+      "Le transbordement de pétrole",
+      "Le recrutement d'ingénieurs"
+     ],
+     "bonne": 0,
+     "explication": "Le contrôle passe de l'objet (la puce) au service (le calcul loué).",
+     "extrait": "including the provision of a significant volume of compute to remote end users of concern.",
+     "ou": "section Entity List Decisions, 2e paragraphe des ajouts",
+     "trad": "y compris la fourniture d'un volume important de calcul à des utilisateurs finaux distants préoccupants."
+    },
+    {
+     "type": "court",
+     "q": "Vers quel pays la société émiratie Phoenix Aviation a-t-elle transbordé des pièces d'avion américaines ?",
+     "reponses": [
+      "russie",
+      "la russie"
+     ],
+     "explication": "Toutes les inscriptions ne concernent pas l'IA : la règle frappe aussi le contournement des sanctions aéronautiques contre Moscou.",
+     "extrait": "These entities have transshipped U.S.-origin aircraft parts to Russia.",
+     "ou": "section Entity List Decisions, 6e paragraphe des ajouts",
+     "trad": "Ces entités ont transbordé des pièces d'avion d'origine américaine vers la Russie."
+    },
+    {
+     "type": "vf",
+     "q": "Les livraisons déjà en route le 18 décembre peuvent être achevées jusqu'au 19 janvier 2027.",
+     "vrai": true,
+     "explication": "C'est la clause de sauvegarde, réservée aux expéditions déjà engagées sur commande réelle.",
+     "extrait": "provided the export, reexport, or transfer (in-country) is completed no later than January 19, 2027.",
+     "ou": "section Savings Clause",
+     "trad": "à condition que l'exportation, la réexportation ou le transfert soit achevé au plus tard le 19 janvier 2027."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le BIS invoque-t-il des comportements « dilatoires, évasifs ou trompeurs » lors des contrôles ?",
+     "choix": [
+      "Parce que l'obstruction aux contrôles d'utilisation finale suffit à justifier l'inscription, sans prouver le détournement",
+      "Parce que les entités ont refusé de payer des droits de douane",
+      "Parce qu'elles ont publié de fausses informations en ligne",
+      "Parce qu'elles ont violé le RGPD"
+     ],
+     "bonne": 0,
+     "explication": "Leçon de méthode : en droit américain du contrôle des exportations, refuser la transparence est déjà une faute qui vaut sanction.",
+     "extrait": "engaging in dilatory, evasive, or misleading behavior regarding the importation of U.S.-origin items during end-use checks (EUCs)",
+     "ou": "section Entity List Decisions, 4e paragraphe des ajouts",
+     "trad": "avoir adopté un comportement dilatoire, évasif ou trompeur concernant l'importation de biens d'origine américaine lors des contrôles d'utilisation finale"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Contrôle du calcul à distance",
+     "alias": [
+      "remote compute",
+      "calcul loue",
+      "iaas"
+     ],
+     "def": "Extension des contrôles à l'exportation de la puce physique au service de calcul loué dans le cloud, pour empêcher qu'un acteur interdit d'achat loue la même puissance à distance.",
+     "exemple": "Le BIS inscrit des sociétés de cloud de Singapour et de Malaisie pour avoir fourni du calcul à des utilisateurs distants préoccupants.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Présomption de refus",
+     "alias": [
+      "presumption of denial"
+     ],
+     "def": "Régime de licence où l'administration refuse par principe toute demande d'exportation vers l'entité inscrite, sauf exception rarissime.",
+     "exemple": "Toutes les entités ajoutées le 18 décembre 2026 à l'Entity List.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "BIS",
+     "alias": [
+      "bureau of industry and security",
+      "bis"
+     ],
+     "def": "Service du ministère américain du Commerce chargé des contrôles à l'exportation des biens à double usage.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Entity List",
+     "alias": [
+      "liste des entites",
+      "liste noire"
+     ],
+     "def": "Liste du BIS des entités étrangères à qui l'on ne peut exporter de biens relevant du droit américain sans licence.",
+     "theme": "norm"
+    },
+    {
+     "terme": "EAR",
+     "alias": [
+      "export administration regulations"
+     ],
+     "def": "Règlement américain sur l'administration des exportations ; il s'applique aussi à des biens fabriqués hors des États-Unis s'ils contiennent de la technologie américaine.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Federal Register",
+     "alias": [
+      "journal officiel americain"
+     ],
+     "def": "Journal officiel du gouvernement fédéral américain, où sont publiées les règles des agences.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Contrôle d'utilisation finale",
+     "alias": [
+      "end-use check",
+      "euc"
+     ],
+     "def": "Vérification, souvent sur place, que le destinataire déclaré d'un bien exporté est bien celui qui l'utilise.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Clause de sauvegarde",
+     "alias": [
+      "savings clause"
+     ],
+     "def": "Disposition qui laisse achever les livraisons déjà en cours au moment où une nouvelle règle entre en vigueur.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Détournement",
+     "alias": [
+      "diversion"
+     ],
+     "def": "Fait de faire parvenir un bien contrôlé à un utilisateur interdit par un intermédiaire autorisé.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Transbordement",
+     "alias": [
+      "transshipment"
+     ],
+     "def": "Passage d'une marchandise par un pays tiers pour masquer sa destination finale.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "La France a enfin son budget 2027 : les dernières motions de censure tombent, mais la trajectoire du déficit reste contestée",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b",
+   "date_evt": "2026-12-18",
+   "date_pub": "18 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en français",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "eco",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Grand quotidien régional de référence ; le rejet des quatre motions et l'objectif de 5 % sont des faits confirmés par le direct du même journal et par franceinfo. Le jugement sur le sérieux de la trajectoire relève de l'interprétation : le HCFP et la Banque de France sont plus prudents que le gouvernement.",
+   "recoupe": [
+    {
+     "source": "Ouest-France, direct de la séance du 18 décembre",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+    },
+    {
+     "source": "franceinfo, réaction du ministre de l'Économie",
+     "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html"
+    }
+   ],
+   "resume": "Le 18 décembre, l'Assemblée a rejeté les quatre dernières motions de censure contre Sébastien Lecornu : les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés, après sept recours au 49.3 en deux semaines et grâce à l'abstention du RN, obtenue contre des concessions sur les retraites. L'enjeu : la France évite la loi spéciale et peut financer sa hausse de l'effort de défense, mais son objectif de 5 % de déficit est jugé fragile par le HCFP et la Banque de France.",
+   "pourquoi": "Troisième parce que c'est la France : un pays sans budget voté ne finance ni son réarmement ni sa crédibilité sur les marchés. Pour un analyste, la soutenabilité budgétaire est une variable de puissance, pas une affaire comptable.",
+   "regard": "Remarque qui a permis l'adoption : le RN, qui ne vote pas le budget mais choisit de ne pas le faire tomber. À quatre mois de la présidentielle, une force d'opposition qui devient arbitre de la survie budgétaire se construit une image de parti de gouvernement ; c'est un jeu d'acteurs à suivre.",
+   "france": "L'État peut engager les crédits 2027, dont l'effort supplémentaire de défense qui intéresse directement Naval Group, Dassault Aviation, MBDA ou KNDS France. Mais un déficit attendu à 5,4 % par la Banque de France maintient la pression des marchés et des agences de notation sur le coût de la dette française.",
+   "acteurs": [
+    {
+     "acteur": "Sébastien Lecornu (Premier ministre)",
+     "veut": "Doter la France d'un budget sans loi spéciale et durer jusqu'à la présidentielle de 2027."
+    },
+    {
+     "acteur": "Rassemblement national",
+     "veut": "Obtenir des gains visibles sur les retraites et apparaître comme une force responsable avant 2027, sans assumer le budget."
+    },
+    {
+     "acteur": "Gauche (LFI, PS, écologistes, communistes)",
+     "veut": "Dénoncer un pacte de fait entre le gouvernement et l'extrême droite et un budget favorable aux grandes fortunes."
+    },
+    {
+     "acteur": "Haut Conseil des finances publiques",
+     "veut": "Préserver la crédibilité de la trajectoire française en signalant que les risques sont surtout défavorables."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien de motions de censure ont été examinées et rejetées le 18 décembre ?",
+     "reponses": [
+      "4",
+      "quatre"
+     ],
+     "explication": "Deux par texte : deux déposées par les socialistes, deux par les insoumis, écologistes et communistes.",
+     "extrait": "Les députés ont examiné cet après-midi les quatre ultimes motions de censure",
+     "ou": "2e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de fois le gouvernement a-t-il eu recours au 49.3 pendant ce marathon budgétaire ?",
+     "choix": [
+      "Sept fois en moins de deux semaines",
+      "Une seule fois",
+      "Trois fois en un mois",
+      "Aucune, il a utilisé des ordonnances"
+     ],
+     "bonne": 0,
+     "explication": "Lecornu avait promis d'y renoncer ; il a envisagé les ordonnances avant de revenir au 49.3.",
+     "extrait": "Leur rejet a mis un terme à un marathon parlementaire marqué par sept recours au 49.3 en moins de deux semaines",
+     "ou": "2e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Le Rassemblement national a voté les motions de censure contre le budget.",
+     "vrai": false,
+     "explication": "Faux : le RN a renoncé à censurer après deux concessions sur les retraites.",
+     "extrait": "le Rassemblement national a cette fois renoncé à censurer",
+     "ou": "4e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment la gauche, par la voix d'Éric Coquerel, qualifie-t-elle l'attitude du gouvernement envers l'extrême droite ?",
+     "choix": [
+      "Un pacte de non-censure",
+      "Une cohabitation",
+      "Une union nationale",
+      "Un front républicain"
+     ],
+     "bonne": 0,
+     "explication": "La gauche accuse le gouvernement d'avoir acheté la survie du budget auprès du RN.",
+     "extrait": "qui dénonce un pacte de non-censure scellé par le gouvernement avec l'extrême droite",
+     "ou": "5e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Selon la présidente de l'Assemblée, Yaël Braun-Pivet, qu'était le 49.3 dans ces circonstances ?",
+     "choix": [
+      "La moins mauvaise solution",
+      "Un déni de démocratie",
+      "Une erreur historique",
+      "Un outil illégal"
+     ],
+     "bonne": 0,
+     "explication": "Elle justifie l'outil parce qu'il a permis de tenir compte des débats parlementaires.",
+     "extrait": "Dans ces circonstances-là, le 49.3 était la moins mauvaise solution",
+     "ou": "3e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'adoption d'un budget compte-t-elle pour la puissance française, au-delà de la politique intérieure ?",
+     "choix": [
+      "Parce qu'elle évite une loi spéciale et permet d'engager les crédits, notamment de défense, sans attendre",
+      "Parce qu'elle annule la dette publique",
+      "Parce qu'elle supprime le contrôle du Conseil constitutionnel",
+      "Parce qu'elle garantit une note AAA"
+     ],
+     "bonne": 0,
+     "explication": "Sans budget, l'État ne peut que reconduire l'existant ; c'est la première fois depuis la dissolution de juin 2024 qu'il évite la loi spéciale.",
+     "extrait": "l'adoption définitive des budgets de l'État et de la Sécurité sociale pour 2027",
+     "ou": "1er paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Soutenabilité budgétaire comme variable de puissance",
+     "alias": [
+      "credibilite budgetaire",
+      "marge de manoeuvre budgetaire"
+     ],
+     "def": "Capacité d'un État à financer ses priorités stratégiques sans perdre la confiance des créanciers ; elle conditionne réarmement, politique industrielle et influence européenne.",
+     "exemple": "La France adopte un budget 2027 visant 5 % de déficit, quand la Banque de France prévoit 5,4 %.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Parti arbitre",
+     "alias": [
+      "abstention strategique",
+      "pivot parlementaire"
+     ],
+     "def": "Force politique minoritaire qui, sans gouverner, décide de la survie du gouvernement et monnaie sa neutralité contre des concessions.",
+     "exemple": "Le RN renonce à censurer le budget 2027 contre deux engagements sur les retraites.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Article 49.3",
+     "alias": [
+      "49.3",
+      "49-3"
+     ],
+     "def": "Article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Motion de censure",
+     "alias": [
+      "censure"
+     ],
+     "def": "Vote par lequel l'Assemblée peut renverser le gouvernement ; elle exige la majorité absolue des députés.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Loi spéciale",
+     "alias": [
+      "loi speciale"
+     ],
+     "def": "Loi d'urgence qui autorise l'État à lever l'impôt et à reconduire les dépenses quand le budget n'est pas voté à temps.",
+     "theme": "jur"
+    },
+    {
+     "terme": "PLF et PLFSS",
+     "alias": [
+      "plf",
+      "plfss",
+      "projet de loi de finances"
+     ],
+     "def": "Projets de loi de finances (budget de l'État) et de financement de la Sécurité sociale, votés chaque automne.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Haut Conseil des finances publiques",
+     "alias": [
+      "hcfp"
+     ],
+     "def": "Organisme indépendant adossé à la Cour des comptes qui juge le réalisme des prévisions budgétaires du gouvernement.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Conseil constitutionnel",
+     "alias": [
+      "conseil constitutionnel"
+     ],
+     "def": "Juridiction qui vérifie la conformité des lois à la Constitution ; il peut censurer des articles du budget.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Rassemblement national",
+     "alias": [
+      "rn"
+     ],
+     "def": "Premier groupe d'opposition à l'Assemblée, issu de l'extrême droite.",
+     "theme": "info"
+    },
+    {
+     "terme": "Déficit public",
+     "alias": [
+      "deficit"
+     ],
+     "def": "Écart entre les dépenses et les recettes de l'ensemble des administrations, exprimé en pourcentage du PIB.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Irak : le gouvernement reprend Jurf al-Sakhar au Kataib Hezbollah et dissout ses brigades, coup porté au réseau de Téhéran",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+   "date_evt": "2026-12-18",
+   "date_pub": "18 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "hyb",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Grand média international ; la visite du Premier ministre, le déploiement des forces fédérales et la dissolution des trois brigades sont confirmés par Reuters et AP. Le retrait effectif des combattants n'est pas établi (Reuters n'a pu le vérifier) et les effectifs divergent, 2 000 selon des responsables irakiens, 4 000 selon un analyste.",
+   "recoupe": [
+    {
+     "source": "Arab News (Reuters et AP), « plus de place pour les factions armées »",
+     "url": "https://www.arabnews.com/middle-east/iraqi-security-forces-deploy-at-militia-bastion-ahead-of-deadline-for-fighters-to-disarm-3016961"
+    },
+    {
+     "source": "Iran International, le chef du Kataib Hezbollah promet de défendre la République islamique",
+     "url": "https://www.iranintl.com/en/202612188187"
+    }
+   ],
+   "resume": "Le 18 décembre, le Premier ministre irakien Ali al-Zaidi s'est rendu à Jurf al-Sakhar, bastion tenu depuis 2014 par le Kataib Hezbollah, après l'expiration de son ultimatum, et a déclaré qu'il n'y avait plus de place pour les groupes armés ; trois brigades de la milice sont dissoutes et leurs combattants placés sous son autorité via les Unités de mobilisation populaire. L'enjeu : sous pression américaine et saoudienne, Bagdad s'attaque à la principale milice pro-iranienne au moment où l'Iran frappe les pétroliers du Golfe.",
+   "pourquoi": "Quatrième parce que c'est le développement iranien le plus structurant du jour : pendant que Téhéran fait monter la pression à Ormuz, son allié le plus solide en Irak perd son sanctuaire. Le réseau régional de l'Iran est un de ses fondements de puissance ; quand il s'effrite, c'est durable.",
+   "regard": "Regarde la porte de sortie : al-Zaidi accepte une proposition de Falih al-Fayyadh, chef des Unités de mobilisation, pour un déploiement conjoint. Les combattants changent d'étiquette plus que d'allégeance ; méfie-toi des annonces de désarmement qui sont d'abord des réorganisations administratives.",
+   "france": "L'impact est indirect mais réel : TotalEnergies conduit en Irak le grand projet gazier et solaire GGIP, près de Bassora, et une reprise de contrôle de l'État sur les milices réduit le risque sécuritaire pour ce type d'intérêts. À l'inverse, un affrontement ouvert raviverait la menace sur les emprises occidentales dans le pays.",
+   "acteurs": [
+    {
+     "acteur": "Ali al-Zaidi (Premier ministre irakien)",
+     "veut": "Établir le monopole de l'État sur les armes, récupérer les revenus de la contrebande de pétrole et satisfaire Washington et Riyad."
+    },
+    {
+     "acteur": "Kataib Hezbollah",
+     "veut": "Garder son sanctuaire et ses revenus, et rester le bras armé de l'Iran en Irak."
+    },
+    {
+     "acteur": "Falih al-Fayyadh (Unités de mobilisation populaire)",
+     "veut": "Préserver l'institution des Unités et ses combattants en offrant au gouvernement une sortie négociée."
+    },
+    {
+     "acteur": "États-Unis et Arabie saoudite",
+     "veut": "Réduire l'influence iranienne en Irak pendant la guerre du Golfe."
+    }
+   ],
+   "dossiers": [
+    "iran"
+   ],
+   "atlas": {
+    "dimension": 3,
+    "texte": "La stratégie d'influence régionale de l'Iran repose en Irak sur des milices chiites intégrées aux Unités de mobilisation populaire, dont le Kataib Hezbollah est l'élément le plus fidèle à Téhéran. En décembre 2026, alors que la République islamique intensifie ses attaques contre la navigation dans le Golfe, le gouvernement d'Ali al-Zaidi, soutenu par Washington et pressé par l'Arabie saoudite, ordonne la dissolution de trois brigades de ce mouvement et reprend le 18 décembre Jurf al-Sakhar, district qu'il contrôlait depuis 2014 et que Bagdad accuse d'abriter une contrebande de pétrole d'État. La sortie de crise, négociée avec le chef des Unités Falih al-Fayyadh, place les combattants sous l'autorité du Premier ministre sans les désarmer réellement, et le chef du Kataib Hezbollah promet de continuer à défendre la République islamique : le levier iranien en Irak recule sur le terrain, mais l'allégeance demeure, ce qui laisse à Téhéran une capacité de nuisance tout en réduisant sa profondeur stratégique.",
+    "sources": "Al Jazeera, 18 décembre 2026 ; Arab News (Reuters et AP), 18 décembre 2026 ; Iran International, 16 et 18 décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Depuis combien d'années le Kataib Hezbollah tenait-il Jurf al-Sakhar selon l'article ?",
+     "choix": [
+      "12 ans",
+      "5 ans",
+      "20 ans",
+      "2 ans"
+     ],
+     "bonne": 0,
+     "explication": "Depuis 2014, après avoir aidé à chasser l'État islamique de la zone.",
+     "extrait": "after unseating Kataib Hezbollah, which held sway for 12 years.",
+     "ou": "2e paragraphe",
+     "trad": "après avoir délogé le Kataib Hezbollah, qui y régnait depuis 12 ans."
+    },
+    {
+     "type": "court",
+     "q": "Dans quelle province irakienne se trouve Jurf al-Sakhar ?",
+     "reponses": [
+      "babil",
+      "babylone",
+      "province de babil"
+     ],
+     "explication": "À une soixantaine de kilomètres au sud-ouest de Bagdad.",
+     "extrait": "about 60km (37 miles) southwest of Baghdad in Babil province",
+     "ou": "3e paragraphe",
+     "trad": "à environ 60 km au sud-ouest de Bagdad, dans la province de Babil"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels pays ont fait pression sur Bagdad, selon l'article ?",
+     "choix": [
+      "Les États-Unis et leurs alliés du Golfe, dont l'Arabie saoudite",
+      "La Russie et la Chine",
+      "La Turquie et l'Iran",
+      "La France et le Royaume-Uni"
+     ],
+     "bonne": 0,
+     "explication": "Le désarmement des milices est un objectif américain et saoudien pour réduire l'influence iranienne.",
+     "extrait": "The Iraqi government has come under pressure from the United States and its Gulf allies, including Saudi Arabia",
+     "ou": "4e paragraphe",
+     "trad": "Le gouvernement irakien subit la pression des États-Unis et de leurs alliés du Golfe, dont l'Arabie saoudite"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment l'affrontement a-t-il été évité ?",
+     "choix": [
+      "Al-Zaidi a accepté une proposition de Falih al-Fayyadh, chef des Unités de mobilisation",
+      "Les États-Unis ont bombardé la ville",
+      "L'Iran a ordonné le retrait",
+      "L'ONU a déployé des casques bleus"
+     ],
+     "bonne": 0,
+     "explication": "Le compromis passe par l'institution des Unités de mobilisation, ce qui en limite la portée.",
+     "extrait": "a confrontation was averted after al-Zaidi accepted a proposal by Falih al-Fayyadh",
+     "ou": "6e paragraphe",
+     "trad": "un affrontement a été évité après qu'al-Zaidi a accepté une proposition de Falih al-Fayyadh"
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'article, les Unités de mobilisation populaire prendront leurs ordres du Premier ministre en tant que commandant en chef.",
+     "vrai": true,
+     "explication": "C'est le cœur juridique de l'annonce : rattacher formellement les milices à l'État.",
+     "extrait": "The PMF will take orders from him as commander in chief, he added",
+     "ou": "10e paragraphe",
+     "trad": "Les Unités de mobilisation prendront leurs ordres de lui en tant que commandant en chef, a-t-il ajouté"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi un analyste juge-t-il que l'opération peut n'être qu'une « vitrine » ?",
+     "choix": [
+      "Parce que les combattants sont versés dans d'autres brigades des Unités sous le même commandement",
+      "Parce que la ville a été rendue à l'Iran",
+      "Parce que le Premier ministre a démissionné",
+      "Parce que les brigades ont été renforcées"
+     ],
+     "bonne": 0,
+     "explication": "On dissout les unités, pas l'allégeance : c'est la limite de tout désarmement par intégration.",
+     "extrait": "“a major decision to disband the three major Kataib Hezbollah brigades”, which are part of the PMF.",
+     "ou": "11e paragraphe",
+     "trad": "« une décision majeure de dissoudre les trois principales brigades du Kataib Hezbollah », qui font partie des Unités de mobilisation."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Désarmement par intégration",
+     "alias": [
+      "ddr",
+      "integration des milices"
+     ],
+     "def": "Neutraliser une milice en l'absorbant dans les structures de l'État plutôt qu'en la désarmant ; efficace sur le papier, il laisse souvent intactes les chaînes de loyauté.",
+     "exemple": "Les combattants du Kataib Hezbollah versés dans d'autres brigades des Unités de mobilisation populaire en décembre 2026.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Monopole de la violence légitime",
+     "alias": [
+      "weber",
+      "monopole des armes"
+     ],
+     "def": "Définition de l'État par Max Weber : une communauté qui revendique avec succès le monopole de l'usage légitime de la force sur un territoire.",
+     "exemple": "Al-Zaidi : il n'y a plus de place pour les factions armées en Irak.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Kataib Hezbollah",
+     "alias": [
+      "kh",
+      "brigades du hezbollah"
+     ],
+     "def": "Milice chiite irakienne liée aux Gardiens de la révolution iraniens, classée terroriste par les États-Unis depuis 2009.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Unités de mobilisation populaire",
+     "alias": [
+      "pmf",
+      "hachd al-chaabi",
+      "hashd"
+     ],
+     "def": "Coalition de milices créée en 2014 contre l'État islamique et intégrée à l'appareil de sécurité irakien.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Jurf al-Sakhar",
+     "alias": [
+      "jurf al sakhar"
+     ],
+     "def": "District de la province de Babil, au sud-ouest de Bagdad, contrôlé par le Kataib Hezbollah de 2014 à 2026.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Ali al-Zaidi",
+     "alias": [
+      "al-zaidi",
+      "zaidi"
+     ],
+     "def": "Premier ministre irakien, soutenu par Washington, qui veut placer toutes les armes sous le contrôle de l'État.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Falih al-Fayyadh",
+     "alias": [
+      "fayyadh"
+     ],
+     "def": "Président de la commission des Unités de mobilisation populaire.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "État islamique",
+     "alias": [
+      "daech",
+      "isil",
+      "isis"
+     ],
+     "def": "Organisation djihadiste qui a contrôlé une partie de l'Irak et de la Syrie entre 2014 et 2017.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Axe de la résistance",
+     "alias": [
+      "axe de la resistance"
+     ],
+     "def": "Réseau d'alliés et de milices soutenus par l'Iran au Liban, en Irak, en Syrie et au Yémen.",
+     "theme": "hyb"
+    }
+   ]
+  },
+  {
+   "titre": "Robots humanoïdes : Pékin lance un plan de cent normes d'ici 2028 pour écrire les règles d'une industrie naissante",
+   "source": "CNR (Radio nationale chinoise), reprise de Huanqiu",
+   "url": "https://tech.cnr.cn/gstj/20261219/t20261219_527909384.shtml",
+   "date_evt": "2026-12-18",
+   "date_pub": "19 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en chinois",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média d'État chinois relayant un document officiel de neuf ministères : la publication, les échéances et la structure sont des faits, repris par plusieurs médias chinois. L'affirmation d'un « tournant » industriel est de la communication gouvernementale, sans chiffres à l'appui.",
+   "recoupe": [
+    {
+     "source": "Yangtse Evening Post, publication du guide",
+     "url": "https://www.yangtse.com/news/txs/202612/t20261218_423869.html"
+    },
+    {
+     "source": "Ifeng Tech, « la norme nationale la plus complète »",
+     "url": "https://tech.ifeng.com/c/8ywzjIgiocB"
+    }
+   ],
+   "resume": "Le 18 décembre, le ministère chinois de l'Industrie (MIIT) et huit autres administrations ont publié un guide qui doit doter le pays, d'ici 2028, d'un système complet de normes pour les robots humanoïdes, avec au moins cent normes clés, de l'intelligence artificielle aux composants et à la sécurité. L'enjeu : Pékin veut fixer les standards d'une industrie avant qu'elle ne se mondialise, et faire reconnaître ses normes à l'étranger.",
+   "pourquoi": "Cinquième parce que c'est un signal stratégique de long terme : celui qui écrit la norme écrit le marché. La Chine applique aux robots humanoïdes la méthode qui lui a réussi pour la 5G et les batteries.",
+   "regard": "Note la phrase de Xie Shaofeng : il faut « inverser la position de suiveur passif » dans la normalisation internationale. C'est un aveu et un programme ; dans un écrit, cite-le pour montrer que la Chine pense la norme comme un terrain de conquête, pas comme un outil technique.",
+   "france": "Pour les acteurs français de la robotique et pour l'AFNOR, l'enjeu est de peser dans les comités de l'ISO avant que des normes chinoises ne s'imposent par le volume. L'impact est indirect aujourd'hui, mais il touchera demain la sûreté et les données des robots vendus en Europe.",
+   "acteurs": [
+    {
+     "acteur": "MIIT et huit autres administrations chinoises",
+     "veut": "Structurer une filière nationale et en exporter les normes pour gagner la bataille des standards."
+    },
+    {
+     "acteur": "Comité technique TC8 du MIIT",
+     "veut": "Transformer le guide en normes concrètes et faire participer la Chine à la normalisation internationale."
+    },
+    {
+     "acteur": "Industriels chinois (Unitree, UBTech…)",
+     "veut": "Des normes qui accélèrent le déploiement à grande échelle et leur ouvrent les marchés étrangers."
+    },
+    {
+     "acteur": "Organismes de normalisation occidentaux",
+     "veut": "Garder la main sur les normes de sûreté et d'éthique des robots."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel objectif chiffré le guide fixe-t-il pour 2028 ?",
+     "choix": [
+      "Au moins 100 normes clés",
+      "Au moins 1 000 normes clés",
+      "Au moins 10 normes clés",
+      "Au moins 500 normes clés"
+     ],
+     "bonne": 0,
+     "explication": "Cent normes clés, et plus de 200 entreprises et institutions engagées dans leur application.",
+     "extrait": "完成至少100项关键标准制定",
+     "ou": "3e paragraphe",
+     "trad": "achever l'élaboration d'au moins 100 normes clés"
+    },
+    {
+     "type": "court",
+     "q": "Quel ministère chinois a piloté ce guide ?",
+     "reponses": [
+      "miit",
+      "ministere de l'industrie",
+      "ministere de l'industrie et des technologies de l'information"
+     ],
+     "explication": "Le MIIT (工业和信息化部), avec huit autres administrations dont le régulateur du cyberespace et l'agence des données.",
+     "extrait": "12月18日，工业和信息化部联合中央网信办、国家发展改革委、民政部",
+     "ou": "1er paragraphe",
+     "trad": "Le 18 décembre, le MIIT, conjointement avec le Bureau central de la cybersécurité, la NDRC et le ministère des Affaires civiles"
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de grands volets compte le système de normes ?",
+     "choix": [
+      "Six",
+      "Trois",
+      "Neuf",
+      "Douze"
+     ],
+     "bonne": 0,
+     "explication": "Fondements communs, intelligence et calcul, membres et composants, machines complètes, applications, sécurité et éthique.",
+     "extrait": "标准体系由基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理",
+     "ou": "4e paragraphe",
+     "trad": "le système de normes se compose de : fondements communs, intelligence cérébrale et calcul, membres et composants, machines et systèmes, applications, sécurité et éthique"
+    },
+    {
+     "type": "vf",
+     "q": "Le guide vise à promouvoir la reconnaissance mutuelle des normes chinoises et étrangères.",
+     "vrai": true,
+     "explication": "C'est le volet international : faire accepter les normes chinoises à l'étranger.",
+     "extrait": "推动中外标准互认与对接",
+     "ou": "5e paragraphe",
+     "trad": "promouvoir la reconnaissance mutuelle et l'alignement des normes chinoises et étrangères"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel triple objectif le volet sécurité et éthique poursuit-il ?",
+     "choix": [
+      "Risques identifiables, comportements contrôlables, responsabilités traçables",
+      "Coûts bas, volumes élevés, export rapide",
+      "Souveraineté, autonomie, autarcie",
+      "Brevets, licences, redevances"
+     ],
+     "bonne": 0,
+     "explication": "La sécurité est pensée sur tout le cycle de vie du robot.",
+     "extrait": "安全伦理贯穿全生命周期，追求风险可识别、行为可约束、责任可追溯",
+     "ou": "4e paragraphe",
+     "trad": "la sécurité et l'éthique couvrent tout le cycle de vie : risques identifiables, comportements contrôlables, responsabilités traçables"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Pékin fixe-t-il des normes maintenant, alors que l'industrie est encore naissante ?",
+     "choix": [
+      "Pour imposer ses standards avant que le marché mondial ne se structure, comme pour la 5G",
+      "Pour interdire les robots étrangers en Chine",
+      "Parce que l'ISO l'y oblige",
+      "Pour réduire la production nationale"
+     ],
+     "bonne": 0,
+     "explication": "Normaliser tôt, c'est verrouiller le marché : celui qui fixe la norme oblige les autres à s'y conformer. Le texte parle d'un tournant vers le déploiement à grande échelle.",
+     "extrait": "我国人形机器人与具身智能产业正迎来规模化应用、生产力爆发的重要拐点",
+     "ou": "7e paragraphe",
+     "trad": "l'industrie chinoise des robots humanoïdes et de l'IA incarnée arrive à un tournant : déploiement à grande échelle et explosion de la productivité"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Guerre des normes",
+     "alias": [
+      "standards war",
+      "bataille des standards",
+      "normalisation offensive"
+     ],
+     "def": "Rivalité pour faire adopter ses propres normes techniques, car elles orientent les marchés, les brevets et les dépendances pour des décennies.",
+     "exemple": "Le guide chinois de cent normes pour les robots humanoïdes d'ici 2028.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Premier normalisateur",
+     "alias": [
+      "first mover normatif",
+      "avantage du premier normalisateur"
+     ],
+     "def": "Avantage de celui qui fixe la norme avant que le marché ne se mondialise : les concurrents doivent ensuite s'aligner sur ses choix.",
+     "exemple": "La Chine dans la 5G, et désormais dans la robotique humanoïde.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "MIIT",
+     "alias": [
+      "ministere de l'industrie chinois",
+      "miit"
+     ],
+     "def": "Ministère chinois de l'Industrie et des Technologies de l'information, chef de file de la politique industrielle.",
+     "theme": "norm"
+    },
+    {
+     "terme": "IA incarnée",
+     "alias": [
+      "embodied ai",
+      "intelligence incarnee"
+     ],
+     "def": "Intelligence artificielle dotée d'un corps physique (robot) qui perçoit et agit dans le monde réel.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Norme",
+     "alias": [
+      "standard"
+     ],
+     "def": "Document technique de référence qui fixe des caractéristiques communes ; son adoption crée des dépendances industrielles.",
+     "theme": "norm"
+    },
+    {
+     "terme": "ISO",
+     "alias": [
+      "organisation internationale de normalisation"
+     ],
+     "def": "Organisation internationale qui adopte des normes reconnues dans le monde entier, par le vote des organismes nationaux.",
+     "theme": "norm"
+    },
+    {
+     "terme": "AFNOR",
+     "alias": [
+      "afnor"
+     ],
+     "def": "Association française de normalisation, qui représente la France à l'ISO.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Comité technique TC8",
+     "alias": [
+      "tc8"
+     ],
+     "def": "Comité du MIIT chargé de la normalisation des robots humanoïdes et de l'IA incarnée.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Huanqiu",
+     "alias": [
+      "global times",
+      "huanqiu"
+     ],
+     "def": "Média du groupe du Quotidien du peuple, organe du Parti communiste chinois.",
+     "theme": "info"
+    }
+   ]
+  },
+  {
+   "titre": "GNL : TotalEnergies double la mise au Texas avec NextDecade et renforce sa place de premier exportateur de gaz américain",
+   "source": "NextDecade, communiqué déposé auprès de la SEC (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001612720/000161272026000066/a20261217pressrelease.htm",
+   "date_evt": "2026-12-17",
+   "date_pub": "17 déc.",
+   "rattrapage": true,
+   "duree": "5 min, en anglais",
+   "format": "Document officiel",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Amériques",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Communiqué officiel de l'entreprise déposé auprès du régulateur boursier américain : engagements, volumes et prise de participation sont des faits, confirmés par Reuters. Les échéances (décision d'investissement fin 2027) sont des intentions soumises à conditions.",
+   "recoupe": [
+    {
+     "source": "Reuters (via KFGO), trois nouveaux trains à Rio Grande LNG",
+     "url": "https://kfgo.com/2026/12/18/totalenergies-nextdecade-to-develop-three-more-trains-at-rio-grande-lng-site/"
+    },
+    {
+     "source": "Boursorama, dépêche en français",
+     "url": "https://www.boursorama.com/bourse/actualites/totalenergies-et-nextdecade-vont-developper-trois-nouveaux-trains-de-liquefaction-sur-le-site-de-rio-grande-lng-1c863022c3039e44e12d37000154a8ab"
+    }
+   ],
+   "resume": "Annoncé le 17 décembre au soir, un accord-cadre fait de TotalEnergies un partenaire à 25 % du train 6 et du projet RG2 (deux trains, 12 millions de tonnes par an) sur le site texan de Rio Grande LNG, avec un contrat d'achat de 20 ans et une prise de participation portée à environ 22,8 % de NextDecade. L'enjeu : pendant qu'Ormuz brûle, le groupe français arrime encore davantage son portefeuille de GNL aux États-Unis.",
+   "pourquoi": "Rattrapage : publié le 17 décembre au soir, après la clôture de la veille précédente. Il est placé ici parce qu'il dit beaucoup de la stratégie gazière d'un champion français dans la guerre du Golfe : sécuriser du gaz américain, au prix d'une dépendance accrue envers Washington.",
+   "regard": "Remarque l'indexation : l'essentiel du gaz est vendu au prix de Henry Hub, le marché américain, et non au prix du pétrole ou du marché européen. C'est une couverture contre le choc d'Ormuz, mais aussi un pari sur la stabilité politique américaine ; un gaz « sûr » n'est pas un gaz sans levier.",
+   "france": "TotalEnergies, l'un des premiers fournisseurs de GNL de l'Europe, renforce ses volumes américains au moment où le GNL qatari est menacé par la guerre : c'est un amortisseur pour la sécurité d'approvisionnement française. Mais cela accroît la dépendance européenne au gaz américain, que Washington a déjà utilisé comme argument dans ses négociations commerciales.",
+   "acteurs": [
+    {
+     "acteur": "TotalEnergies",
+     "veut": "Consolider sa place de premier exportateur de GNL américain au-delà de 2030 et diversifier ses sources face au risque du Golfe."
+    },
+    {
+     "acteur": "NextDecade",
+     "veut": "Financer ses nouveaux trains et atteindre une décision d'investissement favorable sur le train 6."
+    },
+    {
+     "acteur": "Administration américaine",
+     "veut": "Faire du GNL un instrument d'influence et un argument de rééquilibrage commercial avec l'Europe."
+    },
+    {
+     "acteur": "Qatar",
+     "veut": "Garder ses parts de marché européennes malgré les attaques contre ses méthaniers."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle part TotalEnergies prendrait-elle dans les coentreprises du train 6 et de RG2 ?",
+     "choix": [
+      "25 %",
+      "50 %",
+      "10 %",
+      "75 %"
+     ],
+     "bonne": 0,
+     "explication": "Un quart du capital, et l'achat d'une part équivalente de la production.",
+     "extrait": "in which TotalEnergies would become a 25% equity partner",
+     "ou": "2e paragraphe",
+     "trad": "dans lesquelles TotalEnergies deviendrait un partenaire à 25 % du capital"
+    },
+    {
+     "type": "court",
+     "q": "Quelle est la durée du contrat d'achat de GNL signé pour le train 6 (en années) ?",
+     "reponses": [
+      "20",
+      "vingt",
+      "20 ans"
+     ],
+     "explication": "Un contrat de long terme, franco à bord, pour environ 1,5 million de tonnes par an.",
+     "extrait": "signed a 20-year LNG sale and purchase agreement (SPA) on a free-on-board basis for approximately 1.5 MTPA",
+     "ou": "3e paragraphe",
+     "trad": "a signé un contrat d'achat et de vente de GNL de 20 ans, franco à bord, pour environ 1,5 million de tonnes par an"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quel prix est indexée la majeure partie des volumes du train 6 ?",
+     "choix": [
+      "Henry Hub plus une marge fixe",
+      "Le Brent",
+      "Le TTF européen",
+      "Le JKM asiatique"
+     ],
+     "bonne": 0,
+     "explication": "1,25 Mt sur 1,5 Mt sont indexées sur le marché gazier américain, le reste au prix spot.",
+     "extrait": "including 1.25 MTPA at a price indexed to Henry Hub plus a fixed fee",
+     "ou": "3e paragraphe",
+     "trad": "dont 1,25 million de tonnes par an à un prix indexé sur Henry Hub plus une marge fixe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle participation TotalEnergies détiendra-t-elle dans NextDecade après l'achat d'actions ?",
+     "choix": [
+      "Environ 22,8 %",
+      "Environ 51 %",
+      "Environ 5 %",
+      "Environ 35 %"
+     ],
+     "bonne": 0,
+     "explication": "Achat d'environ 121 millions de dollars d'actions, clôture attendue au premier trimestre 2027.",
+     "extrait": "raising its interest in NextDecade to approximately 22.8%",
+     "ou": "4e paragraphe",
+     "trad": "portant sa participation dans NextDecade à environ 22,8 %"
+    },
+    {
+     "type": "vf",
+     "q": "La décision finale d'investissement sur le train 6 est déjà prise.",
+     "vrai": false,
+     "explication": "Faux : elle est visée pour le second semestre 2027, sous conditions de financement, de permis et de contrat de construction.",
+     "extrait": "achieving a positive FID on Train 6 in the second half of 2027",
+     "ou": "7e paragraphe",
+     "trad": "parvenir à une décision finale d'investissement positive sur le train 6 au second semestre 2027"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi cet accord a-t-il une portée stratégique pour l'Europe dans le contexte actuel ?",
+     "choix": [
+      "Parce qu'il renforce une source de GNL hors du Golfe, mais accroît la dépendance envers les États-Unis",
+      "Parce qu'il supprime toute dépendance gazière européenne",
+      "Parce qu'il relance les importations de gaz russe",
+      "Parce qu'il fait de la France un exportateur de gaz"
+     ],
+     "bonne": 0,
+     "explication": "Le groupe se dit déjà premier exportateur de GNL américain ; il diversifie face à Ormuz, mais concentre son risque sur un seul pays.",
+     "extrait": "where it is already the leading LNG exporter",
+     "ou": "6e paragraphe (citation de Stéphane Michel)",
+     "trad": "où il est déjà le premier exportateur de GNL"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Diversification par concentration",
+     "alias": [
+      "dependance de substitution",
+      "substitution de dependance"
+     ],
+     "def": "Réduire une dépendance (au Golfe, à la Russie) en en créant une autre, plus acceptable politiquement mais tout aussi exploitable par le fournisseur.",
+     "exemple": "L'Europe remplace le gaz russe puis protège son gaz qatari par toujours plus de GNL américain.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Contrat d'enlèvement de long terme",
+     "alias": [
+      "offtake",
+      "spa",
+      "contrat take or pay"
+     ],
+     "def": "Engagement d'acheter une part de la production d'une usine pendant des années ; il permet au projet d'obtenir ses financements et lie durablement acheteur et vendeur.",
+     "exemple": "TotalEnergies achète 1,5 Mt par an du train 6 de Rio Grande LNG pendant 20 ans.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "GNL",
+     "alias": [
+      "gaz naturel liquefie",
+      "lng"
+     ],
+     "def": "Gaz naturel refroidi à l'état liquide pour être transporté par méthanier.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Train de liquéfaction",
+     "alias": [
+      "train"
+     ],
+     "def": "Unité industrielle qui transforme le gaz en GNL ; un site en compte plusieurs.",
+     "theme": "eco"
+    },
+    {
+     "terme": "MTPA",
+     "alias": [
+      "mtpa",
+      "millions de tonnes par an"
+     ],
+     "def": "Millions de tonnes par an, unité de capacité des usines de GNL.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Henry Hub",
+     "alias": [
+      "henry hub"
+     ],
+     "def": "Point de référence du prix du gaz naturel aux États-Unis, en Louisiane.",
+     "theme": "eco"
+    },
+    {
+     "terme": "FOB (franco à bord)",
+     "alias": [
+      "fob",
+      "free on board"
+     ],
+     "def": "Vente où l'acheteur prend le gaz au port de chargement et organise lui-même le transport.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Décision finale d'investissement",
+     "alias": [
+      "fid",
+      "final investment decision"
+     ],
+     "def": "Moment où les partenaires engagent définitivement le financement et la construction d'un projet.",
+     "theme": "eco"
+    },
+    {
+     "terme": "SEC et EDGAR",
+     "alias": [
+      "sec",
+      "edgar"
+     ],
+     "def": "Le régulateur boursier américain et sa base publique de documents déposés par les sociétés cotées.",
+     "theme": "methode"
+    },
+    {
+     "terme": "NextDecade",
+     "alias": [
+      "nextdecade"
+     ],
+     "def": "Société américaine qui développe le terminal d'exportation de GNL de Rio Grande, à Brownsville (Texas).",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Le pivot géographique de l'histoire (The Geographical Pivot of History)",
+   "auteur": "Halford J. Mackinder",
+   "annee": "1904 (prolongé en 1919 dans Democratic Ideals and Reality)",
+   "type": "Article",
+   "url": "https://archive.org/details/geographical-pivot-of-history-1904/mode/2up",
+   "courant": "guerre",
+   "nat": "hyb",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Texte original présenté à la Royal Geographical Society et publié dans The Geographical Journal en avril 1904, accessible sur Internet Archive. Ce qu'on en dit ici est vérifié sur une source encyclopédique qui cite l'original ; la thèse elle-même est une théorie, discutée et critiquée.",
+   "recoupe": [
+    {
+     "source": "Wikipédia (en), The Geographical Pivot of History",
+     "url": "https://en.wikipedia.org/wiki/The_Geographical_Pivot_of_History"
+    }
+   ],
+   "resume": "Mackinder voit dans la masse eurasiatique et africaine une « île mondiale » dont le cœur, le Heartland, inaccessible aux flottes, peut devenir la base d'une puissance terrestre dominante grâce au chemin de fer. En 1919, il résume sa thèse : qui tient l'Europe de l'Est commande le Heartland, qui tient le Heartland commande l'île mondiale, et qui tient l'île mondiale commande le monde. L'Europe de l'Est devient ainsi la charnière stratégique entre puissances allemande et russe.",
+   "pourquoi": "Il éclaire la lecture n°1 : en ouvrant tous les chapitres à l'Ukraine et à la Moldavie, l'UE déplace sa frontière politique dans l'espace même que Mackinder jugeait décisif. Dans un écrit EGE, mobilise-le pour montrer que l'élargissement est une géopolitique du sol autant qu'un processus juridique, et que la Russie le lit exactement ainsi.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "À quelle institution Mackinder a-t-il présenté son article en 1904 ?",
+     "choix": [
+      "La Royal Geographical Society",
+      "La Chambre des communes",
+      "L'université de Cambridge",
+      "La Société des Nations"
+     ],
+     "bonne": 0,
+     "explication": "L'article est une communication savante de géographe, devenue texte fondateur de la géopolitique.",
+     "extrait": "is an article submitted by Halford John Mackinder in 1904 to the Royal Geographical Society",
+     "ou": "introduction de la page Wikipédia",
+     "trad": "est un article soumis par Halford John Mackinder en 1904 à la Royal Geographical Society",
+     "source_reponse": "Wikipédia (en), The Geographical Pivot of History, qui cite l'article de 1904 et Democratic Ideals and Reality (1919)"
+    },
+    {
+     "type": "court",
+     "q": "Complète la formule de 1919 : « Qui tient l'Europe de l'Est commande le… »",
+     "reponses": [
+      "heartland",
+      "coeur du monde",
+      "heartland eurasiatique"
+     ],
+     "explication": "Première marche de la célèbre gradation qui mène à la domination mondiale.",
+     "extrait": "Who rules East Europe commands the Heartland;",
+     "ou": "section Heartland, citation",
+     "trad": "Qui tient l'Europe de l'Est commande le Heartland ;",
+     "source_reponse": "Wikipédia (en), The Geographical Pivot of History, qui cite l'article de 1904 et Democratic Ideals and Reality (1919)"
+    },
+    {
+     "type": "qcm",
+     "q": "Entre quels fleuves s'étend le Heartland selon la présentation de la théorie ?",
+     "choix": [
+      "De la Volga au Yangzi",
+      "Du Rhin au Danube",
+      "Du Nil à l'Euphrate",
+      "De l'Oder au Dniepr"
+     ],
+     "bonne": 0,
+     "explication": "Le cœur de l'île mondiale correspond à peu près à l'espace russe puis soviétique.",
+     "extrait": "The Heartland lies at the centre of the World Island, stretching from the Volga to the Yangtze",
+     "ou": "section Heartland",
+     "trad": "Le Heartland se trouve au centre de l'île mondiale, de la Volga au Yangzi",
+     "source_reponse": "Wikipédia (en), The Geographical Pivot of History, qui cite l'article de 1904 et Democratic Ideals and Reality (1919)"
+    },
+    {
+     "type": "qcm",
+     "q": "À quel État correspondait à peu près le Heartland de Mackinder ?",
+     "choix": [
+      "L'Empire russe, puis l'Union soviétique",
+      "L'Empire britannique",
+      "L'Empire ottoman",
+      "La Chine impériale"
+     ],
+     "bonne": 0,
+     "explication": "D'où la lecture russe de toute avancée occidentale en Europe de l'Est comme une menace sur son glacis.",
+     "extrait": "Mackinder's Heartland was the area then ruled by the Russian Empire and after that by the Soviet Union",
+     "ou": "section Heartland",
+     "trad": "le Heartland de Mackinder était la zone alors gouvernée par l'Empire russe, puis par l'Union soviétique",
+     "source_reponse": "Wikipédia (en), The Geographical Pivot of History, qui cite l'article de 1904 et Democratic Ideals and Reality (1919)"
+    },
+    {
+     "type": "vf",
+     "q": "Mackinder inclut l'Europe de l'Est dans le Heartland lui-même.",
+     "vrai": false,
+     "explication": "Faux : il l'en exclut, ce qui en fait justement la porte d'entrée, l'espace charnière à contrôler.",
+     "extrait": "Mackinder, on the other hand, excludes North Africa, Eastern Europe and the Middle East from the Heartland.",
+     "ou": "section postérité",
+     "trad": "Mackinder, en revanche, exclut l'Afrique du Nord, l'Europe de l'Est et le Moyen-Orient du Heartland.",
+     "source_reponse": "Wikipédia (en), The Geographical Pivot of History, qui cite l'article de 1904 et Democratic Ideals and Reality (1919)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Mackinder aide-t-il à comprendre la réaction russe à l'élargissement de l'UE vers l'Ukraine ?",
+     "choix": [
+      "Parce que l'Europe de l'Est est pour lui la clé d'accès au Heartland, donc un espace que Moscou juge vital",
+      "Parce qu'il défendait l'adhésion de la Russie à l'Europe",
+      "Parce qu'il pensait que la mer comptait plus que la terre",
+      "Parce qu'il théorisait le libre-échange"
+     ],
+     "bonne": 0,
+     "explication": "Lire la stratégie russe avec Mackinder, c'est comprendre pourquoi un processus juridique européen est perçu à Moscou comme une conquête territoriale.",
+     "extrait": "Who rules East Europe commands the Heartland;",
+     "ou": "section Heartland, citation",
+     "trad": "Qui tient l'Europe de l'Est commande le Heartland ;",
+     "source_reponse": "Wikipédia (en), The Geographical Pivot of History, qui cite l'article de 1904 et Democratic Ideals and Reality (1919)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Heartland",
+     "alias": [
+      "coeur du monde",
+      "pivot area",
+      "zone pivot"
+     ],
+     "def": "Chez Mackinder, le cœur continental de l'Eurasie, hors de portée des puissances maritimes, dont le contrôle donnerait la domination de l'île mondiale.",
+     "exemple": "La lecture russe de l'Ukraine comme glacis vital du Heartland.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Île mondiale",
+     "alias": [
+      "world island",
+      "ile mondiale"
+     ],
+     "def": "Chez Mackinder, l'ensemble Europe-Asie-Afrique considéré comme un seul continent.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Royal Geographical Society",
+     "alias": [
+      "rgs"
+     ],
+     "def": "Société savante britannique de géographie, fondée en 1830.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Puissance maritime",
+     "alias": [
+      "sea power",
+      "thalassocratie"
+     ],
+     "def": "Puissance fondée sur la maîtrise des mers, comme la Grande-Bretagne de Mackinder.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Puissance continentale",
+     "alias": [
+      "land power",
+      "tellurocratie"
+     ],
+     "def": "Puissance fondée sur la maîtrise d'un vaste espace terrestre, comme la Russie.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Rimland",
+     "alias": [
+      "rimland",
+      "spykman"
+     ],
+     "def": "Concept de Nicholas Spykman : les bordures de l'Eurasie, qu'il juge plus décisives que le Heartland.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Géopolitique",
+     "alias": [
+      "geopolitique"
+     ],
+     "def": "Étude des rivalités de pouvoir sur des territoires et de l'influence de la géographie sur la politique.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "La guerre des puces (Chip War: The Fight for the World's Most Critical Technology)",
+   "auteur": "Chris Miller",
+   "annee": "2022",
+   "type": "Livre",
+   "url": "https://en.wikipedia.org/wiki/Chip_War",
+   "courant": "compet",
+   "nat": "norm",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Livre d'un historien de l'économie (Fletcher School, Tufts), Prix du livre économique du Financial Times 2022 ; présenté ici d'après sa notice encyclopédique et la presse professionnelle. C'est une analyse historique, écrite avant les grands contrôles américains de fin 2022.",
+   "recoupe": [
+    {
+     "source": "Publishing Perspectives, prix FT 2022",
+     "url": "https://publishingperspectives.com/2022/12/chris-millers-chip-war-wins-the-2022-ft-book-of-the-year-award/"
+    }
+   ],
+   "resume": "Miller montre que le semi-conducteur est devenu la ressource critique de l'économie et de la puissance militaire, comme le pétrole au XXe siècle. Sa chaîne de production est extrêmement concentrée, autour de Taïwan et de quelques entreprises, ce qui crée des points d'étranglement qu'un État peut utiliser comme arme. La Chine, qui dépense plus pour importer des puces que du pétrole, en est la grande vulnérable, d'où la course actuelle.",
+   "pourquoi": "Il éclaire la lecture n°2 : l'Entity List du 18 décembre est l'application directe de la logique de Miller, contrôler un point d'étranglement pour freiner un rival. Dans un écrit EGE, utilise-le pour expliquer pourquoi la bataille s'étend de la puce au calcul loué : quand on tient le goulot, on peut décider qui y passe.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle région produit, selon le livre, la grande majorité des puces logiques avancées du monde ?",
+     "choix": [
+      "Taïwan",
+      "Les États-Unis",
+      "Le Japon",
+      "L'Europe"
+     ],
+     "bonne": 0,
+     "explication": "Grâce surtout à TSMC, d'où la sensibilité stratégique du détroit de Taïwan.",
+     "extrait": "Taiwan accounts for the vast majority of the world's advanced logic chips",
+     "ou": "paragraphe « As of the early 2000s »",
+     "trad": "Taïwan produit la grande majorité des puces logiques avancées du monde",
+     "source_reponse": "Wikipédia (en), Chip War"
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi Miller compare-t-il les dépenses chinoises d'importation de puces ?",
+     "choix": [
+      "Elles dépassent ses achats de pétrole",
+      "Elles égalent son budget militaire",
+      "Elles sont inférieures à ses importations de soja",
+      "Elles sont nulles"
+     ],
+     "bonne": 0,
+     "explication": "Le chiffre résume la vulnérabilité chinoise et explique son effort d'autonomie.",
+     "extrait": "China's expenditure on chip importation exceeds its oil purchases.",
+     "ou": "paragraphe sur la vulnérabilité de la Chine",
+     "trad": "Les dépenses de la Chine pour importer des puces dépassent ses achats de pétrole.",
+     "source_reponse": "Wikipédia (en), Chip War"
+    },
+    {
+     "type": "court",
+     "q": "Quel prix le livre a-t-il reçu en 2022 (journal qui le décerne) ?",
+     "reponses": [
+      "financial times",
+      "ft",
+      "prix du financial times"
+     ],
+     "explication": "Le prix du livre économique de l'année du Financial Times.",
+     "extrait": "the book received the 2022 Financial Times Business Book of the Year award",
+     "ou": "introduction, 2e paragraphe",
+     "trad": "le livre a reçu le prix du livre économique de l'année 2022 du Financial Times",
+     "source_reponse": "Wikipédia (en), Chip War"
+    },
+    {
+     "type": "vf",
+     "q": "Le livre analyse une chaîne d'approvisionnement des puces très dispersée et donc difficile à contrôler.",
+     "vrai": false,
+     "explication": "Faux : il insiste au contraire sur sa forte concentration, qui en fait un levier.",
+     "extrait": "The book concludes by analyzing the highly concentrated nature of the modern chip supply chain",
+     "ou": "paragraphe « Chip War claims »",
+     "trad": "Le livre conclut en analysant la nature très concentrée de la chaîne d'approvisionnement des puces",
+     "source_reponse": "Wikipédia (en), Chip War"
+    },
+    {
+     "type": "vf",
+     "q": "Miller a terminé son livre avant les politiques américaines récentes de restriction des exportations vers la Chine.",
+     "vrai": true,
+     "explication": "Une critique le souligne : le livre décrit la logique avant que Washington ne l'applique à grande échelle.",
+     "extrait": "highlights that he completed the book before the implementation of recent US policies",
+     "ou": "section Reception",
+     "trad": "souligne qu'il a terminé le livre avant la mise en œuvre des politiques américaines récentes",
+     "source_reponse": "Wikipédia (en), Chip War"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la concentration de la chaîne des puces est-elle une arme pour un État ?",
+     "choix": [
+      "Parce que qui contrôle un goulot d'étranglement peut couper l'accès d'un rival à une technologie vitale",
+      "Parce qu'elle fait baisser les prix pour tous",
+      "Parce qu'elle garantit le libre-échange",
+      "Parce qu'elle supprime les dépendances"
+     ],
+     "bonne": 0,
+     "explication": "C'est le lien avec l'Entity List : l'interdépendance devient une arme quand le nœud est entre vos mains.",
+     "extrait": "Miller explains that the quest for control in this industry is predicted to significantly influence future times.",
+     "ou": "paragraphe suivant « Chip War claims »",
+     "trad": "Miller explique que la quête du contrôle de cette industrie devrait peser fortement sur l'avenir.",
+     "source_reponse": "Wikipédia (en), Chip War"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Point d'étranglement technologique",
+     "alias": [
+      "chokepoint",
+      "goulot d etranglement"
+     ],
+     "def": "Maillon d'une chaîne de production si concentré qu'en le contrôlant, un État peut priver un rival d'une technologie entière.",
+     "exemple": "Les puces avancées taïwanaises et les machines de lithographie, au cœur des contrôles américains contre la Chine.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Semi-conducteur",
+     "alias": [
+      "puce",
+      "chip"
+     ],
+     "def": "Composant électronique gravé sur silicium, base de toute l'informatique et des armements modernes.",
+     "theme": "eco"
+    },
+    {
+     "terme": "TSMC",
+     "alias": [
+      "taiwan semiconductor manufacturing company",
+      "tsmc"
+     ],
+     "def": "Fondeur taïwanais, premier fabricant mondial de puces avancées pour le compte d'autres entreprises.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Puce logique",
+     "alias": [
+      "logic chip"
+     ],
+     "def": "Puce qui calcule (processeur), par opposition aux puces mémoire qui stockent.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Chaîne d'approvisionnement",
+     "alias": [
+      "supply chain"
+     ],
+     "def": "Ensemble des étapes et fournisseurs nécessaires pour produire un bien.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Fletcher School",
+     "alias": [
+      "tufts"
+     ],
+     "def": "École de relations internationales de l'université Tufts, près de Boston, où enseigne Chris Miller.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Interdépendance militarisée",
+     "alias": [
+      "weaponized interdependence"
+     ],
+     "def": "Usage par un État de sa position centrale dans un réseau économique pour contraindre les autres (Farrell et Newman).",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "22 déc.",
+   "evenement": "Publication au Federal Register de l'inscription des 47 entités par le BIS",
+   "pourquoi": "Date à partir de laquelle la règle devient opposable et visible de tous les services conformité, y compris en France.",
+   "url": "https://www.federalregister.gov/public-inspection/2026/12/18"
+  },
+  {
+   "date": "1er janv.",
+   "evenement": "Échéance de la menace de Trump de porter à 50 % les droits sur les voitures et pièces canadiennes",
+   "pourquoi": "Test de la coercition tarifaire américaine contre un allié, alors que Mark Carney dit un accord proche.",
+   "url": "https://www.cp24.com/news/canada/2026/12/17/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/"
+  }
+ ]
+}
