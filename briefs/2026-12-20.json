@@ -1,0 +1,1369 @@
+{
+ "date": "2026-12-20",
+ "edito": "Le fil rouge du week-end : la guerre contre l'Europe se mène aussi contre ses usines et ses routes. Le renseignement américain attribue au GRU l'explosion d'une grande usine de TNT en Serbie, Bucarest accuse Moscou de frapper des navires dans ses eaux, et Paris et Berlin verrouillent le capital de KNDS. Retiens la leçon de méthode : distingue toujours ce qui est attribué officiellement, ce qui fuit dans la presse et ce qui reste à prouver.",
+ "lectures": [
+  {
+   "titre": "Serbie : le renseignement américain attribue au GRU russe les explosions meurtrières d'une grande usine de TNT",
+   "source": "Radio Free Europe/Radio Liberty (d'après le New York Times)",
+   "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html",
+   "date_evt": "2026-12-19",
+   "date_pub": "19 déc.",
+   "rattrapage": false,
+   "duree": "8 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "hyb",
+   "zone": "Europe et Russie",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Média public américain qui confirme auprès de deux hauts responsables du renseignement l'information du New York Times, reprise par le Kyiv Independent : la révélation est solide, mais l'évaluation elle-même est qualifiée de préliminaire et repose sur des sources anonymes. Belgrade ne désigne aucune cause, Moscou dément ; les propos des élus et anciens officiels américains cités relèvent de l'interprétation.",
+   "recoupe": [
+    {
+     "source": "Kyiv Independent (d'après le NYT)",
+     "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+    },
+    {
+     "source": "Seattle Times (reprise du New York Times)",
+     "url": "https://www.seattletimes.com/nation-world/u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions/"
+    }
+   ],
+   "resume": "Le 19 décembre, le renseignement américain fait savoir qu'il tient le GRU, le service de renseignement militaire russe, pour responsable des explosions du 12 décembre à l'usine Prva Iskra de Barič, l'un des plus gros producteurs de TNT d'Europe, qui ont fait au moins 14 morts. Si l'attribution se confirme, Moscou aurait frappé l'outil industriel d'un pays qu'il dit ami, pour tarir une filière de munitions qui alimente l'Ukraine par des pays tiers.",
+   "pourquoi": "C'est la une parce qu'on touche au nerf de l'économie de guerre européenne : la poudre et l'explosif, goulets d'étranglement de toute la production d'obus. Un sabotage à ce niveau, s'il est avéré, change d'échelle par rapport aux incendies et colis piégés des deux dernières années.",
+   "regard": "Regarde le canal : l'attribution ne vient ni de Belgrade ni d'un communiqué officiel, mais d'une fuite organisée à Washington, partagée en même temps avec les alliés. C'est une attribution « publique sans signature », qui met la pression sur la Serbie sans engager formellement les États-Unis ; demande-toi aussi pourquoi Belgrade se tait.",
+   "france": "Eurenco, Nexter (KNDS) et les poudreries françaises appartiennent à la même chaîne d'approvisionnement européenne en énergétiques que Prva Iskra, et leurs sites Seveso sont des cibles de même nature. Pour l'État, c'est un argument de plus pour durcir la protection des installations de la BITD et le contrôle des sous-traitants, au moment où la France pousse l'économie de guerre.",
+   "acteurs": [
+    {
+     "acteur": "GRU (renseignement militaire russe)",
+     "veut": "Assécher les filières de munitions qui atteignent l'Ukraine, même indirectement, et intimider les pays qui s'éloignent de Moscou."
+    },
+    {
+     "acteur": "Gouvernement serbe (Vučić)",
+     "veut": "Ne pas désigner Moscou publiquement pour préserver son équilibre entre Russie et Occident, tout en gardant son industrie d'armement exportatrice."
+    },
+    {
+     "acteur": "Renseignement américain",
+     "veut": "Rendre publique la responsabilité russe sans attribution officielle, pour pousser Belgrade et les Européens à durcir leur posture."
+    },
+    {
+     "acteur": "Élus républicains de la Commission d'Helsinki",
+     "veut": "Faire du dossier un argument pour des mesures plus dures contre Moscou, dont la saisie des avoirs russes gelés."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel service le renseignement américain tient-il pour responsable des explosions ?",
+     "choix": [
+      "Le GRU, renseignement militaire russe",
+      "Le SVR, renseignement extérieur russe",
+      "Le FSB, sécurité intérieure russe",
+      "Un groupe paramilitaire serbe"
+     ],
+     "bonne": 0,
+     "explication": "Le GRU est le service russe le plus souvent associé aux sabotages en Europe depuis 2022.",
+     "extrait": "US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant",
+     "ou": "Titre",
+     "trad": "Le renseignement américain relie le GRU russe aux explosions meurtrières d'une usine d'armement serbe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'usine Prva Iskra est-elle stratégique ?",
+     "choix": [
+      "C'est l'un des plus gros producteurs de TNT d'Europe",
+      "Elle assemble des drones pour l'Ukraine",
+      "Elle raffine du pétrole russe",
+      "Elle fabrique des munitions pour l'OTAN sous licence américaine"
+     ],
+     "bonne": 0,
+     "explication": "L'explosif est un goulet d'étranglement de la production d'obus en Europe.",
+     "extrait": "The state-owned facility is one of Europe's largest TNT producers.",
+     "ou": "3e paragraphe",
+     "trad": "Cette installation publique est l'un des plus grands producteurs de TNT d'Europe."
+    },
+    {
+     "type": "vf",
+     "q": "Les responsables américains présentent leur évaluation comme définitive et réservée à Washington.",
+     "vrai": false,
+     "explication": "Elle est dite préliminaire et a été partagée avec les alliés européens : la prudence est dans le texte même.",
+     "extrait": "They described the assessment as preliminary and said it had been shared with European allies.",
+     "ou": "2e paragraphe",
+     "trad": "Ils ont qualifié l'évaluation de préliminaire et dit qu'elle avait été partagée avec les alliés européens."
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui rendrait cette opération particulièrement audacieuse, selon l'article ?",
+     "choix": [
+      "Un sabotage russe hors d'Ukraine, contre un pays que Moscou considère comme ami",
+      "Le premier sabotage russe jamais signalé en Europe",
+      "Une attaque menée contre un pays membre de l'OTAN",
+      "Une opération revendiquée publiquement par le Kremlin"
+     ],
+     "bonne": 0,
+     "explication": "La Serbie n'est ni dans l'OTAN ni dans l'UE et refuse les sanctions : frapper un « ami » montre que Moscou place l'assèchement des munitions au-dessus de ses alliances.",
+     "extrait": "If confirmed, the alleged operation would be an unusually brazen act of Russian sabotage outside Ukraine,",
+     "ou": "4e paragraphe",
+     "trad": "Si elle est confirmée, l'opération présumée serait un acte de sabotage russe d'une audace inhabituelle hors d'Ukraine,"
+    },
+    {
+     "type": "court",
+     "q": "Quel président serbe le représentant Joe Wilson qualifie-t-il de « marionnette » perdue par la Russie ?",
+     "reponses": [
+      "Vucic",
+      "Aleksandar Vucic",
+      "vucic"
+     ],
+     "explication": "Wilson lit l'attaque comme une punition après les élections du 25 octobre ; c'est une interprétation politique, pas un fait établi.",
+     "extrait": "Russia is doing this now because they lost their puppet Vucic,",
+     "ou": "11e paragraphe",
+     "trad": "La Russie fait cela maintenant parce qu'elle a perdu sa marionnette Vučić,"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel événement du 19 décembre l'article rattache-t-il au même tableau de menaces ?",
+     "choix": [
+      "Des F-16 roumains abattent un drone au-dessus des eaux territoriales roumaines",
+      "La Serbie expulse l'ambassadeur russe",
+      "L'OTAN active l'article 5",
+      "La Bulgarie ferme ses ports"
+     ],
+     "bonne": 0,
+     "explication": "L'article relie le sabotage serbe aux attaques de drones en mer Noire : c'est la logique d'une campagne hybride sur tout le flanc sud-est.",
+     "extrait": "Romanian F-16 pilots shot down a drone over the country's territorial waters on December 19.",
+     "ou": "21e paragraphe",
+     "trad": "Des pilotes de F-16 roumains ont abattu un drone au-dessus des eaux territoriales du pays le 19 décembre."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Attribution par fuite",
+     "alias": [
+      "attribution officieuse"
+     ],
+     "def": "Mise en cause d'un État par des responsables anonymes s'exprimant dans la presse, sans déclaration officielle : elle produit un effet politique tout en laissant une marge de repli diplomatique.",
+     "exemple": "Le GRU désigné via le New York Times pour l'usine Prva Iskra, le 19 décembre 2026.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Goulet des énergétiques",
+     "alias": [
+      "poudres et explosifs"
+     ],
+     "def": "Dépendance de toute la production de munitions à un petit nombre d'usines de poudres et d'explosifs, longues à construire et faciles à neutraliser.",
+     "exemple": "Une explosion dans une usine de TNT pèse sur la production d'obus de plusieurs pays.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "GRU",
+     "alias": [
+      "gru"
+     ],
+     "def": "Direction principale du renseignement de l'état-major russe, service militaire chargé du renseignement et des opérations clandestines, dont les sabotages.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "SVR",
+     "alias": [
+      "svr"
+     ],
+     "def": "Service de renseignement extérieur de la Fédération de Russie, civil, héritier de la première direction du KGB.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Prva Iskra-Namenska Proizvodnja",
+     "alias": [
+      "prva iskra"
+     ],
+     "def": "Entreprise publique serbe d'explosifs implantée à Barič, au sud de Belgrade, l'un des plus grands producteurs de TNT d'Europe.",
+     "theme": "arme"
+    },
+    {
+     "terme": "TNT",
+     "alias": [
+      "trinitrotoluene",
+      "tnt"
+     ],
+     "def": "Trinitrotoluène, explosif de base de la plupart des obus et bombes conventionnels.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Commission d'Helsinki",
+     "alias": [
+      "helsinki commission",
+      "csce"
+     ],
+     "def": "Commission indépendante du gouvernement américain, composée d'élus et de responsables, qui suit le respect des engagements de l'OSCE.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Sabotage",
+     "alias": [
+      "sabotage"
+     ],
+     "def": "Destruction ou neutralisation délibérée d'installations ou de moyens adverses, souvent clandestine pour éviter l'attribution.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Guerre hybride",
+     "alias": [
+      "hybride",
+      "menace hybride"
+     ],
+     "def": "Combinaison de moyens militaires et non militaires (sabotage, cyber, désinformation, pression économique) sous le seuil du conflit ouvert.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "BITD",
+     "alias": [
+      "bitd",
+      "base industrielle et technologique de defense"
+     ],
+     "def": "Base industrielle et technologique de défense : ensemble des entreprises et laboratoires qui conçoivent et produisent les armements d'un pays.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Mer Noire : Bucarest attribue formellement à la Russie les drones qui ont frappé trois navires marchands dans ses eaux",
+   "source": "The Defense Post (d'après Radio Roumanie Constanța et l'autorité navale roumaine)",
+   "url": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/",
+   "date_evt": "2026-12-19",
+   "date_pub": "19 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "hyb",
+   "zone": "Europe et Russie",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Site spécialisé défense qui reprend les déclarations officielles roumaines (président, autorité navale, agence de sauvetage, ministère des Affaires étrangères) ; les frappes du 18 au soir sont confirmées par Marine Insight et RFE/RL. Des détails divergent selon les sources (lieu de lancement, nombre d'avions de chasse, sort du capitaine de l'Oris Sofi) : l'origine russe est une affirmation de Bucarest, démentie par principe par Moscou.",
+   "recoupe": [
+    {
+     "source": "Marine Insight (d'après Reuters et l'autorité navale roumaine)",
+     "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+    },
+    {
+     "source": "RFE/RL",
+     "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+    }
+   ],
+   "resume": "Le 19 décembre, le président roumain Nicușor Dan affirme que les drones qui ont touché la veille au soir trois navires marchands au large de Sulina, à l'embouchure du Danube, étaient russes, et relie ces frappes à des sabotages déjoués sur son sol ; le même jour, des F-16 roumains abattent un drone dans les eaux territoriales. C'est un État de l'OTAN et de l'UE qui voit son espace maritime devenir champ de bataille, sur la route d'exportation dont dépend désormais l'Ukraine.",
+   "pourquoi": "Elle vient juste après la une parce qu'elle montre la même campagne de l'autre côté : après l'usine, la route. Un président de l'OTAN qui attribue nommément une attaque dans ses eaux, c'est un cran de plus dans l'escalade sous le seuil de l'article 5.",
+   "regard": "Compare les sources : le lieu de lancement (Crimée ou non), le nombre d'avions et le sort de l'équipage varient d'un article à l'autre. Dans une crise, le premier récit est souvent faux sur les détails ; ce qui compte, c'est qui parle, quand, et ce qu'il veut obtenir : ici, Bucarest veut mobiliser l'OTAN et Bruxelles.",
+   "france": "La France commande la mission Aigle de l'OTAN en Roumanie : ses troupes sont dans la zone même où l'escalade se joue. Pour les céréaliers et négociants français, une route du Danube perturbée pèse sur le marché mondial du blé et du maïs, où l'Ukraine est un concurrent direct.",
+   "acteurs": [
+    {
+     "acteur": "Roumanie (président Nicușor Dan)",
+     "veut": "Obtenir une réponse alliée visible et des moyens antidrones, en faisant de la mer Noire une affaire de sécurité européenne et pas seulement roumaine."
+    },
+    {
+     "acteur": "Russie",
+     "veut": "Étrangler la route d'exportation ukrainienne par le Danube tout en restant sous le seuil qui déclencherait une riposte de l'OTAN."
+    },
+    {
+     "acteur": "Ukraine",
+     "veut": "Garder ouvert le corridor de Sulina, devenu sa principale voie d'exportation depuis les frappes sur ses ports."
+    },
+    {
+     "acteur": "Commission européenne",
+     "veut": "Accélérer son centre de sécurité maritime de la mer Noire et étendre la trêve de Noël aux eaux de la mer Noire."
+    }
+   ],
+   "dossiers": [
+    "agro"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien de navires marchands ont été touchés selon la Roumanie ?",
+     "choix": [
+      "Trois",
+      "Deux",
+      "Cinq",
+      "Sept"
+     ],
+     "bonne": 0,
+     "explication": "Le pétrolier Oris Sofi, le cargo GMA Sultan et le Queen B II.",
+     "extrait": "Romania Says Russian Drones Hit Three Merchant Ships in Its Territorial Waters",
+     "ou": "Titre",
+     "trad": "La Roumanie affirme que des drones russes ont touché trois navires marchands dans ses eaux territoriales"
+    },
+    {
+     "type": "court",
+     "q": "Vers quel port ukrainien du Danube se dirigeait le pétrolier Oris Sofi ?",
+     "reponses": [
+      "Izmail",
+      "izmail",
+      "ismail"
+     ],
+     "explication": "Izmail est l'un des ports danubiens qui ont pris le relais des ports ukrainiens de la mer Noire.",
+     "extrait": "The ship had been heading to Ukraine's Danube port of Izmail.",
+     "ou": "6e paragraphe",
+     "trad": "Le navire se dirigeait vers le port ukrainien d'Izmail, sur le Danube."
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi le président roumain relie-t-il ces frappes ?",
+     "choix": [
+      "À des tentatives de sabotage récemment déjouées en Roumanie",
+      "À une erreur de guidage ukrainienne",
+      "À un conflit commercial avec la Turquie",
+      "À des essais de l'armée roumaine"
+     ],
+     "bonne": 0,
+     "explication": "En reliant mer et terre, Bucarest décrit une campagne hybride cohérente, et non un incident isolé.",
+     "extrait": "He tied the strikes to sabotage attempts recently foiled by Romanian authorities,",
+     "ou": "3e paragraphe",
+     "trad": "Il a relié ces frappes à des tentatives de sabotage récemment déjouées par les autorités roumaines,"
+    },
+    {
+     "type": "vf",
+     "q": "Selon le président roumain, ce type d'incidents est en recul depuis l'été.",
+     "vrai": false,
+     "explication": "Il dit au contraire qu'ils se multiplient depuis l'été.",
+     "extrait": "He said such incidents had been increasing since the summer.",
+     "ou": "4e paragraphe",
+     "trad": "Il a dit que de tels incidents se multipliaient depuis l'été."
+    },
+    {
+     "type": "court",
+     "q": "Combien de drones ont été détectés dans la journée, déclenchant des alertes dans le Tulcea ?",
+     "reponses": [
+      "7",
+      "sept"
+     ],
+     "explication": "Les alertes à la population montrent que la menace touche le territoire, pas seulement la mer.",
+     "extrait": "Authorities sent emergency alerts to residents of eastern Tulcea county as seven drones were detected during the day.",
+     "ou": "11e paragraphe",
+     "trad": "Les autorités ont envoyé des alertes d'urgence aux habitants de l'est du département de Tulcea, sept drones ayant été détectés dans la journée."
+    },
+    {
+     "type": "qcm",
+     "q": "Comment le ministère roumain des Affaires étrangères qualifie-t-il les attaques ?",
+     "choix": [
+      "Une escalade nouvelle et irresponsable",
+      "Un accident regrettable",
+      "Un acte de guerre appelant l'article 5",
+      "Une provocation ukrainienne"
+     ],
+     "bonne": 0,
+     "explication": "Bucarest choisit un vocabulaire fort mais évite le mot « agression armée », qui engagerait l'OTAN.",
+     "extrait": "Romania's foreign ministry condemned the attacks as a new and irresponsible escalation",
+     "ou": "12e paragraphe",
+     "trad": "Le ministère roumain des Affaires étrangères a condamné ces attaques comme une escalade nouvelle et irresponsable"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Liberté de navigation",
+     "alias": [
+      "freedom of navigation"
+     ],
+     "def": "Principe du droit de la mer qui garantit le passage des navires civils ; sa violation dans les eaux d'un État membre engage la sécurité collective et l'assurance maritime.",
+     "exemple": "La Commission demande que la trêve de Noël couvre aussi la mer Noire.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Escalade sous le seuil",
+     "alias": [
+      "sous le seuil de l'article 5"
+     ],
+     "def": "Stratégie qui augmente progressivement la pression sur un adversaire en restant en deçà du niveau qui déclencherait une riposte collective.",
+     "exemple": "Des frappes de drones dans les eaux roumaines, sans attaque directe contre les forces de l'OTAN.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Sulina",
+     "alias": [
+      "sulina",
+      "canal de sulina"
+     ],
+     "def": "Port roumain et bras du delta du Danube reliant le fleuve à la mer Noire, devenu la principale route d'exportation ukrainienne.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Izmail",
+     "alias": [
+      "izmail",
+      "ismail"
+     ],
+     "def": "Port ukrainien sur le Danube, relais des exportations agricoles ukrainiennes depuis les frappes sur Odessa.",
+     "theme": "eco"
+    },
+    {
+     "terme": "ARSVOM",
+     "alias": [
+      "arsvom"
+     ],
+     "def": "Agence roumaine de sauvetage et de sécurité de la navigation en mer.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Île aux Serpents",
+     "alias": [
+      "snake island",
+      "zmiinyi"
+     ],
+     "def": "Îlot ukrainien de la mer Noire, proche des côtes roumaines, point de repère des radars de la zone.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Police du ciel de l'OTAN",
+     "alias": [
+      "air policing",
+      "police du ciel"
+     ],
+     "def": "Mission permanente par laquelle des avions alliés surveillent et protègent l'espace aérien des membres qui manquent de moyens.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Mission Aigle",
+     "alias": [
+      "aigle",
+      "eagle"
+     ],
+     "def": "Déploiement de l'OTAN en Roumanie, dont la France est nation-cadre depuis 2022.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Tulcea",
+     "alias": [
+      "tulcea"
+     ],
+     "def": "Département roumain du delta du Danube, frontalier de l'Ukraine.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Article 5",
+     "alias": [
+      "article 5"
+     ],
+     "def": "Clause de défense collective du traité de l'Atlantique Nord : une attaque armée contre un allié est considérée comme dirigée contre tous.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Contrôle des puces : Taïwan ouvre des enquêtes sur ses 12 entités inscrites par Washington et se fait le relais de la liste noire américaine",
+   "source": "Taiwan News (d'après l'agence CNA et le ministère taïwanais de l'Économie)",
+   "url": "https://www.taiwannews.com.tw/en/news/6490768",
+   "date_evt": "2026-12-19",
+   "date_pub": "19 déc.",
+   "rattrapage": false,
+   "duree": "2 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Quotidien taïwanais anglophone qui rapporte une déclaration officielle du ministère de l'Économie via l'agence nationale CNA : le fait (annonce d'enquêtes) est simple et probable, mais il n'a pas été recoupé ici par une seconde source indépendante. Les entités ne sont pas nommées et les inculpations évoquées ne sont pas détaillées.",
+   "recoupe": [
+    {
+     "source": "Federal Register, document BIS 2026-26009 (inspection publique)",
+     "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+    }
+   ],
+   "resume": "Le 19 décembre, le ministère taïwanais de l'Économie annonce des enquêtes, des demandes de documents d'exportation et des inspections visant les 10 sociétés et 2 personnes de Taïwan que Washington vient d'inscrire sur sa liste noire pour détournement de puces et serveurs d'IA. Taipei ne conteste pas la mesure américaine : il l'applique chez lui et menace de sanctions supplémentaires.",
+   "pourquoi": "C'est le fait nouveau de la mesure américaine de vendredi : la liste noire ne vaut que si les pays de transit l'appliquent, et Taïwan, premier producteur mondial de puces, choisit de le faire tout de suite. Elle passe après les deux lectures russes parce qu'elle déplace moins, mais elle dit beaucoup sur la manière dont l'extraterritorialité américaine se diffuse.",
+   "regard": "Note la date : Taipei réagit le lendemain du jour où Trump a confondu « fabriqué à Taïwan » et « fabriqué en Chine ». Montrer qu'on est le meilleur élève du contrôle américain, c'est aussi une manière, pour un allié dépendant, d'acheter de la protection.",
+   "france": "La liste du 18 décembre visait aussi une société domiciliée à Paris : la réaction taïwanaise montre ce qu'on attend désormais d'un État allié, enquêter chez soi. Les distributeurs et intégrateurs français de serveurs d'IA doivent s'attendre à des contrôles de conformité plus serrés de leurs fournisseurs taïwanais.",
+   "acteurs": [
+    {
+     "acteur": "Ministère taïwanais de l'Économie",
+     "veut": "Montrer à Washington que Taïwan n'est pas un point de fuite vers la Chine, pour protéger son industrie des sanctions et des droits de douane."
+    },
+    {
+     "acteur": "Bureau of Industry and Security (BIS)",
+     "veut": "Fermer les routes de détournement des puces avancées vers la Chine en s'appuyant sur les pays de transit."
+    },
+    {
+     "acteur": "Entreprises taïwanaises inscrites",
+     "veut": "Limiter la casse juridique et commerciale, et prouver leur bonne foi pour sortir de la liste."
+    },
+    {
+     "acteur": "Chine",
+     "veut": "Continuer à se procurer des puces et serveurs avancés malgré les contrôles, par des intermédiaires."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien d'entités taïwanaises figurent sur la liste américaine ?",
+     "reponses": [
+      "12",
+      "douze"
+     ],
+     "explication": "Dix sociétés et deux personnes, sur 47 entités inscrites au total.",
+     "extrait": "Taiwan looks into 12 entities listed for US export restrictions",
+     "ou": "Titre",
+     "trad": "Taïwan enquête sur 12 entités inscrites sur la liste américaine de restrictions à l'exportation"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelles pratiques ont motivé les inscriptions ?",
+     "choix": [
+      "Le détournement de semi-conducteurs avancés et de serveurs d'IA vers des parties non autorisées",
+      "L'espionnage industriel contre TSMC",
+      "Le financement de cyberattaques contre les États-Unis",
+      "Des exportations de pétrole iranien"
+     ],
+     "bonne": 0,
+     "explication": "Le détournement (diversion) est le cœur des contrôles à l'exportation : le produit arrive légalement chez un intermédiaire puis repart vers la destination interdite.",
+     "extrait": "Practices leading to the listing included the diversion of advanced semiconductors and AI servers to unauthorized parties.",
+     "ou": "2e paragraphe",
+     "trad": "Parmi les pratiques ayant mené à l'inscription figurait le détournement de semi-conducteurs avancés et de serveurs d'IA vers des parties non autorisées."
+    },
+    {
+     "type": "vf",
+     "q": "Selon le ministère, des procureurs taïwanais avaient déjà inculpé certaines des entités inscrites.",
+     "vrai": true,
+     "explication": "Taipei souligne qu'il agissait déjà, pour montrer qu'il n'est pas à la traîne de Washington.",
+     "extrait": "the ministry said that prosecutors in Taiwan had already indicted some of the listed entities, per CNA.",
+     "ou": "3e paragraphe",
+     "trad": "le ministère a indiqué que des procureurs taïwanais avaient déjà inculpé certaines des entités inscrites, selon CNA."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelles mesures attendent les entités inscrites ?",
+     "choix": [
+      "Des enquêtes, des demandes de documents d'exportation et des visites d'inspection",
+      "Une expulsion immédiate de Taïwan",
+      "Un gel de tous leurs comptes bancaires",
+      "Une simple lettre d'avertissement"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'application concrète, sur le sol taïwanais, d'une décision américaine.",
+     "extrait": "The companies and individuals mentioned on the list can expect investigations, requests for their export documents, and visits by inspection teams.",
+     "ou": "4e paragraphe",
+     "trad": "Les sociétés et personnes figurant sur la liste peuvent s'attendre à des enquêtes, à des demandes de documents d'exportation et à des visites d'équipes d'inspection."
+    },
+    {
+     "type": "qcm",
+     "q": "Que gagne Taïwan à coopérer aussi vite, d'après la logique de l'annonce ?",
+     "choix": [
+      "Renforcer sa coopération avec Washington et prouver qu'il n'est pas une porte de sortie vers la Chine",
+      "Obtenir la levée des contrôles américains sur ses exportations",
+      "Se rapprocher commercialement de Pékin",
+      "Récupérer les parts de marché des sociétés sanctionnées"
+     ],
+     "bonne": 0,
+     "explication": "Pour un allié dépendant de la protection américaine, la conformité est un capital politique.",
+     "extrait": "Taiwan will investigate the actions of the entities and strengthen its cooperation with the US in combating illegal practices, the ministry said.",
+     "ou": "3e paragraphe",
+     "trad": "Taïwan enquêtera sur les agissements de ces entités et renforcera sa coopération avec les États-Unis contre les pratiques illégales, a dit le ministère."
+    },
+    {
+     "type": "court",
+     "q": "Quel ministère taïwanais a fait l'annonce ?",
+     "reponses": [
+      "Ministère de l'Économie",
+      "ministere de l economie",
+      "economie",
+      "ministry of economic affairs"
+     ],
+     "explication": "Le ministère de l'Économie (MOEA) supervise aussi les contrôles à l'exportation.",
+     "extrait": "the Ministry of Economic Affairs said Saturday.",
+     "ou": "1er paragraphe",
+     "trad": "a indiqué samedi le ministère de l'Économie."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Relais allié de l'extraterritorialité",
+     "alias": [
+      "enforcement par l'allie"
+     ],
+     "def": "Situation où un État allié applique lui-même, sur son territoire, une mesure de contrôle décidée par un autre État, ce qui en démultiplie la portée.",
+     "exemple": "Taïwan enquête sur ses entités inscrites par le BIS le lendemain de la publication.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Détournement (diversion)",
+     "alias": [
+      "diversion"
+     ],
+     "def": "Réexpédition d'un bien contrôlé, acquis légalement par un intermédiaire, vers un utilisateur ou une destination interdits.",
+     "exemple": "Des serveurs d'IA vendus à une société taïwanaise et revendus en Chine.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "BIS",
+     "alias": [
+      "bis",
+      "bureau of industry and security"
+     ],
+     "def": "Bureau du ministère américain du Commerce chargé des contrôles à l'exportation des biens à double usage et de la liste des entités.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Entity List",
+     "alias": [
+      "liste des entites",
+      "entity list"
+     ],
+     "def": "Liste du BIS dont les membres ne peuvent recevoir de biens américains contrôlés sans licence, généralement refusée.",
+     "theme": "jur"
+    },
+    {
+     "terme": "MOEA",
+     "alias": [
+      "moea",
+      "ministere de l economie"
+     ],
+     "def": "Ministère taïwanais des Affaires économiques, compétent pour le commerce extérieur et les contrôles à l'exportation.",
+     "theme": "eco"
+    },
+    {
+     "terme": "CNA",
+     "alias": [
+      "cna",
+      "central news agency"
+     ],
+     "def": "Agence centrale de presse, agence nationale de Taïwan.",
+     "theme": "info"
+    },
+    {
+     "terme": "Serveur d'IA",
+     "alias": [
+      "serveur ia"
+     ],
+     "def": "Ordinateur spécialisé équipé de processeurs graphiques avancés pour entraîner ou faire tourner des modèles d'intelligence artificielle.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Federal Register",
+     "alias": [
+      "federal register"
+     ],
+     "def": "Journal officiel du gouvernement fédéral américain, où sont publiées les règles et décisions administratives.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Contrôle des exportations",
+     "alias": [
+      "export control"
+     ],
+     "def": "Ensemble des règles soumettant à licence l'exportation de biens et technologies sensibles.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "KNDS : l'Allemagne rachète la moitié du groupe franco-allemand et devient l'égale de l'État français avant une introduction en Bourse",
+   "source": "Defence Industry Europe (d'après le communiqué de KNDS)",
+   "url": "https://defence-industry.eu/germany-takes-50-stake-in-land-defence-group-knds-becoming-equal-owner-with-france-ahead-of-possible-ipo/",
+   "date_evt": "2026-12-18",
+   "date_pub": "19 déc.",
+   "rattrapage": true,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Site spécialisé qui reprend le communiqué de KNDS et les déclarations de ses dirigeants ; les faits (50 %, KfW, prix non divulgué, cadre de gouvernance de juin) sont confirmés par The Defense Post et par l'AFP via France 24. Ce qui relève de l'interprétation, c'est le récit « européen » porté par la direction et le calendrier de Bourse, encore conditionnel.",
+   "recoupe": [
+    {
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/19/germany-becomes-equal-co-owner-of-tank-maker-knds-with-france/"
+    },
+    {
+     "source": "Communiqué de KNDS",
+     "url": "https://www.knds.com/en/press-releases/knds-welcomes-germany-as-a-shareholder-a-milestone-in-building-a-stronger-european-defense-industry"
+    }
+   ],
+   "resume": "Rattrapage : le 18 décembre, l'État allemand, via la banque publique KfW, a signé le rachat des 50 % de KNDS que détenait la holding familiale Wegmann, et devient actionnaire à parité avec l'État français, prix non divulgué. Le groupe des chars Leopard et Leclerc, des canons Caesar, passe sous double tutelle publique et prépare une introduction en Bourse à Paris et Francfort.",
+   "pourquoi": "Rattrapage : publié le 18 décembre, ce fait manquait à la veille d'hier alors qu'il touche directement un actif stratégique français. Il prend tout son sens à côté de la une : pendant que Moscou frappe la chaîne des munitions, Paris et Berlin verrouillent le capital de leur champion terrestre.",
+   "regard": "La parité est un équilibre, pas une victoire : demande-toi qui décidera quand les intérêts divergeront, par exemple sur le char du futur MGCS, les exportations ou le partage des usines. Remarque aussi que le prix n'est pas publié : quand l'État achète, le silence sur le prix dit souvent le poids de la négociation.",
+   "france": "L'État français, déjà actionnaire à 50 % via GIAT Industries, n'est plus face à une famille mais face à un État, ce qui renforce la stabilité du capital mais aussi le poids de Berlin dans les arbitrages industriels (sites de Satory, Bourges, Roanne). Une introduction en Bourse diluerait les deux États et rouvrirait la question du contrôle des actionnaires étrangers.",
+   "acteurs": [
+    {
+     "acteur": "État allemand (via KfW)",
+     "veut": "Sécuriser la moitié allemande d'un actif clé de défense et peser dans les arbitrages industriels face à Paris."
+    },
+    {
+     "acteur": "État français",
+     "veut": "Garder une parité réelle dans la gouvernance et préserver les sites et savoir-faire de l'ancien Nexter."
+    },
+    {
+     "acteur": "Direction de KNDS (Tom Enders, Jean-Paul Alary)",
+     "veut": "Stabiliser le capital pour lever des fonds en Bourse et financer la hausse des cadences."
+    },
+    {
+     "acteur": "Famille Wegmann",
+     "veut": "Céder sa participation à bon prix au moment où la valeur des groupes de défense est au plus haut."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle part de KNDS l'Allemagne acquiert-elle ?",
+     "choix": [
+      "50 %",
+      "25 %",
+      "33 %",
+      "100 %"
+     ],
+     "bonne": 0,
+     "explication": "Berlin rachète la moitié détenue par Wegmann et devient l'égal de l'État français.",
+     "extrait": "Germany takes 50% stake in land defence group KNDS, becoming equal owner with France ahead of possible IPO",
+     "ou": "Titre",
+     "trad": "L'Allemagne prend 50 % du groupe de défense terrestre KNDS et devient propriétaire à égalité avec la France avant une possible introduction en Bourse"
+    },
+    {
+     "type": "court",
+     "q": "À quelle date l'accord a-t-il été signé ?",
+     "reponses": [
+      "18 décembre 2026",
+      "18 decembre",
+      "18 decembre 2026",
+      "18/12/2026"
+     ],
+     "explication": "Signé un vendredi, il a été rendu public trop tard pour la veille du 19.",
+     "extrait": "agreement signed on 18 December 2026",
+     "ou": "1er paragraphe",
+     "trad": "accord signé le 18 décembre 2026"
+    },
+    {
+     "type": "vf",
+     "q": "Le prix payé par l'Allemagne a été rendu public.",
+     "vrai": false,
+     "explication": "Le prix n'a pas été divulgué : un chiffre circule ailleurs, mais il ne vient pas de cet article.",
+     "extrait": "The price was not disclosed.",
+     "ou": "2e paragraphe",
+     "trad": "Le prix n'a pas été divulgué."
+    },
+    {
+     "type": "qcm",
+     "q": "Quand Paris et Berlin ont-ils arrêté le cadre de gouvernance compatible avec une Bourse ?",
+     "choix": [
+      "En juin 2026",
+      "En décembre 2025",
+      "En janvier 2027",
+      "Lors de la création de KNDS en 2015"
+     ],
+     "bonne": 0,
+     "explication": "Le cadre protège les intérêts de sécurité des deux États tout en laissant la direction gérer.",
+     "extrait": "IPO-ready governance framework agreed by Paris and Berlin in June 2026",
+     "ou": "3e paragraphe",
+     "trad": "cadre de gouvernance prêt pour une introduction en Bourse, convenu par Paris et Berlin en juin 2026"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment le directeur général décrit-il le rôle des deux États ?",
+     "choix": [
+      "Comme des actionnaires d'ancrage",
+      "Comme des clients prioritaires",
+      "Comme des régulateurs",
+      "Comme des actionnaires temporaires avant cession"
+     ],
+     "bonne": 0,
+     "explication": "Un actionnaire d'ancrage stabilise le capital, ce qui rassure les investisseurs avant une cotation.",
+     "extrait": "The German government's entry, alongside the French State, as anchor shareholders",
+     "ou": "9e paragraphe",
+     "trad": "L'entrée du gouvernement allemand, aux côtés de l'État français, comme actionnaires d'ancrage"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi une parité entre États est-elle présentée comme un préalable à la Bourse ?",
+     "choix": [
+      "Parce qu'elle clarifie la structure du capital et la gouvernance",
+      "Parce qu'elle garantit des commandes publiques",
+      "Parce qu'elle exonère KNDS des contrôles à l'exportation",
+      "Parce qu'elle permet de supprimer le conseil d'administration"
+     ],
+     "bonne": 0,
+     "explication": "Les investisseurs veulent savoir qui décide : la clarté actionnariale vient avant l'ouverture du capital.",
+     "extrait": "brings clarity to our future shareholder structure and governance",
+     "ou": "6e paragraphe",
+     "trad": "apporte de la clarté sur notre future structure actionnariale et notre gouvernance"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Parité actionnariale d'États",
+     "alias": [
+      "parite franco allemande"
+     ],
+     "def": "Détention à égalité du capital d'une entreprise par deux États, qui stabilise l'actionnariat mais oblige à décider par consensus.",
+     "exemple": "France et Allemagne à 50/50 dans KNDS depuis le 18 décembre 2026.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Actionnaire d'ancrage",
+     "alias": [
+      "anchor shareholder"
+     ],
+     "def": "Actionnaire durable et important dont la présence stabilise le capital et rassure les autres investisseurs, notamment lors d'une cotation.",
+     "exemple": "Les deux États se présentent comme actionnaires d'ancrage avant l'introduction en Bourse de KNDS.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "KNDS",
+     "alias": [
+      "knds",
+      "krauss maffei nexter defense systems"
+     ],
+     "def": "Groupe franco-allemand de défense terrestre né en 2015 du rapprochement de Nexter et de Krauss-Maffei Wegmann (chars Leclerc et Leopard, canon Caesar).",
+     "theme": "arme"
+    },
+    {
+     "terme": "KfW",
+     "alias": [
+      "kfw",
+      "kreditanstalt fur wiederaufbau"
+     ],
+     "def": "Banque publique allemande de développement, souvent utilisée par l'État pour porter des participations stratégiques.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Wegmann & Co",
+     "alias": [
+      "wegmann"
+     ],
+     "def": "Holding des familles allemandes qui détenait jusqu'ici la moitié de KNDS.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Nexter",
+     "alias": [
+      "nexter",
+      "giat"
+     ],
+     "def": "Ancien GIAT Industries, constructeur d'armement terrestre détenu par l'État français, devenu la branche française de KNDS.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Krauss-Maffei Wegmann",
+     "alias": [
+      "kmw"
+     ],
+     "def": "Constructeur allemand des chars Leopard, branche allemande de KNDS.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Introduction en Bourse",
+     "alias": [
+      "ipo",
+      "cotation"
+     ],
+     "def": "Première mise sur le marché des actions d'une entreprise, qui ouvre son capital à des investisseurs publics.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Euronext Paris",
+     "alias": [
+      "euronext"
+     ],
+     "def": "Bourse de Paris, appartenant au groupe paneuropéen Euronext.",
+     "theme": "eco"
+    },
+    {
+     "terme": "MGCS",
+     "alias": [
+      "mgcs",
+      "main ground combat system"
+     ],
+     "def": "Projet franco-allemand de système de combat terrestre du futur, destiné à succéder aux chars Leclerc et Leopard 2.",
+     "theme": "arme"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Psychology of Intelligence Analysis (Psychologie de l'analyse du renseignement)",
+   "auteur": "Richards J. Heuer Jr.",
+   "annee": "1999",
+   "type": "Livre",
+   "url": "https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf",
+   "courant": "secu",
+   "nat": "info",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Ouvrage de référence publié par le Center for the Study of Intelligence de la CIA, en accès libre, par un analyste de carrière de l'agence. Les thèses sur les biais cognitifs sont des propositions de méthode largement reprises dans la formation des analystes, pas des vérités démontrées.",
+   "recoupe": [
+    {
+     "source": "CIA, Center for the Study of Intelligence (page de l'ouvrage)",
+     "url": "https://cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2"
+    }
+   ],
+   "resume": "Heuer soutient que les erreurs du renseignement viennent moins du manque d'informations que des limites de l'esprit de l'analyste, qui voit ce qu'il s'attend à voir. Il propose l'analyse des hypothèses concurrentes (ACH) : poser toutes les explications plausibles, puis chercher à les réfuter plutôt qu'à confirmer la favorite. Une information compatible avec toutes les hypothèses n'a aucune valeur pour trancher.",
+   "pourquoi": "Lis-le avec la une : accident industriel ou sabotage russe à Prva Iskra, drones lancés de Crimée ou non au large de Sulina ? Dans un écrit EGE, Heuer te sert à montrer que l'attribution est une démarche méthodique, et à distinguer ce qui est établi de ce qui est probable.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle méthode Heuer propose-t-il pour limiter les biais ?",
+     "choix": [
+      "L'analyse des hypothèses concurrentes",
+      "La méthode des scénarios",
+      "L'analyse SWOT",
+      "Le cycle du renseignement"
+     ],
+     "bonne": 0,
+     "explication": "L'ACH oblige à comparer plusieurs explications en même temps.",
+     "extrait": "Analysis of Competing Hypotheses",
+     "ou": "Chapitre 8",
+     "source_reponse": "Heuer, Psychology of Intelligence Analysis, CIA/CSI, 1999, chapitre 8"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Heuer, il faut d'abord chercher les éléments qui confirment l'hypothèse la plus probable.",
+     "vrai": false,
+     "explication": "Il recommande l'inverse : chercher à réfuter les hypothèses, car on trouve presque toujours de quoi confirmer celle qu'on préfère.",
+     "extrait": "Analysis of Competing Hypotheses",
+     "ou": "Chapitre 8",
+     "source_reponse": "Heuer, Psychology of Intelligence Analysis, 1999"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qu'une information sans valeur diagnostique ?",
+     "choix": [
+      "Une information compatible avec toutes les hypothèses",
+      "Une information venant d'une source anonyme",
+      "Une information ancienne",
+      "Une information non traduite"
+     ],
+     "bonne": 0,
+     "explication": "Si un indice va avec toutes les explications, il ne permet pas de choisir entre elles.",
+     "extrait": "diagnosticity of evidence",
+     "ou": "Chapitre 8",
+     "source_reponse": "Heuer, Psychology of Intelligence Analysis, 1999"
+    },
+    {
+     "type": "court",
+     "q": "Quel centre de la CIA a publié l'ouvrage ?",
+     "reponses": [
+      "Center for the Study of Intelligence",
+      "csi",
+      "center for the study of intelligence"
+     ],
+     "explication": "Le CSI est le centre de réflexion historique et méthodologique de l'agence.",
+     "extrait": "Center for the Study of Intelligence",
+     "ou": "Page de titre",
+     "source_reponse": "Page de l'ouvrage sur cia.gov"
+    },
+    {
+     "type": "qcm",
+     "q": "D'où viennent principalement les erreurs d'analyse, selon Heuer ?",
+     "choix": [
+      "Des limites cognitives de l'analyste",
+      "Du manque de budget des services",
+      "De la désinformation adverse uniquement",
+      "De l'absence de sources humaines"
+     ],
+     "bonne": 0,
+     "explication": "C'est sa thèse centrale : l'esprit perçoit selon ses attentes, d'où des méthodes pour structurer le raisonnement.",
+     "extrait": "Psychology of Intelligence Analysis",
+     "ou": "Introduction",
+     "source_reponse": "Heuer, Psychology of Intelligence Analysis, 1999"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Analyse des hypothèses concurrentes (ACH)",
+     "alias": [
+      "ach"
+     ],
+     "def": "Méthode qui consiste à lister toutes les hypothèses plausibles et à évaluer chaque indice contre chacune, en cherchant à éliminer plutôt qu'à confirmer.",
+     "exemple": "Accident, malveillance interne ou sabotage étatique pour l'usine de Barič.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Diagnosticité",
+     "alias": [
+      "valeur diagnostique"
+     ],
+     "def": "Capacité d'un indice à faire pencher la balance entre des hypothèses ; un indice compatible avec toutes est sans valeur pour trancher.",
+     "exemple": "L'ampleur d'une explosion ne dit rien, à elle seule, de sa cause.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Biais de confirmation",
+     "alias": [
+      "biais confirmation"
+     ],
+     "def": "Tendance à rechercher et retenir les informations qui confirment ce que l'on pense déjà.",
+     "theme": "methode"
+    },
+    {
+     "terme": "CSI",
+     "alias": [
+      "csi",
+      "center for the study of intelligence"
+     ],
+     "def": "Centre d'étude du renseignement de la CIA, qui publie travaux historiques et méthodologiques.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Hypothèse",
+     "alias": [
+      "hypothese"
+     ],
+     "def": "Explication provisoire d'un fait, à éprouver contre les indices disponibles.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Indice",
+     "alias": [
+      "preuve",
+      "evidence"
+     ],
+     "def": "Élément d'information utilisé pour évaluer une hypothèse.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Analyste",
+     "alias": [
+      "analyste"
+     ],
+     "def": "Professionnel chargé de transformer des informations en évaluations utiles à la décision.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Attribution",
+     "alias": [
+      "attribution"
+     ],
+     "def": "Opération qui consiste à désigner l'auteur d'une action clandestine, avec un niveau de confiance explicite.",
+     "theme": "methode"
+    }
+   ]
+  },
+  {
+   "titre": "The Influence of Sea Power upon History, 1660-1783 (L'influence de la puissance maritime sur l'histoire)",
+   "auteur": "Alfred Thayer Mahan",
+   "annee": "1890",
+   "type": "Livre",
+   "url": "https://www.gutenberg.org/ebooks/13529",
+   "courant": "guerre",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Texte original en accès libre sur le Projet Gutenberg ; classique de la stratégie navale. C'est une thèse historique et prescriptive, écrite pour convaincre les États-Unis de se doter d'une flotte, qu'il faut lire comme un plaidoyer autant que comme une analyse.",
+   "recoupe": [],
+   "resume": "Mahan soutient que la prospérité et la puissance des nations reposent sur la maîtrise des routes maritimes, qui relient production, commerce et colonies. Il identifie des conditions de la puissance maritime, dont la position géographique, la population et le caractère du gouvernement. La mer est pour lui une grande voie commune que la nation la plus puissante doit pouvoir contrôler.",
+   "pourquoi": "En mer Noire, la Russie ne cherche pas à conquérir la mer mais à interdire une route, celle du Danube, qui fait vivre l'économie ukrainienne. Mahan te donne le cadre pour expliquer pourquoi une route commerciale est un objectif stratégique, et l'actualité te permet de le nuancer : un drone bon marché suffit aujourd'hui à contester une mer.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Sur quoi repose la puissance des nations selon Mahan ?",
+     "choix": [
+      "Sur la maîtrise des routes maritimes et du commerce",
+      "Sur le contrôle du cœur continental eurasiatique",
+      "Sur la puissance aérienne",
+      "Sur l'autosuffisance agricole"
+     ],
+     "bonne": 0,
+     "explication": "Le cœur continental, c'est Mackinder ; Mahan est le penseur de la mer.",
+     "extrait": "The Influence of Sea Power upon History",
+     "ou": "Introduction",
+     "source_reponse": "Mahan, The Influence of Sea Power upon History, 1890"
+    },
+    {
+     "type": "court",
+     "q": "En quelle année l'ouvrage est-il paru ?",
+     "reponses": [
+      "1890"
+     ],
+     "explication": "Il paraît au moment où les États-Unis hésitent à devenir une puissance navale.",
+     "extrait": "1660-1783",
+     "ou": "Page de titre",
+     "source_reponse": "Projet Gutenberg, notice de l'ouvrage"
+    },
+    {
+     "type": "vf",
+     "q": "Mahan compte la position géographique parmi les conditions de la puissance maritime.",
+     "vrai": true,
+     "explication": "Il cite aussi la configuration physique, l'étendue du territoire, la population, le caractère national et celui du gouvernement.",
+     "extrait": "Geographical Position",
+     "ou": "Chapitre 1",
+     "source_reponse": "Mahan, The Influence of Sea Power upon History, chapitre 1"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Mahan décrit-il la mer ?",
+     "choix": [
+      "Comme une grande voie commune",
+      "Comme une frontière naturelle infranchissable",
+      "Comme un espace sans valeur économique",
+      "Comme une propriété des États riverains"
+     ],
+     "bonne": 0,
+     "explication": "La mer est un espace de circulation : celui qui en contrôle les passages contrôle les échanges.",
+     "extrait": "a great highway",
+     "ou": "Chapitre 1",
+     "source_reponse": "Mahan, The Influence of Sea Power upon History, chapitre 1"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle nuance l'actualité de la mer Noire apporte-t-elle à Mahan ?",
+     "choix": [
+      "Un acteur peut contester une route sans flotte dominante, avec des drones peu coûteux",
+      "Seules les grandes flottes comptent encore",
+      "Le commerce maritime n'a plus d'importance",
+      "Les routes fluviales ont remplacé les routes maritimes"
+     ],
+     "bonne": 0,
+     "explication": "C'est la logique du déni d'accès : interdire plutôt que maîtriser.",
+     "extrait": "The Influence of Sea Power upon History",
+     "ou": "Chapitre 1",
+     "source_reponse": "Mahan, 1890 ; actualité de la mer Noire, décembre 2026"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Puissance maritime (sea power)",
+     "alias": [
+      "sea power"
+     ],
+     "def": "Capacité d'un État à utiliser la mer pour son commerce et sa sécurité, en combinant flotte, marine marchande, ports et bases.",
+     "exemple": "Mahan oppose l'Angleterre, puissance maritime, à la France, tiraillée entre terre et mer.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Déni d'accès",
+     "alias": [
+      "a2ad",
+      "interdiction"
+     ],
+     "def": "Stratégie qui vise à empêcher l'adversaire d'utiliser un espace plutôt qu'à le contrôler soi-même.",
+     "exemple": "Des drones qui rendent la route de Sulina trop risquée pour les assureurs et les armateurs.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Mahan",
+     "alias": [
+      "mahan"
+     ],
+     "def": "Officier et historien naval américain (1840-1914), théoricien de la puissance maritime.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Marine marchande",
+     "alias": [
+      "flotte de commerce"
+     ],
+     "def": "Ensemble des navires civils d'un pays servant au transport de marchandises et de passagers.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Route maritime",
+     "alias": [
+      "voie maritime"
+     ],
+     "def": "Itinéraire régulier emprunté par le commerce maritime entre ports.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Point de passage obligé",
+     "alias": [
+      "chokepoint",
+      "detroit"
+     ],
+     "def": "Passage étroit par lequel transite une grande part du trafic, comme un détroit ou un canal.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Projet Gutenberg",
+     "alias": [
+      "gutenberg"
+     ],
+     "def": "Bibliothèque numérique en accès libre de textes tombés dans le domaine public.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Mackinder",
+     "alias": [
+      "mackinder"
+     ],
+     "def": "Géographe britannique (1861-1947), théoricien du « Heartland », souvent opposé à Mahan.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "La machine de guerre économique : États-Unis, Japon, Europe",
+   "auteur": "Christian Harbulot",
+   "annee": "1992",
+   "type": "Livre",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "qualif": "Essai fondateur de l'école française de l'intelligence économique, par le futur directeur de l'École de guerre économique. C'est une thèse engagée sur le rôle des cultures nationales, à confronter aux critiques de la notion de « guerre économique ».",
+   "recoupe": [
+    {
+     "source": "Notice BnF",
+     "url": "https://catalogue.bnf.fr/ark:/12148/cb454548738"
+    }
+   ],
+   "resume": "Harbulot soutient que la compétition entre puissances industrielles est devenue une guerre économique, où les États mobilisent l'information et leurs entreprises. Il compare les dispositifs américain, japonais et européens, et explique leurs différences par les cultures nationales. Il en tire un diagnostic sévère sur le retard français dans l'usage offensif de l'information.",
+   "pourquoi": "Avec KNDS, tu as un cas d'école : deux États qui reprennent la main sur le capital d'un champion de défense parce que la compétition, et la guerre, l'exigent. Dans un écrit EGE, Harbulot te permet de relier la gouvernance du capital à la notion de machine de guerre économique nationale.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quels pays ou ensembles Harbulot compare-t-il ?",
+     "choix": [
+      "États-Unis, Japon, Europe",
+      "Chine, Russie, Inde",
+      "France, Royaume-Uni, Allemagne seulement",
+      "Brésil, Afrique du Sud, Corée"
+     ],
+     "bonne": 0,
+     "explication": "C'est le sous-titre de l'ouvrage, qui reflète la rivalité du début des années 1990.",
+     "extrait": "La machine de guerre économique : États-Unis, Japon, Europe",
+     "ou": "Titre",
+     "source_reponse": "Notice BnF de l'ouvrage"
+    },
+    {
+     "type": "court",
+     "q": "En quelle année l'ouvrage est-il publié ?",
+     "reponses": [
+      "1992"
+     ],
+     "explication": "Deux ans avant le rapport Martre sur l'intelligence économique.",
+     "extrait": "1992",
+     "ou": "Notice",
+     "source_reponse": "Notice BnF de l'ouvrage"
+    },
+    {
+     "type": "vf",
+     "q": "Harbulot explique les différences entre dispositifs nationaux par les cultures nationales.",
+     "vrai": true,
+     "explication": "C'est l'un des apports clés de l'école française : l'IE dépend de la culture de l'information de chaque pays.",
+     "extrait": "La machine de guerre économique",
+     "ou": "Introduction",
+     "source_reponse": "Harbulot, La machine de guerre économique, 1992"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est le rôle de l'information dans cette guerre économique ?",
+     "choix": [
+      "Une arme que l'État et les entreprises mobilisent ensemble",
+      "Un simple bien de consommation",
+      "Une affaire purement militaire",
+      "Un domaine réservé aux journalistes"
+     ],
+     "bonne": 0,
+     "explication": "L'information devient une ressource stratégique à collecter, protéger et utiliser offensivement.",
+     "extrait": "La machine de guerre économique",
+     "ou": "Introduction",
+     "source_reponse": "Harbulot, La machine de guerre économique, 1992"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle école Harbulot dirigera-t-il ensuite ?",
+     "choix": [
+      "L'École de guerre économique",
+      "L'École de guerre",
+      "Sciences Po",
+      "L'IHEDN"
+     ],
+     "bonne": 0,
+     "explication": "Il est à l'origine de l'EGE, créée en 1997.",
+     "extrait": "École de guerre économique",
+     "ou": "Biographie",
+     "source_reponse": "Présentation de l'auteur, EGE"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Machine de guerre économique",
+     "alias": [
+      "guerre economique"
+     ],
+     "def": "Dispositif national qui coordonne État, entreprises et information pour conquérir des marchés et protéger des positions stratégiques.",
+     "exemple": "La reprise en main du capital de KNDS par Paris et Berlin.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Harbulot",
+     "alias": [
+      "harbulot"
+     ],
+     "def": "Christian Harbulot, théoricien français de la guerre économique et directeur de l'École de guerre économique.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "EGE",
+     "alias": [
+      "ege",
+      "ecole de guerre economique"
+     ],
+     "def": "École de guerre économique, établissement parisien de formation à l'intelligence économique créé en 1997.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Intelligence économique",
+     "alias": [
+      "ie"
+     ],
+     "def": "Maîtrise et protection de l'information stratégique utile aux acteurs économiques, et influence par l'information.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Rapport Martre",
+     "alias": [
+      "martre"
+     ],
+     "def": "Rapport du Commissariat général du Plan de 1994 qui a institutionnalisé la notion d'intelligence économique en France.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Culture de l'information",
+     "alias": [
+      "culture informationnelle"
+     ],
+     "def": "Manière dont une société collecte, partage et utilise l'information, qui façonne sa capacité d'intelligence économique.",
+     "theme": "info"
+    },
+    {
+     "terme": "Patriotisme économique",
+     "alias": [
+      "patriotisme economique"
+     ],
+     "def": "Préférence assumée pour la défense des intérêts économiques nationaux.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "29 déc.",
+   "evenement": "Entrée en vigueur des contrôles chinois à l'exportation sur les robots à pattes avancés et leurs composants",
+   "pourquoi": "Pékin étend son arsenal de contrôle des intrants à la robotique : à surveiller pour les industriels européens qui intègrent des robots humanoïdes chinois.",
+   "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/"
+  },
+  {
+   "date": "10 janv.",
+   "evenement": "Échéance de la trêve tarifaire sino-américaine",
+   "pourquoi": "Pékin et Washington négocient une prolongation ; une rupture relancerait la guerre des droits de douane et des terres rares.",
+   "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline"
+  }
+ ]
+}
