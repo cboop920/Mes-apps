@@ -155,6 +155,13 @@ details.cot summary::-webkit-details-marker{display:none}
 .dots{display:inline-flex;gap:3px;vertical-align:middle}.dots i{width:12px;height:4px;border-radius:2px;background:var(--line)}.dots i.f{background:var(--ok)}
 .rm{border:0;background:none;color:var(--mut);font-size:13px;text-decoration:underline;min-height:36px;padding:0}
 .src2{font-size:12px;font-weight:600;color:var(--mut)}
+.rsh{border-left:4px solid var(--gold)}.rsh h3{font-size:20px}.rsh .btns{margin-top:10px}
+.thr{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.thr>i{width:12px;height:12px;border-radius:50%}.thr b{font:700 17px "Source Serif 4",serif}
+.thr button{border:0;background:none;color:var(--mut);text-decoration:underline;font-size:13px;min-height:40px;padding:0 2px;text-align:right}
+.rsi{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.rsi input{width:20px;height:20px;margin-top:4px;accent-color:var(--red)}
+.rsi select{margin-top:4px;min-height:40px;max-width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--card);padding:0 8px;font:inherit;font-size:14px;color:inherit}
 @media(max-width:380px){.tiles{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="view" id="v-notions"></section>
@@ -187,7 +194,7 @@ table.am{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.am t
     <li><div><b>Cotation et recoupement.</b> Chaque contenu reçoit une cotation de l'Amirauté et, si possible, une seconde source indépendante. Seuls les contenus cotés A ou B en source, 1 ou 2 en crédibilité, sont retenus. Une opinion d'expert est signalée comme telle. Je cote chaque lecture à l'aveugle avant de voir la cotation de référence : le taux d'accord mesure ma progression.</div></li>
     <li><div><b>Classement.</b> Les lectures du jour sont ordonnées de la plus importante à la moins importante pour l'analyste. Les lectures complémentaires suivent la même logique de pertinence.</div></li>
     <li><div><b>Contrôle de compréhension.</b> Après chaque lecture, un quiz d'au moins cinq questions (QCM, réponse courte, vrai ou faux) vérifie le fait clé, le mécanisme et l'enjeu. Tout mot inconnu peut être expliqué et ajouté aux révisions pendant le quiz.</div></li>
-    <li><div><b>Capitalisation.</b> Les notions rencontrées, ou ajoutées à la main, sont classées par thème et révisées par répétition espacée : une notion bien sue revient après 1, 2, 4, 8 puis 16 jours.</div></li>
+    <li><div><b>Capitalisation.</b> Les notions rencontrées, ou ajoutées à la main, sont classées dans des thèmes que je peux créer ou supprimer, et révisées par répétition espacée : une notion bien sue revient après 1, 2, 4, 8 puis 16 jours.</div></li>
     <li><div><b>Production.</b> Chaque semaine, une note d'analyse d'une page, écrite par moi, pour un décideur français.</div></li>
     <li><div><b>Fond.</b> Quand l'actualité est moins dense, des lectures complémentaires (économistes, stratèges, théoriciens de l'information) relient l'actu aux grands textes.</div></li>
   </ol>
@@ -266,7 +273,13 @@ textarea.in{min-height:96px;line-height:1.5;resize:vertical}
 <script>
 {
 const NAT={arme:["Armé","#b5413a"],eco:["Économique","#2f5d8a"],jur:["Juridique","#6b4f9a"],info:["Informationnel et cognitif","#c27c1a"],cyber:["Cyber","#1f8a7a"],norm:["Normatif et technologique","#4a7fa8"],hyb:["Hybride","#6b7186"]};
-const THEMES=Object.assign({},NAT,{methode:["Méthodes d'analyse","#14533f"],pensee:["Penseurs et théories","#9c7a2c"]});
+/* thèmes des notions : modifiables par l'utilisateur, rangés dans S.themes sous la forme clé → [intitulé, couleur, ce qu'il couvre, mots-clés] */
+const THEME_DEF={arme:["Armé","#b5413a","conflits armés, défense, armement",[]],eco:["Économique","#2f5d8a","économie, commerce, industrie, énergie, finance",[]],jur:["Juridique","#6b4f9a","droit, institutions juridiques, sanctions, normes légales",[]],info:["Informationnel et cognitif","#c27c1a","information, influence, désinformation, perception",[]],cyber:["Cyber","#1f8a7a","cybersécurité, attaques informatiques, données",[]],norm:["Normatif et technologique","#4a7fa8","normes techniques et technologies",[]],methode:["Méthodes d'analyse","#14533f","méthodes d'analyse : sources, cotation, hypothèses, biais",[]],pensee:["Penseurs et théories","#9c7a2c","penseurs, écoles et théories",[]]};
+const THEME_PRESET={hyb:["Hybride","#6b7186","stratégies hybrides et zones grises",["hybride","zone grise","proxy","procuration","sabotage","milice","clandestin"]],renseignement:["Renseignement","#3d4f8f","renseignement d'État et d'entreprise : services, espionnage et contre-espionnage, attribution, sources humaines et techniques",["renseignement","espionnage","espion","contre espionnage","service secret","services","agent","attribution","source humaine","humint","sigint","osint","interception","dgsi","dgse","drsd","cia","nsa","gru","svr","fsb","mossad","clandestin","sabotage","infiltration","taupe"]]};
+const THEME_COLORS=["#3d4f8f","#8a4f7d","#5b7d2e","#a0522d","#2e7d8a","#7a5c2e","#9c3d54","#4b6b5a","#6b7186"];
+const THEMES={};
+function syncThemes(){for(const k in THEMES)delete THEMES[k];if(!S.themes||typeof S.themes!=="object"||!Object.keys(S.themes).length)S.themes=JSON.parse(JSON.stringify(THEME_DEF));
+  for(const[k,T]of Object.entries(S.themes))if(Array.isArray(T)&&T[0])THEMES[k]=T}
 const COUR={guerre:"Guerre économique",compet:"Compétitivité",secu:"Sécurité économique",diplo:"Diplomatie économique"};
 const FIA={A:"source totalement fiable",B:"source généralement fiable",C:"source plutôt fiable",D:"source pas toujours fiable",E:"source peu sûre",F:"fiabilité inconnue"},CRE={1:"info confirmée",2:"info probablement vraie",3:"info possible ou opinion",4:"info douteuse",5:"info improbable",6:"info invérifiable"};
 const $=s=>document.querySelector(s);
@@ -290,19 +303,22 @@ const natTag=k=>NAT[k]?`<span class="nat" style="--c:${NAT[k][1]}"><i></i>${NAT[
 const LS="briefIE.v1";
 const blank=()=>({v:5,xp:0,days:{},done:{},notions:{},lex:{},cot:{},notes:[],qOk:0,qN:0,updated:0});
 let S=blank();try{const r=localStorage.getItem(LS);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){}
+syncThemes();
 let ref=null,busy=false,again=false,tm=null,BRIEFS=[],cur=null;
 function save(){S.updated=Date.now();try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}if(ref){clearTimeout(tm);tm=setTimeout(flush,900)}}
 async function flush(){if(!ref)return;if(busy){again=true;return}busy=true;try{await ref.set(JSON.parse(JSON.stringify(S)))}catch(e){}busy=false;if(again){again=false;flush()}}
 function gain(x){S.xp+=x;S.days[TODAY()]=(S.days[TODAY()]||0)+x}
 function streak(){let d=TODAY(),n=0;if(!S.days[d])d=add(d,-1);while(S.days[d]){n++;d=add(d,-1)}return n}
 const nid=t=>"n_"+norm(t).replace(/ /g,"-").slice(0,48);
-const themeOf=n=>THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:"eco";
+const themeOf=n=>THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:guessTheme(n.terme+" "+(n.def||""));
+const curTheme=n=>THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:"";
+const orphans=()=>Object.values(S.notions).filter(n=>!curTheme(n)).length;
 function findNotion(term){const t=norm(term);if(!t)return null;return Object.entries(S.notions).find(([id,n])=>norm(n.terme)===t||(n.alias||[]).some(a=>norm(a)===t))||null}
 
 function shape(B){const feed=Array.isArray(B.lectures)?B.lectures.map((a,i)=>({k:"a"+i,a})):[...(B.lire||[]).map((a,i)=>({k:"l"+i,a})),...(B.regarder||[]).map((a,i)=>({k:"r"+i,a:Object.assign({format:"Vidéo"},a)}))];
   const comp=(B.complements||[]).map((a,i)=>({k:"c"+i,a}));return{feed,comp,all:feed.concat(comp)}}
 function absorb(B){let ch=false;const {all}=shape(B);const list=(B.notions||[]).concat(...all.map(x=>Array.isArray(x.a.notions)?x.a.notions:[]));
-  list.forEach(n=>{if(!n||!n.terme)return;const id=nid(n.terme);if(S.notions[id]||(S.removed||[]).includes(id))return;S.notions[id]={terme:String(n.terme),def:String(n.def||""),ex:String(n.exemple||""),nat:n.nat,theme:n.theme,alias:Array.isArray(n.alias)?n.alias.map(String):[],date:B.date,src:"veille",b:0,due:B.date};ch=true});if(ch)save()}
+  list.forEach(n=>{if(!n||!n.terme)return;const id=nid(n.terme);if(S.notions[id]||(S.removed||[]).includes(id))return;S.notions[id]={terme:String(n.terme),def:String(n.def||""),ex:String(n.exemple||""),nat:n.nat,theme:THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:guessTheme(String(n.terme)+" "+String(n.def||"")),alias:Array.isArray(n.alias)?n.alias.map(String):[],date:B.date,src:"veille",b:0,due:B.date};ch=true});if(ch)save()}
 const dk=(B,k)=>B.date+":"+k;
 
 /* ---------- aujourd'hui ---------- */
@@ -380,15 +396,18 @@ async function getSample(){if(sp)return sp;try{sp=window.claude&&window.claude.u
 async function askClaude(term,ctx){const s=await getSample();if(!s)throw{code:"not_granted"};
   const prompt=`Tu es professeur d'intelligence économique (niveau master, préparation au concours de l'École de Guerre Économique). Un étudiant demande ce que signifie : « ${term} ».${ctx?`\nIl l'a rencontré ici : « ${ctx} »`:""}
 Explique clairement et rigoureusement, en français. Si c'est une institution ou un acteur (ex. « la Commission »), explique ce que c'est et son rôle dans ce contexte. Si l'expression est un dispositif précis (ex. un « paquet » de mesures), explique ce que le mot désigne en général et ce qu'il recouvre ici, sans inventer de détail que tu ne connais pas.
-Réponds uniquement en JSON : {"terme":"forme canonique en français","def":"2 à 3 phrases","exemple":"un exemple concret et exact, idéalement lié au contexte","theme":"une clé parmi arme, eco, jur, info, cyber, norm, hyb, methode, pensee","raison":"une phrase : pourquoi ce thème","alias":["sigles ou synonymes, en minuscules sans accents"]}
-Thèmes : arme = conflits armés et défense ; eco = économie, commerce, industrie, énergie, finance ; jur = droit, institutions juridiques, sanctions, normes légales ; info = information, influence, désinformation, perception ; cyber ; norm = normes techniques et technologies ; hyb = stratégies hybrides et zones grises ; methode = méthodes d'analyse et de renseignement ; pensee = penseurs et théories.`;
+Réponds uniquement en JSON : {"terme":"forme canonique en français","def":"2 à 3 phrases","exemple":"un exemple concret et exact, idéalement lié au contexte","theme":"une clé parmi ${Object.keys(THEMES).join(", ")}","raison":"une phrase : pourquoi ce thème","alias":["sigles ou synonymes, en minuscules sans accents"]}
+Thèmes : ${themeList()}.`;
   let r;try{r=await s.json(prompt,{modelTier:"default"})}catch(e){if(e&&e.code&&e.code!=="invalid_json")throw e;const t=await s(prompt,{modelTier:"default"});r=JSON.parse(t.text.replace(/^[^{]*/,"").replace(/[^}]*$/,""))}
-  return{terme:String(r.terme||term),def:String(r.def||""),ex:String(r.exemple||""),theme:THEMES[r.theme]?r.theme:"eco",raison:String(r.raison||""),alias:Array.isArray(r.alias)?r.alias.map(String).slice(0,6):[]}}
+  return{terme:String(r.terme||term),def:String(r.def||""),ex:String(r.exemple||""),theme:THEMES[r.theme]?r.theme:guessTheme(String(r.terme||term)+" "+String(r.def||"")),raison:String(r.raison||""),alias:Array.isArray(r.alias)?r.alias.map(String).slice(0,6):[]}}
 function themeChips(sel,sug){return `<div class="chips" id="thC">${Object.entries(THEMES).map(([k,T])=>`<button type="button" data-th="${k}" aria-pressed="${k===sel}"><i style="background:${T[1]}"></i>${esc(T[0])}${k===sug?`<span class="sug">suggéré</span>`:""}</button>`).join("")}</div>`}
 function defCard(d,{editable,existing}){return `<div class="def">${existing?`<p class="src2">${esc(THEMES[themeOf(d)][0])} · dans tes notions</p>`:`<p class="src2">${d.src==="lexique"?"Lexique de ta veille":"Définition rédigée par Claude"}</p>`}
   <h3>${esc(d.terme)}</h3>${editable?`<textarea class="in" id="exDef" aria-label="Définition">${esc(d.def)}</textarea>`:`<p>${esc(d.def)}</p>`}${d.ex?`<p class="sm mut"><b>Exemple.</b> ${esc(d.ex)}</p>`:""}</div>`}
 const KW={arme:["arme","militaire","armee","missile","drone","frappe","front","offensive","otan","defense","guerre","munition","troupe","naval","nucleaire","dissuasion"],eco:["commerce","commercial","export","import","excedent","deficit","tarif","douane","prix","marche","industrie","investissement","energie","gaz","petrole","metaux","terres rares","cobalt","dollar","monnaie","banque","croissance","pib","subvention","surcapacite","chaine"],jur:["loi","droit","sanction","reglement","directive","tribunal","juridique","extraterritorial","traite","accord","convention","commission","conseil","parlement","cour","ofac","proces","contentieux"],info:["information","desinformation","influence","propagande","recit","narratif","opinion","media","manipulation","perception","cognitif","ingerence","viginum","faux"],cyber:["cyber","piratage","hacker","ransomware","logiciel","donnees","serveur","cloud","rancon","malveillant","numerique"],norm:["norme","standard","technologie","semi conducteur","puce","ia","intelligence artificielle","5g","brevet","espace","satellite","quantique"],hyb:["hybride","zone grise","proxy","procuration","sabotage","milice","clandestin"],methode:["analyse","renseignement","veille","source","cotation","hypothese","signal","osint","methode","biais"],pensee:["theorie","doctrine","ecole","auteur","pensee","penseur","philosophe","economiste"]};
-function guessTheme(txt){const t=" "+norm(txt)+" ";let best="eco",sc=0;for(const[k,ws]of Object.entries(KW)){const v=ws.reduce((a,w)=>a+(t.includes(" "+w)?1:0),0);if(v>sc){sc=v;best=k}}return best}
+const themeList=()=>Object.entries(THEMES).map(([k,T])=>`${k} = ${T[2]||T[0]}`).join(" ; ");
+function themeWords(k){const T=THEMES[k]||[];return(KW[k]||[]).concat((T[3]||[]).map(norm),norm(T[0]).split(" ").filter(w=>w.length>4)).filter(Boolean)}
+function themeScores(txt){const t=" "+norm(txt)+" ",o={};for(const k of Object.keys(THEMES))o[k]=themeWords(k).reduce((a,w)=>a+(t.includes(" "+w)?1:0),0);return o}
+function guessTheme(txt){const sc=themeScores(txt);let best=THEMES.eco?"eco":Object.keys(THEMES)[0],v=0;for(const[k,x]of Object.entries(sc))if(x>v){v=x;best=k}return best}
 function lexicon(){const L=[];BRIEFS.forEach(B=>{const{all}=shape(B);(B.lexique||[]).concat(...all.map(x=>x.a.lexique||[]),...all.map(x=>x.a.notions||[]),B.notions||[]).forEach(e=>{if(e&&e.terme&&e.def)L.push(e)})});return L}
 function lexHit(term){const t=norm(term);if(!t)return null;const L=lexicon();
   const e=L.find(e=>norm(e.terme)===t||(e.alias||[]).some(a=>norm(a)===t))||L.find(e=>{const k=norm(e.terme);return k.length>3&&(t.includes(k)||(k.includes(t)&&t.length>=k.length*.6))})||L.find(e=>lev(norm(e.terme),t)<=Math.floor(t.length/6));
@@ -503,13 +522,69 @@ function renderNotions(){const V=$("#v-notions"),all=Object.entries(S.notions),d
     V.innerHTML=`<button class="back" id="nBack">${ico("back")} Tous les thèmes</button><div class="nh"><h2 style="color:${T[1]}">${esc(T[0])}</h2><button class="qall" id="nTQ" ${L.length?"":"disabled"}>Quiz de ce thème</button></div><p class="sm mut">${L.length} notion${L.length>1?"s":""} · ${L.filter(([,n])=>n.due<=d).length} à réviser aujourd'hui</p>${L.map(ntHTML).join("")||`<p class="empty">Aucune notion dans ce thème pour l'instant.</p>`}`;
     $("#nBack").onclick=()=>{openTheme=null;renderNotions();window.scrollTo(0,0)};$("#nTQ").onclick=()=>notionQuiz(L,"Quiz · "+T[0]);return}
   const due=all.filter(([,n])=>n.due<=d).length;
-  V.innerHTML=`<div class="nh"><div><h2>Notions</h2><p class="sm mut" style="margin:4px 0 0">${all.length} notion${all.length>1?"s":""} · ${due} à réviser aujourd'hui</p></div><div class="btns"><button class="qadd" id="nAdd">${ico("plus")} Ajouter</button><button class="qall" id="nAll" ${all.length?"":"disabled"}>Quiz général</button></div></div>
+  V.innerHTML=`<div class="nh"><div><h2>Notions</h2><p class="sm mut" style="margin:4px 0 0">${all.length} notion${all.length>1?"s":""} · ${due} à réviser aujourd'hui</p></div><div class="btns"><button class="qadd" id="nTh">Thèmes</button><button class="qadd" id="nAdd">${ico("plus")} Ajouter</button><button class="qall" id="nAll" ${all.length?"":"disabled"}>Quiz général</button></div></div>
+  ${rsBanner()}
   <input class="srch" id="nq" type="search" placeholder="Chercher dans mes notions…" aria-label="Chercher dans mes notions" value="${esc(q?q.value:"")}">
   <div>${t?(all.filter(([,n])=>norm(n.terme+" "+n.def).includes(t)).map(ntHTML).join("")||`<p class="empty">Aucune notion ne correspond. <button class="redo" id="nAsk">Demander à Claude</button></p>`):`<div class="tiles">${Object.entries(THEMES).map(([k,T],i)=>{const L=all.filter(([,n])=>themeOf(n)===k),m=L.length?L.reduce((s,[,n])=>s+n.b,0)/(L.length*5):0;return `<button class="tile" data-t="${k}" style="--c:${T[1]};--d:${i}"><span class="n">${L.length}</span><b>${esc(T[0])}</b><span class="mb"><i style="width:${Math.round(m*100)}%"></i></span><small>${L.length?`${Math.round(m*100)} % maîtrisé`:"vide pour l'instant"}</small></button>`}).join("")}</div>`}</div>`;
   const inp=$("#nq");inp.oninput=()=>{const pos=inp.selectionStart;renderNotions();const n2=$("#nq");n2.focus();try{n2.setSelectionRange(pos,pos)}catch(e){}};
-  $("#nAll").onclick=()=>notionQuiz(all,"Quiz général");$("#nAdd").onclick=openSearch;const na=$("#nAsk");if(na)na.onclick=()=>fetchShow(inp.value.trim(),"",false);
+  $("#nAll").onclick=()=>notionQuiz(all,"Quiz général");$("#nAdd").onclick=openSearch;$("#nTh").onclick=()=>openThemes("");
+  const rg=$("#rsGo"),rn=$("#rsNo");if(rg)rg.onclick=reshape;if(rn)rn.onclick=()=>{S.reshape=false;S.newTh=[];S.rsSkip=orphans();save();renderNotions()};const na=$("#nAsk");if(na)na.onclick=()=>fetchShow(inp.value.trim(),"",false);
   V.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{openTheme=b.dataset.t;renderNotions();window.scrollTo(0,0)})}
 $("#v-notions").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(!b)return;const id=b.dataset.rm;if(armed!==id){armed=id;renderNotions();return}delete S.notions[id];S.removed=(S.removed||[]).concat(id);armed=null;save();renderAll()});
+
+/* ---------- thèmes personnalisés et reclassement ---------- */
+function rsBanner(){const o=orphans(),show=S.reshape||o>(S.rsSkip||0);if(!show||!Object.keys(S.notions).length)return"";
+  return `<div class="card2 rsh"><h3>Reclasser tes notions ?</h3><p class="sm">${o?`${o} notion${o>1?"s sont":" est"} rangée${o>1?"s":""} dans un thème qui n'existe plus. `:""}${S.reshape?"Tes thèmes ont changé : je peux relire tes notions et te proposer de les déplacer. Tu valides chaque changement.":"Je peux leur proposer un nouveau thème, et tu valides."}</p><div class="btns"><button class="qall" id="rsGo">Reclasser mes notions</button><button class="qadd" id="rsNo">Plus tard</button></div></div>`}
+function presetFor(label){const t=norm(label);return Object.entries(THEME_PRESET).find(([k,P])=>norm(P[0])===t||t.includes(norm(P[0])))||null}
+function newThemeKey(label){const p=presetFor(label);if(p&&norm(p[1][0])===norm(label)&&!THEMES[p[0]])return p[0];
+  let k="t_"+norm(label).replace(/ /g,"_").slice(0,24)||"t_theme",i=2;const base=k;while(THEMES[k]||THEME_DEF[k])k=base+"_"+i++;return k}
+function openThemes(msg){const all=Object.values(S.notions),keys=Object.keys(THEMES);let armedT=null;
+  const draw=()=>{exOpen(`<div class="exH"><h3>Mes thèmes</h3><button id="exX" aria-label="Fermer">×</button></div>${msg}
+  <div>${keys.filter(k=>THEMES[k]).map(k=>{const T=THEMES[k],n=all.filter(x=>curTheme(x)===k).length;return `<div class="thr"><i style="background:${T[1]}"></i><span><b>${esc(T[0])}</b><br><span class="sm mut">${n} notion${n>1?"s":""}${T[2]?" · "+esc(T[2]):""}</span></span>${Object.keys(THEMES).length>1?`<button data-dt="${k}">${armedT===k?(n?`Confirmer · ${n} à reclasser`:"Confirmer"):"Supprimer"}</button>`:""}</div>`}).join("")}</div>
+  <b style="font-size:15px;margin-top:6px">Ajouter un thème</b>
+  <input class="in" id="tN" placeholder="Nom du thème, ex. Renseignement" aria-label="Nom du thème" autocomplete="off">
+  <textarea class="in" id="tD" placeholder="Ce qu'il couvre, pour aider au classement (facultatif)" aria-label="Ce que couvre le thème" style="min-height:70px"></textarea>
+  <input class="in" id="tK" placeholder="Mots-clés, séparés par des virgules (facultatif)" aria-label="Mots-clés" autocomplete="off">
+  <button class="pri" id="tAdd">${ico("plus")} Ajouter ce thème</button>`);
+    $("#exX").onclick=exClose;
+    exB.querySelectorAll("[data-dt]").forEach(b=>b.onclick=()=>{const k=b.dataset.dt;if(armedT!==k){armedT=k;draw();return}
+      const lab=THEMES[k][0],n=all.filter(x=>curTheme(x)===k).length;delete S.themes[k];syncThemes();if(openTheme===k)openTheme=null;if(n)S.reshape=true;save();renderAll();
+      msg=`<div class="fb y">Thème « ${esc(lab)} » supprimé.${n?` ${n} notion${n>1?"s sont":" est"} à reclasser.`:""}</div>${n?`<button class="pri" id="tRs">Reclasser mes notions</button>`:""}`;armedT=null;draw()});
+    const tN=$("#tN"),tD=$("#tD"),tK=$("#tK");
+    tN.oninput=()=>{const p=presetFor(tN.value);if(p&&!tD.dataset.t){tD.value=p[1][2];tK.value=p[1][3].join(", ");tD.dataset.p=1}else if(!p&&tD.dataset.p){tD.value="";tK.value="";delete tD.dataset.p}};
+    tD.oninput=tK.oninput=()=>{tD.dataset.t=1;delete tD.dataset.p};
+    $("#tAdd").onclick=()=>{const l=tN.value.trim();if(!l){tN.focus();return}
+      if(Object.values(THEMES).some(T=>norm(T[0])===norm(l))){msg=`<p class="err">Le thème « ${esc(l)} » existe déjà.</p>`;draw();return}
+      const k=newThemeKey(l),used=Object.values(THEMES).map(T=>T[1]),p=presetFor(l),col=(p&&!used.includes(p[1][1])?p[1][1]:THEME_COLORS.find(c=>!used.includes(c)))||THEME_COLORS[keys.length%THEME_COLORS.length];
+      const kw=tK.value.split(",").map(s=>norm(s)).filter(Boolean).slice(0,40);
+      S.themes[k]=[l,col,tD.value.trim(),kw];syncThemes();S.reshape=true;S.newTh=(S.newTh||[]).concat(k);save();renderAll();keys.push(k);
+      msg=`<div class="fb y"><b>Thème « ${esc(l)} » ajouté.</b> Tu veux que je relise tes notions pour te proposer celles qui iraient mieux dans « ${esc(l)} » (ou ailleurs) ? Tu valides chaque changement.</div><button class="pri" id="tRs">Reclasser mes notions</button>`;draw()};
+    const rs=$("#tRs");if(rs)rs.onclick=()=>{exClose();reshape()}};
+  draw()}
+async function reshapeClaude(all,prog){const s=await getSample();if(!s)throw{code:"not_granted"};const out=[],N=35,lots=Math.ceil(all.length/N);
+  for(let i=0;i<all.length;i+=N){const part=all.slice(i,i+N);prog(i/N+1,lots);
+    const lines=part.map(([id,n])=>`${id} | ${n.terme} | ${String(n.def||"").replace(/\s+/g," ").slice(0,180)} | ${curTheme(n)||"aucun"}`).join("\n");
+    const pr=`Tu es professeur d'intelligence économique (préparation au concours de l'École de Guerre Économique). Un étudiant range ses notions de révision par thèmes. Ses thèmes (clé = ce qu'il couvre) :\n${Object.entries(THEMES).map(([k,T])=>`- ${k} = ${T[0]}${T[2]?" : "+T[2]:""}`).join("\n")}\n\nPour chaque notion ci-dessous (id | terme | définition | thème actuel), dis si elle serait nettement mieux rangée dans un autre thème. Ne propose un changement que s'il est clairement meilleur.${(S.newTh||[]).filter(k=>THEMES[k]).length?` Thèmes ajoutés récemment, à examiner en priorité : ${(S.newTh||[]).filter(k=>THEMES[k]).join(", ")}.`:""} Une notion dont le thème actuel est « aucun » doit toujours recevoir un thème.\n\n${lines}\n\nRéponds uniquement en JSON : {"moves":[{"id":"…","theme":"clé","raison":"une courte phrase"}]}`;
+    let r;try{r=await s.json(pr,{modelTier:"default"})}catch(e){if(e&&e.code&&e.code!=="invalid_json")throw e;const t=await s(pr,{modelTier:"default"});r=JSON.parse(t.text.replace(/^[^{]*/,"").replace(/[^}]*$/,""))}
+    const ids=new Set(part.map(([id])=>id));(Array.isArray(r&&r.moves)?r.moves:[]).forEach(m=>{const n=S.notions[m&&m.id];if(!n||!ids.has(m.id)||!THEMES[m.theme]||m.theme===curTheme(n)||out.some(o=>o.id===m.id))return;out.push({id:m.id,to:m.theme,raison:String(m.raison||"")})});
+    part.forEach(([id,n])=>{if(!curTheme(n)&&!out.some(o=>o.id===id))out.push({id,to:guessTheme(n.terme+" "+n.def),raison:"Son ancien thème n'existe plus."})})}
+  return out}
+function reshapeKw(all){const out=[],nw=(S.newTh||[]).filter(k=>THEMES[k]);all.forEach(([id,n])=>{const txt=n.terme+" "+(n.def||"")+" "+(n.alias||[]).join(" "),c=curTheme(n),sc=themeScores(txt);
+    if(!c){out.push({id,to:guessTheme(txt),raison:"Son ancien thème n'existe plus."});return}
+    const b=nw.filter(k=>k!==c).sort((x,y)=>sc[y]-sc[x])[0];if(b&&sc[b]>=2&&sc[b]>sc[c])out.push({id,to:b,raison:`Plusieurs mots-clés du thème « ${THEMES[b][0]} ».`})});return out}
+async function reshape(){const all=Object.entries(S.notions);$("#segs").innerHTML="";
+  open(`<div class="qcard"><p class="kind">Reclasser mes notions</p><h2>Je relis tes ${all.length} notions</h2><div class="load" id="rsL">Un instant…</div></div>`);
+  let moves,how="kw";if(await canAsk()){try{moves=await reshapeClaude(all,(k,n)=>{const l=$("#rsL");if(l)l.textContent=`Claude relit tes notions… lot ${k} sur ${n}`});how="claude"}catch(e){moves=null}}
+  if(!moves)moves=reshapeKw(all);
+  if(!moves.length){S.reshape=false;S.newTh=[];S.rsSkip=0;save();renderAll();open(`<div class="qcard"><p class="kind">Reclasser mes notions</p><h2>Rien à changer</h2><p class="mut">Tes notions sont déjà bien rangées dans tes thèmes actuels.</p></div><button class="pri" id="rsC">Fermer</button>`);$("#rsC").onclick=close;return}
+  const opts=sel=>Object.entries(THEMES).map(([k,T])=>`<option value="${k}"${k===sel?" selected":""}>${esc(T[0])}</option>`).join("");
+  open(`<div class="qcard"><p class="kind">Reclasser mes notions</p><h2>${moves.length} changement${moves.length>1?"s":""} proposé${moves.length>1?"s":""}</h2><p class="sm mut" style="margin:6px 0 0">${how==="claude"?"Propositions de Claude.":"Estimation par mots-clés, car Claude n'est pas joignable ici : vérifie bien."} Décoche ce que tu veux laisser en place, ou choisis un autre thème.</p></div>
+  <div>${moves.map((m,i)=>{const n=S.notions[m.id],c=curTheme(n);return `<label class="rsi"><input type="checkbox" data-i="${i}" checked><span><b>${esc(n.terme)}</b><br><span class="sm mut">${c?esc(THEMES[c][0]):"Thème supprimé"} → </span><select data-s="${i}" aria-label="Nouveau thème pour ${esc(n.terme)}">${opts(m.to)}</select>${m.raison?`<br><span class="sm mut">${esc(m.raison)}</span>`:""}</span></label>`}).join("")}</div>
+  <button class="pri" id="rsOk">Appliquer</button><button class="sec2" id="rsX">Ne rien changer</button>`);
+  const cnt=()=>{const k=shB.querySelectorAll("[data-i]:checked").length;$("#rsOk").textContent=k?`Appliquer ${k} changement${k>1?"s":""}`:"Ne rien appliquer"};cnt();shB.querySelectorAll("[data-i]").forEach(b=>b.onchange=cnt);
+  $("#rsX").onclick=()=>{S.reshape=false;S.newTh=[];S.rsSkip=orphans();save();renderAll();close()};
+  $("#rsOk").onclick=()=>{let k=0;moves.forEach((m,i)=>{if(!shB.querySelector(`[data-i="${i}"]`).checked)return;const n=S.notions[m.id],t=shB.querySelector(`[data-s="${i}"]`).value;if(n&&THEMES[t]){n.theme=t;k++}});
+    S.reshape=false;S.newTh=[];S.rsSkip=orphans();save();renderAll();open(`<div class="qcard"><p class="kind">Reclasser mes notions</p><h2>${k} notion${k>1?"s":""} reclassée${k>1?"s":""}</h2><p class="mut">Tes tuiles de thèmes sont à jour.</p></div><button class="pri" id="rsC">Voir mes notions</button>`);$("#rsC").onclick=()=>{close();location.hash="notions"}}}
 
 /* ---------- archives et méthode ---------- */
 /* ---------- dossiers suivis ---------- */
@@ -576,7 +651,7 @@ window.addEventListener("hashchange",route);renderAll();route();
     const got=await Promise.all(dates.map(d=>fetch("../briefs/"+d+".json",{cache:"no-store"}).then(x=>x.ok?x.json():null).catch(()=>null)));
     BRIEFS=got.filter(b=>b&&b.date).sort((a,b)=>a.date<b.date?1:-1);BRIEFS.forEach(absorb);cur=BRIEFS[0]||null}catch(e){}renderAll();return}
   try{const r=db.doc("progress/main"),sn=await r.get();ref=r;
-    if(sn.exists){const d=sn.data();if((d.updated||0)>(S.updated||0)){S=Object.assign(blank(),JSON.parse(JSON.stringify(d)));try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}else if((S.updated||0)>(d.updated||0))flush()}else if(S.updated)flush();
+    if(sn.exists){const d=sn.data();if((d.updated||0)>(S.updated||0)){S=Object.assign(blank(),JSON.parse(JSON.stringify(d)));syncThemes();try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}else if((S.updated||0)>(d.updated||0))flush()}else if(S.updated)flush();
     const q=await db.collection("briefs").orderBy("date","desc").limit(90).get();
     BRIEFS=q.docs.map(d=>d.data()).filter(b=>b&&b.date);BRIEFS.forEach(absorb);cur=BRIEFS[0]||null;renderAll()}
   catch(e){renderAll()}})();
