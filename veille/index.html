@@ -313,12 +313,12 @@ const nid=t=>"n_"+norm(t).replace(/ /g,"-").slice(0,48);
 const themeOf=n=>THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:guessTheme(n.terme+" "+(n.def||""));
 const curTheme=n=>THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:"";
 const orphans=()=>Object.values(S.notions).filter(n=>!curTheme(n)).length;
-function findNotion(term){const t=norm(term);if(!t)return null;return Object.entries(S.notions).find(([id,n])=>norm(n.terme)===t||(n.alias||[]).some(a=>norm(a)===t))||null}
+function findNotion(term){const t=norm(term);if(!t)return null;return Object.entries(S.notions).find(([id,n])=>norm(n.terme)===t||aliasOf(n).some(a=>norm(a)===t))||null}
 
 function shape(B){const feed=Array.isArray(B.lectures)?B.lectures.map((a,i)=>({k:"a"+i,a})):[...(B.lire||[]).map((a,i)=>({k:"l"+i,a})),...(B.regarder||[]).map((a,i)=>({k:"r"+i,a:Object.assign({format:"Vidéo"},a)}))];
   const comp=(B.complements||[]).map((a,i)=>({k:"c"+i,a}));return{feed,comp,all:feed.concat(comp)}}
 function absorb(B){let ch=false;const {all}=shape(B);const list=(B.notions||[]).concat(...all.map(x=>Array.isArray(x.a.notions)?x.a.notions:[]));
-  list.forEach(n=>{if(!n||!n.terme)return;const id=nid(n.terme);if(S.notions[id]||(S.removed||[]).includes(id))return;S.notions[id]={terme:String(n.terme),def:String(n.def||""),ex:String(n.exemple||""),nat:n.nat,theme:THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:guessTheme(String(n.terme)+" "+String(n.def||"")),alias:Array.isArray(n.alias)?n.alias.map(String):[],date:B.date,src:"veille",b:0,due:B.date};ch=true});if(ch)save()}
+  list.forEach(n=>{if(!n||!n.terme)return;const id=nid(n.terme);if(S.notions[id]||(S.removed||[]).includes(id))return;S.notions[id]={terme:String(n.terme),def:String(n.def||""),ex:String(n.exemple||""),nat:n.nat,theme:THEMES[n.theme]?n.theme:THEMES[n.nat]?n.nat:guessTheme(String(n.terme)+" "+String(n.def||"")),alias:aliasOf(n),date:B.date,src:"veille",b:0,due:B.date};ch=true});if(ch)save()}
 const dk=(B,k)=>B.date+":"+k;
 
 /* ---------- aujourd'hui ---------- */
@@ -408,10 +408,12 @@ const themeList=()=>Object.entries(THEMES).map(([k,T])=>`${k} = ${T[2]||T[0]}`).
 function themeWords(k){const T=THEMES[k]||[];return(KW[k]||[]).concat((T[3]||[]).map(norm),norm(T[0]).split(" ").filter(w=>w.length>4)).filter(Boolean)}
 function themeScores(txt){const t=" "+norm(txt)+" ",o={};for(const k of Object.keys(THEMES))o[k]=themeWords(k).reduce((a,w)=>a+(t.includes(" "+w)?1:0),0);return o}
 function guessTheme(txt){const sc=themeScores(txt);let best=THEMES.eco?"eco":Object.keys(THEMES)[0],v=0;for(const[k,x]of Object.entries(sc))if(x>v){v=x;best=k}return best}
+/* alias : liste attendue, mais une veille peut contenir un simple texte ; on accepte les deux */
+const aliasOf=e=>(Array.isArray(e.alias)?e.alias:typeof e.alias==="string"?e.alias.split(","):[]).map(a=>String(a).trim()).filter(Boolean);
 function lexicon(){const L=[];BRIEFS.forEach(B=>{const{all}=shape(B);(B.lexique||[]).concat(...all.map(x=>x.a.lexique||[]),...all.map(x=>x.a.notions||[]),B.notions||[]).forEach(e=>{if(e&&e.terme&&e.def)L.push(e)})});return L}
 function lexHit(term){const t=norm(term);if(!t)return null;const L=lexicon();
-  const e=L.find(e=>norm(e.terme)===t||(e.alias||[]).some(a=>norm(a)===t))||L.find(e=>{const k=norm(e.terme);return k.length>3&&(t.includes(k)||(k.includes(t)&&t.length>=k.length*.6))})||L.find(e=>lev(norm(e.terme),t)<=Math.floor(t.length/6));
-  if(e)return{terme:String(e.terme),def:String(e.def),ex:String(e.exemple||""),theme:THEMES[e.theme]?e.theme:THEMES[e.nat]?e.nat:guessTheme(e.terme+" "+e.def),alias:Array.isArray(e.alias)?e.alias:[],src:"lexique"};
+  const e=L.find(e=>norm(e.terme)===t||aliasOf(e).some(a=>norm(a)===t))||L.find(e=>{const k=norm(e.terme);return k.length>3&&(t.includes(k)||(k.includes(t)&&t.length>=k.length*.6))})||L.find(e=>lev(norm(e.terme),t)<=Math.floor(t.length/6));
+  if(e)return{terme:String(e.terme),def:String(e.def),ex:String(e.exemple||""),theme:THEMES[e.theme]?e.theme:THEMES[e.nat]?e.nat:guessTheme(e.terme+" "+e.def),alias:aliasOf(e),src:"lexique"};
   return S.lex[t]||null}
 async function explain(term,ctx){term=String(term||"").trim();if(!term)return;
   const lx=!findNotion(term)&&lexHit(term);if(lx){showDef(lx,term,ctx);return}
@@ -461,7 +463,7 @@ $("#sBtn").onclick=openSearch;
 /* au moins 5 questions par lecture : on complète avec les notions, la nature, le courant et la cotation */
 function topUp(B,x){const a=x.a,qs=(a.quiz||[]).filter(q=>q&&q.q).slice();if(!qs.length||qs.length>=5)return qs;
   const pool=Object.values(S.notions).map(n=>n.terme),others=t=>shuf(pool.filter(p=>norm(p)!==norm(t))).slice(0,3);
-  (a.notions||[]).forEach(n=>{if(qs.length>=5||!n||!n.terme||!n.def)return;const o=others(n.terme);if(o.length>=2)qs.push({_auto:1,type:"qcm",q:`Quelle notion de cette lecture correspond à : « ${n.def} »`,choix:[n.terme,...o],bonne:0,explication:n.exemple||""});else qs.push({_auto:1,type:"court",q:`Quelle notion de cette lecture correspond à : « ${n.def} »`,reponses:[n.terme,...(n.alias||[])],explication:n.exemple||""})});
+  (a.notions||[]).forEach(n=>{if(qs.length>=5||!n||!n.terme||!n.def)return;const o=others(n.terme);if(o.length>=2)qs.push({_auto:1,type:"qcm",q:`Quelle notion de cette lecture correspond à : « ${n.def} »`,choix:[n.terme,...o],bonne:0,explication:n.exemple||""});else qs.push({_auto:1,type:"court",q:`Quelle notion de cette lecture correspond à : « ${n.def} »`,reponses:[n.terme,...aliasOf(n)],explication:n.exemple||""})});
   if(qs.length<5&&NAT[a.nat])qs.push({_auto:1,type:"qcm",q:"Quelle nature de conflit cette lecture illustre-t-elle d'abord ?",choix:[NAT[a.nat][0],...shuf(Object.keys(NAT).filter(k=>k!==a.nat)).slice(0,3).map(k=>NAT[k][0])],bonne:0,explication:a.pourquoi||""});
   if(qs.length<5&&COUR[a.courant])qs.push({_auto:1,type:"qcm",q:"À quel courant de l'intelligence économique se rattache surtout cette lecture ?",choix:[COUR[a.courant],...Object.keys(COUR).filter(k=>k!==a.courant).map(k=>COUR[k])],bonne:0,explication:a.pourquoi||""});
   const f=String(a.fiabilite||"").toUpperCase().slice(0,1),c=String(a.credibilite||"").slice(0,1);
