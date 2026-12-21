@@ -1,0 +1,1914 @@
+{
+ "date": "2026-12-21",
+ "edito": "Le fil rouge du week-end : l'alliance n'est plus une garantie, c'est une négociation. Le Congrès américain menace d'imposer son droit aux machines européennes, des services européens taisent à Washington ce qu'ils savent de l'Ukraine, et Pékin copie nos propres règles pour les retourner contre nos entreprises. Retiens la leçon de méthode : distingue ce qui est voté, ce qui est confié à un journal sous anonymat et ce qui est seulement revendiqué.",
+ "lectures": [
+  {
+   "titre": "Puces : le Sénat américain vote à l'unanimité une loi qui somme les alliés de s'aligner, sous peine de se voir imposer le droit américain",
+   "source": "The Next Web (TNW)",
+   "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+   "date_evt": "2026-12-20",
+   "date_pub": "20 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Amériques et Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média technologique européen reconnu ; le vote, le contenu des trois textes et le passage attendu à la Chambre sont confirmés par Reuters et par Al Jazeera avec AP. Le vote est un fait, l'adoption finale reste une prévision, et la portée réelle sur les machines européennes dépendra du texte promulgué et de ses décrets.",
+   "recoupe": [
+    {
+     "source": "Reuters, via Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/world/us-senate-bill-puts-nvidia-in-crosshairs/13032300"
+    },
+    {
+     "source": "Al Jazeera, avec AP et Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+    }
+   ],
+   "resume": "Dans la nuit du 19 au 20 décembre, le Sénat américain a adopté sans opposition un paquet qui restreint l'exportation des puces d'IA les plus puissantes, impose de pouvoir les localiser et vise les machines qui servent à les fabriquer. L'enjeu est européen : si les alliés n'adoptent pas les mêmes limites, Washington appliquera ses propres règles aux équipements de leurs entreprises, à commencer par le néerlandais ASML.",
+   "pourquoi": "Je la mets en tête parce que c'est un vote, pas une rumeur, et qu'il touche le seul maillon de la chaîne des puces où l'Europe est irremplaçable. Le texte n'est pas encore une loi : la Chambre doit se prononcer dès aujourd'hui.",
+   "regard": "La presse raconte le scandale Nvidia ; toi, lis la clause sur les alliés. Un scandale intérieur américain sert de fenêtre pour faire passer une contrainte sur des entreprises européennes qui n'y sont pour rien : demande-toi toujours qui attendait la crise avec un texte déjà prêt.",
+   "france": "L'effet direct vise surtout ASML. Mais des fournisseurs français de la filière qui travaillent avec l'Asie, comme Soitec pour les substrats ou Riber pour les machines d'épitaxie, devront vérifier si leurs produits entrent dans le champ du texte ; pour Bercy, c'est un nouveau cas d'extraterritorialité à traiter à Vingt-Sept et non seul.",
+   "acteurs": [
+    {
+     "acteur": "Sénat américain (Cotton, Ricketts, Kim)",
+     "veut": "Fermer les contournements chinois et donner au Congrès un droit de regard que l'exécutif exerçait seul."
+    },
+    {
+     "acteur": "Gouvernement néerlandais (Rob Jetten)",
+     "veut": "Protéger les ventes d'ASML en Chine et garder la main sur ses propres licences d'exportation."
+    },
+    {
+     "acteur": "Nvidia",
+     "veut": "Limiter les obligations de traçage et préserver ce qui lui reste d'accès au marché chinois."
+    },
+    {
+     "acteur": "Donald Trump",
+     "veut": "Garder la liberté de marchander les puces avec Pékin ; une loi votée à l'unanimité lui retire une partie de cette carte."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que se passerait-il si un allié refusait d'imposer les mêmes limites que Washington ?",
+     "choix": [
+      "Les États-Unis appliqueraient leurs propres règles aux machines de ses entreprises",
+      "Il perdrait l'accès aux puces de Nvidia",
+      "Il serait inscrit sur la liste noire du Commerce",
+      "Il paierait des droits de douane supplémentaires"
+     ],
+     "bonne": 0,
+     "explication": "C'est le cœur du texte pour l'Europe : l'alignement volontaire ou l'extraterritorialité subie.",
+     "extrait": "Allies would have to impose the same limits, or the US would apply its rules to their companies’ tools.",
+     "ou": "5e paragraphe (MATCH Act)",
+     "trad": "Les alliés devraient imposer les mêmes limites, sinon les États-Unis appliqueraient leurs règles aux machines de leurs entreprises."
+    },
+    {
+     "type": "court",
+     "q": "Quelle entreprise néerlandaise verrait ses ventes en Chine encore réduites ?",
+     "reponses": [
+      "asml"
+     ],
+     "explication": "ASML fabrique les machines de lithographie indispensables aux puces avancées.",
+     "extrait": "The Dutch government opposes the MATCH Act, which would further limit ASML’s sales in China.",
+     "ou": "10e paragraphe",
+     "trad": "Le gouvernement néerlandais s'oppose au MATCH Act, qui limiterait encore les ventes d'ASML en Chine."
+    },
+    {
+     "type": "qcm",
+     "q": "Que prévoit le Chip Security Act ?",
+     "choix": [
+      "Des contrôles de localisation des puces d'IA avancées vendues à l'étranger",
+      "Une taxe sur les puces vendues à la Chine",
+      "L'interdiction de fabriquer des puces hors des États-Unis",
+      "Un quota annuel d'exportation par pays"
+     ],
+     "bonne": 0,
+     "explication": "Il s'agit de repérer les puces détournées vers la Chine après leur vente.",
+     "extrait": "would require location checks on advanced AI chips sold abroad, to catch chips diverted to China.",
+     "ou": "4e paragraphe",
+     "trad": "exigerait des contrôles de localisation des puces d'IA avancées vendues à l'étranger, pour repérer celles qui sont détournées vers la Chine."
+    },
+    {
+     "type": "vf",
+     "q": "Le texte est déjà une loi applicable.",
+     "vrai": false,
+     "explication": "Il lui faut encore le vote de la Chambre, puis la signature du président.",
+     "extrait": "If it passes, it goes to President Donald Trump.",
+     "ou": "8e paragraphe",
+     "trad": "S'il est adopté, il est transmis au président Donald Trump."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle majorité la procédure accélérée exige-t-elle à la Chambre ?",
+     "choix": [
+      "Les deux tiers",
+      "La majorité simple",
+      "Les trois cinquièmes",
+      "L'unanimité"
+     ],
+     "bonne": 0,
+     "explication": "La voie rapide évite les amendements, mais demande un large consensus.",
+     "extrait": "Members are expected to use a fast-track process that needs a two-thirds majority",
+     "ou": "8e paragraphe",
+     "trad": "Les élus devraient utiliser une procédure accélérée qui exige une majorité des deux tiers"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi ces mesures ont-elles été votées séparément, juste avant les fêtes ?",
+     "choix": [
+      "La loi de défense qui les contenait a échoué",
+      "La Maison-Blanche l'avait exigé",
+      "Les Pays-Bas venaient de donner leur accord",
+      "Un tribunal avait annulé les règles précédentes"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : quand un véhicule législatif tombe, ses passagers cherchent le suivant ; le scandale Nvidia a fourni l'élan.",
+     "extrait": "The measures had been stuck inside a defence bill that failed.",
+     "ou": "1er paragraphe",
+     "trad": "Les mesures étaient bloquées dans un projet de loi de défense qui a échoué."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Alignement contraint des alliés",
+     "alias": [
+      "alignement contraint"
+     ],
+     "def": "Méthode par laquelle une puissance demande à ses partenaires d'adopter ses contrôles, en les menaçant de leur appliquer directement son propre droit s'ils refusent.",
+     "exemple": "Le MATCH Act laisse aux Pays-Bas le choix entre restreindre ASML eux-mêmes ou subir la règle américaine.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Vérification de localisation",
+     "alias": [
+      "localisation des puces"
+     ],
+     "def": "Dispositif technique ou contractuel qui permet de savoir où se trouve un produit sensible après sa vente, pour détecter un détournement.",
+     "exemple": "Le Chip Security Act veut l'imposer aux puces d'IA exportées.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "MATCH Act",
+     "alias": [
+      "match act"
+     ],
+     "def": "Proposition américaine sur l'alignement multilatéral des contrôles visant les machines à fabriquer des puces.",
+     "theme": "norm"
+    },
+    {
+     "terme": "AI Overwatch Act",
+     "alias": [
+      "overwatch act",
+      "ai overwatch"
+     ],
+     "def": "Volet du paquet qui interdit d'exporter les puces d'IA les plus puissantes vers des pays adverses et renforce le rôle du Congrès.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Chip Security Act",
+     "alias": [
+      "chip security act"
+     ],
+     "def": "Volet qui impose des contrôles de localisation des puces avancées vendues à l'étranger.",
+     "theme": "norm"
+    },
+    {
+     "terme": "ASML",
+     "alias": [
+      "asml"
+     ],
+     "def": "Groupe néerlandais, premier fabricant mondial de machines de lithographie, qui gravent les circuits sur les plaquettes de silicium.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Nvidia",
+     "alias": [
+      "nvidia"
+     ],
+     "def": "Concepteur américain des processeurs les plus utilisés pour entraîner les modèles d'IA.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Lithographie",
+     "alias": [
+      "lithographie"
+     ],
+     "def": "Étape de fabrication qui projette le dessin d'un circuit sur une plaquette de silicium.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Consentement unanime",
+     "alias": [
+      "consentement unanime"
+     ],
+     "def": "Procédure du Sénat américain qui adopte un texte sans vote nominal si aucun sénateur ne s'y oppose.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Chambre des représentants",
+     "alias": [
+      "chambre"
+     ],
+     "def": "Chambre basse du Congrès américain ; un texte doit y être voté dans les mêmes termes qu'au Sénat.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Des services européens cachent à Washington les plans de frappe ukrainiens, de peur qu'ils n'arrivent à Moscou",
+   "source": "Türkiye Today (d'après le Wall Street Journal)",
+   "url": "https://www.turkiyetoday.com/region/europes-spy-agencies-hold-back-ukraine-intel-from-us-over-russia-talks-report-3234909",
+   "date_evt": "2026-12-19",
+   "date_pub": "20 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "info",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "L'enquête d'origine est du Wall Street Journal, titre de référence dont l'article est payant ; le compte rendu turc est le plus complet que j'aie pu lire en entier. Les reprises concordent mais remontent toutes à la même enquête, fondée sur deux chefs de services anonymes : c'est probable, ce n'est pas confirmé de façon indépendante.",
+   "recoupe": [
+    {
+     "source": "LIGA.net (même enquête du WSJ, pas une confirmation indépendante)",
+     "url": "https://news.liga.net/en/war/news/wsj-european-intelligence-agencies-are-keeping-plans-for-ukrainian-strikes-secret-from-the-us"
+    },
+    {
+     "source": "Raw Story (même enquête du WSJ)",
+     "url": "https://www.rawstory.com/trump-putin-2678790744/"
+    }
+   ],
+   "resume": "Selon une enquête du Wall Street Journal parue le 19 décembre, certains services de renseignement européens ne transmettent plus à leurs homologues américains ce qu'ils savent des frappes que prépare l'Ukraine. Ils craignent que l'administration Trump s'y oppose ou en informe la Russie : la méfiance politique atteint désormais le cœur technique de l'alliance.",
+   "pourquoi": "Une alliance se défait d'abord là où personne ne regarde, dans les échanges entre services. Je la classe deuxième et non première, parce que nous avons ici deux sources anonymes, alors que le Sénat, lui, a voté.",
+   "regard": "Pose la question du bénéfice : pourquoi deux chefs de services parlent-ils à un journal américain, et maintenant ? Révéler qu'on se tait est en soi un message adressé à Washington. Note aussi ce que l'article ne dit pas : quels services, et depuis quand.",
+   "france": "Rien n'indique que la DGSE ou la DRM soient concernées, et il ne faut pas le supposer. Mais l'épisode renforce la position française classique, celle d'une capacité autonome d'appréciation (satellites, écoutes, sources humaines), et donne à Paris un argument pour des échanges entre Européens.",
+   "acteurs": [
+    {
+     "acteur": "Services européens (non nommés)",
+     "veut": "Protéger les opérations ukrainiennes et leurs sources sans rompre avec la CIA, dont ils dépendent encore."
+    },
+    {
+     "acteur": "Jared Kushner et Steve Witkoff",
+     "veut": "Obtenir un accord avec Moscou, quitte à rouvrir la discussion sur la sécurité de l'Europe."
+    },
+    {
+     "acteur": "Kremlin",
+     "veut": "Faire de la « nouvelle architecture de sécurité » un coin entre Américains et Européens."
+    },
+    {
+     "acteur": "Volodymyr Zelensky",
+     "veut": "Éviter que l'ordre européen se négocie sans Kiev, ce qu'il qualifie de piège."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelles informations certains services européens gardent-ils pour eux ?",
+     "choix": [
+      "Les plans de frappe ukrainiens",
+      "L'identité de leurs sources à Moscou",
+      "Les stocks de munitions de l'OTAN",
+      "Le tracé des gazoducs russes"
+     ],
+     "bonne": 0,
+     "explication": "La rétention porte sur les opérations ukrainiennes, pas sur tout le renseignement.",
+     "extrait": "Some European intelligence agencies have begun withholding information on Ukrainian strike plans from Washington",
+     "ou": "1er paragraphe",
+     "trad": "Certains services de renseignement européens ont commencé à ne plus transmettre à Washington d'informations sur les plans de frappe ukrainiens"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle phrase un chef de service européen a-t-il adressée à un officier de la CIA ?",
+     "choix": [
+      "Il y a une limite à la confiance",
+      "Nous n'avons plus besoin de vous",
+      "L'Ukraine passe avant l'OTAN",
+      "Moscou sait déjà tout"
+     ],
+     "bonne": 0,
+     "explication": "La formule a été prononcée en marge d'une réunion annuelle au Monténégro.",
+     "extrait": "\"There is a limit of trust,\" one European spy chief told the CIA officer.",
+     "ou": "5e paragraphe",
+     "trad": "« Il y a une limite à la confiance », a dit un chef de service européen à l'officier de la CIA."
+    },
+    {
+     "type": "court",
+     "q": "Dans quel pays s'est tenue la réunion annuelle des chefs de services européens ?",
+     "reponses": [
+      "montenegro",
+      "le montenegro"
+     ],
+     "explication": "Les Européens n'y ont pas dit qu'ils retenaient des informations.",
+     "extrait": "At an annual meeting of European spy chiefs in Montenegro attended by a senior CIA officer in Europe",
+     "ou": "4e paragraphe",
+     "trad": "Lors d'une réunion annuelle des chefs de services européens au Monténégro, à laquelle assistait un haut responsable de la CIA en Europe"
+    },
+    {
+     "type": "vf",
+     "q": "La méfiance reste cantonnée aux dirigeants politiques et n'atteint pas les administrations.",
+     "vrai": false,
+     "explication": "C'est justement la nouveauté : elle descend dans les appareils d'État.",
+     "extrait": "Distrust at the political level is filtering into the allies' bureaucracies, according to the report.",
+     "ou": "3e paragraphe",
+     "trad": "La méfiance au niveau politique s'infiltre dans les administrations des alliés, selon l'enquête."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi les Européens restent-ils malgré tout dans la discussion avec Washington ?",
+     "choix": [
+      "Pour garder une influence sur l'issue",
+      "Parce qu'ils partagent le plan américain",
+      "Parce que Moscou l'exige",
+      "Pour obtenir du gaz russe"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : on ne rompt pas avec un allié dont on dépend, on joue le jeu tout en limitant ce qu'on lui confie.",
+     "extrait": "\"We have to play along, we have to be able to influence,\" a senior European official told WSJ",
+     "ou": "Fin de l'article",
+     "trad": "« Nous devons jouer le jeu, nous devons pouvoir peser », a dit un haut responsable européen au WSJ"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel geste de Jared Kushner au Kremlin a aggravé la défiance ?",
+     "choix": [
+      "Proposer de repenser l'architecture de sécurité de l'Europe",
+      "Livrer une liste de cibles ukrainiennes",
+      "Annoncer le retrait américain de l'OTAN",
+      "Reconnaître la Crimée comme russe"
+     ],
+     "bonne": 0,
+     "explication": "Discuter de la sécurité de l'Europe sans les Européens réveille le souvenir de Yalta.",
+     "extrait": "He made the suggestion while meeting Russian President Vladimir Putin in the Kremlin on Sept. 5",
+     "ou": "9e paragraphe",
+     "trad": "Il a fait cette suggestion en rencontrant le président russe Vladimir Poutine au Kremlin le 5 septembre"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Règle du tiers service",
+     "alias": [
+      "tiers service"
+     ],
+     "def": "Usage entre services alliés : une information reçue ne peut être transmise à un tiers sans l'accord de celui qui l'a fournie.",
+     "exemple": "Les Européens doutent que Washington la respecte face à Moscou.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Architecture de sécurité européenne",
+     "alias": [
+      "architecture de securite"
+     ],
+     "def": "Ensemble des traités, alliances et garanties qui organisent la sécurité du continent ; en débattre sans les Européens revient à redistribuer les zones d'influence.",
+     "exemple": "Kushner propose à Poutine de la reconsidérer.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Wall Street Journal",
+     "alias": [
+      "wsj"
+     ],
+     "def": "Quotidien économique américain de référence, à l'origine de l'enquête.",
+     "theme": "info"
+    },
+    {
+     "terme": "CIA",
+     "alias": [
+      "cia"
+     ],
+     "def": "Service américain de renseignement extérieur.",
+     "theme": "info"
+    },
+    {
+     "terme": "DGSE",
+     "alias": [
+      "dgse"
+     ],
+     "def": "Direction générale de la sécurité extérieure, service français de renseignement extérieur.",
+     "theme": "info"
+    },
+    {
+     "terme": "DRM",
+     "alias": [
+      "drm"
+     ],
+     "def": "Direction du renseignement militaire, service des armées françaises.",
+     "theme": "info"
+    },
+    {
+     "terme": "Jared Kushner",
+     "alias": [
+      "kushner"
+     ],
+     "def": "Gendre et émissaire de Donald Trump dans les discussions avec Moscou.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Steve Witkoff",
+     "alias": [
+      "witkoff"
+     ],
+     "def": "Émissaire de Donald Trump, présent avec Kushner au Kremlin.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Yalta",
+     "alias": [
+      "yalta"
+     ],
+     "def": "Conférence de février 1945 entre Américains, Britanniques et Soviétiques, devenue le symbole d'un partage de l'Europe décidé sans elle.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "OTAN",
+     "alias": [
+      "otan"
+     ],
+     "def": "Alliance militaire de l'Atlantique Nord.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Crédit Mutuel Arkéa : neuf mises en examen, cinq détentions, et un butin que le parquet ne sait plus chiffrer",
+   "source": "Actu17",
+   "url": "https://actu17.fr/justice/plus-de-100-millions-d-euros-voles-au-credit-mutuel-arkea-neuf-jeunes-mis-en-examen-cinq-ecroues.html",
+   "date_evt": "2026-12-19",
+   "date_pub": "20 déc.",
+   "rattrapage": false,
+   "duree": "4 min",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Site spécialisé dans les faits de police, moins établi que l'AFP, mais son récit concorde avec Ouest-France, qui cite l'AFP et le parquet. Les mises en examen sont certaines ; le montant ne l'est pas : 220 millions annoncés samedi, puis chiffre déclaré incertain dimanche. Les personnes mises en cause sont présumées innocentes.",
+   "recoupe": [
+    {
+     "source": "Ouest-France, avec AFP",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-visant-le-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-deuros-956ea9d4-fc79-11f1-a606-fb5dc38b9a4b"
+    },
+    {
+     "source": "Europe Business News",
+     "url": "https://europe-business-news.com/20/12/2026/credit-mutuel-arkea-cyberbraquage-220-millions-mises-en-examen/"
+    }
+   ],
+   "resume": "Le parquet de Paris a annoncé le 19 décembre la mise en examen de neuf personnes, dont cinq placées en détention, dans l'enquête sur le vol de plus de 100 millions d'euros au Crédit Mutuel Arkéa. Les pirates sont passés par un prestataire puis ont vidé un compte de la banque elle-même grâce aux paiements instantanés : la faille est dans la chaîne de confiance, pas chez le client.",
+   "pourquoi": "C'est l'un des plus gros vols numériques connus contre une banque française, et la justice en livre maintenant le mécanisme. Pour un directeur de la sûreté, c'est un cas d'école : fournisseur, virement immédiat, crypto-actifs.",
+   "regard": "Observe le chiffre : 100 millions selon la banque, 220 selon le parquet le samedi, « pas certain » le dimanche. Beaucoup de médias en sont restés au samedi. Règle de métier : un montant se cite avec sa source, sa date et ce qu'il mesure, somme sortie ou perte finale après rappels de fonds.",
+   "france": "Toutes les banques françaises sont concernées, car elles partagent les mêmes éditeurs et doivent proposer le virement instantané. Le règlement européen DORA les rend déjà responsables du risque de leurs prestataires informatiques : l'affaire donnera à l'ACPR un motif concret pour durcir ses contrôles.",
+   "acteurs": [
+    {
+     "acteur": "Parquet de Paris et OFAC (police)",
+     "veut": "Remonter des blanchisseurs présumés jusqu'aux commanditaires et retrouver les fonds."
+    },
+    {
+     "acteur": "Crédit Mutuel Arkéa",
+     "veut": "Rassurer sur sa solidité et contenir le débat sur sa responsabilité dans le contrôle du prestataire."
+    },
+    {
+     "acteur": "Réseaux criminels",
+     "veut": "Exploiter la vitesse des virements instantanés et la porosité entre banques européennes et crypto-actifs."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Par où les pirates sont-ils d'abord entrés ?",
+     "choix": [
+      "Par le système d'un prestataire extérieur",
+      "Par le téléphone d'un dirigeant",
+      "Par une agence bretonne",
+      "Par l'application mobile des clients"
+     ],
+     "bonne": 0,
+     "explication": "Le fournisseur a servi de porte d'entrée vers la banque.",
+     "extrait": "ils ont d'abord pénétré le système informatique d'un prestataire extérieur",
+     "ou": "Section « De faux IBAN au nom de Fortuneo »"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi les paiements instantanés intéressaient-ils les pirates ?",
+     "choix": [
+      "Ils subissent moins de contrôles que les virements classiques",
+      "Ils sont anonymes par la loi",
+      "Ils ne sont pas plafonnés à l'étranger",
+      "Ils passent directement en crypto-actifs"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : la vitesse, vendue comme un service, réduit le temps de détection et de rappel des fonds.",
+     "extrait": "Les pirates ont misé sur les paiements instantanés, soumis à moins de contrôles que les virements classiques.",
+     "ou": "Section « De faux IBAN au nom de Fortuneo »"
+    },
+    {
+     "type": "vf",
+     "q": "L'argent a été pris sur les comptes des clients.",
+     "vrai": false,
+     "explication": "Il est parti d'un compte de la banque.",
+     "extrait": "Les fonds sont partis d'un compte appartenant à la banque elle-même",
+     "ou": "Section « De faux IBAN au nom de Fortuneo »"
+    },
+    {
+     "type": "court",
+     "q": "Au nom de quelle banque en ligne du groupe les faux IBAN ont-ils été créés ?",
+     "reponses": [
+      "fortuneo"
+     ],
+     "explication": "Fortuneo est la banque en ligne d'Arkéa.",
+     "extrait": "Ils ont ensuite créé de faux IBAN au nom de Fortuneo, la banque en ligne du groupe",
+     "ou": "Section « De faux IBAN au nom de Fortuneo »"
+    },
+    {
+     "type": "qcm",
+     "q": "Que dit finalement le parquet du chiffre de 220 millions d'euros ?",
+     "choix": [
+      "Qu'il n'est pas certain à ce stade",
+      "Qu'il est confirmé par la banque",
+      "Qu'il doit être doublé",
+      "Qu'il correspond à la perte finale"
+     ],
+     "bonne": 0,
+     "explication": "Le parquet est revenu dimanche sur son annonce de la veille.",
+     "extrait": "ce montant n'était pas certain à ce stade et que le préjudice ne pouvait pas être déterminé en l'état",
+     "ou": "Section « Le parquet revient sur le chiffre de 220 millions d'euros »"
+    },
+    {
+     "type": "qcm",
+     "q": "Que sont devenues les neuf personnes mises en examen ?",
+     "choix": [
+      "Cinq en détention provisoire, quatre sous contrôle judiciaire",
+      "Neuf en détention provisoire",
+      "Quatre en détention provisoire, cinq libres",
+      "Toutes sous contrôle judiciaire"
+     ],
+     "bonne": 0,
+     "explication": "La mise en examen n'est pas une condamnation.",
+     "extrait": "Cinq d'entre eux ont été placés en détention provisoire et les quatre autres sous contrôle judiciaire.",
+     "ou": "1er paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Empilage (blanchiment)",
+     "alias": [
+      "empilage",
+      "layering"
+     ],
+     "def": "Deuxième étape du blanchiment : multiplier les transferts et les conversions pour brouiller l'origine des fonds.",
+     "exemple": "Des comptes ouverts dans d'autres banques européennes, puis une conversion en crypto-actifs.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Montant brut et perte nette",
+     "alias": [
+      "perte nette"
+     ],
+     "def": "Distinction entre la somme sortie frauduleusement et la perte qui subsiste après rappels de fonds et saisies.",
+     "exemple": "Les chiffres de 100 et 220 millions ne mesurent peut-être pas la même chose.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Mise en examen",
+     "alias": [
+      "mise en examen",
+      "mises en examen"
+     ],
+     "def": "Décision du juge d'instruction contre une personne visée par des indices graves ou concordants ; elle reste présumée innocente.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Parquet",
+     "alias": [
+      "parquet"
+     ],
+     "def": "Magistrats qui dirigent les poursuites au nom de la société.",
+     "theme": "jur"
+    },
+    {
+     "terme": "OFAC (police)",
+     "alias": [
+      "ofac"
+     ],
+     "def": "Ici, l'Office anti-cybercriminalité de la police française, à ne pas confondre avec l'office des sanctions du Trésor américain.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "B4Finance",
+     "alias": [
+      "b4finance"
+     ],
+     "def": "Prestataire informatique cité parmi les victimes par le parquet.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "IBAN",
+     "alias": [
+      "iban"
+     ],
+     "def": "Numéro international qui identifie un compte bancaire.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Paiement instantané",
+     "alias": [
+      "paiements instantanes",
+      "virement instantane"
+     ],
+     "def": "Virement exécuté en quelques secondes, à toute heure, donc difficile à rappeler.",
+     "theme": "eco"
+    },
+    {
+     "terme": "DORA",
+     "alias": [
+      "dora"
+     ],
+     "def": "Règlement européen sur la résilience numérique du secteur financier, appliqué depuis janvier 2025.",
+     "theme": "jur"
+    },
+    {
+     "terme": "ACPR",
+     "alias": [
+      "acpr"
+     ],
+     "def": "Autorité française qui surveille les banques et les assurances, adossée à la Banque de France.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Fortuneo",
+     "alias": [
+      "fortuneo"
+     ],
+     "def": "Banque en ligne du groupe Crédit Mutuel Arkéa.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Mer Rouge : les Houthis désignent tous les ports saoudiens comme cibles et s'attaquent à la route qui contourne Ormuz",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+   "date_evt": "2026-12-19",
+   "date_pub": "19 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Al Jazeera est un grand média international financé par le Qatar, à lire avec cette appartenance en tête sur le Golfe. L'appel à évacuer les ports est confirmé par AP et Reuters ; les dégâts et les bilans du 19 décembre sont des affirmations houthies que Riyad n'avait pas confirmées.",
+   "recoupe": [
+    {
+     "source": "ABC News Australie, avec AP et Reuters",
+     "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"
+    },
+    {
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+    },
+    {
+     "source": "Modern Diplomacy (flux de Yanbu, 6 déc.)",
+     "url": "https://moderndiplomacy.eu/2026/12/06/saudi-red-sea-oil-exports-risk-assessment-next-90-days/"
+    }
+   ],
+   "resume": "Le 19 décembre, les Houthis ont revendiqué des frappes sur trois centrales électriques du sud saoudien et appelé à évacuer tous les ports du royaume sur la mer Rouge, après une opération saoudienne visant leur port de Ras Issa. Avec Ormuz sous le feu, ces ports sont la principale sortie de secours du brut saoudien : la menace vise le contournement lui-même.",
+   "pourquoi": "Un conflit que l'on croyait périphérique touche le plan B du pétrole mondial. Quand la route de rechange devient une cible, le risque change de nature.",
+   "regard": "Sépare trois niveaux : la menace, qui est avérée ; la frappe, revendiquée ; l'effet, inconnu. Mais pour un assureur ou un armateur, la première suffit. Le vrai indicateur à suivre n'est pas le communiqué houthi, ce sont les chargements hebdomadaires à Yanbu.",
+   "france": "CMA CGM, exposé en mer Rouge comme les autres grands armateurs, doit arbitrer entre sécurité des équipages, surprimes d'assurance et détours. L'effet sur le carburant en France serait indirect : par le prix mondial, et par le brut saoudien livré à l'Europe à travers l'Égypte.",
+   "acteurs": [
+    {
+     "acteur": "Houthis (Ansar Allah)",
+     "veut": "Faire payer à Riyad son opération militaire et prouver qu'ils peuvent fermer une seconde porte."
+    },
+    {
+     "acteur": "Arabie saoudite",
+     "veut": "Couper l'approvisionnement de Ras Issa tout en protégeant ses exportations par Yanbu."
+    },
+    {
+     "acteur": "Iran",
+     "veut": "Profiter d'une pression sur la mer Rouge sans avoir à la signer."
+    },
+    {
+     "acteur": "Koweït et Bahreïn",
+     "veut": "Internationaliser l'affaire pour ne pas être les suivants."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qu'ont demandé les Houthis à propos des ports saoudiens de la mer Rouge ?",
+     "choix": [
+      "Leur évacuation",
+      "Leur ouverture aux navires yéménites",
+      "Leur placement sous contrôle de l'ONU",
+      "Le paiement d'un droit de passage"
+     ],
+     "bonne": 0,
+     "explication": "L'appel vise tous les ports saoudiens de cette côte, pas une seule installation.",
+     "extrait": "called for the evacuation of all Saudi ports along the Red Sea coast amid escalating hostilities between the two sides",
+     "ou": "1er paragraphe",
+     "trad": "ont appelé à l'évacuation de tous les ports saoudiens de la côte de la mer Rouge, dans un contexte d'escalade entre les deux camps"
+    },
+    {
+     "type": "court",
+     "q": "Dans quel port tenu par les Houthis les navires visés par la coalition se rendaient-ils ?",
+     "reponses": [
+      "ras isa",
+      "ras issa"
+     ],
+     "explication": "Ras Issa est un terminal pétrolier de l'ouest du Yémen.",
+     "extrait": "had taken action against three vessels it accused of smuggling supplies into the Houthi-controlled port of Ras Isa in western Yemen",
+     "ou": "4e paragraphe",
+     "trad": "avait agi contre trois navires accusés d'introduire des marchandises de contrebande dans le port de Ras Issa, tenu par les Houthis, dans l'ouest du Yémen"
+    },
+    {
+     "type": "vf",
+     "q": "L'ampleur des dégâts des frappes de samedi est ici une affirmation du porte-parole houthi.",
+     "vrai": true,
+     "explication": "« Claimed » signale que le journaliste ne reprend pas l'information à son compte.",
+     "extrait": "Saree claimed Saturday’s strikes had caused extensive damage and power outages.",
+     "ou": "3e paragraphe",
+     "trad": "Saree a affirmé que les frappes de samedi avaient causé d'importants dégâts et des coupures de courant."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel effet l'attaque de vendredi a-t-elle eu, selon le ministère saoudien de l'Énergie ?",
+     "choix": [
+      "Une coupure brève pour un petit nombre de clients",
+      "L'arrêt des exportations de brut",
+      "La destruction de trois centrales",
+      "Aucun dégât matériel"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : compare la version officielle, qui minimise, à celle des Houthis, qui amplifie. Chacun parle à son public.",
+     "extrait": "a small number of customers temporarily lost power after Friday’s attack set a transformer on fire",
+     "ou": "9e paragraphe",
+     "trad": "un petit nombre de clients a temporairement perdu l'électricité après l'incendie d'un transformateur provoqué par l'attaque de vendredi"
+    },
+    {
+     "type": "qcm",
+     "q": "Que reproche la coalition aux Houthis autour de Ras Issa ?",
+     "choix": [
+      "De stocker des marchandises de contrebande dans des réservoirs flottants et des navires",
+      "De miner l'entrée du port",
+      "De vendre du pétrole à la Chine",
+      "De retenir des équipages"
+     ],
+     "bonne": 0,
+     "explication": "C'est la justification juridique avancée pour l'opération navale.",
+     "extrait": "The coalition accused the Houthis of using floating storage tanks and vessels to stockpile smuggled supplies",
+     "ou": "5e paragraphe",
+     "trad": "La coalition a accusé les Houthis d'utiliser des réservoirs flottants et des navires pour stocker des marchandises de contrebande"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels États du Golfe ont condamné les attaques de vendredi ?",
+     "choix": [
+      "Le Koweït et Bahreïn",
+      "Le Qatar et Oman",
+      "Les Émirats et l'Irak",
+      "L'Iran et le Koweït"
+     ],
+     "bonne": 0,
+     "explication": "Manama a aussi demandé au Conseil de sécurité d'agir.",
+     "extrait": "Kuwait and Bahrain condemned Friday’s attacks on Saudi Arabia",
+     "ou": "11e paragraphe",
+     "trad": "Le Koweït et Bahreïn ont condamné les attaques de vendredi contre l'Arabie saoudite"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Route de contournement",
+     "alias": [
+      "contournement",
+      "bypass"
+     ],
+     "def": "Infrastructure construite pour éviter un passage vulnérable ; elle réduit la dépendance, mais devient à son tour une cible.",
+     "exemple": "L'oléoduc saoudien Est-Ouest mène le brut à Yanbu, sur la mer Rouge, sans passer par Ormuz.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Menace déclaratoire",
+     "alias": [
+      "menace declaratoire"
+     ],
+     "def": "Annonce publique d'une cible qui produit un effet économique (assurance, déroutement) avant toute frappe.",
+     "exemple": "L'appel à évacuer les ports suffit à renchérir une escale.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Houthis",
+     "alias": [
+      "houthi"
+     ],
+     "def": "Mouvement armé yéménite soutenu par l'Iran, qui tient Sanaa depuis 2014.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Ras Issa",
+     "alias": [
+      "ras isa"
+     ],
+     "def": "Terminal pétrolier yéménite de la mer Rouge tenu par les Houthis.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Jazan",
+     "alias": [
+      "jizan"
+     ],
+     "def": "Région du sud-ouest de l'Arabie saoudite, frontalière du Yémen.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Yanbu",
+     "alias": [
+      "yanbu"
+     ],
+     "def": "Port saoudien de la mer Rouge, débouché de l'oléoduc Est-Ouest.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Coalition menée par Riyad",
+     "alias": [
+      "coalition"
+     ],
+     "def": "Alliance militaire intervenue au Yémen en 2015 pour soutenir le gouvernement reconnu.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Mécanisme de vérification de l'ONU",
+     "alias": [
+      "unvim",
+      "mecanisme de verification"
+     ],
+     "def": "Dispositif qui contrôle les navires à destination des ports yéménites tenus par les Houthis.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Yahya Saree",
+     "alias": [
+      "saree"
+     ],
+     "def": "Porte-parole militaire des Houthis.",
+     "theme": "info"
+    },
+    {
+     "terme": "Ormuz",
+     "alias": [
+      "ormuz"
+     ],
+     "def": "Détroit entre l'Iran et Oman, principale sortie maritime du pétrole du Golfe.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Pékin retourne l'arme des subventions : trois entreprises européennes sous enquête préliminaire",
+   "source": "AJP (Aju Press)",
+   "url": "https://www.ajupress.com/view/20261218030830720",
+   "date_evt": "2026-12-17",
+   "date_pub": "18 déc.",
+   "rattrapage": true,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "jur",
+   "zone": "Chine et Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Agence sud-coréenne qui cite MLex, spécialiste de la régulation, et Xinhua ; l'annonce du ministère chinois du Commerce est confirmée par la dépêche officielle Xinhua du 17 décembre. L'enquête préliminaire est un fait ; l'idée de représailles est une interprétation, que la presse partage mais que Pékin n'assume pas.",
+   "recoupe": [
+    {
+     "source": "Xinhua (dépêche officielle, 17 déc.)",
+     "url": "https://english.news.cn/20261217/9fc2c5a058b14c358f48c74bccf79f12/c.html"
+    },
+    {
+     "source": "RsA, cabinet de conseil",
+     "url": "https://www.rsa-tax.com/single-post/china-opens-foreign-subsidy-probe-into-three-eu-companies"
+    }
+   ],
+   "resume": "Le ministère chinois du Commerce a envoyé des questionnaires aux filiales chinoises de trois groupes européens, dont il tait les noms, pour savoir si des subventions européennes faussent la concurrence en Chine. Pékin copie ainsi le règlement européen sur les subventions étrangères, dont les entreprises chinoises sont les principales cibles depuis 2023.",
+   "pourquoi": "Rattrapage : publié le 17 décembre, juste avant la fenêtre du jour, et manqué par la veille. Je te le donne parce qu'il annonce un front juridique durable où des entreprises françaises ont déjà été interrogées.",
+   "regard": "Le signal faible est dans l'anonymat : en taisant les trois noms, Pékin inquiète tous les groupes européens à la fois et garde la possibilité de reculer sans perdre la face. Et rappelle-toi le détail de septembre : ce sont des entreprises françaises que le ministère avait approchées en premier.",
+   "france": "Les groupes français présents en Chine et soutenus par Bpifrance Assurance Export ou des aides d'État doivent s'attendre à justifier leurs financements. Risque double : une enquête, et la remise à une administration étrangère de données internes sensibles, sujet sur lequel le SISSE peut être saisi au titre de la loi de blocage.",
+   "acteurs": [
+    {
+     "acteur": "Ministère chinois du Commerce",
+     "veut": "Se donner une monnaie d'échange face aux enquêtes européennes et au paquet DiversifyEU."
+    },
+    {
+     "acteur": "Commission européenne",
+     "veut": "Maintenir ses enquêtes sur les subventions chinoises sans exposer ses propres champions."
+    },
+    {
+     "acteur": "Groupes européens en Chine",
+     "veut": "Coopérer assez pour garder le marché, sans livrer leur comptabilité ni leurs secrets."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qu'a envoyé le ministère chinois aux filiales de trois groupes européens ?",
+     "choix": [
+      "Des questionnaires",
+      "Des amendes",
+      "Des ordres de quitter le pays",
+      "Des licences d'exportation"
+     ],
+     "bonne": 0,
+     "explication": "On en est au stade de la collecte d'informations.",
+     "extrait": "China's Ministry of Commerce has sent questionnaires to the Chinese units of three EU companies",
+     "ou": "2e paragraphe",
+     "trad": "Le ministère chinois du Commerce a envoyé des questionnaires aux filiales chinoises de trois entreprises de l'UE"
+    },
+    {
+     "type": "vf",
+     "q": "Pékin a rendu publics les noms des trois entreprises.",
+     "vrai": false,
+     "explication": "Le silence sur les noms étend l'inquiétude à tous les groupes européens.",
+     "extrait": "She did not name the companies, MLex reported.",
+     "ou": "2e paragraphe",
+     "trad": "Elle n'a pas nommé les entreprises, a rapporté MLex."
+    },
+    {
+     "type": "qcm",
+     "q": "De quel instrument européen cette démarche est-elle l'image inversée ?",
+     "choix": [
+      "Le règlement sur les subventions étrangères",
+      "Le règlement général sur la protection des données",
+      "L'instrument anticoercition",
+      "Le règlement sur les marchés numériques"
+     ],
+     "bonne": 0,
+     "explication": "Bruxelles l'applique depuis juillet 2023, surtout à des entreprises chinoises.",
+     "extrait": "The mirror image is the EU's Foreign Subsidies Regulation (FSR), which has applied since July 2023.",
+     "ou": "6e paragraphe",
+     "trad": "L'image miroir est le règlement européen sur les subventions étrangères (FSR), applicable depuis juillet 2023."
+    },
+    {
+     "type": "court",
+     "q": "Les entreprises de quel pays avaient été sollicitées dès le 10 septembre ?",
+     "reponses": [
+      "france",
+      "la france",
+      "francaises"
+     ],
+     "explication": "Des groupes français présents en Chine ont été interrogés sur les aides européennes.",
+     "extrait": "On September 10, the ministry said it had sought information from several French companies operating in China",
+     "ou": "5e paragraphe",
+     "trad": "Le 10 septembre, le ministère a dit avoir demandé des informations à plusieurs entreprises françaises présentes en Chine"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle est la prochaine étape possible ?",
+     "choix": [
+      "L'ouverture d'une enquête formelle selon les premiers résultats",
+      "Une plainte devant l'OMC",
+      "Un référendum d'entreprise",
+      "Une exclusion automatique du marché"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : le stade préliminaire laisse à Pékin un levier de négociation gradué.",
+     "extrait": "will decide whether to initiate a formal investigation based on the preliminary findings",
+     "ou": "4e paragraphe",
+     "trad": "décidera d'ouvrir ou non une enquête formelle en fonction des conclusions préliminaires"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels soutiens européens Pékin met-il en cause ?",
+     "choix": [
+      "Des crédits à l'exportation et des prêts préférentiels",
+      "Des droits de douane sur l'acier",
+      "Des brevets gratuits",
+      "Des achats d'armement"
+     ],
+     "bonne": 0,
+     "explication": "Ces aides passeraient des maisons mères aux filiales chinoises.",
+     "extrait": "substantial support, including export credits and preferential loans",
+     "ou": "3e paragraphe",
+     "trad": "un soutien substantiel, comprenant des crédits à l'exportation et des prêts préférentiels"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Instrument miroir",
+     "alias": [
+      "miroir"
+     ],
+     "def": "Outil juridique calqué sur celui de l'adversaire, pour lui opposer sa propre logique et rendre sa critique difficile.",
+     "exemple": "Pékin reprend le raisonnement du règlement européen sur les subventions étrangères.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Loi de blocage",
+     "alias": [
+      "loi de blocage"
+     ],
+     "def": "Loi française de 1968, révisée, qui encadre la transmission de documents économiques sensibles à des autorités étrangères ; le SISSE en est le guichet.",
+     "exemple": "Elle peut concerner des réponses à une enquête étrangère.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Règlement sur les subventions étrangères",
+     "alias": [
+      "fsr",
+      "subventions etrangeres"
+     ],
+     "def": "Texte européen qui permet à la Commission d'enquêter sur les aides de pays tiers faussant la concurrence dans l'UE.",
+     "theme": "jur"
+    },
+    {
+     "terme": "MOFCOM",
+     "alias": [
+      "mofcom",
+      "ministere chinois du commerce"
+     ],
+     "def": "Ministère chinois du Commerce, chargé des enquêtes commerciales et des contrôles à l'exportation.",
+     "theme": "eco"
+    },
+    {
+     "terme": "DiversifyEU",
+     "alias": [
+      "diversifyeu"
+     ],
+     "def": "Paquet de la Commission présenté en décembre 2026 pour réduire les dépendances, critiqué par Pékin.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Crédit à l'exportation",
+     "alias": [
+      "credits a l'exportation",
+      "credit export"
+     ],
+     "def": "Prêt ou garantie publique qui facilite les ventes d'une entreprise à l'étranger.",
+     "theme": "eco"
+    },
+    {
+     "terme": "MLex",
+     "alias": [
+      "mlex"
+     ],
+     "def": "Agence d'information spécialisée dans la régulation et la concurrence.",
+     "theme": "info"
+    },
+    {
+     "terme": "Nuctech",
+     "alias": [
+      "nuctech"
+     ],
+     "def": "Fabricant chinois de scanners de sécurité, visé par une enquête européenne sur les subventions.",
+     "theme": "eco"
+    },
+    {
+     "terme": "SISSE",
+     "alias": [
+      "sisse"
+     ],
+     "def": "Service de Bercy chargé de la sécurité économique et de la protection des entreprises stratégiques.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Bpifrance Assurance Export",
+     "alias": [
+      "bpifrance"
+     ],
+     "def": "Filiale de Bpifrance qui gère les garanties publiques à l'exportation au nom de l'État.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Gallium : la Chine livre 505 kg aux États-Unis, une première depuis 2023, et garde la main sur le robinet",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/china-resumes-gallium-shipments-to-us-after-more-than-three-years-5096945",
+   "date_evt": "2026-12-20",
+   "date_pub": "20 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Chine et Amériques",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média financier qui rapporte des données des douanes chinoises publiées le 20 décembre ; Reuters a publié la même information. Le chiffre est officiel mais produit par l'une des parties, et le sens politique du geste est une interprétation.",
+   "recoupe": [
+    {
+     "source": "Reuters, via KELO",
+     "url": "https://kelo.com/2026/12/20/china-records-first-shipment-of-gallium-to-the-us-since-2023/"
+    },
+    {
+     "source": "The Whistler",
+     "url": "https://thewhistler.ng/china-resumes-gallium-exports-to-us-after-two-year-suspension"
+    }
+   ],
+   "resume": "Les douanes chinoises ont révélé le 20 décembre que 505 kg de gallium ont été expédiés aux États-Unis en novembre, première livraison depuis juin 2023. L'autorisation a coïncidé avec la rencontre Trump-Xi à Shenzhen : la quantité est faible, le message est politique, et l'interdiction n'est que suspendue, jusqu'au 27 janvier 2027.",
+   "pourquoi": "Une demi-tonne de métal ne change pas un marché, mais elle montre comment une puissance dose une dépendance. À lire en regard de la n°1 : Washington ferme la porte des puces, Pékin entrouvre celle des métaux.",
+   "regard": "Méfie-toi du +783 % : la hausse part d'un mois d'octobre très bas, autour de 0,85 tonne d'après les chiffres de l'article. Le bon ratio est ailleurs : les États-Unis ne reçoivent qu'environ 7 % des exportations chinoises du mois.",
+   "france": "Impact indirect mais réel : le gallium entre dans les composants de radars et de télécommunications, donc dans les chaînes d'approvisionnement de Thales ou de STMicroelectronics. Si l'accès se négocie de chef d'État à chef d'État, une France sans levier propre dépend de licences accordées au cas par cas.",
+   "acteurs": [
+    {
+     "acteur": "Pékin",
+     "veut": "Récompenser la trêve sans renoncer à l'arme, en gardant une date d'expiration."
+    },
+    {
+     "acteur": "Washington",
+     "veut": "Gagner du temps pour relancer une production nationale disparue depuis 1987."
+    },
+    {
+     "acteur": "Industriels des semi-conducteurs et de la défense",
+     "veut": "Obtenir de la prévisibilité, que des licences ponctuelles ne donnent pas."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien de kilogrammes de gallium la Chine a-t-elle expédiés aux États-Unis en novembre ?",
+     "reponses": [
+      "505",
+      "505 kg",
+      "505 kilogrammes"
+     ],
+     "explication": "C'est la première livraison depuis juin 2023.",
+     "extrait": "China shipped 505 kilograms of unwrought and wrought gallium to the U.S. last month",
+     "ou": "3e paragraphe",
+     "trad": "La Chine a expédié 505 kilogrammes de gallium brut et ouvré aux États-Unis le mois dernier"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle part de la production mondiale primaire de gallium la Chine assure-t-elle ?",
+     "choix": [
+      "Environ 99 %",
+      "Environ 75 %",
+      "Environ 60 %",
+      "Environ 40 %"
+     ],
+     "bonne": 0,
+     "explication": "Ce quasi-monopole donne tout son poids au contrôle des exportations.",
+     "extrait": "According to the U.S. Geological Survey, China accounts for approximately 99% of global primary low-purity gallium",
+     "ou": "9e paragraphe",
+     "trad": "Selon l'institut géologique américain, la Chine représente environ 99 % du gallium primaire de faible pureté dans le monde"
+    },
+    {
+     "type": "vf",
+     "q": "La Chine a définitivement levé son interdiction.",
+     "vrai": false,
+     "explication": "Elle l'a suspendue, avec une date de fin : la menace reste entière.",
+     "extrait": "China suspended the ban in November 2025 and subsequently extended the suspension through January 27, 2027.",
+     "ou": "7e paragraphe",
+     "trad": "La Chine a suspendu l'interdiction en novembre 2025, puis prolongé la suspension jusqu'au 27 janvier 2027."
+    },
+    {
+     "type": "qcm",
+     "q": "Avec quel événement l'autorisation a-t-elle coïncidé ?",
+     "choix": [
+      "La rencontre Trump-Xi",
+      "L'accord entre l'UE et l'Inde",
+      "Le vote du Sénat américain",
+      "Un sommet de l'OPEP"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : la coïncidence suggère un geste diplomatique, sans le prouver.",
+     "extrait": "Chinese authorities approved the shipment around the time U.S. President Donald Trump met Chinese President Xi Jinping",
+     "ou": "4e paragraphe",
+     "trad": "Les autorités chinoises ont approuvé l'expédition au moment où le président américain Donald Trump rencontrait le président chinois Xi Jinping"
+    },
+    {
+     "type": "qcm",
+     "q": "Depuis quand les États-Unis ne produisent-ils plus de gallium primaire ?",
+     "choix": [
+      "1987",
+      "2001",
+      "2010",
+      "2023"
+     ],
+     "bonne": 0,
+     "explication": "La dépendance a précédé l'embargo de plusieurs décennies.",
+     "extrait": "The U.S. has not produced primary gallium domestically since 1987, relying on imports",
+     "ou": "10e paragraphe",
+     "trad": "Les États-Unis n'ont pas produit de gallium primaire sur leur sol depuis 1987 et dépendent des importations"
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi sert surtout le gallium, selon l'article ?",
+     "choix": [
+      "Aux semi-conducteurs, aux télécommunications et aux véhicules électriques",
+      "Aux engrais",
+      "Au raffinage du pétrole",
+      "Aux emballages alimentaires"
+     ],
+     "bonne": 0,
+     "explication": "L'article cite aussi les technologies de défense.",
+     "extrait": "Gallium is a critical material used in semiconductor manufacturing, telecommunications equipment, electric vehicles",
+     "ou": "8e paragraphe",
+     "trad": "Le gallium est une matière critique utilisée dans la fabrication de semi-conducteurs, les équipements de télécommunications et les véhicules électriques"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Restriction suspendue",
+     "alias": [
+      "suspension de l'interdiction"
+     ],
+     "def": "Mesure mise en pause avec une date d'expiration : elle détend le marché tout en maintenant la menace.",
+     "exemple": "L'interdiction chinoise sur le gallium est suspendue jusqu'au 27 janvier 2027.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Effet de base",
+     "alias": [
+      "effet de base"
+     ],
+     "def": "Variation en pourcentage spectaculaire parce que le point de départ est très bas.",
+     "exemple": "+783 % en un mois, pour seulement 7,5 tonnes.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Gallium",
+     "alias": [
+      "gallium"
+     ],
+     "def": "Métal rare, sous-produit de l'aluminium, utilisé dans les semi-conducteurs et les radars.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Arséniure de gallium",
+     "alias": [
+      "arseniure de gallium"
+     ],
+     "def": "Matériau semi-conducteur employé dans les composants rapides et l'optoélectronique.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Institut géologique américain",
+     "alias": [
+      "usgs"
+     ],
+     "def": "Organisme public américain de référence pour les statistiques minières.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Licence d'exportation",
+     "alias": [
+      "licence",
+      "licences"
+     ],
+     "def": "Autorisation administrative nécessaire pour vendre un bien contrôlé à l'étranger.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Gallium primaire",
+     "alias": [
+      "gallium primaire",
+      "faible purete"
+     ],
+     "def": "Gallium brut issu directement du raffinage, avant purification.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Shenzhen",
+     "alias": [
+      "shenzhen"
+     ],
+     "def": "Métropole technologique du sud de la Chine où Trump et Xi se sont rencontrés en novembre 2026.",
+     "theme": "hyb"
+    }
+   ]
+  },
+  {
+   "titre": "Ormuz : l'AFP démonte le récit iranien des mines, les navires sont touchés par des drones et des missiles",
+   "source": "The New Arab, avec l'AFP",
+   "url": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+   "date_evt": "2026-12-19",
+   "date_pub": "19 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "info",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Enquête de l'AFP fondée sur environ 200 rapports d'incident, des vidéos et des sources maritimes nommées ; Gulf News en reprend les conclusions en y ajoutant ses propres éléments. L'absence de collision avec une mine dans ces rapports est un constat ; le mobile prêté à Téhéran est une analyse d'experts.",
+   "recoupe": [
+    {
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/hormuz-mine-claims-is-iran-using-fear-to-control-global-oil-shipping-1.500790854"
+    },
+    {
+     "source": "AFP, via France 24",
+     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
+    }
+   ],
+   "resume": "L'AFP a examiné environ 200 rapports d'attaque dans le détroit d'Ormuz : aucun ne mentionne une mine, alors que les Gardiens de la révolution en ont invoqué plus de 40 fois en trois mois. En accusant les mines plutôt que ses tirs, Téhéran chercherait à discréditer la route protégée par les Américains et à éviter d'assumer l'escalade.",
+   "pourquoi": "La veille a déjà traité les attaques ; le fait nouveau, ici, c'est la preuve que le récit qui les entoure est construit. Elle ferme la marche, mais c'est la meilleure leçon de méthode du jour.",
+   "regard": "Regarde comment l'AFP procède : comparer les communiqués aux rapports d'incident, puis à la trace physique (au-dessus ou au-dessous de la ligne de flottaison). Et garde la nuance que les titres perdent : les experts jugent très probable que des mines subsistent ailleurs dans le détroit.",
+   "france": "Pour les armateurs français et leurs assureurs, la cause change le contrat et la parade : on ne se protège pas d'un drone comme d'une mine. Pour la Marine nationale, compétente en guerre des mines, un mauvais diagnostic conduirait à envoyer les mauvais moyens.",
+   "acteurs": [
+    {
+     "acteur": "Gardiens de la révolution",
+     "veut": "Pousser les navires vers la route qu'ils contrôlent sans endosser les frappes."
+    },
+    {
+     "acteur": "Marine américaine",
+     "veut": "Convaincre que la route du sud est sûre et déminée."
+    },
+    {
+     "acteur": "Armateurs et assureurs (BIMCO, Lloyd's Market Association)",
+     "veut": "Établir la vraie cause des dommages pour fixer routes et primes."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "energie"
+   ],
+   "atlas": {
+    "dimension": 3,
+    "texte": "La stratégie iranienne à Ormuz ne repose pas seulement sur la force, mais aussi sur le récit qui l'accompagne. Depuis l'automne 2026, les Gardiens de la révolution attribuent régulièrement à des mines les dommages subis par les navires qui n'empruntent pas la route fixée par Téhéran. Or l'examen par l'AFP d'environ 200 rapports d'incident n'a relevé aucun cas de navire heurtant une mine, et les professionnels du transport maritime décrivent plutôt des frappes de drones et de missiles. Selon plusieurs experts, cette présentation permettrait à l'Iran de faire passer son propre couloir pour le seul sûr, tout en évitant d'assumer des attaques qui compliqueraient ses négociations avec Washington. La présence de mines ailleurs dans le détroit reste toutefois jugée très probable, ce qui entretient l'incertitude dont cette stratégie tire parti.",
+    "sources": "AFP, 19 décembre 2026 (via The New Arab) ; Gulf News, 21 décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que montrent les quelque 200 rapports d'attaque examinés par l'AFP ?",
+     "choix": [
+      "Aucun ne mentionne une collision avec une mine",
+      "La moitié évoquent des mines",
+      "Tous accusent la marine américaine",
+      "La plupart parlent de pannes"
+     ],
+     "bonne": 0,
+     "explication": "C'est la comparaison systématique qui fait la force de l'enquête.",
+     "extrait": "AFP reviewed incident reports for some 200 attacks, but none mentions a vessel striking a mine.",
+     "ou": "3e paragraphe",
+     "trad": "L'AFP a examiné les rapports d'incident d'environ 200 attaques, mais aucun ne mentionne un navire heurtant une mine."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de fois les Gardiens de la révolution ont-ils invoqué des mines en trois mois ?",
+     "choix": [
+      "Plus de 40 fois",
+      "Une dizaine de fois",
+      "Environ 200 fois",
+      "Deux fois"
+     ],
+     "bonne": 0,
+     "explication": "La répétition fait partie de la méthode d'influence.",
+     "extrait": "has blamed incidents on naval mines more than 40 times",
+     "ou": "6e paragraphe",
+     "trad": "a attribué des incidents à des mines navales plus de 40 fois"
+    },
+    {
+     "type": "qcm",
+     "q": "Selon Barun Gupta (Vanguard), quel récit Téhéran cherche-t-il à installer ?",
+     "choix": [
+      "Suivez nos consignes et vous serez en sécurité",
+      "Le détroit est définitivement fermé",
+      "Les Américains ont posé les mines",
+      "Les navires coulent à cause du mauvais temps"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : la peur des mines détourne le trafic vers la route que l'Iran contrôle.",
+     "extrait": "trying to spread the narrative that 'If you follow our guidelines, you'll be safe'",
+     "ou": "15e paragraphe",
+     "trad": "essaie de répandre le récit selon lequel « si vous suivez nos consignes, vous serez en sécurité »"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'Iran n'admettrait-il pas ses frappes, selon l'analyste de Kpler ?",
+     "choix": [
+      "Le risque juridique et d'escalade serait plus élevé",
+      "Il ignore qui a tiré",
+      "Les assureurs le lui interdisent",
+      "L'ONU l'exige"
+     ],
+     "bonne": 0,
+     "explication": "Assumer compliquerait aussi les négociations avec Washington.",
+     "extrait": "would carry greater legal and escalation risk and could complicate negotiations with Washington",
+     "ou": "16e paragraphe",
+     "trad": "comporterait un risque juridique et d'escalade plus grand et pourrait compliquer les négociations avec Washington"
+    },
+    {
+     "type": "court",
+     "q": "Quel transporteur de gaz filmé par son équipage a servi de preuve à l'AFP ?",
+     "reponses": [
+      "tara gas",
+      "le tara gas"
+     ],
+     "explication": "Ce transporteur de GPL a été touché le 17 novembre ; un marin est mort.",
+     "extrait": "The Tara Gas was the only gas carrier that Iranian and Western sources reported as hit that day.",
+     "ou": "20e paragraphe",
+     "trad": "Le Tara Gas était le seul transporteur de gaz signalé comme touché ce jour-là par les sources iraniennes et occidentales."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel indice physique rend une mine sous-marine peu plausible ?",
+     "choix": [
+      "L'impact semble situé au-dessus de la ligne de flottaison",
+      "Le navire a coulé en quelques minutes",
+      "La coque ne porte aucune trace",
+      "L'équipage n'a rien entendu"
+     ],
+     "bonne": 0,
+     "explication": "Une mine sous-marine endommage surtout la coque immergée.",
+     "extrait": "The impact appears to be above the waterline",
+     "ou": "21e paragraphe",
+     "trad": "L'impact semble se situer au-dessus de la ligne de flottaison"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Recoupement par la trace physique",
+     "alias": [
+      "trace physique"
+     ],
+     "def": "Vérifier un récit en confrontant la déclaration à des indices matériels qu'elle ne maîtrise pas : images, position des dégâts, données de suivi.",
+     "exemple": "La position de l'impact sur le Tara Gas contredit la version des mines.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Récit de couverture",
+     "alias": [
+      "recit de couverture"
+     ],
+     "def": "Explication publique qui masque l'auteur ou le procédé d'une action tout en servant un but propre.",
+     "exemple": "Les mines invoquées par Téhéran cachent des frappes et orientent le trafic.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Gardiens de la révolution",
+     "alias": [
+      "irgc",
+      "gardiens"
+     ],
+     "def": "Force militaire et économique iranienne placée sous l'autorité directe du Guide.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Mine navale",
+     "alias": [
+      "mines",
+      "mine"
+     ],
+     "def": "Charge immergée qui explose au contact ou au passage d'un navire.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Mine-ventouse",
+     "alias": [
+      "limpet"
+     ],
+     "def": "Charge fixée à la main sur la coque ; elle a été utilisée dans deux attaques selon l'article.",
+     "theme": "arme"
+    },
+    {
+     "terme": "BIMCO",
+     "alias": [
+      "bimco"
+     ],
+     "def": "Grande association internationale d'armateurs.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Kpler",
+     "alias": [
+      "kpler"
+     ],
+     "def": "Société d'analyse des flux maritimes de matières premières, fondée par des Français.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Ligne de flottaison",
+     "alias": [
+      "flottaison"
+     ],
+     "def": "Limite entre la partie immergée et la partie émergée de la coque.",
+     "theme": "arme"
+    },
+    {
+     "terme": "GPL",
+     "alias": [
+      "gpl"
+     ],
+     "def": "Gaz de pétrole liquéfié, surtout propane et butane, à distinguer du GNL.",
+     "theme": "eco"
+    },
+    {
+     "terme": "UKMTO",
+     "alias": [
+      "ukmto"
+     ],
+     "def": "Centre britannique qui recueille et diffuse les alertes de sécurité maritime.",
+     "theme": "arme"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Economic Containment: CoCom and the Politics of East-West Trade (L'endiguement économique)",
+   "auteur": "Michael Mastanduno",
+   "annee": "1992",
+   "type": "Livre",
+   "url": "https://www.degruyterbrill.com/document/doi/10.7591/9781501737145/html",
+   "courant": "compet",
+   "nat": "norm",
+   "fiabilite": "A",
+   "credibilite": "2",
+   "qualif": "Livre universitaire publié par Cornell University Press, dont l'éditeur affiche 1993 pour l'édition numérisée. Je n'ai lu que la présentation et la table des matières en accès libre : le quiz s'y limite, et la thèse détaillée est à vérifier dans le livre, en bibliothèque.",
+   "recoupe": [
+    {
+     "source": "American Political Science Review (notice du compte rendu)",
+     "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/economic-containment-cocom-and-the-politics-of-eastwest-trade-by-michael-mastanduno-ithaca-cornell-university-press-1992-353p-4650-cloth-1895-paper/44521C3C75604D9CBDC4F373B61B7002"
+    }
+   ],
+   "resume": "Mastanduno raconte comment les États-Unis et leurs alliés ont coordonné, au sein du CoCom, le contrôle des technologies vendues à l'URSS entre 1949 et 1990. Il distingue la guerre économique, qui veut affaiblir toute l'économie adverse, de l'embargo stratégique, limité à ce qui a une valeur militaire. Le fil du livre est politique : la coopération des alliés n'est jamais acquise, elle se construit et se défait.",
+   "pourquoi": "C'est l'ancêtre direct de la n°1 : le MATCH Act pose la même question que le CoCom, avec ASML à la place des machines-outils. Dans une copie, sers-t'en pour montrer que l'extraterritorialité apparaît quand l'accord entre alliés ne suffit plus.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle organisation le livre étudie-t-il ?",
+     "choix": [
+      "Le CoCom, principal organisme occidental de contrôle des exportations",
+      "L'OTAN",
+      "Le GATT",
+      "Le Comecon"
+     ],
+     "bonne": 0,
+     "explication": "Le CoCom réunissait les pays occidentaux face au bloc soviétique.",
+     "extrait": "the primary Western export control organization between 1949 and 1990.",
+     "ou": "Présentation du livre",
+     "trad": "la principale organisation occidentale de contrôle des exportations entre 1949 et 1990.",
+     "source_reponse": "Mastanduno, Economic Containment, présentation et table des matières de l'éditeur (Cornell University Press, via De Gruyter)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que coordonnaient les États-Unis et leurs alliés ?",
+     "choix": [
+      "Des contrôles sur les technologies vendues à l'URSS",
+      "Des livraisons d'armes à la Chine",
+      "Une monnaie commune",
+      "Des quotas de pétrole"
+     ],
+     "bonne": 0,
+     "explication": "Le livre porte sur les technologies avancées.",
+     "extrait": "Mastanduno provides a definitive account of how the United States and its Western allies coordinated controls",
+     "ou": "Présentation du livre",
+     "trad": "Mastanduno livre un récit de référence sur la façon dont les États-Unis et leurs alliés occidentaux ont coordonné les contrôles",
+     "source_reponse": "Mastanduno, Economic Containment, présentation et table des matières de l'éditeur (Cornell University Press, via De Gruyter)"
+    },
+    {
+     "type": "vf",
+     "q": "Selon la table des matières, la guerre économique s'est imposée durablement dès la première décennie du CoCom.",
+     "vrai": false,
+     "explication": "Le titre du chapitre 3 parle au contraire de son essor puis de son déclin.",
+     "extrait": "The Rise and Demise of Economic Warfare",
+     "ou": "Titre du chapitre 3",
+     "trad": "L'essor et la disparition de la guerre économique",
+     "source_reponse": "Mastanduno, Economic Containment, présentation et table des matières de l'éditeur (Cornell University Press, via De Gruyter)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel type d'embargo se consolide ensuite, d'après le chapitre 4 ?",
+     "choix": [
+      "Un embargo stratégique",
+      "Un embargo total",
+      "Un embargo alimentaire",
+      "Un embargo pétrolier"
+     ],
+     "bonne": 0,
+     "explication": "L'embargo stratégique est plus étroit que la guerre économique.",
+     "extrait": "Strategic Embargo and the Struggle to Adjust U.S. Policy, 1958-1968",
+     "ou": "Titre du chapitre 4",
+     "trad": "l'embargo stratégique et la difficile adaptation de la politique américaine, 1958-1968",
+     "source_reponse": "Mastanduno, Economic Containment, présentation et table des matières de l'éditeur (Cornell University Press, via De Gruyter)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que suggère le titre du chapitre 8 sur le rôle américain dans les années 1980 ?",
+     "choix": [
+      "Renforcer le CoCom a demandé une direction américaine et des efforts",
+      "Les alliés ont pris la tête du CoCom",
+      "Le CoCom a été dissous en 1981",
+      "Washington s'en est retiré"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : « leadership » et « struggle » disent ensemble que la coopération ne va pas de soi, comme avec les Pays-Bas aujourd'hui.",
+     "extrait": "Leadership and the Struggle to Strengthen CoCom",
+     "ou": "Titre du chapitre 8",
+     "trad": "Le leadership et la lutte pour renforcer le CoCom",
+     "source_reponse": "Mastanduno, Economic Containment, présentation et table des matières de l'éditeur (Cornell University Press, via De Gruyter)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Embargo stratégique",
+     "alias": [
+      "embargo strategique"
+     ],
+     "def": "Restriction limitée aux biens qui renforcent directement la capacité militaire de l'adversaire, à la différence d'une guerre économique générale.",
+     "exemple": "Le CoCom des années 1960 face à l'URSS.",
+     "theme": "eco"
+    },
+    {
+     "terme": "CoCom",
+     "alias": [
+      "cocom"
+     ],
+     "def": "Comité occidental, informel et sans traité, qui harmonisait de 1949 à 1994 les listes de produits interdits d'exportation vers le bloc de l'Est.",
+     "exemple": "Son successeur, plus souple, est l'arrangement de Wassenaar.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Endiguement",
+     "alias": [
+      "containment"
+     ],
+     "def": "Politique américaine visant à contenir l'expansion soviétique pendant la guerre froide.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Guerre économique",
+     "alias": [
+      "guerre economique"
+     ],
+     "def": "Ici, usage du commerce pour affaiblir l'ensemble de l'économie adverse.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Arrangement de Wassenaar",
+     "alias": [
+      "wassenaar"
+     ],
+     "def": "Accord de 1996 sur la transparence des exportations d'armes et de biens à double usage.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Bloc de l'Est",
+     "alias": [
+      "bloc de l'est"
+     ],
+     "def": "Ensemble des États alignés sur l'URSS jusqu'en 1989-1991.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Leadership",
+     "alias": [
+      "leadership"
+     ],
+     "def": "Capacité d'un État à entraîner ses alliés en montrant l'exemple et en supportant une part du coût.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Rapport Bucy",
+     "alias": [
+      "bucy"
+     ],
+     "def": "Rapport américain de 1976 recommandant de contrôler les savoir-faire plutôt que les seuls produits.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "The International Politics of Intelligence Sharing (La politique internationale du partage de renseignement)",
+   "auteur": "James Igoe Walsh",
+   "annee": "2009",
+   "type": "Livre",
+   "url": "https://www.cia.gov/resources/csi/static/Review-International-Politics-Sharing.pdf",
+   "courant": "secu",
+   "nat": "info",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "qualif": "Livre universitaire (Columbia University Press) ; le lien mène au compte rendu de J. B. Webb dans la revue de la CIA, que j'ai lu en entier et sur lequel porte le quiz. Le recenseur approuve l'analyse sur la hiérarchie mais discute d'autres thèses : distingue bien l'auteur de son critique.",
+   "recoupe": [
+    {
+     "source": "Article de Walsh dans le Journal of Public Policy (2007)",
+     "url": "https://jamesigoewalsh.pages.dev/files/papers/jpp2007.pdf"
+    }
+   ],
+   "resume": "Walsh traite le renseignement comme une marchandise dont personne ne peut vérifier la qualité ni garantir l'usage : le vendeur craint la fuite, l'acheteur craint le faux. Quand un partenaire est nécessaire mais peu sûr, l'État le plus fort installe une relation hiérarchique, qui lui permet de contrôler l'autre. Le partage dépend donc moins de l'amitié que de l'intérêt commun et des moyens de surveillance.",
+   "pourquoi": "Il éclaire la n°2 en l'inversant : ici, c'est le partenaire dominant, Washington, que les plus faibles jugent peu fiable, et ils n'ont aucun moyen de le contrôler. Il ne leur reste que la rétention. Un bon cadre pour toute copie sur les alliances.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment Walsh considère-t-il le renseignement ?",
+     "choix": [
+      "Comme une marchandise",
+      "Comme un bien commun",
+      "Comme une arme",
+      "Comme un secret inutile"
+     ],
+     "bonne": 0,
+     "explication": "Il s'échange contre un intérêt mutuel, une aide ou une garantie.",
+     "extrait": "Walsh sees intelligence as a commodity.",
+     "ou": "Page 1",
+     "trad": "Walsh voit le renseignement comme une marchandise.",
+     "source_reponse": "J. B. Webb, compte rendu de Walsh, Studies in Intelligence, vol. 54, n° 4, décembre 2010 (CIA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que craint le « vendeur » de renseignement ?",
+     "choix": [
+      "Que l'acheteur protège mal ce qu'il reçoit",
+      "Que le prix baisse",
+      "Que l'information soit déjà publique",
+      "Que l'acheteur refuse de payer"
+     ],
+     "bonne": 0,
+     "explication": "C'est exactement la crainte prêtée aux Européens face à Washington.",
+     "extrait": "can’t be sure that “buyers” will adequately protect what they receive",
+     "ou": "Page 1",
+     "trad": "ne peuvent être sûrs que les « acheteurs » protégeront correctement ce qu'ils reçoivent",
+     "source_reponse": "J. B. Webb, compte rendu de Walsh, Studies in Intelligence, vol. 54, n° 4, décembre 2010 (CIA)"
+    },
+    {
+     "type": "vf",
+     "q": "Une inégalité de puissance suffit à créer une relation hiérarchique.",
+     "vrai": false,
+     "explication": "Elle est nécessaire, mais pas suffisante.",
+     "extrait": "Power imbalances are a necessary but not sufficient condition for creating such a hierarchy.",
+     "ou": "Page 1, liste des hypothèses",
+     "trad": "Les déséquilibres de puissance sont une condition nécessaire mais non suffisante pour créer une telle hiérarchie.",
+     "source_reponse": "J. B. Webb, compte rendu de Walsh, Studies in Intelligence, vol. 54, n° 4, décembre 2010 (CIA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pour le recenseur, qu'est-ce qui compte vraiment entre services ?",
+     "choix": [
+      "Le degré d'intérêts partagés",
+      "L'amitié entre dirigeants",
+      "La langue commune",
+      "La taille des budgets"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : si les intérêts divergent sur la Russie, le partage recule, même entre alliés de longue date.",
+     "extrait": "it is the degree of shared interests that truly matters in intelligence relationships between nations.",
+     "ou": "Page 2",
+     "trad": "c'est le degré d'intérêts partagés qui compte vraiment dans les relations de renseignement entre nations.",
+     "source_reponse": "J. B. Webb, compte rendu de Walsh, Studies in Intelligence, vol. 54, n° 4, décembre 2010 (CIA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle théorie Walsh applique-t-il à ces échanges ?",
+     "choix": [
+      "La théorie des contrats relationnels",
+      "La théorie des dominos",
+      "Le réalisme offensif",
+      "La théorie du ruissellement"
+     ],
+     "bonne": 0,
+     "explication": "Elle vient de l'économie des coûts de transaction.",
+     "extrait": "He applies relational contracting, a branch of transactional economics,",
+     "ou": "Page 1",
+     "trad": "Il applique la théorie des contrats relationnels, une branche de l'économie des transactions,",
+     "source_reponse": "J. B. Webb, compte rendu de Walsh, Studies in Intelligence, vol. 54, n° 4, décembre 2010 (CIA)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Défection (partage de renseignement)",
+     "alias": [
+      "defection"
+     ],
+     "def": "Manquement d'un partenaire à l'accord : transmettre l'information à un tiers, la déformer ou la garder pour soi.",
+     "exemple": "Les Européens craignent que Washington informe Moscou.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Relation hiérarchique de renseignement",
+     "alias": [
+      "relation hierarchique"
+     ],
+     "def": "Accord où le partenaire dominant finance et surveille les services de l'autre pour réduire le risque de trahison.",
+     "exemple": "Les États-Unis face à l'Allemagne de l'Ouest au début de la guerre froide.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Contrats relationnels",
+     "alias": [
+      "contrats relationnels"
+     ],
+     "def": "Accords incomplets qui prévoient surtout qui décide et qui contrôle quand un imprévu survient.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Coûts de transaction",
+     "alias": [
+      "couts de transaction"
+     ],
+     "def": "Coûts liés à la recherche, à la négociation et à la surveillance d'un échange.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Studies in Intelligence",
+     "alias": [
+      "studies in intelligence"
+     ],
+     "def": "Revue professionnelle éditée par la CIA.",
+     "theme": "info"
+    },
+    {
+     "terme": "Recenseur",
+     "alias": [
+      "recenseur"
+     ],
+     "def": "Auteur du compte rendu critique d'un livre, ici J. B. Webb.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Condition nécessaire",
+     "alias": [
+      "condition necessaire"
+     ],
+     "def": "Condition sans laquelle un phénomène n'a pas lieu, mais qui ne suffit pas toujours à le produire.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Rétention",
+     "alias": [
+      "retention"
+     ],
+     "def": "Fait de ne pas transmettre une information que l'on détient à un partenaire.",
+     "theme": "info"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "21 déc.",
+   "evenement": "Vote possible de la Chambre des représentants américaine sur le paquet de contrôle des puces",
+   "pourquoi": "Adopté dans les mêmes termes, le texte partirait à la signature de Donald Trump.",
+   "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+  },
+  {
+   "date": "À partir du 21 déc.",
+   "evenement": "Signature possible par Donald Trump de l'interdiction des voitures connectées liées à la Chine, votée par le Congrès le 17 décembre",
+   "pourquoi": "Le marché américain se fermerait quinze ans aux constructeurs chinois, qui pourraient reporter leur effort commercial sur l'Europe.",
+   "url": "https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress"
+  },
+  {
+   "date": "24-26 déc.",
+   "evenement": "Première trêve des fêtes entre la Russie et l'Ukraine",
+   "pourquoi": "Test de la médiation américaine, au moment où des services européens s'en méfient.",
+   "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+  },
+  {
+   "date": "29 déc.",
+   "evenement": "Entrée en vigueur des contrôles chinois à l'exportation sur les robots à pattes",
+   "pourquoi": "Nouvelle extension du contrôle chinois à une technologie naissante.",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+  }
+ ],
+ "note_semaine": {
+  "commanditaire": "Service de l'information stratégique et de la sécurité économiques (SISSE), Direction générale des entreprises, Bercy",
+  "question": "Face aux enquêtes chinoises sur les subventions européennes, quels groupes français présents en Chine sont les plus exposés, et quelle ligne de conduite l'État doit-il leur recommander d'ici mars 2027 entre coopération, protection des données sensibles et riposte européenne ?",
+  "pistes": [
+   "Conférence de presse du ministère chinois du Commerce du 17 décembre 2026 (texte chinois) et annonce du 10 septembre sur les entreprises françaises",
+   "Règlement (UE) 2022/2560 sur les subventions étrangères et décisions de la Commission sur Nuctech et JD.com",
+   "Loi de blocage de 1968, décret de 2022 et guide du SISSE sur les demandes d'autorités étrangères",
+   "Rapports annuels des groupes français : chiffre d'affaires en Chine, garanties à l'exportation, aides publiques reçues"
+  ]
+ }
+}
