@@ -1,0 +1,1148 @@
+{
+ "date": "2026-12-22",
+ "edito": "Journée calme en apparence, mais le fil rouge est net : on frappe les infrastructures plutôt que les adversaires. Des intrusions en série dans des banques, des administrations et des entreprises européennes, une loi américaine qui vise la maintenance des machines d'ASML, des frappes qui coupent le rail de Crimée. Retiens que la vulnérabilité se loge dans les liens (un prestataire, une machine, un pont) bien plus que dans les murs.",
+ "lectures": [
+  {
+   "titre": "Vague cyber avant Noël : la première banque portugaise, le cadastre luxembourgeois, Fnac-Darty et une centaine de journaux français touchés le même jour",
+   "source": "The Next Web (TNW)",
+   "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib",
+   "date_evt": "2026-12-21",
+   "date_pub": "21 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Média technologique européen reconnu, qui compile des annonces officielles (CGD, gouvernement luxembourgeois, entreprises) relayées par la presse nationale (SAPO, Ouest-France, elDiario.es). Les incidents sont des faits déclarés par les victimes ; aucun n'est attribué, et l'idée d'une campagne coordonnée reste une hypothèse, pas un constat. L'attaque contre CGD est confirmée par SBS, celle contre le fisc belge par plusieurs médias.",
+   "recoupe": [
+    {
+     "source": "SBS News (CGD et fisc belge)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903726"
+    },
+    {
+     "source": "The National Pulse, d'après Belga (fisc belge)",
+     "url": "https://thenationalpulse.com/2026/12/21/european-tax-authority-hit-in-fresh-cyberattack-affecting-600000/"
+    }
+   ],
+   "resume": "Le 21 décembre, la Caixa Geral de Depósitos a coupé son application et sa banque en ligne, le Luxembourg a suspendu tous les services de son administration du cadastre, et en France Fnac-Darty, Ikea et le prestataire d'abonnement de L'Express et de Charlie Hebdo ont signalé des intrusions. Aucun lien n'est établi entre ces attaques, mais leur accumulation en pleine période d'achats de fin d'année teste la résilience des services essentiels européens.",
+   "pourquoi": "Je la mets en tête parce qu'elle touche le même jour une banque publique, un État et des entreprises françaises de la distribution et de la presse. Une seule de ces attaques serait un fait divers ; leur série dit quelque chose de l'exposition européenne, au moment où la France vient d'adopter la loi Résilience.",
+   "regard": "Ne conclus pas trop vite à une campagne : l'article juxtapose des incidents sans les relier, et c'est toi qui fais le lien. La vraie question d'analyste est ailleurs : combien de ces intrusions passent par un prestataire commun, comme ce logiciel d'abonnement qui ouvre d'un coup plus de cent journaux ?",
+   "france": "Pour la presse française, un seul prestataire d'abonnement compromis expose les fichiers de lecteurs de plus de cent titres, ce qui en fait une cible de choix pour qui veut cartographier des lectorats. Pour Fnac-Darty, c'est une nouvelle fuite après celle de février chez Darty, et pour l'ANSSI un premier test de la loi Résilience, qui place beaucoup de ces acteurs sous son contrôle.",
+   "acteurs": [
+    {
+     "acteur": "Caixa Geral de Depósitos",
+     "veut": "Montrer qu'elle a coupé à temps et qu'aucun compte n'a été touché, pour éviter une crise de confiance dans la première banque du pays."
+    },
+    {
+     "acteur": "Gouvernement luxembourgeois (GOVCERT)",
+     "veut": "Comprendre si des données foncières ont été prises avant de rouvrir le Géoportail national."
+    },
+    {
+     "acteur": "Andrej Babiš, Premier ministre tchèque",
+     "veut": "Faire porter la responsabilité de l'attaque contre son ministère de l'Intérieur à la direction de l'agence cyber plutôt qu'à son gouvernement."
+    },
+    {
+     "acteur": "Attaquants (non identifiés)",
+     "veut": "Des données revendables ou exploitables, et peut-être l'effet de désordre maximal au moment où le trafic numérique est le plus fort."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Quel jour les systèmes de sécurité de la CGD ont-ils détecté l'attaque ?",
+     "reponses": [
+      "dimanche",
+      "sunday",
+      "le dimanche"
+     ],
+     "explication": "La banque a détecté l'attaque le dimanche 20 décembre et l'a confirmée le lundi.",
+     "extrait": "CGD said its own security systems detected an attack on Sunday",
+     "ou": "3e paragraphe",
+     "trad": "La CGD a indiqué que ses propres systèmes de sécurité avaient détecté une attaque dimanche."
+    },
+    {
+     "type": "vf",
+     "q": "La CGD affirme que les attaquants ont atteint les données personnelles ou les comptes de ses clients.",
+     "vrai": false,
+     "explication": "La banque dit au contraire n'en avoir trouvé aucune trace à ce stade : la coupure était une précaution.",
+     "extrait": "CGD said it had so far found no sign that attackers reached customers' personal data or accounts.",
+     "ou": "4e paragraphe",
+     "trad": "La CGD a indiqué n'avoir trouvé à ce stade aucun signe que les attaquants aient atteint les données personnelles ou les comptes des clients."
+    },
+    {
+     "type": "vf",
+     "q": "Selon Fnac-Darty, l'attaque n'a atteint ni les données bancaires ni les mots de passe.",
+     "vrai": true,
+     "explication": "L'attaquant a exploité une faille applicative pour prendre des noms et des adresses, pas les moyens de paiement.",
+     "extrait": "It said the attack did not reach bank data or passwords.",
+     "ou": "6e paragraphe",
+     "trad": "L'entreprise a indiqué que l'attaque n'avait atteint ni les données bancaires ni les mots de passe."
+    },
+    {
+     "type": "qcm",
+     "q": "Selon Charlie Hebdo, combien d'autres journaux l'attaque contre son prestataire d'abonnement a-t-elle touchés ?",
+     "choix": [
+      "Plus de 100",
+      "Une dizaine",
+      "Trois",
+      "Plus de 1 000"
+     ],
+     "bonne": 0,
+     "explication": "Un prestataire unique sert de porte d'entrée vers les fichiers de lecteurs de nombreux titres.",
+     "extrait": "Charlie Hebdo told subscribers the attack also hit more than 100 other newspapers.",
+     "ou": "7e paragraphe",
+     "trad": "Charlie Hebdo a indiqué à ses abonnés que l'attaque avait aussi touché plus de 100 autres journaux."
+    },
+    {
+     "type": "vf",
+     "q": "Au moment de l'article, le Luxembourg savait déjà que des données de son administration du cadastre avaient été volées.",
+     "vrai": false,
+     "explication": "Le gouvernement ignorait encore si les attaquants avaient atteint des données.",
+     "extrait": "It does not yet know whether the attackers reached any data.",
+     "ou": "8e paragraphe",
+     "trad": "Il ne sait pas encore si les attaquants ont atteint des données."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le directeur de l'agence tchèque de cybersécurité (NUKIB) a-t-il été limogé ?",
+     "choix": [
+      "Le Premier ministre lui reprochait l'attaque du 10 décembre contre les systèmes du ministère de l'Intérieur",
+      "Il avait divulgué des informations classifiées",
+      "Il refusait d'attribuer l'attaque à la Russie",
+      "Son agence avait perdu son budget"
+     ],
+     "bonne": 0,
+     "explication": "Après une attaque, la sanction d'un responsable technique est aussi un moyen politique de montrer qu'on agit.",
+     "extrait": "Prime Minister Andrej Babiš had criticised Kintr over the 10 December attack on the interior ministry's systems.",
+     "ou": "12e paragraphe",
+     "trad": "Le Premier ministre Andrej Babiš avait critiqué Kintr à propos de l'attaque du 10 décembre contre les systèmes du ministère de l'Intérieur."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Point de compromission mutualisé",
+     "alias": [
+      "compromission mutualisee",
+      "prestataire commun"
+     ],
+     "def": "Prestataire unique dont la compromission ouvre l'accès aux données de nombreux clients à la fois.",
+     "exemple": "Le logiciel d'abonnement de L'Express et de Charlie Hebdo, qui expose plus de cent journaux.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Corrélation n'est pas campagne",
+     "alias": [
+      "campagne coordonnee"
+     ],
+     "def": "Règle de méthode : des attaques simultanées ne prouvent pas une action coordonnée tant qu'aucun indice technique commun n'est établi.",
+     "exemple": "Les incidents du 21 décembre au Portugal, au Luxembourg et en France ne sont reliés par aucune source.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Caixa Geral de Depósitos (CGD)",
+     "alias": [
+      "cgd",
+      "caixa geral"
+     ],
+     "def": "Première banque du Portugal, détenue par l'État portugais.",
+     "theme": "eco"
+    },
+    {
+     "terme": "GOVCERT",
+     "alias": [
+      "govcert.lu"
+     ],
+     "def": "Équipe gouvernementale luxembourgeoise de réponse aux incidents informatiques.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "NUKIB",
+     "alias": [
+      "nukib"
+     ],
+     "def": "Agence nationale tchèque de cybersécurité et de sécurité de l'information.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Ingka Group",
+     "alias": [
+      "ingka",
+      "ikea"
+     ],
+     "def": "Groupe qui possède et exploite la plupart des magasins Ikea dans le monde.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Yotpo",
+     "alias": [
+      "yotpo"
+     ],
+     "def": "Prestataire d'avis clients en ligne utilisé par Ikea, par lequel les données d'avis ont fuité.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "DGT",
+     "alias": [
+      "dgt",
+      "direccion general de trafico"
+     ],
+     "def": "Direction générale de la circulation routière espagnole, qui a dû limiter certains services.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Redsys",
+     "alias": [
+      "redsys"
+     ],
+     "def": "Plateforme espagnole de paiement par carte détenue par des banques, qui a confirmé une fuite la semaine précédente.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Géoportail national (Luxembourg)",
+     "alias": [
+      "geoportail"
+     ],
+     "def": "Portail cartographique de l'État luxembourgeois, suspendu avec les services du cadastre.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Loi Résilience",
+     "alias": [
+      "loi resilience",
+      "nis 2"
+     ],
+     "def": "Loi française adoptée en décembre 2026 qui transpose la directive européenne NIS 2 et étend les obligations de cybersécurité à des milliers d'entités.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Puces : la Chambre vote à 331 voix contre 0 la loi qui oblige les alliés à freiner ASML, Trump n'a plus qu'à signer",
+   "source": "Reuters (repris par GV Wire)",
+   "url": "https://gvwire.com/2026/12/21/house-approves-chips-export-control-legislation-sends-it-to-trump/",
+   "date_evt": "2026-12-21",
+   "date_pub": "21 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Amériques, Europe et Chine",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche Reuters reprise intégralement par un média local américain. Le vote et son score sont confirmés par ABC News ; la réaction chinoise est rapportée aussi par TNW. Le vote est un fait, la signature de Trump et la portée réelle sur ASML restent à venir.",
+   "recoupe": [
+    {
+     "source": "ABC News",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "source": "The Next Web (réaction chinoise)",
+     "url": "https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote"
+    }
+   ],
+   "resume": "Le 21 décembre, la Chambre des représentants a adopté sans aucune voix contre le paquet déjà voté par le Sénat, qui donne au Congrès un droit de regard sur l'export des puces d'IA, impose leur traçage et pousse les alliés à restreindre la vente et la maintenance des machines de fabrication vers la Chine. Le texte part à la Maison-Blanche, et Pékin dénonce une politisation du commerce.",
+   "pourquoi": "Hier je t'annonçais ce vote ; il a eu lieu, et à l'unanimité, ce qui rend un veto politiquement coûteux. Pour l'Europe, la contrainte sur ASML passe du projet à la quasi-loi.",
+   "regard": "Regarde le mot « maintenance » : interdire de vendre une machine ne touche que l'avenir, interdire de l'entretenir touche le parc déjà installé en Chine. C'est là que le texte mord vraiment, et c'est là qu'ASML perdrait le plus.",
+   "france": "La France n'a pas d'équivalent d'ASML, mais ses fournisseurs de la filière (Soitec pour les substrats, Riber pour l'épitaxie, les sous-traitants d'optique) devront vérifier leur exposition. Pour Paris, c'est l'occasion de pousser à Bruxelles une réponse commune plutôt que de laisser La Haye négocier seule avec Washington.",
+   "acteurs": [
+    {
+     "acteur": "Congrès américain (Mast, Meeks, McCaul)",
+     "veut": "Reprendre la main sur une politique d'export que l'exécutif gérait seul, en s'appuyant sur le scandale Nvidia."
+    },
+    {
+     "acteur": "ASML et le gouvernement néerlandais",
+     "veut": "Garder le marché chinois des machines DUV et la maîtrise nationale des licences."
+    },
+    {
+     "acteur": "Pékin (ministère des Affaires étrangères)",
+     "veut": "Présenter les contrôles comme une arme commerciale et dissuader les alliés de s'aligner."
+    },
+    {
+     "acteur": "Donald Trump",
+     "veut": "Garder une monnaie d'échange avec Xi, alors qu'un texte voté à l'unanimité limite sa marge."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Par combien de voix contre combien la Chambre a-t-elle adopté le texte ?",
+     "reponses": [
+      "331 a 0",
+      "331 contre 0",
+      "331-0",
+      "331 0"
+     ],
+     "explication": "Un vote sans opposition, après l'unanimité au Sénat, rend un veto présidentiel très coûteux.",
+     "extrait": "The House of Representatives voted 331 to 0 to approve broad export-control legislation",
+     "ou": "1er paragraphe",
+     "trad": "La Chambre des représentants a voté par 331 voix contre 0 une vaste loi de contrôle des exportations."
+    },
+    {
+     "type": "vf",
+     "q": "La Maison-Blanche a immédiatement confirmé que Donald Trump signerait le texte.",
+     "vrai": false,
+     "explication": "Elle n'a pas répondu sur ce point : la signature reste l'inconnue.",
+     "extrait": "The White House did not immediately answer if Trump plans to sign it.",
+     "ou": "3e paragraphe",
+     "trad": "La Maison-Blanche n'a pas répondu dans l'immédiat sur l'intention de Trump de signer."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle entreprise européenne la dépêche cite-t-elle comme directement touchée ?",
+     "choix": [
+      "ASML",
+      "Infineon",
+      "STMicroelectronics",
+      "Siemens"
+     ],
+     "bonne": 0,
+     "explication": "ASML, première capitalisation européenne, fabrique les machines de lithographie visées.",
+     "extrait": "The legislation would impact Dutch tech giant ASML, Europe's most valuable company, and chip-equipment makers in Japan",
+     "ou": "7e paragraphe",
+     "trad": "La loi toucherait le géant néerlandais ASML, entreprise la plus valorisée d'Europe, et les fabricants japonais d'équipements."
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce que le texte pousse les alliés à restreindre ?",
+     "choix": [
+      "La vente et la maintenance des équipements avancés de fabrication de puces",
+      "Leurs achats de puces Nvidia",
+      "Les investissements chinois sur leur sol",
+      "Leurs exportations de terres rares"
+     ],
+     "bonne": 0,
+     "explication": "La maintenance vise le parc déjà installé en Chine, ce qui étend fortement la portée du texte.",
+     "extrait": "The legislation would pressure US allies to restrict sales and maintenance of advanced chipmaking equipment",
+     "ou": "11e paragraphe",
+     "trad": "La loi ferait pression sur les alliés pour qu'ils restreignent la vente et la maintenance des équipements avancés de fabrication de puces."
+    },
+    {
+     "type": "qcm",
+     "q": "Quels textes le paquet reprend-il ?",
+     "choix": [
+      "AI Overwatch Act, Chip Security Act et Match Act",
+      "CHIPS Act, Inflation Reduction Act et Match Act",
+      "Export Control Reform Act et Defense Production Act",
+      "Le seul AI Overwatch Act"
+     ],
+     "bonne": 0,
+     "explication": "Trois propositions distinctes ont été réunies après l'échec de la loi annuelle de défense.",
+     "extrait": "Provisions of the bill incorporated versions of the AI Overwatch Act, the Chip Security Act and the Match Act",
+     "ou": "12e paragraphe",
+     "trad": "Le texte reprend des versions de l'AI Overwatch Act, du Chip Security Act et du Match Act."
+    },
+    {
+     "type": "qcm",
+     "q": "Comment le ministère chinois des Affaires étrangères a-t-il réagi ?",
+     "choix": [
+      "En appelant les États-Unis à ne pas politiser ni instrumentaliser le commerce",
+      "En annonçant un embargo immédiat sur le gallium",
+      "En sanctionnant Nvidia",
+      "En saisissant l'OMC"
+     ],
+     "bonne": 0,
+     "explication": "Pékin a répondu par un message et non par une mesure : la riposte reste en réserve.",
+     "extrait": "China's foreign ministry on Monday said it would urge the US not to politicize and weaponise trade issues.",
+     "ou": "10e paragraphe",
+     "trad": "Le ministère chinois des Affaires étrangères a déclaré lundi qu'il exhorterait les États-Unis à ne pas politiser ni instrumentaliser les questions commerciales."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Contrôle par la maintenance",
+     "alias": [
+      "maintenance",
+      "service apres-vente"
+     ],
+     "def": "Restriction qui interdit d'entretenir ou de réparer des équipements déjà vendus, afin de dégrader progressivement le parc installé chez l'adversaire.",
+     "exemple": "La pression sur la maintenance des machines DUV d'ASML en Chine.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Unanimité comme verrou",
+     "alias": [
+      "veto proof",
+      "majorite qualifiee"
+     ],
+     "def": "Un vote sans opposition rend un veto ou un contournement présidentiel politiquement très coûteux.",
+     "exemple": "331 voix contre 0 à la Chambre après l'unanimité du Sénat.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "ASML",
+     "alias": [
+      "asml"
+     ],
+     "def": "Entreprise néerlandaise, seule à produire les machines de lithographie EUV et leader des machines DUV.",
+     "theme": "eco"
+    },
+    {
+     "terme": "DUV (ultraviolet profond)",
+     "alias": [
+      "duv",
+      "lithographie duv"
+     ],
+     "def": "Technique de lithographie plus ancienne que l'EUV, encore utilisée en immersion pour graver des puces avancées.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Match Act",
+     "alias": [
+      "match act"
+     ],
+     "def": "Proposition qui pousse les alliés à aligner leurs contrôles sur ceux des États-Unis pour les machines de fabrication de puces.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Chip Security Act",
+     "alias": [
+      "chip security act"
+     ],
+     "def": "Proposition qui impose de pouvoir localiser les puces exportées pour lutter contre la contrebande.",
+     "theme": "norm"
+    },
+    {
+     "terme": "AI Overwatch Act",
+     "alias": [
+      "ai overwatch",
+      "overwatch"
+     ],
+     "def": "Proposition qui donne au Congrès un droit de regard sur l'export des puces d'IA les plus puissantes.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Megaspeed",
+     "alias": [
+      "megaspeed"
+     ],
+     "def": "Société de Singapour soupçonnée d'avoir détourné des puces Nvidia vers la Chine.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Chambre des représentants",
+     "alias": [
+      "chambre",
+      "house"
+     ],
+     "def": "Chambre basse du Congrès américain, dont le vote conforme au Sénat envoie un texte à la signature du président.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Crimée : après les frappes ukrainiennes sur le pont de Kertch, Moscou fait passer les voyageurs en ferry",
+   "source": "Reuters (repris par Yahoo News UK)",
+   "url": "https://uk.news.yahoo.com/russia-says-ferry-passengers-crimea-100737178.html",
+   "date_evt": "2026-12-21",
+   "date_pub": "21 déc.",
+   "rattrapage": false,
+   "duree": "2 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Russie et espace post-soviétique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche Reuters fondée sur un communiqué du gouvernement russe, donc sur la parole de la partie touchée, qui a intérêt à minimiser. L'arrêt du trafic ferroviaire est confirmé par Kiev et par la BBC, et le Monde rapporte la suspension de la circulation.",
+   "recoupe": [
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+    },
+    {
+     "source": "Le Monde (direct du 21 décembre)",
+     "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-en-crimee-la-circulation-toujours-suspendue-sur-le-pont-de-kertch-vise-par-des-bombardements-ukrainiens_6823647_3210.html"
+    }
+   ],
+   "resume": "Le 21 décembre, le gouvernement russe a annoncé que les passagers des trains entre la Crimée et le sud de la Russie seraient transbordés en ferry, la partie ferroviaire du pont n'assurant plus qu'un trafic réduit après les frappes du week-end. Après la chute d'une travée routière en novembre, c'est le second lien du pont qui est entravé, ce qui pèse sur l'approvisionnement de la péninsule et de la flotte de la mer Noire.",
+   "pourquoi": "C'est le fait militaire du jour qui a le plus d'effet économique : on ne coupe pas une armée, on coupe ses rails. Il arrive aussi juste avant la trêve des fêtes que Washington a négociée, ce qui en fait un moyen de pression.",
+   "regard": "Lis ce communiqué comme un aveu : un gouvernement qui organise des ferries pour ses voyageurs reconnaît que la réparation sera longue. Pose-toi ensuite la question que la dépêche ne pose pas : si les passagers prennent le bateau, par où passent le carburant et les munitions ?",
+   "france": "L'impact est indirect : pour la France, c'est un indice de l'usure logistique russe à suivre avant les négociations de janvier. Pour les armateurs et assureurs français présents en mer Noire, la reprise des ferries russes dans le détroit de Kertch augmente aussi le risque de frappes sur des navires dans la zone.",
+   "acteurs": [
+    {
+     "acteur": "Gouvernement russe",
+     "veut": "Montrer que la Crimée reste desservie et que la frappe n'a pas coupé la péninsule."
+    },
+    {
+     "acteur": "Forces ukrainiennes",
+     "veut": "Isoler la Crimée et sa flotte en frappant tous les liens terrestres, et arriver en force à la trêve."
+    },
+    {
+     "acteur": "Administration Trump (médiateur)",
+     "veut": "Préserver le calendrier de la trêve des fêtes malgré l'escalade sur le pont."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment les passagers des trains entre la Crimée et le sud de la Russie voyageront-ils ?",
+     "choix": [
+      "En ferry",
+      "En autocar par le pont routier",
+      "En avion",
+      "Par une ligne ferroviaire de secours"
+     ],
+     "bonne": 0,
+     "explication": "Le transbordement maritime contourne la partie ferroviaire endommagée.",
+     "extrait": "train passengers between Crimea and southern Russia will be transported by ferry",
+     "ou": "1er paragraphe",
+     "trad": "les passagers des trains entre la Crimée et le sud de la Russie seront transportés en ferry"
+    },
+    {
+     "type": "court",
+     "q": "En quelle année la Russie a-t-elle annexé la Crimée, avant de construire le pont ?",
+     "reponses": [
+      "2014"
+     ],
+     "explication": "Le pont est le symbole matériel de l'annexion de 2014.",
+     "extrait": "which Russia built after it annexed the peninsula in 2014",
+     "ou": "2e paragraphe",
+     "trad": "que la Russie a construit après avoir annexé la péninsule en 2014"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la Crimée est-elle militairement essentielle pour la Russie, selon la dépêche ?",
+     "choix": [
+      "C'est une zone très militarisée qui abrite la flotte russe de la mer Noire",
+      "C'est la principale région productrice de pétrole russe",
+      "C'est la seule voie d'accès russe à la Méditerranée par la terre",
+      "Elle abrite le commandement des forces nucléaires"
+     ],
+     "bonne": 0,
+     "explication": "Couper la Crimée, c'est fragiliser l'approvisionnement de la flotte de la mer Noire.",
+     "extrait": "a heavily militarised area that is home to Russia's Black Sea Fleet",
+     "ou": "3e paragraphe",
+     "trad": "une zone très militarisée qui abrite la flotte russe de la mer Noire"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Moscou, le trafic ferroviaire complet reprendra dès que le trafic des trains de banlieue sera stabilisé.",
+     "vrai": false,
+     "explication": "Il ne reprendra qu'une fois la partie ferroviaire du pont entièrement réparée, ce qui suggère un délai long.",
+     "extrait": "Full-scale rail services can only resume once the structures of the bridge's railway section have been fully restored",
+     "ou": "5e paragraphe (communiqué)",
+     "trad": "Le trafic ferroviaire complet ne pourra reprendre qu'une fois les structures de la partie ferroviaire du pont entièrement restaurées."
+    },
+    {
+     "type": "qcm",
+     "q": "Que s'était-il passé en novembre sur le pont ?",
+     "choix": [
+      "Une frappe ukrainienne avait fait s'effondrer une travée essentielle du pont routier",
+      "Le pont avait été fermé pour travaux",
+      "Un ferry avait percuté une pile du pont",
+      "Une frappe avait détruit la voie ferrée"
+     ],
+     "bonne": 0,
+     "explication": "Après la route en novembre, c'est désormais le rail qui est entravé : les deux liens du pont sont touchés.",
+     "extrait": "In November, a Ukrainian strike caused a crucial section of the road bridge to collapse",
+     "ou": "6e paragraphe",
+     "trad": "En novembre, une frappe ukrainienne avait provoqué l'effondrement d'une travée essentielle du pont routier."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle autre voie relie la Russie continentale à la Crimée, en plus des ferries ?",
+     "choix": [
+      "Une route terrestre à travers l'est de l'Ukraine occupé par la Russie",
+      "Un tunnel sous le détroit de Kertch",
+      "Une ligne ferroviaire par la Moldavie",
+      "Un pont depuis la Géorgie"
+     ],
+     "bonne": 0,
+     "explication": "Cette route terrestre est elle-même régulièrement visée par les drones ukrainiens : la Crimée n'a plus de lien sûr.",
+     "extrait": "Other routes connecting mainland Russia with Crimea include ferries across the Kerch Strait",
+     "ou": "7e paragraphe",
+     "trad": "Les autres liaisons entre la Russie continentale et la Crimée comprennent les ferries du détroit de Kertch."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Interdiction logistique",
+     "alias": [
+      "interdiction",
+      "frappe logistique"
+     ],
+     "def": "Action militaire visant les voies d'approvisionnement de l'adversaire plutôt que ses forces au contact.",
+     "exemple": "Les frappes successives sur la route puis le rail du pont de Kertch.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Communiqué-aveu",
+     "alias": [
+      "aveu implicite"
+     ],
+     "def": "Annonce officielle qui, en organisant une parade, révèle l'ampleur d'un dommage que la même source minimise.",
+     "exemple": "Le recours aux ferries annoncé par Moscou.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Pont de Crimée (pont de Kertch)",
+     "alias": [
+      "pont de kertch",
+      "pont de crimee"
+     ],
+     "def": "Pont routier et ferroviaire de 19 km sur le détroit de Kertch, ouvert par la Russie en 2018-2019 après l'annexion de la Crimée.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Détroit de Kertch",
+     "alias": [
+      "kertch"
+     ],
+     "def": "Détroit qui relie la mer Noire à la mer d'Azov et sépare la Crimée de la Russie continentale.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Flotte de la mer Noire",
+     "alias": [
+      "flotte mer noire"
+     ],
+     "def": "Flotte russe basée historiquement à Sébastopol, en Crimée.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Annexion de la Crimée",
+     "alias": [
+      "annexion",
+      "2014"
+     ],
+     "def": "Rattachement de la Crimée par la Russie en 2014, non reconnu par la communauté internationale.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Trêve des fêtes",
+     "alias": [
+      "treve",
+      "cessez-le-feu"
+     ],
+     "def": "Cessez-le-feu temporaires de fin d'année négociés sous médiation américaine entre la Russie et l'Ukraine.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Transbordement",
+     "alias": [
+      "transbordement"
+     ],
+     "def": "Transfert de passagers ou de marchandises d'un mode de transport à un autre, ici du train au bateau.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Deterrence and Dissuasion in Cyberspace (Dissuasion et persuasion dans le cyberespace)",
+   "auteur": "Joseph S. Nye Jr.",
+   "annee": "2017",
+   "type": "Article",
+   "url": "https://www.belfercenter.org/publication/deterrence-and-dissuasion-cyberspace",
+   "courant": "secu",
+   "nat": "cyber",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Article de référence publié dans International Security (hiver 2016-2017) par un des théoriciens majeurs des relations internationales. J'ai lu la présentation du Belfer Center et la première moitié du texte intégral sur le site de MIT Press ; le quiz s'y limite.",
+   "recoupe": [
+    {
+     "source": "MIT Press, International Security, vol. 41, n° 3",
+     "url": "https://direct.mit.edu/isec/article/41/3/44/12147/Deterrence-and-Dissuasion-in-Cyberspace"
+    }
+   ],
+   "resume": "Nye soutient que l'analogie avec la dissuasion nucléaire égare : dans le cyberespace, on ne cherche pas à tout empêcher, et les comportements ressemblent davantage au crime, qu'on décourage sans l'éliminer. Il propose quatre mécanismes : la menace de punition, le déni par la défense, l'enchevêtrement des intérêts et les normes. Seul le premier souffre vraiment de la difficulté d'attribuer une attaque.",
+   "pourquoi": "Il éclaire la n°1 : face à des attaques non attribuées, la punition est impossible, mais le déni (couper à temps comme la CGD) et la résilience restent à portée. Dans une copie, mobilise-le pour montrer que la loi Résilience relève de la dissuasion par le déni.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quels sont les quatre mécanismes de Nye pour prévenir les dommages dans le cyberespace ?",
+     "choix": [
+      "Punition, déni, enchevêtrement et normes",
+      "Attribution, riposte, sanctions et embargo",
+      "Cryptographie, isolement, redondance et assurance",
+      "Alliances, renseignement, droit et propagande"
+     ],
+     "bonne": 0,
+     "explication": "C'est la grille centrale de l'article.",
+     "extrait": "Preventing harm in cyberspace involves four complex mechanisms: threats of punishment, denial, entanglement, and norms.",
+     "ou": "introduction, 1er paragraphe",
+     "trad": "Prévenir les dommages dans le cyberespace passe par quatre mécanismes complexes : la menace de punition, le déni, l'enchevêtrement et les normes.",
+     "source_reponse": "Nye, International Security, 2017 (MIT Press)"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Nye, l'analogie avec la dissuasion nucléaire est la meilleure façon de penser le cyber.",
+     "vrai": false,
+     "explication": "Il la juge trompeuse : le cyber ressemble davantage à la criminalité.",
+     "extrait": "The analogy to nuclear deterrence is misleading, however, because many aspects of cyber behavior are more like other behaviors, such as crime",
+     "ou": "introduction, 2e paragraphe",
+     "trad": "L'analogie avec la dissuasion nucléaire est trompeuse, car bien des comportements cyber ressemblent à d'autres, comme le crime.",
+     "source_reponse": "Nye, International Security, 2017 (MIT Press)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels mécanismes ne sont pas fortement entravés par le problème de l'attribution ?",
+     "choix": [
+      "Le déni par la défense, l'enchevêtrement et les tabous normatifs",
+      "La seule punition",
+      "La punition et le déni",
+      "Aucun"
+     ],
+     "bonne": 0,
+     "explication": "On peut se défendre ou être interdépendant sans savoir qui attaque ; punir suppose de le savoir.",
+     "extrait": "three of the major means—denial by defense, entanglement, and normative taboos—are not strongly hindered by the attribution problem",
+     "ou": "introduction, 1er paragraphe",
+     "trad": "trois des principaux moyens, le déni par la défense, l'enchevêtrement et les tabous normatifs, ne sont pas fortement entravés par le problème de l'attribution",
+     "source_reponse": "Nye, International Security, 2017 (MIT Press)"
+    },
+    {
+     "type": "court",
+     "q": "Selon la définition de Nye, la dissuasion fait croire à l'adversaire que ses quoi dépasseront le bénéfice attendu ?",
+     "reponses": [
+      "couts",
+      "ses couts",
+      "les couts"
+     ],
+     "explication": "Dissuader, c'est jouer sur le calcul coûts-bénéfices de l'autre.",
+     "extrait": "Deterrence means dissuading someone from doing something by making them believe that the costs to them will exceed their expected benefit.",
+     "ou": "introduction",
+     "trad": "Dissuader, c'est détourner quelqu'un d'agir en lui faisant croire que ses coûts dépasseront le bénéfice qu'il en attend.",
+     "source_reponse": "Nye, International Security, 2017 (MIT Press)"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quels deux mécanismes reposait la théorie classique de la dissuasion ?",
+     "choix": [
+      "La menace crédible de punition et le déni des gains",
+      "Les normes et l'enchevêtrement",
+      "Le désarmement et le contrôle des armements",
+      "La propagande et la ruse"
+     ],
+     "bonne": 0,
+     "explication": "Nye élargit ce socle classique avec deux mécanismes nouveaux.",
+     "extrait": "Classical deterrence theory rested primarily on two main mechanisms: a credible threat of punishment for an action; and denial of gains from an action.",
+     "ou": "section « Four Means of Deterrence and Dissuasion »",
+     "trad": "La théorie classique de la dissuasion reposait surtout sur deux mécanismes : une menace crédible de punition et le déni des gains d'une action.",
+     "source_reponse": "Nye, International Security, 2017 (MIT Press)"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Nye, une attribution imparfaite empêche toute dissuasion par la punition.",
+     "vrai": false,
+     "explication": "L'attribution est une affaire de degré : même imparfaite, elle permet un peu de punition.",
+     "extrait": "imperfect attribution does not prevent some degree of cyber deterrence by punishment.",
+     "ou": "section « The Problem of Attribution »",
+     "trad": "une attribution imparfaite n'empêche pas un certain degré de dissuasion cyber par la punition.",
+     "source_reponse": "Nye, International Security, 2017 (MIT Press)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Dissuasion par enchevêtrement",
+     "alias": [
+      "enchevetrement",
+      "entanglement"
+     ],
+     "def": "Mécanisme par lequel l'interdépendance rend une attaque coûteuse pour l'attaquant lui-même.",
+     "exemple": "Un État qui détient des actifs dans le pays visé hésite à y paralyser les banques.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Joseph Nye",
+     "alias": [
+      "nye"
+     ],
+     "def": "Politiste américain de Harvard, théoricien du soft power et de l'interdépendance.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "International Security",
+     "alias": [
+      "international security"
+     ],
+     "def": "Revue universitaire de référence en études de sécurité, éditée par MIT Press.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Dissuasion par le déni",
+     "alias": [
+      "deni",
+      "deterrence by denial"
+     ],
+     "def": "Dissuasion qui rend l'attaque inefficace par la défense et la résilience plutôt que par la menace de représailles.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Tabou normatif",
+     "alias": [
+      "tabou",
+      "norme"
+     ],
+     "def": "Interdit partagé dont la violation coûte en réputation à celui qui l'enfreint.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Glenn Snyder",
+     "alias": [
+      "snyder"
+     ],
+     "def": "Théoricien américain de la dissuasion, auteur de la distinction entre dissuasion par punition et par déni.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Belfer Center",
+     "alias": [
+      "belfer"
+     ],
+     "def": "Centre de recherche en affaires internationales de la Harvard Kennedy School.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "Le droit, nouvelle arme de guerre économique : comment les États-Unis déstabilisent les entreprises européennes",
+   "auteur": "Ali Laïdi",
+   "annee": "2019",
+   "type": "Livre",
+   "url": "https://www.coleurope.eu/fr/le-droit-nouvelle-arme-de-guerre-economique",
+   "courant": "compet",
+   "nat": "jur",
+   "fiabilite": "A",
+   "credibilite": "2",
+   "qualif": "Livre publié chez Actes Sud par un chercheur et journaliste spécialiste de la guerre économique, lié à l'EGE. Je n'ai lu que la notice du Collège d'Europe qui en présente la thèse ; le quiz s'y limite et les cas détaillés sont à vérifier dans le livre.",
+   "recoupe": [
+    {
+     "source": "Critiques libres (compte rendu)",
+     "url": "https://www.critiqueslibres.com/i.php/vcrit/55994"
+    }
+   ],
+   "resume": "Laïdi montre qu'aux États-Unis le droit est devenu une arme économique, qui frappe les alliés autant que les ennemis. L'usage du dollar dans les échanges place de fait les entreprises sous juridiction américaine, et depuis 2001 Washington a voté des lois à portée mondiale. Siemens, BNP, Alstom, Technip ou la Société générale en ont payé le prix par des amendes considérables.",
+   "pourquoi": "La n°2 en est la suite : après les amendes pour corruption ou embargo, Washington étend son droit aux machines d'ASML et à leur maintenance. Dans une copie EGE, cite-le pour relier la loi sur les puces à une stratégie juridique américaine vieille de vingt ans.",
+   "quiz": [
+    {
+     "type": "vf",
+     "q": "Selon Laïdi, l'arme du droit américain ne frappe que les ennemis de Washington.",
+     "vrai": false,
+     "explication": "Elle frappe aussi ses amis, et d'abord les entreprises européennes.",
+     "extrait": "Une arme qui fait des ravages chez les ennemis, mais aussi chez les amis de Washington.",
+     "ou": "notice, 1er paragraphe",
+     "source_reponse": "Notice du livre, Collège d'Europe"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui place de facto les entreprises sous juridiction américaine ?",
+     "choix": [
+      "L'usage du dollar dans les transactions internationales",
+      "La cotation à la Bourse de Paris",
+      "L'adhésion de leur pays à l'OTAN",
+      "L'usage de logiciels européens"
+     ],
+     "bonne": 0,
+     "explication": "Le dollar sert de point de rattachement juridique.",
+     "extrait": "Car l'utilisation de l'incontournable billet vert dans les transactions internationales place de facto les entreprises sous juridiction américaine.",
+     "ou": "notice, 2e paragraphe",
+     "source_reponse": "Notice du livre, Collège d'Europe"
+    },
+    {
+     "type": "court",
+     "q": "Quelle date marque, selon Laïdi, le début de cette répression économique ?",
+     "reponses": [
+      "11 septembre 2001",
+      "2001",
+      "le 11 septembre 2001"
+     ],
+     "explication": "Les lois antiterroristes ont fourni l'outillage juridique.",
+     "extrait": "Le 11 septembre 2001 a marqué le début de cette répression économique",
+     "ou": "notice, 3e paragraphe",
+     "source_reponse": "Notice du livre, Collège d'Europe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle caractéristique des textes votés par Washington Laïdi souligne-t-il ?",
+     "choix": [
+      "Ils prétendent s'appliquer à l'ensemble de la planète",
+      "Ils ne visent que les entreprises américaines",
+      "Ils sont négociés avec l'Union européenne",
+      "Ils expirent au bout de cinq ans"
+     ],
+     "bonne": 0,
+     "explication": "C'est la définition même de l'extraterritorialité.",
+     "extrait": "Washington a voté des textes qui prétendent s'appliquer à l'ensemble de la planète",
+     "ou": "notice, 3e paragraphe",
+     "source_reponse": "Notice du livre, Collège d'Europe"
+    },
+    {
+     "type": "qcm",
+     "q": "Le livre est le fruit de combien d'années d'enquête ?",
+     "choix": [
+      "Deux ans",
+      "Six mois",
+      "Cinq ans",
+      "Dix ans"
+     ],
+     "bonne": 0,
+     "explication": "Un travail d'enquête, pas seulement de synthèse juridique.",
+     "extrait": "Ce livre, fruit de deux ans d'enquête, montre comment l'Amérique a ouvert un nouveau front dans la guerre économique",
+     "ou": "notice, dernier paragraphe",
+     "source_reponse": "Notice du livre, Collège d'Europe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Rattachement par la monnaie",
+     "alias": [
+      "arme du dollar",
+      "juridiction par le dollar"
+     ],
+     "def": "Usage d'une monnaie comme lien juridique qui permet à l'État émetteur de poursuivre des entreprises étrangères.",
+     "exemple": "Les amendes infligées à BNP Paribas pour des transactions en dollars avec des pays sous embargo.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Ali Laïdi",
+     "alias": [
+      "laidi"
+     ],
+     "def": "Chercheur et journaliste français, spécialiste de l'histoire et des pratiques de la guerre économique.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Guerre économique",
+     "alias": [
+      "guerre economique"
+     ],
+     "def": "Usage délibéré de moyens économiques, juridiques ou informationnels pour affaiblir un concurrent ou un État.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Juridiction américaine",
+     "alias": [
+      "juridiction"
+     ],
+     "def": "Compétence des tribunaux et autorités des États-Unis pour poursuivre et sanctionner.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Embargo",
+     "alias": [
+      "embargo"
+     ],
+     "def": "Interdiction de commercer avec un pays, ou dans un domaine, décidée par un État ou une organisation.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Alstom",
+     "alias": [
+      "alstom"
+     ],
+     "def": "Groupe industriel français dont la branche énergie a été vendue à General Electric après des poursuites américaines pour corruption.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Actes Sud",
+     "alias": [
+      "actes sud"
+     ],
+     "def": "Maison d'édition française basée à Arles, éditrice du livre.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "Supplying War: Logistics from Wallenstein to Patton (Ravitailler la guerre)",
+   "auteur": "Martin van Creveld",
+   "annee": "1977",
+   "type": "Livre",
+   "url": "https://www.cambridge.org/9780521297936",
+   "courant": "guerre",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "2",
+   "qualif": "Classique d'histoire militaire publié par Cambridge University Press en 1977 et réédité en 2004. Je n'ai lu que la présentation de l'éditeur ; le quiz s'y limite et la thèse détaillée est à vérifier dans le livre.",
+   "recoupe": [
+    {
+     "source": "WorldCat (notice bibliographique)",
+     "url": "https://search.worldcat.org/title/2896123"
+    }
+   ],
+   "resume": "Van Creveld relit l'histoire militaire moderne par la logistique plutôt que par la tactique et la stratégie. Il étudie les problèmes de mouvement, de ravitaillement, de transport et d'administration, de la guerre de Trente Ans à la Seconde Guerre mondiale. Ce changement d'angle éclaire d'un jour neuf les grandes opérations.",
+   "pourquoi": "Il éclaire la n°3 : frapper le pont de Kertch, c'est appliquer sa leçon, viser ce qui nourrit l'armée plutôt que l'armée elle-même. Dans une copie, mobilise-le pour montrer que la logistique est une cible stratégique, en guerre comme en guerre économique.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Sous quel angle van Creveld relit-il l'histoire militaire ?",
+     "choix": [
+      "La logistique plutôt que la tactique et la stratégie",
+      "La diplomatie plutôt que la guerre",
+      "Le renseignement plutôt que la logistique",
+      "L'armement nucléaire"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'originalité revendiquée du livre.",
+     "extrait": "Military history from the perspective of logistics, rather than tactics and strategy, that leads to a reinterpretation of modern military history",
+     "ou": "présentation de l'éditeur, points clés",
+     "trad": "L'histoire militaire vue par la logistique plutôt que par la tactique et la stratégie, ce qui conduit à réinterpréter l'histoire militaire moderne.",
+     "source_reponse": "Cambridge University Press, présentation du livre"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels problèmes le livre examine-t-il ?",
+     "choix": [
+      "Le mouvement et le ravitaillement, le transport et l'administration",
+      "Le moral des troupes et la propagande",
+      "Le financement des guerres par l'impôt",
+      "Les alliances diplomatiques"
+     ],
+     "bonne": 0,
+     "explication": "Ce sont les « boulons » de la guerre, que les récits de batailles oublient.",
+     "extrait": "He considers the formidable problems of movement and supply, transportation and administration",
+     "ou": "présentation de l'éditeur, 1er paragraphe",
+     "trad": "Il examine les redoutables problèmes de mouvement et de ravitaillement, de transport et d'administration.",
+     "source_reponse": "Cambridge University Press, présentation du livre"
+    },
+    {
+     "type": "court",
+     "q": "Quel type de sources van Creveld utilise-t-il largement, en plus des sources peu exploitées ?",
+     "reponses": [
+      "inedites",
+      "non publiees",
+      "sources inedites",
+      "unpublished"
+     ],
+     "explication": "Le livre repose sur des archives inédites, ce qui fait sa solidité.",
+     "extrait": "Drawing on a very wide range of unpublished and previously unexploited sources, Martin van Creveld examines the \"nuts and bolts\" of war.",
+     "ou": "présentation de l'éditeur, 1er paragraphe",
+     "trad": "S'appuyant sur un large éventail de sources inédites et jusque-là inexploitées, Martin van Creveld examine les « rouages » de la guerre.",
+     "source_reponse": "Cambridge University Press, présentation du livre"
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'éditeur, le livre éclaire d'un jour nouveau des opérations militaires importantes.",
+     "vrai": true,
+     "explication": "Le changement d'angle modifie l'explication des victoires et des défaites.",
+     "extrait": "Casts significant military operations throughout history in a new light",
+     "ou": "présentation de l'éditeur, points clés",
+     "trad": "Éclaire d'un jour nouveau des opérations militaires importantes à travers l'histoire.",
+     "source_reponse": "Cambridge University Press, présentation du livre"
+    },
+    {
+     "type": "qcm",
+     "q": "Que gagne un analyste à lire la frappe sur le pont de Kertch avec la grille de van Creveld ?",
+     "choix": [
+      "Il juge la frappe à ses effets sur le ravitaillement plutôt qu'à son effet symbolique",
+      "Il peut prédire la date de la fin de la guerre",
+      "Il établit qui a tiré",
+      "Il mesure le moral des soldats russes"
+     ],
+     "bonne": 0,
+     "explication": "La logistique déplace la question : non pas « qui a gagné la bataille ? » mais « qui peut encore approvisionner son armée ? ».",
+     "extrait": "By concentrating on logistics rather than on the more traditional tactics and strategy",
+     "ou": "présentation de l'éditeur, 2e paragraphe",
+     "trad": "En se concentrant sur la logistique plutôt que sur la tactique et la stratégie, plus traditionnelles.",
+     "source_reponse": "Cambridge University Press, présentation du livre"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Primat de la logistique",
+     "alias": [
+      "logistique",
+      "ravitaillement"
+     ],
+     "def": "Idée selon laquelle les capacités de transport et d'approvisionnement fixent les limites de ce qu'une stratégie peut accomplir.",
+     "exemple": "Une armée en Crimée dépend du pont et des ferries de Kertch.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Martin van Creveld",
+     "alias": [
+      "van creveld",
+      "creveld"
+     ],
+     "def": "Historien militaire israélien d'origine néerlandaise, auteur de travaux classiques sur la logistique et la guerre.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Logistique",
+     "alias": [
+      "logistique"
+     ],
+     "def": "Art de déplacer, ravitailler et entretenir les forces.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Wallenstein",
+     "alias": [
+      "wallenstein"
+     ],
+     "def": "Chef de guerre impérial de la guerre de Trente Ans, célèbre pour son système de financement et de ravitaillement des armées.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Patton",
+     "alias": [
+      "patton"
+     ],
+     "def": "Général américain de la Seconde Guerre mondiale, dont l'avance en 1944 fut freinée par le manque de carburant.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Cambridge University Press",
+     "alias": [
+      "cup",
+      "cambridge"
+     ],
+     "def": "Maison d'édition universitaire britannique, éditrice du livre.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Ravitaillement",
+     "alias": [
+      "ravitaillement",
+      "supply"
+     ],
+     "def": "Acheminement continu des vivres, du carburant et des munitions vers les forces.",
+     "theme": "arme"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "Fin déc.",
+   "evenement": "Signature possible par Donald Trump du paquet de contrôle des puces voté par le Congrès",
+   "pourquoi": "Un veto serait coûteux après deux votes unanimes ; la signature ouvrirait la pression sur ASML et les alliés.",
+   "url": "https://gvwire.com/2026/12/21/house-approves-chips-export-control-legislation-sends-it-to-trump/"
+  },
+  {
+   "date": "24-26 déc.",
+   "evenement": "Première trêve des fêtes entre la Russie et l'Ukraine",
+   "pourquoi": "Elle arrive juste après les frappes sur le pont de Kertch : test de la médiation américaine.",
+   "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+  },
+  {
+   "date": "29 déc.",
+   "evenement": "Entrée en vigueur des contrôles chinois à l'exportation sur les robots à pattes",
+   "pourquoi": "Pékin étend son propre arsenal de contrôle au moment où Washington durcit le sien.",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+  }
+ ]
+}
