@@ -1,0 +1,1193 @@
+{
+ "date": "2026-12-23",
+ "edito": "Le fil du jour, c'est la souveraineté prise en étau : l'Europe découvre qu'une loi votée à Washington peut faire de ses industriels les auxiliaires d'une politique étrangère qui n'est pas la sienne, et que Pékin peut l'en punir. Au Liban, c'est l'inverse : un État qui n'a pas le monopole de la force voit partir la mission qui le suppléait. Retiens que la souveraineté se mesure aux outils qu'on peut mettre sur la table, pas aux mots qu'on emploie.",
+ "lectures": [
+  {
+   "titre": "Puces : Bruxelles « regrette » la loi MATCH et mise sur la fenêtre avant son entrée en vigueur",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
+   "date_evt": "2026-12-22",
+   "date_pub": "22 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média européen de référence qui rapporte un message public d'Ursula von der Leyen sur X et une déclaration officielle de l'UE : la position elle-même est un fait vérifiable. L'idée que la mesure expose à des représailles chinoises est une interprétation du journaliste, que confirment toutefois les déclarations de Pékin le même jour.",
+   "recoupe": [
+    {
+     "source": "NL Times (réaction néerlandaise et ASML)",
+     "url": "https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml"
+    },
+    {
+     "source": "Yahoo Finance (réaction de von der Leyen, recul d'ASML)",
+     "url": "https://finance.yahoo.com/technology/articles/von-der-leyen-pushes-back-112555479.html"
+    }
+   ],
+   "resume": "Le 22 décembre, Ursula von der Leyen a déclaré que l'UE « regrette » l'adoption par le Congrès de la loi MATCH, qui imposerait des contrôles à l'exportation à portée extraterritoriale sur les puces et leurs équipements, et appelle Washington à se raviser avant son entrée en vigueur. L'enjeu : l'Europe conteste pour la première fois au plus haut niveau un texte qui ferait de ses champions industriels, ASML en tête, des relais forcés de la politique américaine envers la Chine.",
+   "pourquoi": "Je la mets à la une parce que c'est la première réponse officielle de la Commission au texte voté hier : le rapport de force transatlantique sur la technologie passe du lobbying discret à la contestation publique. C'est l'événement qui engage le plus l'Europe ce matin.",
+   "regard": "Regarde le choix des mots : « regretter » n'est pas « riposter ». Bruxelles ne brandit ni son instrument anti-coercition ni son règlement de blocage ; elle parle de « fenêtre d'opportunité », donc elle négocie déjà les exemptions. La vraie question est de savoir si l'UE a un levier à mettre sur la table, ou seulement des arguments.",
+   "france": "La France n'a pas d'ASML, mais ses acteurs de la filière (STMicroelectronics, Soitec, le CEA-Leti) dépendent des mêmes équipements et des mêmes chaînes de maintenance : une extraterritorialité qui s'étend aux services touche tout l'écosystème européen. Pour l'État, c'est un test de la doctrine de souveraineté économique défendue depuis le rapport Gauvain.",
+   "acteurs": [
+    {
+     "acteur": "Commission européenne (von der Leyen)",
+     "veut": "Obtenir des exemptions ou un accord négocié avant l'entrée en vigueur, sans ouvrir une guerre commerciale avec Washington."
+    },
+    {
+     "acteur": "Congrès américain",
+     "veut": "Contraindre les alliés à s'aligner sur les restrictions américaines vis-à-vis de la Chine."
+    },
+    {
+     "acteur": "Donald Trump",
+     "veut": "Garder la main : il a exprimé des réserves et peut utiliser le texte comme monnaie d'échange avec Pékin."
+    },
+    {
+     "acteur": "Pays-Bas et ASML",
+     "veut": "Préserver le marché chinois et l'activité de maintenance, en faisant porter le combat par Bruxelles."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel verbe Ursula von der Leyen emploie-t-elle pour exprimer la position de l'UE sur l'adoption de la loi MATCH ?",
+     "choix": [
+      "Regretter",
+      "Condamner",
+      "Sanctionner",
+      "Approuver sous conditions"
+     ],
+     "bonne": 0,
+     "explication": "Le terme choisi est diplomatique : il marque un désaccord sans annoncer de riposte.",
+     "extrait": "We regret the adoption by the US Congress of the MATCH Act, which would introduce extraterritorial export control measures.",
+     "ou": "2e paragraphe",
+     "trad": "Nous regrettons l'adoption par le Congrès américain de la loi MATCH, qui introduirait des mesures de contrôle des exportations à portée extraterritoriale."
+    },
+    {
+     "type": "vf",
+     "q": "Pour von der Leyen, la loi étant votée, il n'y a plus de marge de discussion entre l'UE et les États-Unis.",
+     "vrai": false,
+     "explication": "Elle souligne au contraire qu'une fenêtre existe avant l'entrée en vigueur pour trouver un terrain d'entente.",
+     "extrait": "Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground.",
+     "ou": "3e paragraphe",
+     "trad": "Avant l'entrée en vigueur de la loi, il existe une fenêtre d'opportunité pour que l'UE et les États-Unis trouvent un terrain d'entente."
+    },
+    {
+     "type": "qcm",
+     "q": "Selon la déclaration officielle de l'UE, à quoi les contrôles extraterritoriaux vont-ils à l'encontre ?",
+     "choix": [
+      "Au partenariat transatlantique en matière de commerce, de sécurité et d'objectifs communs",
+      "Aux règles de concurrence du marché intérieur",
+      "Au traité de non-prolifération nucléaire",
+      "Aux accords de Paris sur le climat"
+     ],
+     "bonne": 0,
+     "explication": "L'UE place l'argument sur le terrain de l'alliance : on ne contraint pas un partenaire.",
+     "extrait": "run counter to the strong transatlantic partnership in trade, security and shared policy goals",
+     "ou": "4e paragraphe",
+     "trad": "vont à l'encontre du solide partenariat transatlantique en matière de commerce, de sécurité et d'objectifs politiques communs"
+    },
+    {
+     "type": "vf",
+     "q": "Donald Trump a exprimé des réserves sur la volonté des parlementaires de restreindre les exportations de puces.",
+     "vrai": true,
+     "explication": "C'est ce qui rend l'issue incertaine : le texte attend sa signature ou son veto.",
+     "extrait": "although the Republican has expressed reservations about the lawmakers' push to restrict chip exports.",
+     "ou": "7e paragraphe",
+     "trad": "bien que le républicain ait exprimé des réserves sur la volonté des parlementaires de restreindre les exportations de puces."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel risque l'article associe-t-il à l'adoption de cette loi ?",
+     "choix": [
+      "Des représailles de la Chine, dans la course à la suprématie en IA",
+      "Une sortie des Pays-Bas de l'OTAN",
+      "Une hausse des droits de douane européens sur l'acier américain",
+      "Une pénurie immédiate de puces en Europe"
+     ],
+     "bonne": 0,
+     "explication": "La mesure vise la Chine, qui menace de riposter ; l'Europe se retrouve entre les deux.",
+     "extrait": "The critical move risks retaliation from China as the two economic powers compete for AI supremacy.",
+     "ou": "6e paragraphe",
+     "trad": "Cette mesure cruciale risque de provoquer des représailles de la Chine, alors que les deux puissances économiques se disputent la suprématie dans l'IA."
+    },
+    {
+     "type": "vf",
+     "q": "Les marchés boursiers ont fortement chuté lundi après le vote du Congrès.",
+     "vrai": false,
+     "explication": "Les indices n'ont guère perdu d'élan : le choc est concentré sur certaines valeurs, comme ASML, pas sur l'ensemble du marché.",
+     "extrait": "stock markets did not lose much momentum on Monday at the start of a holiday-shortened week",
+     "ou": "8e paragraphe",
+     "trad": "les marchés boursiers n'ont pas perdu beaucoup d'élan lundi, au début d'une semaine raccourcie par les fêtes"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Fenêtre de pré-entrée en vigueur",
+     "alias": [
+      "fenetre d'opportunite"
+     ],
+     "def": "Délai entre l'adoption d'une norme étrangère contraignante et son application, pendant lequel un État ou une organisation négocie aménagements et exemptions plutôt que de riposter.",
+     "exemple": "L'UE invoque la période avant l'entrée en vigueur de la loi MATCH pour obtenir un terrain d'entente.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Loi MATCH",
+     "alias": [
+      "match act",
+      "match"
+     ],
+     "def": "Texte voté par le Congrès américain en décembre 2026 qui durcit les contrôles à l'exportation sur les puces d'IA et leurs équipements, avec une portée extraterritoriale visant les alliés.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Extraterritorialité",
+     "alias": [
+      "extraterritorial",
+      "extraterritoriale"
+     ],
+     "def": "Application d'une loi nationale à des personnes, entreprises ou opérations situées hors du territoire de l'État qui l'édicte.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Contrôle des exportations",
+     "alias": [
+      "export controls",
+      "controle export"
+     ],
+     "def": "Régime qui soumet à autorisation l'exportation de biens, logiciels ou technologies sensibles, souvent à double usage.",
+     "theme": "norm"
+    },
+    {
+     "terme": "ASML",
+     "alias": [
+      "asml"
+     ],
+     "def": "Entreprise néerlandaise, seul fabricant mondial de machines de lithographie EUV, indispensables aux puces les plus avancées.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Ursula von der Leyen",
+     "alias": [
+      "von der leyen",
+      "vdl"
+     ],
+     "def": "Présidente de la Commission européenne depuis 2019.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Prolifération technologique",
+     "alias": [
+      "proliferation"
+     ],
+     "def": "Diffusion non souhaitée de technologies sensibles vers des acteurs susceptibles d'en faire un usage militaire ou hostile.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Sécurité économique",
+     "alias": [
+      "securite economique",
+      "economic security"
+     ],
+     "def": "Doctrine européenne (stratégie de 2023) visant à réduire les dépendances et à protéger les technologies critiques, sans rompre l'ouverture commerciale.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Partenariat transatlantique",
+     "alias": [
+      "transatlantique"
+     ],
+     "def": "Ensemble des relations économiques, politiques et de sécurité entre l'Europe et l'Amérique du Nord.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Pékin menace de « contre-mesures » contre la loi MATCH, mais pourrait attendre l'expiration de la trêve du 10 janvier",
+   "source": "The Star (d'après The Straits Times / ANN)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
+   "date_evt": "2026-12-22",
+   "date_pub": "22 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "eco",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article du Straits Times, quotidien de référence en Asie, qui cite la déclaration du ministère chinois du Commerce et l'interprète à l'aide d'analystes nommés. La menace est un fait confirmé par d'autres médias ; les scénarios de riposte (équipements étrangers, terres rares) sont des hypothèses d'experts.",
+   "recoupe": [
+    {
+     "source": "The Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/"
+    },
+    {
+     "source": "Hong Kong Free Press (AFP)",
+     "url": "https://hongkongfp.com/2026/12/23/china-threatens-countermeasures-over-us-chip-restrictions"
+    }
+   ],
+   "resume": "Le 22 décembre, le ministère chinois du Commerce a accusé Washington de placer son droit interne au-dessus des règles du commerce international et promis des contre-mesures contre la loi MATCH. Les analystes cités jugent que Pékin pourrait temporiser jusqu'à l'expiration de la trêve commerciale du 10 janvier, et envisagent une riposte par l'extension de ses propres contrôles aux équipements étrangers ou par les terres rares.",
+   "pourquoi": "C'est l'autre moitié de la une : la loi MATCH met l'Europe entre deux contre-mesures. Il faut lire la réponse chinoise pour comprendre que la menace vise aussi, par ricochet, les fournisseurs européens comme ASML.",
+   "regard": "L'option la plus intéressante n'est pas la plus bruyante : étendre la juridiction chinoise aux équipements fabriqués à l'étranger, c'est copier l'arme américaine de la règle du produit direct étranger. Note aussi que la règle des 0,1 % sur les terres rares est suspendue, pas abrogée : un outil rangé reste un outil.",
+   "france": "Si Pékin réplique par les terres rares, l'industrie française (aéronautique, défense, aimants pour l'automobile, Safran, Thales, Renault) est exposée en première ligne, faute d'alternative européenne à grande échelle. L'impact est indirect mais réel : la France subirait une riposte à une loi qu'elle n'a pas votée.",
+   "acteurs": [
+    {
+     "acteur": "Ministère chinois du Commerce (MOFCOM)",
+     "veut": "Dissuader l'application de la loi et préserver l'accès de la Chine aux équipements de fabrication de puces."
+    },
+    {
+     "acteur": "Congrès américain",
+     "veut": "Fermer les failles par lesquelles des puces avancées ont atteint la Chine."
+    },
+    {
+     "acteur": "Analystes chinois (Wang Zichen, Guo Shan)",
+     "veut": "Signaler que la riposte sera calibrée et choisira son moment, pour peser sur les négociations."
+    },
+    {
+     "acteur": "ASML",
+     "veut": "Protéger un marché chinois estimé à environ un cinquième de ses ventes de 2026."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "De quoi la Chine accuse-t-elle les États-Unis ?",
+     "choix": [
+      "De placer leur droit interne au-dessus des règles du commerce international",
+      "De subventionner illégalement leurs fabricants de puces",
+      "D'avoir violé l'espace aérien chinois",
+      "De manipuler le cours du dollar"
+     ],
+     "bonne": 0,
+     "explication": "Pékin reprend l'argument de la souveraineté juridique contre l'extraterritorialité, comme Bruxelles mais sur un ton plus dur.",
+     "extrait": "China has accused the United States of placing its domestic law above international economic and trade rules",
+     "ou": "1er paragraphe",
+     "trad": "La Chine a accusé les États-Unis de placer leur droit interne au-dessus des règles économiques et commerciales internationales"
+    },
+    {
+     "type": "court",
+     "q": "À quelle date expire la trêve commerciale sino-américaine mentionnée dans l'article ?",
+     "reponses": [
+      "10 janvier",
+      "10 janv",
+      "le 10 janvier",
+      "jan 10"
+     ],
+     "explication": "Cette échéance donne à Pékin un calendrier pour calibrer sa riposte.",
+     "extrait": "could add pressure on an already fragile US-China trade truce, set to expire on Jan 10.",
+     "ou": "4e paragraphe",
+     "trad": "pourrait accroître la pression sur une trêve commerciale sino-américaine déjà fragile, qui doit expirer le 10 janvier."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle option de riposte, peu discutée, Wang Zichen met-il en avant ?",
+     "choix": [
+      "Étendre la juridiction chinoise de contrôle des exportations aux équipements de fabrication de semi-conducteurs produits à l'étranger",
+      "Interdire les exportations de soja américain",
+      "Vendre massivement des bons du Trésor américain",
+      "Fermer l'espace aérien chinois aux compagnies américaines"
+     ],
+     "bonne": 0,
+     "explication": "Ce serait une version chinoise de l'extraterritorialité américaine, qui viserait directement des fournisseurs comme ASML.",
+     "extrait": "the extension of Beijing's export control jurisdiction over foreign-made semiconductor manufacturing equipment",
+     "ou": "10e paragraphe",
+     "trad": "l'extension de la juridiction de Pékin en matière de contrôle des exportations aux équipements de fabrication de semi-conducteurs produits à l'étranger"
+    },
+    {
+     "type": "court",
+     "q": "Quelle part de ses ventes de 2026 ASML devrait-il réaliser en Chine, selon l'article ?",
+     "reponses": [
+      "20%",
+      "20 %",
+      "20",
+      "environ 20%",
+      "un cinquieme"
+     ],
+     "explication": "Cette exposition explique pourquoi les Pays-Bas et l'UE se battent sur ce texte.",
+     "extrait": "China is expected to account for about 20% of its total sales in 2026",
+     "ou": "13e paragraphe",
+     "trad": "La Chine devrait représenter environ 20 % de ses ventes totales en 2026"
+    },
+    {
+     "type": "vf",
+     "q": "La règle chinoise visant les produits contenant 0,1 % de terres rares d'origine chinoise est aujourd'hui pleinement appliquée.",
+     "vrai": false,
+     "explication": "Son application est suspendue jusqu'au 10 janvier, mais le cadre juridique reste en place.",
+     "extrait": "Although the implementation is currently suspended until Jan 10, the underlying legal framework remains in place,",
+     "ou": "12e paragraphe",
+     "trad": "Bien que son application soit actuellement suspendue jusqu'au 10 janvier, le cadre juridique sous-jacent reste en place,"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Pékin pourrait-il ne pas riposter tout de suite, selon Guo Shan ?",
+     "choix": [
+      "Parce que la loi laisse à l'UE une marge pour plaider des exemptions",
+      "Parce que la Chine n'achète plus de machines étrangères",
+      "Parce que Trump a déjà opposé son veto",
+      "Parce que l'OMC a été saisie"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : si l'Europe obtient des exemptions, la riposte chinoise pourrait se concentrer sur les États-Unis et ménager les Européens.",
+     "extrait": "Beijing may also have more flexibility in timing as the law leaves some room for the EU to argue for exemptions",
+     "ou": "17e paragraphe",
+     "trad": "Pékin pourrait aussi disposer de plus de souplesse dans le calendrier, car la loi laisse à l'UE une certaine marge pour plaider des exemptions"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Riposte différée",
+     "alias": [
+      "temporisation",
+      "riposte calibree"
+     ],
+     "def": "Stratégie qui consiste à annoncer des contre-mesures sans les appliquer, pour garder un levier de négociation et choisir le moment de frapper.",
+     "exemple": "Pékin menace la loi MATCH mais pourrait attendre l'échéance de la trêve du 10 janvier.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "MOFCOM",
+     "alias": [
+      "mofcom",
+      "ministere chinois du commerce"
+     ],
+     "def": "Ministère du Commerce de la République populaire de Chine, qui gère notamment la liste de contrôle des exportations.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Contre-mesures",
+     "alias": [
+      "contre-mesure",
+      "countermeasures"
+     ],
+     "def": "Mesures de rétorsion prises par un État en réponse à un acte qu'il juge illicite ou hostile.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Trêve commerciale sino-américaine",
+     "alias": [
+      "treve commerciale",
+      "treve"
+     ],
+     "def": "Accord temporaire de suspension de mesures tarifaires et de contrôles entre Pékin et Washington, qui expire le 10 janvier.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Terres rares",
+     "alias": [
+      "terres rares",
+      "rare earths"
+     ],
+     "def": "Groupe de 17 métaux utilisés dans les aimants, l'électronique et l'armement, dont la Chine domine le raffinage.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Règle de minimis",
+     "alias": [
+      "de minimis",
+      "0,1%"
+     ],
+     "def": "Seuil de contenu d'origine nationale à partir duquel un produit fabriqué à l'étranger tombe sous le contrôle d'un État.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Hégémonie unilatérale",
+     "alias": [
+      "unilateral hegemony"
+     ],
+     "def": "Expression de la diplomatie chinoise pour dénoncer l'usage par Washington de sa puissance hors de tout cadre multilatéral.",
+     "theme": "info"
+    },
+    {
+     "terme": "Nvidia",
+     "alias": [
+      "nvidia"
+     ],
+     "def": "Entreprise américaine qui domine le marché des puces d'IA ; des puces avancées seraient parvenues en Chine malgré les restrictions.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Liban : Macron fait ses adieux et plaide pour une mission multinationale après le départ de la FINUL",
+   "source": "La Libre Belgique (dépêche AFP)",
+   "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-2LM375AKFNAR7IX744Q4XOVI2Q/",
+   "date_evt": "2026-12-22",
+   "date_pub": "22 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en français",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche AFP reprise intégralement : faits de la visite (rencontres, déclarations, calendrier de la FINUL) rapportés par des journalistes présents. Le jugement selon lequel Macron n'a pas toujours concrétisé ses ambitions est une appréciation de l'agence, pas un fait.",
+   "recoupe": [
+    {
+     "source": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa"
+    },
+    {
+     "source": "Euronews (annonce de la visite)",
+     "url": "https://fr.euronews.com/2026/12/21/liban-emmanuel-macron-en-visite-pour-defendre-la-stabilite-du-pays-et-maintenir-lengagemen"
+    }
+   ],
+   "resume": "Le 22 décembre, Emmanuel Macron a achevé au Liban sa quatrième visite officielle, la dernière de son mandat, en soutenant le président Joseph Aoun et une « nouvelle mission multinationale » pour épauler l'armée libanaise. L'enjeu : la FINUL, déployée depuis 1978, entame son retrait le 31 décembre, et la France tente d'éviter un vide sécuritaire alors qu'Israël occupe une partie du Sud et que le Hezbollah refuse de désarmer.",
+   "pourquoi": "C'est l'événement français du jour : la France perd avec la FINUL l'un de ses derniers instruments de présence militaire au Levant, et son président en fin de mandat tente d'en préparer la suite.",
+   "regard": "Le mot important est « multinationale » : sans mandat de l'ONU, qui finance, qui commande, et qui accepte d'exposer ses soldats ? L'article le dit en creux, les partenaires et l'argent restent à trouver. Méfie-toi des visites d'adieu : elles disent la volonté, rarement les moyens.",
+   "france": "Des militaires français servent encore dans la FINUL ; son retrait réduit la capacité d'influence de Paris au Liban, terrain historique de sa diplomatie au Moyen-Orient. Une mission de relais permettrait à la France de garder un rôle, mais l'engagerait financièrement et militairement après le départ de Macron.",
+   "acteurs": [
+    {
+     "acteur": "Emmanuel Macron",
+     "veut": "Laisser un héritage au Liban et maintenir l'influence française après la FINUL."
+    },
+    {
+     "acteur": "Joseph Aoun",
+     "veut": "Obtenir un soutien international à l'armée libanaise pour asseoir la souveraineté de l'État face au Hezbollah."
+    },
+    {
+     "acteur": "Israël",
+     "veut": "Conditionner son retrait du Sud au désarmement du Hezbollah."
+    },
+    {
+     "acteur": "Hezbollah",
+     "veut": "Conserver ses armes, et donc son statut de force autonome face à l'État."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "De quel déplacement officiel de Macron au Liban s'agissait-il (en nombre) ?",
+     "reponses": [
+      "quatrieme",
+      "4e",
+      "4",
+      "le quatrieme"
+     ],
+     "explication": "Macron s'est beaucoup investi au Liban, notamment après l'explosion du port en 2020.",
+     "extrait": "Il s'agissait du quatrième déplacement officiel du président français dans ce pays",
+     "ou": "2e paragraphe"
+    },
+    {
+     "type": "court",
+     "q": "Depuis quelle année les Casques bleus de la FINUL sont-ils déployés au Liban ?",
+     "reponses": [
+      "1978",
+      "en 1978"
+     ],
+     "explication": "La FINUL est l'une des plus anciennes missions de l'ONU.",
+     "extrait": "déployés depuis 1978 pour faire tampon avec Israël",
+     "ou": "13e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "À partir de quand la FINUL doit-elle entamer son retrait progressif ?",
+     "choix": [
+      "Le 31 décembre",
+      "Le 1er mars",
+      "Le 14 juillet",
+      "Au printemps, au départ de Macron"
+     ],
+     "bonne": 0,
+     "explication": "Le calendrier, soutenu par Israël et les États-Unis, commence dans quelques jours.",
+     "extrait": "doivent entamer un retrait progressif dès le 31 décembre",
+     "ou": "13e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel rôle la France a-t-elle joué au Conseil de sécurité sur la FINUL ?",
+     "choix": [
+      "Elle s'est battue pour prolonger certaines de ses missions en 2027",
+      "Elle a demandé son retrait immédiat",
+      "Elle s'est abstenue",
+      "Elle a proposé de la remplacer par une force de l'OTAN"
+     ],
+     "bonne": 0,
+     "explication": "Paris a obtenu un maintien partiel, approuvé la semaine précédente.",
+     "extrait": "La France s'est battue pour une prolongation de certaines de ses missions en 2027",
+     "ou": "14e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "À quelle condition Israël lie-t-il son retrait de zones du sud du Liban ?",
+     "choix": [
+      "Au désarmement du Hezbollah",
+      "À une indemnisation par l'ONU",
+      "À l'élection d'un nouveau président libanais",
+      "À la reconnaissance d'Israël par le Liban"
+     ],
+     "bonne": 0,
+     "explication": "C'est le nœud du dossier : sans désarmement, pas de retrait, et sans retrait, le Hezbollah justifie ses armes.",
+     "extrait": "Israël conditionne au désarmement du mouvement pro-iranien son retrait de zones du sud du Liban.",
+     "ou": "24e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la question du désarmement du Hezbollah est-elle devenue plus pressante en 2026 ?",
+     "choix": [
+      "Parce que le Hezbollah a entraîné le Liban dans la guerre régionale en mars",
+      "Parce que l'ONU lui a confié la sécurité du Sud",
+      "Parce qu'il a rejoint le gouvernement Salam",
+      "Parce que l'Iran a cessé de le soutenir"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : en ouvrant un front contre Israël, le Hezbollah a provoqué frappes et offensive terrestre, et rendu son armement incompatible avec la souveraineté de l'État.",
+     "extrait": "Le Hezbollah avait entraîné le Liban dans la guerre régionale en mars",
+     "ou": "23e paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Relève post-mission",
+     "alias": [
+      "mission de relais",
+      "apres finul"
+     ],
+     "def": "Dispositif de sécurité destiné à prendre la suite d'une opération de maintien de la paix qui se retire, pour éviter qu'un vide sécuritaire profite aux acteurs armés non étatiques.",
+     "exemple": "La « nouvelle mission multinationale » soutenue par Paris pour appuyer l'armée libanaise après la FINUL.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "FINUL",
+     "alias": [
+      "finul",
+      "unifil"
+     ],
+     "def": "Force intérimaire des Nations unies au Liban, déployée depuis 1978 au sud du pays, à laquelle la France contribue.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Hezbollah",
+     "alias": [
+      "hezbollah"
+     ],
+     "def": "Mouvement chiite libanais politique et armé, soutenu par l'Iran.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Joseph Aoun",
+     "alias": [
+      "aoun"
+     ],
+     "def": "Président de la République libanaise, ancien commandant en chef de l'armée.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Nabih Berri",
+     "alias": [
+      "berri"
+     ],
+     "def": "Président du Parlement libanais, chef du mouvement chiite Amal.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Nawaf Salam",
+     "alias": [
+      "salam"
+     ],
+     "def": "Premier ministre du Liban, ancien président de la Cour internationale de justice.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Casques bleus",
+     "alias": [
+      "casques bleus",
+      "peacekeepers"
+     ],
+     "def": "Militaires mis à disposition de l'ONU par des États pour des opérations de maintien de la paix.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Vide sécuritaire",
+     "alias": [
+      "vide securitaire"
+     ],
+     "def": "Situation où le départ d'une force laisse un territoire sans acteur capable d'y assurer la sécurité.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Explosion du port de Beyrouth",
+     "alias": [
+      "port de beyrouth",
+      "4 aout 2020"
+     ],
+     "def": "Explosion d'un stock de nitrate d'ammonium le 4 août 2020, qui a fait plus de 200 morts et dont l'enquête judiciaire a longtemps été bloquée.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Iran : troisième arrêt national en un mois pour économiser le gaz, le blocus fait sentir ses effets",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak",
+   "date_evt": "2026-12-22",
+   "date_pub": "22 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "eco",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Reportage d'Al Jazeera depuis Téhéran, qui s'appuie sur des déclarations officielles (gouvernement, ministre du Pétrole, Parlement) et des témoignages anonymes. Les faits (fermeture, coupures) sont confirmés par d'autres médias ; Al Jazeera, financée par le Qatar, garde un accès à Téhéran qui oriente parfois le choix des sources.",
+   "recoupe": [
+    {
+     "source": "South China Morning Post",
+     "url": "https://scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
+    },
+    {
+     "source": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/iran-again-closes-schools-offices-to-conserve-power-amid-shortages/"
+    }
+   ],
+   "resume": "Le 22 décembre, l'Iran a fermé écoles, administrations et Bourse pour la troisième fois en un mois afin d'économiser le gaz naturel nécessaire au chauffage, à l'industrie et à l'électricité, tandis que des coupures de deux heures frappent les villes. L'enjeu : deuxième réserve de gaz du monde, l'Iran ne parvient plus à se chauffer, signe que les dégâts de la guerre et le blocus maritime américain atteignent le cœur de son économie.",
+   "pourquoi": "Je la retiens parce qu'elle mesure l'efficacité de la pression sur l'Iran mieux que n'importe quel discours : un pays gazier qui ferme son administration faute de gaz, c'est une vulnérabilité structurelle mise à nu.",
+   "regard": "Le paradoxe est la leçon : abondance de ressources n'est pas sécurité énergétique. Ce qui compte, ce sont les infrastructures, l'investissement et les prix. Observe aussi la bataille du récit : Washington accuse la gestion du régime, Téhéran la guerre ; les deux disent une partie du vrai.",
+   "france": "Impact indirect pour la France : une crise intérieure iranienne peut pousser Téhéran à durcir sa pression à Ormuz, par où transite une part du GNL qatari que TotalEnergies commercialise. À noter aussi : la France figure parmi les fournisseurs de vaccins antigrippe importés par l'Iran.",
+   "acteurs": [
+    {
+     "acteur": "Gouvernement iranien",
+     "veut": "Préserver le chauffage des ménages et éviter que la pénurie ne se transforme en contestation sociale."
+    },
+    {
+     "acteur": "Hamid Bovard, ministre du Pétrole",
+     "veut": "Faire accepter des baisses de consommation le temps de réparer les capacités endommagées."
+    },
+    {
+     "acteur": "États-Unis (Scott Bessent)",
+     "veut": "Attribuer la crise à la mauvaise gestion du régime pour en saper la légitimité intérieure."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "energie"
+   ],
+   "atlas": {
+    "dimension": 4,
+    "texte": "La crise gazière de l'hiver 2026 révèle la principale fragilité de la puissance énergétique iranienne : détenteur de l'une des plus grandes réserves de gaz au monde, le pays ne parvient plus à couvrir sa propre demande. Les capacités endommagées pendant la guerre déclenchée fin février, combinées au blocus maritime américain et aux sanctions, ont contraint le gouvernement à décréter en décembre trois fermetures nationales en un mois (écoles, administrations, Bourse) pour réserver le gaz au chauffage, à l'industrie et à la production électrique, tandis que des coupures de courant de deux heures touchent les grandes villes. Le recours à des combustibles plus polluants dans les centrales aggrave en outre la pollution urbaine. Cette dépendance d'un réseau sous-investi à une consommation intérieure très subventionnée fait de l'énergie un levier de pression extérieure autant qu'un risque de contestation sociale.",
+    "sources": "Al Jazeera, 22 décembre 2026 ; South China Morning Post, décembre 2026 ; The Times of Israel, décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien d'arrêts nationaux le gouvernement iranien a-t-il décrétés en un mois, celui du 22 décembre compris ?",
+     "reponses": [
+      "trois",
+      "3",
+      "3e",
+      "troisieme"
+     ],
+     "explication": "La répétition montre que la pénurie n'est pas ponctuelle mais structurelle.",
+     "extrait": "The government confirmed its third national shutdown in a month for Tuesday",
+     "ou": "2e paragraphe",
+     "trad": "Le gouvernement a confirmé mardi son troisième arrêt national en un mois"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est l'objectif de cette fermeture ?",
+     "choix": [
+      "Économiser le gaz naturel nécessaire au chauffage, à l'industrie et à l'électricité",
+      "Empêcher des manifestations",
+      "Organiser des élections",
+      "Lutter uniquement contre la pollution de l'air"
+     ],
+     "bonne": 0,
+     "explication": "La grippe et la pollution sont des facteurs aggravants, mais la cause première est la pénurie de gaz.",
+     "extrait": "to conserve natural gas needed to heat homes, power industries, and generate electricity",
+     "ou": "2e paragraphe",
+     "trad": "pour économiser le gaz naturel nécessaire au chauffage des logements, à l'industrie et à la production d'électricité"
+    },
+    {
+     "type": "vf",
+     "q": "Les écoles sont passées à l'enseignement en ligne pendant la fermeture.",
+     "vrai": false,
+     "explication": "Elles ont été totalement fermées, contrairement à certaines fermetures partielles précédentes.",
+     "extrait": "Schools were fully closed and not taken online like some previous partial closures.",
+     "ou": "3e paragraphe",
+     "trad": "Les écoles ont été entièrement fermées, sans passage en ligne comme lors de certaines fermetures partielles précédentes."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de temps durent les coupures d'électricité qui frappent les villes iraniennes depuis plusieurs semaines ?",
+     "choix": [
+      "Deux heures",
+      "Dix minutes",
+      "Une journée entière",
+      "Une semaine"
+     ],
+     "bonne": 0,
+     "explication": "Des délestages tournants, comme l'été précédent.",
+     "extrait": "Two-hour electricity blackouts have been hitting cities across the country over recent weeks",
+     "ou": "6e paragraphe",
+     "trad": "Des coupures d'électricité de deux heures frappent les villes du pays depuis plusieurs semaines"
+    },
+    {
+     "type": "qcm",
+     "q": "Dans quel contexte extérieur le ministre du Pétrole tente-t-il de rétablir les capacités énergétiques ?",
+     "choix": [
+      "Un blocus maritime imposé par les États-Unis",
+      "Un embargo de l'OPEP",
+      "Un boycott des pays européens sur le gaz iranien",
+      "Une rupture avec la Russie"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : le blocus empêche à la fois d'exporter et d'importer pièces et équipements, ce qui ralentit les réparations.",
+     "extrait": "when the US is imposing a maritime blockade",
+     "ou": "4e paragraphe",
+     "trad": "alors que les États-Unis imposent un blocus maritime"
+    },
+    {
+     "type": "court",
+     "q": "Combien de personnes sont mortes de la grippe en Iran cette année, selon le chef de la commission de la santé du Parlement ?",
+     "reponses": [
+      "180",
+      "environ 180",
+      "cent quatre-vingts"
+     ],
+     "explication": "Toutes n'étaient pas vaccinées, faute de vaccin produit localement cette année.",
+     "extrait": "About 180 people have died of the flu in Iran so far this year, all of them unvaccinated",
+     "ou": "11e paragraphe",
+     "trad": "Environ 180 personnes sont mortes de la grippe en Iran depuis le début de l'année, toutes non vaccinées"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Paradoxe de l'abondance énergétique",
+     "alias": [
+      "paradoxe de l'abondance"
+     ],
+     "def": "Situation d'un pays riche en ressources énergétiques mais incapable de couvrir sa propre demande, faute d'infrastructures, d'investissements ou à cause de prix subventionnés qui gonflent la consommation.",
+     "exemple": "L'Iran, l'un des premiers détenteurs de gaz au monde, ferme son administration pour économiser le gaz en décembre 2026.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Blocus maritime",
+     "alias": [
+      "blocus"
+     ],
+     "def": "Opération militaire visant à empêcher l'entrée ou la sortie de navires des ports d'un pays.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Délestage",
+     "alias": [
+      "delestage",
+      "coupures tournantes"
+     ],
+     "def": "Coupure volontaire et organisée de l'alimentation électrique de certaines zones pour éviter l'effondrement du réseau.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Hamid Bovard",
+     "alias": [
+      "bovard"
+     ],
+     "def": "Nouveau ministre iranien du Pétrole.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Scott Bessent",
+     "alias": [
+      "bessent"
+     ],
+     "def": "Secrétaire au Trésor des États-Unis, chargé notamment des sanctions financières.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Sanctions économiques",
+     "alias": [
+      "sanctions"
+     ],
+     "def": "Mesures restrictives (gel d'avoirs, embargos, interdictions) visant à contraindre un État à changer de comportement.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Gaz naturel",
+     "alias": [
+      "gaz"
+     ],
+     "def": "Hydrocarbure gazeux utilisé pour le chauffage, l'industrie et la production d'électricité ; l'Iran en possède parmi les plus grandes réserves au monde.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Rétablir la souveraineté de la France et de l'Europe et protéger nos entreprises des lois et mesures à portée extraterritoriale",
+   "auteur": "Raphaël Gauvain",
+   "annee": "2019",
+   "type": "Rapport",
+   "url": "https://www.vie-publique.fr/rapport/38473-proteger-nos-entreprises-des-lois-et-mesures-portee-extraterritoriale",
+   "courant": "compet",
+   "nat": "jur",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Rapport officiel remis au Premier ministre le 26 juin 2019 par le député Raphaël Gauvain, publié par Vie publique (DILA). Il établit un diagnostic et formule des propositions ; plusieurs ont été partiellement reprises depuis, d'autres restent en débat.",
+   "recoupe": [
+    {
+     "source": "Squire Patton Boggs, La Revue (analyse)",
+     "url": "https://larevue.squirepattonboggs.com/rapport-gauvain-vers-une-modernisation-de-la-loi-dite-de-blocage-de-1968-pour-assurer-une-protection-effective-des-entreprises-francaises.html"
+    }
+   ],
+   "resume": "Le rapport constate que les entreprises françaises sont particulièrement vulnérables aux lois américaines à portée extraterritoriale, et que la loi de blocage de 1968 est trop faible pour les protéger. Il propose de protéger les avis juridiques internes en créant un avocat salarié en entreprise, de moderniser la loi de 1968 en confiant son application au SISSE et en durcissant ses sanctions, et de renforcer les outils européens. Sa thèse : l'extraterritorialité est une arme de compétition économique, et la réponse doit être juridique, nationale et européenne.",
+   "pourquoi": "C'est le texte de référence français pour lire la loi MATCH : il montre que la question n'est pas technique mais de souveraineté. Dans un écrit EGE, il te permet de montrer que la riposte européenne de 2026 se heurte aux mêmes faiblesses que celles diagnostiquées en 2019.",
+   "quiz": [
+    {
+     "type": "court",
+     "q": "À quelle date le rapport Gauvain a-t-il été remis ?",
+     "reponses": [
+      "26 juin 2019",
+      "juin 2019",
+      "2019"
+     ],
+     "explication": "Il a été remis au Premier ministre, qui l'avait commandé.",
+     "extrait": "Remis le : 26 juin 2019",
+     "ou": "en-tête de la page",
+     "source_reponse": "Vie publique (DILA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment le rapport qualifie-t-il la loi de blocage de 1968 ?",
+     "choix": [
+      "Ancienne, insuffisante, mal appliquée et souvent écartée",
+      "Efficace mais méconnue",
+      "Contraire au droit européen",
+      "Récemment modernisée"
+     ],
+     "bonne": 0,
+     "explication": "Le diagnostic est sévère : l'outil existe mais ne protège pas.",
+     "extrait": "La loi de 1968 est une loi ancienne, insuffisante, mal appliquée et souvent écartée, qui doit d’urgence être modernisée",
+     "ou": "section 1.5.1",
+     "source_reponse": "Vie publique (DILA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle solution le rapport préconise-t-il pour protéger les avis juridiques internes des entreprises ?",
+     "choix": [
+      "L'avocat salarié en entreprise",
+      "La délocalisation des services juridiques",
+      "Le chiffrement obligatoire des courriels",
+      "Le recours systématique à des cabinets étrangers"
+     ],
+     "bonne": 0,
+     "explication": "Sans secret professionnel, les avis des juristes français peuvent être saisis par des autorités étrangères.",
+     "extrait": "La mission préconise donc la solution de l’avocat salarié en entreprise",
+     "ou": "section 2.1.3",
+     "source_reponse": "Vie publique (DILA)"
+    },
+    {
+     "type": "vf",
+     "q": "La première proposition du rapport vise à protéger les avis juridiques internes des entreprises.",
+     "vrai": true,
+     "explication": "C'est la priorité : la confidentialité des avis juridiques conditionne la défense face aux enquêtes étrangères.",
+     "extrait": "Proposition n°1 : protéger les avis juridiques internes des entreprises",
+     "ou": "section 2.1",
+     "source_reponse": "Vie publique (DILA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que propose le rapport au sujet de la sanction prévue par l'article 3 de la loi de 1968 ?",
+     "choix": [
+      "L'aggraver, car elle est perçue comme trop symbolique",
+      "La supprimer",
+      "La transférer à la Commission européenne",
+      "La remplacer par une amende civile"
+     ],
+     "bonne": 0,
+     "explication": "Une sanction dérisoire n'offre pas d'excuse crédible à une entreprise sommée de livrer des données.",
+     "extrait": "Aggraver la sanction prévue à l’article 3 de la loi de 1968, sanction perçue comme trop symbolique",
+     "ou": "section 2.2.2",
+     "source_reponse": "Vie publique (DILA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la proposition n°8 éclaire-t-elle la réaction de Bruxelles à la loi MATCH ?",
+     "choix": [
+      "Parce qu'elle appelle à renforcer les outils européens de protection des entreprises",
+      "Parce qu'elle propose de quitter l'OMC",
+      "Parce qu'elle recommande d'aligner l'Europe sur le droit américain",
+      "Parce qu'elle concerne uniquement les données personnelles"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : face à une extraterritorialité qui vise les alliés, la riposte efficace est européenne, par le règlement de blocage ou l'instrument anti-coercition.",
+     "extrait": "Proposition n°8 : renforcer les outils européens de protection des entreprises européennes",
+     "ou": "section 2.7",
+     "source_reponse": "Vie publique (DILA)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Secret des avis juridiques internes",
+     "alias": [
+      "legal privilege",
+      "avocat salarie"
+     ],
+     "def": "Protection de la confidentialité des conseils des juristes d'entreprise, sans laquelle leurs analyses peuvent être saisies et utilisées par des autorités étrangères.",
+     "exemple": "Le rapport Gauvain propose de créer l'avocat salarié pour l'accorder aux juristes français.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Loi de blocage (1968)",
+     "alias": [
+      "loi de blocage",
+      "loi du 26 juillet 1968"
+     ],
+     "def": "Loi française qui interdit de communiquer à des autorités étrangères certains documents économiques sensibles hors des canaux d'entraide.",
+     "theme": "jur"
+    },
+    {
+     "terme": "SISSE",
+     "alias": [
+      "sisse"
+     ],
+     "def": "Service de l'information stratégique et de la sécurité économiques, rattaché à Bercy.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Cloud Act",
+     "alias": [
+      "cloud act"
+     ],
+     "def": "Loi américaine de mars 2018 qui permet aux autorités des États-Unis d'exiger des données stockées à l'étranger par des fournisseurs américains.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CJIP",
+     "alias": [
+      "cjip"
+     ],
+     "def": "Convention judiciaire d'intérêt public : transaction française permettant à une entreprise d'éviter un procès pour corruption contre une amende et un programme de conformité.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Règlement de blocage européen",
+     "alias": [
+      "reglement 2271/96",
+      "blocking statute"
+     ],
+     "def": "Règlement de 1996 qui interdit aux entreprises de l'UE de se conformer à certaines sanctions extraterritoriales.",
+     "theme": "jur"
+    },
+    {
+     "terme": "ARCEP",
+     "alias": [
+      "arcep"
+     ],
+     "def": "Autorité de régulation des communications électroniques en France.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "Paix et guerre entre les nations",
+   "auteur": "Raymond Aron",
+   "annee": "1962",
+   "type": "Livre",
+   "url": "https://www.ifri.org/sites/default/files/atoms/files/raymond_aron_et_la_theorie_des_relations_internationales_article.pdf",
+   "courant": "diplo",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Source académique : article de Stanley Hoffmann, élève et commentateur d'Aron, paru dans Politique étrangère (IFRI) en 1983. Il présente fidèlement les concepts du livre, avec l'interprétation propre à Hoffmann.",
+   "recoupe": [
+    {
+     "source": "Érudit, Études internationales (2012)",
+     "url": "https://erudit.org/revue/ei/2012/v43/n3/1012812ar.pdf"
+    }
+   ],
+   "resume": "Aron définit les relations internationales par la conduite diplomatico-stratégique des États, incarnée par le diplomate et le soldat. Ce qui les distingue de la politique intérieure, c'est l'absence de pouvoir supérieur aux unités : aucun État n'y détient le monopole de la contrainte légitime, d'où le risque permanent de guerre. Il distingue aussi les systèmes homogènes, où les régimes se ressemblent, des systèmes hétérogènes, plus conflictuels.",
+   "pourquoi": "Le Liban illustre Aron à l'intérieur même d'un État : tant que le Hezbollah garde ses armes, l'État libanais n'a pas le monopole de la contrainte, et la FINUL comblait ce manque. Mobilise-le dans un écrit pour montrer que la question du désarmement est d'abord une question de souveraineté.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qui incarne la conduite diplomatico-stratégique selon Aron ?",
+     "choix": [
+      "Le diplomate et le soldat",
+      "L'industriel et le banquier",
+      "Le juge et le législateur",
+      "Le journaliste et l'électeur"
+     ],
+     "bonne": 0,
+     "explication": "La paix et la guerre se mènent par la négociation et par la force, deux faces d'une même conduite.",
+     "extrait": "diplomates et soldats, autrement dit la conduite diplomatico-stratégique",
+     "ou": "p. 842, introduction",
+     "source_reponse": "Stanley Hoffmann, « Raymond Aron et la théorie des relations internationales », Politique étrangère, n°4, 1983"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui caractérise le milieu international selon Aron ?",
+     "choix": [
+      "L'absence de pouvoir supérieur aux unités",
+      "Le règne du droit international",
+      "La domination d'un empire unique",
+      "L'harmonie spontanée des intérêts"
+     ],
+     "bonne": 0,
+     "explication": "Sans autorité supérieure, chaque État reste juge de sa sécurité.",
+     "extrait": "absence de pouvoir supérieur aux unités",
+     "ou": "p. 842, 2e paragraphe",
+     "source_reponse": "Stanley Hoffmann, Politique étrangère, 1983"
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi Aron oppose-t-il la politique de puissance entre États ?",
+     "choix": [
+      "À l'usage du pouvoir de contrainte par l'État qui en a le monopole au sein d'une collectivité",
+      "Au commerce international",
+      "À la coopération scientifique",
+      "À la diplomatie culturelle"
+     ],
+     "bonne": 0,
+     "explication": "À l'intérieur, l'État monopolise la contrainte ; à l'extérieur, personne ne la monopolise.",
+     "extrait": "l'usage du pouvoir de contrainte au sein d'une collectivité par l'Etat qui en a le monopole",
+     "ou": "p. 843, 1er paragraphe",
+     "source_reponse": "Stanley Hoffmann, Politique étrangère, 1983"
+    },
+    {
+     "type": "court",
+     "q": "Aron distingue les systèmes homogènes et les systèmes… ?",
+     "reponses": [
+      "heterogenes",
+      "hétérogènes"
+     ],
+     "explication": "Un système est hétérogène quand les régimes des États sont hostiles les uns aux autres.",
+     "extrait": "la distinction importante entre systèmes homogènes et systèmes hétérogènes",
+     "ou": "p. 845",
+     "source_reponse": "Stanley Hoffmann, Politique étrangère, 1983"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Aron, la pluralité des centres autonomes de décision entraîne le risque de guerre.",
+     "vrai": true,
+     "explication": "C'est le cœur de son réalisme : plusieurs souverainetés, donc possibilité permanente du recours à la force.",
+     "extrait": "la pluralité des centres autonomes de décision, donc du risque de guerre",
+     "ou": "p. 842, 2e paragraphe",
+     "source_reponse": "Stanley Hoffmann, Politique étrangère, 1983"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la situation libanaise illustre-t-elle la grille d'Aron ?",
+     "choix": [
+      "Parce que l'État n'y détient pas le monopole de la contrainte, partagé avec un mouvement armé",
+      "Parce que le Liban est un empire",
+      "Parce que le Liban n'a pas de diplomatie",
+      "Parce que le Liban appartient à l'OTAN"
+     ],
+     "bonne": 0,
+     "explication": "Raisonnement : le Hezbollah armé reproduit à l'intérieur du Liban la logique de pluralité des centres de décision qu'Aron décrit entre États.",
+     "extrait": "l'usage du pouvoir de contrainte au sein d'une collectivité par l'Etat qui en a le monopole",
+     "ou": "p. 843, 1er paragraphe",
+     "source_reponse": "Stanley Hoffmann, Politique étrangère, 1983"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Conduite diplomatico-stratégique",
+     "alias": [
+      "diplomate et soldat"
+     ],
+     "def": "Chez Aron, l'action extérieure d'un État, menée à la fois par la négociation (le diplomate) et par la force ou sa menace (le soldat).",
+     "exemple": "La France combine diplomatie à Beyrouth et présence militaire dans la FINUL.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Systèmes homogènes et hétérogènes",
+     "alias": [
+      "systeme heterogene"
+     ],
+     "def": "Distinction selon que les États d'un système partagent des régimes et des valeurs proches ou s'opposent sur leur nature même, ce qui rend les conflits plus radicaux.",
+     "exemple": "Le système bipolaire de la guerre froide est l'archétype du système hétérogène.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Raymond Aron",
+     "alias": [
+      "aron"
+     ],
+     "def": "Philosophe et sociologue français (1905-1983), figure du réalisme libéral en relations internationales.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Stanley Hoffmann",
+     "alias": [
+      "hoffmann"
+     ],
+     "def": "Politiste franco-américain (1928-2015), professeur à Harvard, spécialiste de la politique étrangère française.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Réalisme",
+     "alias": [
+      "realisme"
+     ],
+     "def": "Courant des relations internationales qui place la puissance et la sécurité des États au centre de l'analyse.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Monopole de la contrainte",
+     "alias": [
+      "monopole de la violence"
+     ],
+     "def": "Capacité exclusive de l'État à user légitimement de la force sur son territoire.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Politique étrangère (revue)",
+     "alias": [
+      "politique etrangere"
+     ],
+     "def": "Revue de l'IFRI, l'Institut français des relations internationales, fondée en 1936.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "IFRI",
+     "alias": [
+      "ifri"
+     ],
+     "def": "Institut français des relations internationales, principal think tank français de politique étrangère.",
+     "theme": "pensee"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "31 déc.",
+   "evenement": "Début du retrait progressif de la FINUL au Liban",
+   "pourquoi": "Le test du « vide sécuritaire » que redoute Paris, et de la capacité de l'armée libanaise à prendre le relais.",
+   "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-2LM375AKFNAR7IX744Q4XOVI2Q/"
+  },
+  {
+   "date": "10 janv.",
+   "evenement": "Expiration de la trêve commerciale sino-américaine et fin de la suspension de la règle chinoise des 0,1 % sur les terres rares",
+   "pourquoi": "Moment probable de la riposte chinoise à la loi MATCH, avec des effets directs sur l'industrie européenne.",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time"
+  }
+ ]
+}
