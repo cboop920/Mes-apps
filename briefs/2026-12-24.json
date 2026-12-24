@@ -1,0 +1,342 @@
+{
+"date": "2026-12-24",
+"edito": "Le fil du jour, c'est la dépendance retournée en arme : Pékin envisage de couper les terres rares pour répondre à une loi américaine, et punit déjà par l'amende deux entreprises japonaises qui ont fait sortir du gallium sans permis. Pendant ce temps, la Pologne demande à ses citoyens de garder du liquide et un plein d'essence, et la Russie frappe le réseau ukrainien à la veille d'une trêve. Retiens qu'une vulnérabilité se mesure le jour où l'autre décide de s'en servir, pas avant.",
+"lectures": [
+{
+"titre": "Terres rares : Pékin étudie une interdiction pure et simple des exportations pour riposter à la loi américaine sur les puces",
+"source": "Reuters (repris par SRN News)",
+"url": "https://srnnews.com/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+"date_evt": "2026-12-23",
+"date_pub": "23 déc.",
+"rattrapage": false,
+"duree": "6 min, en anglais",
+"format": "Article",
+"courant": "compet",
+"nat": "eco",
+"zone": "Chine et Indo-Pacifique",
+"fiabilite": "B",
+"credibilite": "2",
+"opinion": false,
+"qualif": "Exclusivité de Reuters fondée sur deux sources anonymes : c'est une option à l'étude, et Reuters précise ne pas savoir si Pékin a décidé quoi que ce soit. Les données de contexte (part chinoise du raffinage, calendrier de la trêve) sont, elles, vérifiables auprès de l'AIE et des textes officiels.",
+"recoupe": [
+{"source": "Bloomberg (reprise de l'information de Reuters)", "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says"},
+{"source": "EUobserver (exposition européenne aux aimants chinois)", "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/"},
+{"source": "Il Politico Web (conséquences pour l'industrie italienne)", "url": "https://www.ilpoliticoweb.it/en/china-rare-earth-export-ban-us-chip-bill-europe/"}
+],
+"resume": "Selon deux sources de Reuters, la Chine envisage de durcir fortement ses contrôles sur les terres rares, jusqu'à une interdiction totale, et de les étendre aux machines de fabrication de puces produites à l'étranger qui en contiennent, en réponse à la loi américaine votée le 21 décembre. L'enjeu : Pékin menace de transformer son quasi-monopole sur le raffinage en levier sur toute la chaîne mondiale des semi-conducteurs, Europe comprise, au moment où la trêve sino-américaine expire le 10 janvier.",
+"pourquoi": "Je la mets à la une parce qu'elle donne un contenu concret à la menace de « contre-mesures » d'hier : l'arme envisagée touche directement l'industrie européenne, qui importe l'essentiel de ses aimants de Chine. C'est le rapport de force du jour qui pèse le plus sur la France et l'Europe.",
+"regard": "Remarque le canal : une fuite à Reuters, pas un communiqué du MOFCOM. Pékin fait connaître l'arme sans la dégainer, ce qui pèse sur la signature de Trump et sur la négociation de la trêve. Et note la phrase sur les équipementiers européens prévenus dès octobre : la menace vise aussi à dissuader Bruxelles et La Haye de s'aligner.",
+"france": "La France est exposée par ses industriels consommateurs d'aimants (Safran, Thales, Renault, Valeo) et par sa filière défense ; une interdiction couperait aussi l'approvisionnement des projets de recyclage et de séparation encore naissants, comme celui de Solvay à La Rochelle. Pour l'État, c'est un test grandeur nature de la stratégie de stocks et de diversification prévue par le règlement européen sur les matières premières critiques.",
+"acteurs": [
+{"acteur": "Pékin (MOFCOM)", "veut": "Dissuader Washington d'appliquer la loi et les alliés de s'y aligner, en montrant le coût d'un découplage technologique."},
+{"acteur": "Congrès et Maison-Blanche", "veut": "Couper la Chine des puces avancées sans perdre l'accès aux aimants ; Trump hésite à signer et garde le texte comme monnaie d'échange."},
+{"acteur": "Pays-Bas et ASML", "veut": "Ne pas être pris en étau entre les sanctions américaines et les représailles chinoises ; ASML se prépare depuis 2024 à des restrictions."},
+{"acteur": "Chambre de commerce de l'UE en Chine", "veut": "Alerter sur le risque d'être puni par Washington si l'on n'applique pas la loi, et par Pékin si on l'applique."}
+],
+"dossiers": ["energie"],
+"quiz": [
+{"type": "qcm", "q": "Quelle mesure Pékin envisage-t-elle, selon les sources de Reuters ?", "choix": ["De nouvelles restrictions sur les terres rares, y compris une interdiction totale des exportations", "Un embargo sur le pétrole iranien", "La suspension de ses achats de soja américain", "La vente massive de bons du Trésor américain"], "bonne": 0, "explication": "La mesure étudiée porte sur les terres rares et va jusqu'à l'interdiction pure et simple.", "extrait": "China is considering broad new rare earth export restrictions, including a possible outright ban", "ou": "1er paragraphe", "trad": "La Chine envisage de nouvelles restrictions générales sur les exportations de terres rares, y compris une possible interdiction totale"},
+{"type": "vf", "q": "Reuters affirme que Pékin a déjà décidé d'appliquer ces mesures.", "vrai": false, "explication": "Reuters précise au contraire ne pas avoir pu établir si une décision avait été prise : c'est une option, pas une mesure.", "extrait": "Reuters could not determine whether Beijing had decided to implement any of the measures", "ou": "6e paragraphe", "trad": "Reuters n'a pas pu déterminer si Pékin avait décidé de mettre en œuvre l'une de ces mesures"},
+{"type": "qcm", "q": "À quels produits fabriqués hors de Chine Pékin pourrait-il étendre ses contrôles ?", "choix": ["Aux équipements de fabrication de puces contenant des terres rares chinoises", "Aux voitures électriques assemblées en Europe", "Aux panneaux solaires vendus en Inde", "Aux smartphones fabriqués au Vietnam"], "bonne": 0, "explication": "C'est l'extension la plus redoutable : elle donnerait à Pékin un droit de regard sur les machines d'ASML et de ses concurrents.", "extrait": "Beijing is also weighing whether to extend its controls to foreign-made chipmaking equipment", "ou": "2e paragraphe", "trad": "Pékin réfléchit aussi à étendre ses contrôles aux équipements de fabrication de puces produits à l'étranger"},
+{"type": "court", "q": "À quelle date expire la suspension des règles chinoises d'octobre 2025 sur les terres rares ?", "reponses": ["10 janvier", "le 10 janvier", "10 janv", "january 10"], "explication": "La suspension accordée dans le cadre de la trêve prend fin le 10 janvier, d'où l'importance de cette date pour une riposte.", "extrait": "That suspension expires on January 10, and the two countries are in discussions to extend the truce.", "ou": "12e paragraphe", "trad": "Cette suspension expire le 10 janvier, et les deux pays discutent d'une prolongation de la trêve."},
+{"type": "qcm", "q": "Quelle part de la production mondiale de terres rares raffinées utilisées dans les aimants revenait à la Chine ?", "choix": ["91 %", "60 %", "45 %", "75 %"], "bonne": 0, "explication": "Ce chiffre de l'AIE mesure la profondeur de la dépendance : il n'existe pas d'alternative à court terme.", "extrait": "China accounted for 91% of global refined output of rare earths used in magnets", "ou": "13e paragraphe", "trad": "La Chine représentait 91 % de la production mondiale raffinée de terres rares utilisées dans les aimants"},
+{"type": "qcm", "q": "Pourquoi l'article mentionne-t-il que des responsables chinois ont averti les équipementiers européens dès octobre ?", "choix": ["Parce que la menace vise aussi à dissuader l'Europe de s'aligner sur Washington", "Parce que l'Europe a déjà interdit les terres rares chinoises", "Parce que les équipementiers européens ont quitté la Chine", "Parce que l'Europe produit plus de terres rares que la Chine"], "bonne": 0, "explication": "Raisonnement : la cible n'est pas seulement Washington ; Pékin prévient les tiers que l'alignement aura un coût.", "extrait": "Chinese officials have warned European chipmaking equipment suppliers in discussions dating back to October", "ou": "5e paragraphe", "trad": "Des responsables chinois ont averti les fournisseurs européens d'équipements de fabrication de puces lors de discussions remontant à octobre"}
+],
+"notions": [
+{"terme": "Coercition par l'amont", "alias": ["coercition amont"], "def": "Usage d'un contrôle sur une matière première ou un intrant en début de chaîne pour peser sur des industries situées bien plus en aval, y compris chez des pays tiers.", "exemple": "Étendre les contrôles chinois aux machines étrangères contenant des terres rares chinoises.", "theme": "eco"},
+{"terme": "Signalement par la fuite", "alias": ["fuite calculee"], "def": "Faire connaître une option de riposte par des sources anonymes plutôt que par un acte officiel, pour peser sur l'adversaire sans s'engager.", "exemple": "L'exclusivité de Reuters du 23 décembre sur les terres rares.", "theme": "info"}
+],
+"lexique": [
+{"terme": "Terres rares", "alias": ["terres rares", "rare earths"], "def": "Groupe de 17 éléments métalliques indispensables aux aimants permanents des moteurs électriques, des éoliennes et de nombreux systèmes d'armes.", "theme": "eco"},
+{"terme": "MOFCOM", "alias": ["mofcom", "ministere chinois du commerce"], "def": "Ministère chinois du Commerce, qui délivre les licences d'exportation et administre les contrôles sur les matières critiques.", "theme": "eco"},
+{"terme": "Loi MATCH", "alias": ["match act", "match"], "def": "Volet de la loi américaine votée le 21 décembre 2026 qui pousse les alliés, Pays-Bas et Japon en tête, à restreindre la vente d'équipements de fabrication de puces à la Chine.", "theme": "norm"},
+{"terme": "ASML", "alias": ["asml"], "def": "Groupe néerlandais en situation de quasi-monopole sur les machines de lithographie les plus avancées pour fabriquer des puces.", "theme": "eco"},
+{"terme": "Trêve commerciale sino-américaine", "alias": ["treve commerciale", "treve"], "def": "Accord temporaire entre Pékin et Washington qui plafonne certains droits de douane et suspend des contrôles chinois ; il expire le 10 janvier.", "theme": "eco"},
+{"terme": "Aimant permanent fritté", "alias": ["aimant fritte", "aimants permanents"], "def": "Aimant à base de terres rares (néodyme, dysprosium) fabriqué par frittage de poudre ; la Chine en produit l'immense majorité.", "theme": "eco"},
+{"terme": "AIE", "alias": ["aie", "iea", "agence internationale de l'energie"], "def": "Agence internationale de l'énergie, organisation de l'OCDE qui publie les données de référence sur l'énergie et les minerais critiques.", "theme": "eco"},
+{"terme": "Licence d'exportation", "alias": ["licence"], "def": "Autorisation administrative préalable à l'exportation d'un bien contrôlé ; la refuser ou la retarder est un levier de pression.", "theme": "jur"},
+{"terme": "Contre-mesures", "alias": ["contre-mesures", "contre mesures"], "def": "Mesures de rétorsion qu'un État prend en réponse à un acte jugé hostile ; Pékin s'est doté depuis 2021 d'un arsenal juridique dédié.", "theme": "jur"}
+]
+},
+{
+"titre": "Pologne : le gouvernement demande aux citoyens de garder du liquide et un plein d'essence face à une vague de cyberattaques",
+"source": "UNN (d'après Bloomberg)",
+"url": "https://unn.ua/en/news/poland-advises-preparing-for-possible-cyberattacks-at-christmas-and-new-year",
+"date_evt": "2026-12-23",
+"date_pub": "23 déc.",
+"rattrapage": false,
+"duree": "4 min, en anglais",
+"format": "Article",
+"courant": "secu",
+"nat": "cyber",
+"zone": "Europe",
+"fiabilite": "B",
+"credibilite": "2",
+"opinion": false,
+"qualif": "Agence ukrainienne qui reprend une dépêche de Bloomberg citant nommément des ministres polonais : les consignes et les chiffres officiels sont des faits. L'attribution n'est pas faite par Varsovie ; le lien avec la Russie et la Biélorussie relève du contexte présenté par l'article.",
+"recoupe": [
+{"source": "Insider Paper", "url": "https://insiderpaper.com/poland-warns-of-ai-powered-cyberattacks-urges-citizens-to-keep-cash-and-fuel-ahead-of-holidays/"},
+{"source": "Pollar", "url": "https://pollar.news/en/event/poland-urges-fuel-and-cash"}
+],
+"resume": "Le 23 décembre, le vice-ministre polonais de l'Énergie a recommandé aux citoyens de garder du liquide et un réservoir plein pour les fêtes, après l'attaque qui a fermé une partie des stations Orlen et une demande de rançon visant Tauron ; le gouvernement compte environ 900 incidents par jour. L'enjeu : un État de l'OTAN passe de la protection de ses opérateurs à la préparation de sa population, signe que la menace cyber vise désormais la vie quotidienne.",
+"pourquoi": "Elle vient en deuxième parce qu'un gouvernement européen dit publiquement à ses citoyens de se préparer à des coupures d'origine cyber : c'est un saut qualitatif dans la guerre hybride à l'est de l'Europe, et la France a été visée le même mois.",
+"regard": "Regarde qui parle : le vice-ministre de l'Énergie, pas celui du Numérique. La cible, ce sont le carburant, le paiement et l'eau, ce qui touche directement la population. Et note l'absence d'attribution officielle : Varsovie prépare la résilience avant d'accuser, ce qui est une leçon de méthode.",
+"france": "La France a connu le 21 décembre une vague touchant Fnac-Darty et une centaine de journaux : la consigne polonaise pose la question d'une communication de résilience vers le public, que la France n'a encore qu'esquissée auprès du grand public. Pour TotalEnergies ou EDF, l'attaque contre Orlen est un scénario de référence.",
+"acteurs": [
+{"acteur": "Gouvernement polonais (Gawkowski, Masłowski)", "veut": "Préparer la population, mobiliser cyberdéfense et renseignement pour les entreprises publiques, sans attribution prématurée."},
+{"acteur": "Orlen et Tauron", "veut": "Rétablir le service et limiter le coût réputationnel et financier des attaques."},
+{"acteur": "Attaquants (non attribués)", "veut": "Créer de l'incertitude sur les services essentiels et éprouver la cohésion d'un pilier du flanc est de l'OTAN."},
+{"acteur": "Régulateur bancaire polonais (KNF)", "veut": "Forcer les banques à investir dans leur protection, en imposant un plancher de dépenses."}
+],
+"dossiers": [],
+"quiz": [
+{"type": "qcm", "q": "Que recommande le gouvernement polonais à ses citoyens pour les fêtes ?", "choix": ["Garder du liquide et un réservoir plein", "Éteindre leurs téléphones", "Éviter les transports publics", "Changer tous leurs mots de passe bancaires"], "bonne": 0, "explication": "La consigne vise les deux services les plus exposés : le paiement électronique et la distribution de carburant.", "extrait": "The Polish government recommends that citizens carry cash and keep their cars", "ou": "2e paragraphe", "trad": "Le gouvernement polonais recommande aux citoyens d'avoir du liquide sur eux et de garder le réservoir de leur voiture"},
+{"type": "court", "q": "Quelle grande entreprise polonaise a vu ses stations-service fermées par une attaque ?", "reponses": ["orlen", "orlen sa"], "explication": "Orlen est la première entreprise du pays ; l'attaque a touché ses stations en Pologne, en Slovaquie et en Lituanie.", "extrait": "largest company, Orlen SA, last week", "ou": "3e paragraphe", "trad": "plus grande entreprise, Orlen SA, la semaine dernière"},
+{"type": "vf", "q": "Selon l'article, la proximité de la Russie et de la Biélorussie rend la Pologne particulièrement vulnérable.", "vrai": true, "explication": "L'article situe la menace dans la géographie du flanc est de l'OTAN.", "extrait": "Poland—a NATO member state—is particularly vulnerable because of its proximity to Russia and Belarus", "ou": "5e paragraphe", "trad": "La Pologne, État membre de l'OTAN, est particulièrement vulnérable du fait de sa proximité avec la Russie et la Biélorussie"},
+{"type": "qcm", "q": "Qu'ont fait les attaquants contre Tauron ?", "choix": ["Ils ont chiffré une partie de ses données et exigé une rançon", "Ils ont coupé tout le réseau électrique du pays", "Ils ont publié ses contrats avec l'armée", "Ils ont pris le contrôle d'une centrale nucléaire"], "bonne": 0, "explication": "C'est le schéma du rançongiciel : chiffrer puis monnayer la restitution.", "extrait": "attackers encrypted some of its data and demanded a ransom", "ou": "9e paragraphe", "trad": "les attaquants ont chiffré une partie de ses données et exigé une rançon"},
+{"type": "qcm", "q": "Quelle obligation le régulateur a-t-il imposée aux banques ?", "choix": ["Consacrer au moins 10 % de leurs bénéfices à la protection contre les risques cyber", "Fermer leurs agences pendant les fêtes", "Suspendre les paiements par carte", "Déclarer chaque attaque à l'OTAN"], "bonne": 0, "explication": "Le plancher de dépenses traduit l'idée que la cybersécurité devient une obligation prudentielle.", "extrait": "required banks to allocate at least 10% of their profits to protection against cyber risks", "ou": "14e paragraphe", "trad": "a imposé aux banques de consacrer au moins 10 % de leurs bénéfices à la protection contre les risques cyber"},
+{"type": "qcm", "q": "Pourquoi une consigne adressée au public marque-t-elle un changement par rapport à la protection des seuls opérateurs ?", "choix": ["Parce qu'elle admet que des coupures peuvent toucher la vie quotidienne et organise la résilience de la population", "Parce qu'elle prouve que la Russie a reconnu les attaques", "Parce qu'elle remplace la cyberdéfense militaire", "Parce qu'elle interdit les paiements électroniques"], "bonne": 0, "explication": "Raisonnement : quand l'attaque vise carburant et paiement, la défense passe aussi par les comportements de chacun, comme en temps de crise.", "extrait": "at some stations in Poland payments could be made only in cash", "ou": "7e paragraphe", "trad": "dans certaines stations en Pologne, on ne pouvait payer qu'en liquide"}
+],
+"notions": [
+{"terme": "Résilience de la population", "alias": ["resilience civile"], "def": "Préparation des citoyens eux-mêmes à fonctionner pendant une perturbation des services essentiels, complément de la protection des opérateurs.", "exemple": "La consigne polonaise de garder liquide et carburant pour les fêtes.", "theme": "hyb"},
+{"terme": "Préparer avant d'attribuer", "alias": ["attribution differee"], "def": "Choix d'un État de traiter d'abord les effets d'une attaque et la résilience, en réservant l'attribution publique à plus tard, quand les preuves sont solides.", "exemple": "Varsovie ne désigne pas d'auteur pour les attaques contre Orlen et Tauron.", "theme": "methode"}
+],
+"lexique": [
+{"terme": "Orlen", "alias": ["orlen"], "def": "Groupe pétrolier et énergétique polonais contrôlé par l'État, première entreprise du pays, avec des stations en Pologne, Slovaquie, Lituanie et Allemagne.", "theme": "eco"},
+{"terme": "Tauron", "alias": ["tauron", "tauron polska energia"], "def": "Grand groupe polonais de production et de distribution d'électricité.", "theme": "eco"},
+{"terme": "Rançongiciel", "alias": ["ransomware", "rancongiciel"], "def": "Logiciel malveillant qui chiffre les données d'une victime et exige une rançon pour les restituer.", "theme": "cyber"},
+{"terme": "Hameçonnage", "alias": ["phishing", "hameconnage"], "def": "Technique qui consiste à tromper une personne par un faux message pour obtenir ses identifiants ou installer un logiciel malveillant.", "theme": "cyber"},
+{"terme": "Krzysztof Gawkowski", "alias": ["gawkowski"], "def": "Vice-Premier ministre et ministre polonais des Affaires numériques, chargé de la cybersécurité.", "theme": "cyber"},
+{"terme": "KNF", "alias": ["knf"], "def": "Autorité polonaise de supervision financière, qui contrôle banques et assurances.", "theme": "eco"},
+{"terme": "Flanc est de l'OTAN", "alias": ["flanc est", "flanc oriental"], "def": "Ensemble des pays de l'Alliance frontaliers de la Russie, de la Biélorussie ou de l'Ukraine, en première ligne face à la menace russe.", "theme": "arme"},
+{"terme": "Guerre hybride", "alias": ["hybride", "menace hybride"], "def": "Combinaison de moyens militaires et non militaires (cyber, sabotage, désinformation) employés sous le seuil du conflit ouvert.", "theme": "hyb"}
+]
+},
+{
+"titre": "Gallium : Pékin inflige des amendes record à deux filiales de groupes japonais pour exportations sans licence",
+"source": "Associated Press (via ABC News)",
+"url": "https://abcnews.com/Business/wireStory/china-fines-japanese-companies-exports-critical-mineral-military-139141709",
+"date_evt": "2026-12-23",
+"date_pub": "23 déc.",
+"rattrapage": false,
+"duree": "4 min, en anglais",
+"format": "Article",
+"courant": "compet",
+"nat": "jur",
+"zone": "Chine et Indo-Pacifique",
+"fiabilite": "B",
+"credibilite": "1",
+"opinion": false,
+"qualif": "Dépêche AP qui rapporte une décision officielle du ministère chinois du Commerce, avec les montants et le nom des entreprises : le fait est établi. Le lien avec les tensions sino-japonaises sur Taïwan est une mise en contexte du journaliste ; Pékin affirme au contraire que la décision ne vise que les deux entreprises.",
+"recoupe": [
+{"source": "The Japan Times", "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/"},
+{"source": "Il Politico Web (reprise de la décision)", "url": "https://www.ilpoliticoweb.it/en/china-rare-earth-export-ban-us-chip-bill-europe/"}
+],
+"resume": "Le 23 décembre, le ministère chinois du Commerce a condamné Shin-Etsu Technology à environ 445 millions de yuans et Ganzhou Santoku à environ 73,6 millions de yuans d'amende pour avoir exporté du gallium sans les permis requis, et leur a ordonné de rendre les profits. L'enjeu : le contrôle chinois des métaux critiques ne se limite plus à des licences, il dispose désormais d'un bras répressif qui frappe les filiales étrangères installées en Chine.",
+"pourquoi": "Je la place juste après les deux premières parce qu'elle montre, le même jour, l'outil en action : pendant que Pékin laisse planer la menace sur les terres rares, il sanctionne réellement. C'est la preuve que l'arme juridique est opérationnelle.",
+"regard": "Remarque la double cible : des filiales de droit chinois, donc justiciables à Pékin, de groupes japonais au moment où Tokyo adopte une stratégie de défense que Pékin dénonce. La formule « ne concerne que ces entreprises » est classique : elle nie le message politique tout en l'envoyant.",
+"france": "Toute entreprise française qui exporte depuis la Chine des matières contrôlées (gallium, germanium, terres rares) via une filiale locale est désormais exposée à ce type de sanction ; c'est le cas des groupes de chimie et de matériaux implantés sur place. Pour l'industrie française des semi-conducteurs (Soitec, STMicroelectronics), c'est un rappel du coût de la dépendance au gallium chinois.",
+"acteurs": [
+{"acteur": "MOFCOM", "veut": "Démontrer que ses contrôles à l'exportation sont appliqués et dissuader le contournement."},
+{"acteur": "Shin-Etsu Chemical et Proterial", "veut": "Limiter l'exposition de leurs filiales chinoises sans envenimer la relation : elles ne commentent pas."},
+{"acteur": "Gouvernement Takaichi", "veut": "Poursuivre son effort de défense malgré la pression économique chinoise."}
+],
+"dossiers": ["energie"],
+"quiz": [
+{"type": "qcm", "q": "Pour quelle infraction les deux entreprises ont-elles été sanctionnées ?", "choix": ["Exporter du gallium sans les permis requis", "Fraude fiscale", "Espionnage industriel", "Pollution d'un fleuve"], "bonne": 0, "explication": "Le ministère leur reproche d'avoir contourné les contrôles à l'exportation du gallium.", "extrait": "The two companies evaded China's export controls and shipped the metal overseas without obtaining the required permits", "ou": "3e paragraphe", "trad": "Les deux entreprises ont contourné les contrôles chinois à l'exportation et expédié le métal à l'étranger sans obtenir les permis requis"},
+{"type": "qcm", "q": "Quel montant d'amende a été infligé à Shin-Etsu Technology ?", "choix": ["Environ 445 millions de yuans", "Environ 73,6 millions de yuans", "Environ 4,5 milliards de yuans", "Environ 10 millions de yuans"], "bonne": 0, "explication": "Plus de 66 millions de dollars : le montant est fait pour être remarqué.", "extrait": "fined Shin-Etsu Technology about 445 million yuan (more than $66 million)", "ou": "6e paragraphe", "trad": "a infligé à Shin-Etsu Technology une amende d'environ 445 millions de yuans (plus de 66 millions de dollars)"},
+{"type": "vf", "q": "Le ministère a précisé la quantité de gallium exportée et les pays de destination.", "vrai": false, "explication": "Il n'a révélé ni les volumes ni les destinations, ce qui laisse planer le doute sur la cible réelle.", "extrait": "which did not disclose how much gallium was exported or the shipment destinations", "ou": "3e paragraphe", "trad": "qui n'a révélé ni la quantité de gallium exportée ni les destinations"},
+{"type": "court", "q": "Quelle maison mère japonaise contrôle Ganzhou Santoku, d'après l'article ?", "reponses": ["proterial", "proterial ltd"], "explication": "Les maisons mères sont Shin-Etsu Chemical et Proterial, toutes deux à Tokyo.", "extrait": "Their respective parent companies in Tokyo, Shin-Etsu Chemical Co. and Proterial Ltd., both declined to comment.", "ou": "7e paragraphe", "trad": "Leurs maisons mères respectives à Tokyo, Shin-Etsu Chemical et Proterial, n'ont pas souhaité commenter."},
+{"type": "qcm", "q": "Que doivent faire les entreprises en plus de payer l'amende ?", "choix": ["Cesser les infractions et restituer les profits", "Quitter le territoire chinois", "Céder leurs usines à l'État", "Publier des excuses officielles"], "bonne": 0, "explication": "La confiscation des profits s'ajoute à l'amende : la sanction est à la fois punitive et dissuasive.", "extrait": "ordered both companies to halt the violations and surrender the proceeds", "ou": "6e paragraphe", "trad": "a ordonné aux deux entreprises de cesser les infractions et de restituer les profits"},
+{"type": "qcm", "q": "Pourquoi Pékin affirme-t-il que la décision n'affectera pas les relations commerciales normales avec le Japon ?", "choix": ["Pour envoyer un signal politique tout en se ménageant un démenti", "Parce que le Japon a approuvé la sanction", "Parce que le gallium n'est plus utilisé au Japon", "Parce que les entreprises sont chinoises à 100 %"], "bonne": 0, "explication": "Raisonnement : la formule cantonne officiellement la mesure, mais son moment, en pleine tension sur Taïwan, parle de lui-même.", "extrait": "will not impact normal economic and trade relations between China and Japan", "ou": "8e paragraphe", "trad": "n'affectera pas les relations économiques et commerciales normales entre la Chine et le Japon"}
+],
+"notions": [
+{"terme": "Bras répressif du contrôle des exportations", "alias": ["application des controles"], "def": "Capacité d'un État à enquêter et sanctionner les contournements de ses contrôles, sans laquelle une licence reste un simple formulaire.", "exemple": "Les amendes du MOFCOM contre deux filiales japonaises pour du gallium exporté sans permis.", "theme": "jur"}
+],
+"lexique": [
+{"terme": "Gallium", "alias": ["gallium"], "def": "Métal mineur utilisé dans les semi-conducteurs (nitrure de gallium), les radars et l'électronique militaire ; la Chine domine sa production.", "theme": "eco"},
+{"terme": "Shin-Etsu Chemical", "alias": ["shin-etsu", "shin etsu"], "def": "Groupe chimique japonais, premier producteur mondial de plaquettes de silicium pour l'industrie des puces.", "theme": "eco"},
+{"terme": "Proterial", "alias": ["proterial"], "def": "Groupe japonais de matériaux, ex-Hitachi Metals, spécialisé notamment dans les aimants et les alliages.", "theme": "eco"},
+{"terme": "Yuan", "alias": ["yuan", "renminbi"], "def": "Unité de la monnaie chinoise, le renminbi.", "theme": "eco"},
+{"terme": "Biens à double usage", "alias": ["double usage"], "def": "Biens, logiciels ou technologies utilisables à des fins civiles comme militaires, soumis à des contrôles à l'exportation.", "theme": "jur"},
+{"terme": "Sanae Takaichi", "alias": ["takaichi"], "def": "Première ministre du Japon, dont les propos sur une possible implication militaire japonaise autour de Taïwan ont tendu la relation avec Pékin.", "theme": "arme"},
+{"terme": "Filiale", "alias": ["filiale"], "def": "Société contrôlée par une maison mère mais dotée de sa propre personnalité juridique, donc soumise au droit du pays où elle est immatriculée.", "theme": "jur"}
+]
+},
+{
+"titre": "Kiev : avant la trêve de Noël, la Russie vise l'énergie, l'eau, les ponts et le barrage de la centrale hydroélectrique",
+"source": "The Kyiv Independent",
+"url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+"date_evt": "2026-12-23",
+"date_pub": "23 déc.",
+"rattrapage": false,
+"duree": "8 min, en anglais",
+"format": "Article",
+"courant": "guerre",
+"nat": "arme",
+"zone": "Russie et espace post-soviétique",
+"fiabilite": "B",
+"credibilite": "1",
+"opinion": false,
+"qualif": "Média ukrainien de référence qui s'appuie sur l'armée de l'air, les autorités et le CICR : les chiffres sont officiels ukrainiens et les bilans évoluent (article mis à jour en continu). Reuters et CNN confirment l'ampleur de l'attaque ; le CICR, prudent, n'attribue pas la frappe sur ses locaux.",
+"recoupe": [
+{"source": "Reuters", "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"},
+{"source": "CNN (Zaporijjia)", "url": "https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl"},
+{"source": "The Kyiv Independent (bilan national)", "url": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/"}
+],
+"resume": "Du 22 au 23 décembre, la Russie a lancé plus de 240 drones et des dizaines de missiles sur l'Ukraine, visant à Kiev l'énergie, l'eau et les transports, endommageant des ponts et des locaux du CICR et tentant d'atteindre le barrage de la centrale hydroélectrique, quelques heures avant la première trêve des fêtes. L'enjeu : Moscou négocie des pauses tout en maximisant la pression sur les infrastructures civiles juste avant qu'elles commencent.",
+"pourquoi": "Elle est ici parce qu'elle éclaire la manière russe de négocier : frapper fort avant une trêve pour arriver à la table avec un adversaire affaibli. Ce n'est pas un fait nouveau dans sa nature, mais son moment en fait un cas d'école.",
+"regard": "Ne t'arrête pas au bilan humain : regarde la liste des cibles, énergie, eau, ponts, barrage. C'est une campagne contre la capacité d'une capitale à fonctionner en hiver. Et note la prudence du CICR, qui ne nomme pas l'auteur : une institution neutre protège son accès avant tout.",
+"france": "L'impact est indirect mais réel : la France contribue à la défense aérienne ukrainienne et à la réparation du réseau électrique (EDF, Schneider Electric, aide via le fonds de soutien énergétique), et chaque vague de frappes renchérit cet effort. Pour Paris, la séquence montre aussi les limites des trêves comme mesures de confiance dans une négociation.",
+"acteurs": [
+{"acteur": "Kremlin", "veut": "Affaiblir le moral et les infrastructures ukrainiennes avant les pauses, et se montrer « constructif » auprès de Washington."},
+{"acteur": "Volodymyr Zelensky", "veut": "Obtenir de nouvelles munitions de défense aérienne et faire constater la mauvaise foi russe."},
+{"acteur": "CICR", "veut": "Préserver sa neutralité et son accès aux deux camps, d'où l'absence d'attribution."},
+{"acteur": "Ukrenergo", "veut": "Stabiliser le réseau par des coupures d'urgence pour éviter un effondrement."}
+],
+"dossiers": ["energie"],
+"quiz": [
+{"type": "qcm", "q": "Quels types d'infrastructures la Russie a-t-elle visés à Kiev, selon Zelensky ?", "choix": ["L'énergie, l'eau et les transports", "Les seules installations militaires", "Les banques et les télécoms", "Les ports et les aéroports"], "bonne": 0, "explication": "La liste dessine une campagne contre le fonctionnement de la ville en hiver.", "extrait": "Russian forces targeted energy, water supply, and transport infrastructure, particularly in Kyiv", "ou": "2e paragraphe", "trad": "Les forces russes ont visé les infrastructures d'énergie, d'approvisionnement en eau et de transport, en particulier à Kiev"},
+{"type": "qcm", "q": "Combien de drones d'attaque la Russie a-t-elle lancés selon l'armée de l'air ukrainienne ?", "choix": ["243", "40", "1 500", "30"], "bonne": 0, "explication": "S'y ajoutent 40 missiles de croisière et un nombre non communiqué de missiles balistiques.", "extrait": "Russia launched 243 attack drones, 40 cruise missiles, and an undisclosed number of ballistic missiles", "ou": "4e paragraphe", "trad": "La Russie a lancé 243 drones d'attaque, 40 missiles de croisière et un nombre non communiqué de missiles balistiques"},
+{"type": "vf", "q": "Le CICR a accusé la Russie d'avoir frappé ses bureaux à Kiev.", "vrai": false, "explication": "Le CICR a confirmé qu'un drone avait touché un de ses bureaux sans désigner d'auteur, par souci de neutralité.", "extrait": "a drone struck one of its main offices in Kyiv without placing blame on Russia", "ou": "10e paragraphe", "trad": "un drone a frappé l'un de ses principaux bureaux à Kiev, sans mettre en cause la Russie"},
+{"type": "court", "q": "Quel ouvrage de la centrale hydroélectrique de Kiev la Russie a-t-elle tenté d'endommager ?", "reponses": ["le barrage", "barrage", "dam"], "explication": "Viser un barrage, c'est menacer à la fois la production électrique et les populations en aval.", "extrait": "Russian forces had also attempted to damage the dam of the Kyiv Hydroelectric Power Plant", "ou": "25e paragraphe", "trad": "Les forces russes ont aussi tenté d'endommager le barrage de la centrale hydroélectrique de Kiev"},
+{"type": "qcm", "q": "Qu'a accepté la Russie pour les fêtes ?", "choix": ["De suspendre les hostilités et les frappes à longue portée pendant trois périodes", "Un cessez-le-feu définitif", "Le retrait de ses troupes de Zaporijjia", "Un échange de tous les prisonniers"], "bonne": 0, "explication": "Trois pauses limitées : 24-25 décembre, 31 décembre-1er janvier, 5-7 janvier.", "extrait": "Russia has agreed to halt hostilities and long-range strikes during three holiday periods", "ou": "15e paragraphe", "trad": "La Russie a accepté de suspendre les hostilités et les frappes à longue portée pendant trois périodes de fêtes"},
+{"type": "qcm", "q": "Que révèle le moment choisi pour cette attaque sur la conception russe des trêves ?", "choix": ["Une trêve est utilisée comme une pause tactique, précédée d'un maximum de pression", "La Russie respecte scrupuleusement l'esprit des trêves", "Les trêves ont été imposées à Moscou par l'ONU", "La Russie a renoncé à frapper les villes"], "bonne": 0, "explication": "Raisonnement : frapper juste avant la pause permet d'en tirer l'avantage sans être accusé de la rompre.", "extrait": "Ahead of the agreed Christmas ceasefire, Russia is showing its utterly senseless evil and desire to destroy lives", "ou": "3e paragraphe", "trad": "Avant le cessez-le-feu de Noël convenu, la Russie montre sa méchanceté absurde et sa volonté de détruire des vies"}
+],
+"notions": [
+{"terme": "Pression pré-trêve", "alias": ["frappe avant treve"], "def": "Intensification des frappes juste avant une pause négociée, pour en tirer un avantage sans être accusé de la violer.", "exemple": "Les vagues russes sur Kiev le 23 décembre, veille de la trêve de Noël.", "theme": "arme"}
+],
+"lexique": [
+{"terme": "CICR", "alias": ["cicr", "icrc", "croix-rouge"], "def": "Comité international de la Croix-Rouge, institution humanitaire neutre gardienne des conventions de Genève.", "theme": "jur"},
+{"terme": "Ukrenergo", "alias": ["ukrenergo"], "def": "Gestionnaire public du réseau de transport d'électricité ukrainien.", "theme": "eco"},
+{"terme": "Missile de croisière", "alias": ["missile de croisiere"], "def": "Missile propulsé qui vole à basse altitude sur une trajectoire guidée, plus lent mais plus discret qu'un missile balistique.", "theme": "arme"},
+{"terme": "Trajectoire balistique", "alias": ["balistique", "missile balistique"], "def": "Trajectoire en cloche d'un missile qui s'élève très haut puis retombe à grande vitesse, ce qui le rend difficile à intercepter.", "theme": "arme"},
+{"terme": "Vitali Klitschko", "alias": ["klitschko"], "def": "Maire de Kiev depuis 2014.", "theme": "arme"},
+{"terme": "Délestage d'urgence", "alias": ["coupures d'urgence", "delestage"], "def": "Coupure volontaire de l'alimentation de certaines zones pour éviter l'effondrement du réseau électrique.", "theme": "eco"},
+{"terme": "Infrastructure critique", "alias": ["infrastructures critiques"], "def": "Installations dont la destruction compromet le fonctionnement d'une société : énergie, eau, transports, santé, communications.", "theme": "hyb"}
+]
+},
+{
+"titre": "Drones : l'ukrainien SkyFall présente le Shrike Selena pour remplacer les DJI chinois face aux restrictions de Pékin",
+"source": "The Kyiv Independent",
+"url": "https://kyivindependent.com/ukraine-develops-new-drone-to-replace-chinas-dji-mavic-matrice/",
+"date_evt": "2026-12-23",
+"date_pub": "23 déc.",
+"rattrapage": false,
+"duree": "3 min, en anglais",
+"format": "Article",
+"courant": "compet",
+"nat": "norm",
+"zone": "Russie et espace post-soviétique",
+"fiabilite": "B",
+"credibilite": "2",
+"opinion": false,
+"qualif": "Média ukrainien de référence qui rapporte l'annonce d'un industriel : la présentation du drone est un fait, mais ses performances et sa capacité de production sont des déclarations de l'entreprise, non vérifiées. L'article reconnaît lui-même que la filière dépend encore de composants chinois.",
+"recoupe": [],
+"resume": "Le 23 décembre, l'industriel ukrainien SkyFall a présenté le Shrike Selena, un drone de reconnaissance conçu avec les forces ukrainiennes pour remplacer les Mavic et Matrice du chinois DJI, et dit pouvoir en produire jusqu'à 50 000 par mois. L'enjeu : l'armée ukrainienne, qui a combattu avec des drones chinois depuis 2022, cherche à sortir d'une dépendance que les restrictions d'exportation de Pékin rendent dangereuse.",
+"pourquoi": "Elle ferme la veille parce qu'elle fait écho à la une : la dépendance aux intrants chinois n'est pas qu'une affaire de terres rares, elle touche l'outil de base du champ de bataille moderne. C'est un excellent cas pédagogique.",
+"regard": "Méfie-toi des chiffres d'industriel : 50 000 par mois « si les commandes suivent », c'est une capacité affichée, pas une production. La vraie question est en fin d'article : remplacer le drone ne suffit pas si les moteurs, caméras et batteries restent chinois.",
+"france": "La France, qui cherche à bâtir une filière de drones produits en masse, affronte la même dépendance aux composants chinois ; l'expérience ukrainienne est un modèle de montée en cadence rapide. Pour des PME françaises du secteur, l'Ukraine est à la fois un partenaire et un concurrent.",
+"acteurs": [
+{"acteur": "SkyFall", "veut": "Capter les commandes publiques ukrainiennes et devenir un champion national du drone."},
+{"acteur": "Forces armées ukrainiennes", "veut": "Disposer de drones résistants au brouillage et non soumis au bon vouloir de Pékin."},
+{"acteur": "DJI et Pékin", "veut": "Garder la maîtrise des exportations de drones et de composants à double usage."}
+],
+"dossiers": [],
+"quiz": [
+{"type": "qcm", "q": "Quels drones chinois le Shrike Selena doit-il remplacer ?", "choix": ["Les Mavic et Matrice de DJI", "Les Bayraktar TB2", "Les Shahed", "Les Switchblade"], "bonne": 0, "explication": "Les DJI sont l'outil de reconnaissance de base de l'armée ukrainienne depuis le début de la guerre.", "extrait": "The battlefield will show how successfully we have managed to replace the Mavic and Matrice", "ou": "5e paragraphe", "trad": "Le champ de bataille montrera à quel point nous avons réussi à remplacer le Mavic et le Matrice"},
+{"type": "vf", "q": "L'article explique que l'Ukraine cherche à réduire sa dépendance aux drones chinois en raison des restrictions d'exportation de Pékin.", "vrai": true, "explication": "Les restrictions chinoises sur les drones et leurs composants menacent l'approvisionnement du front.", "extrait": "Ukraine seeks to reduce its reliance on Chinese drones amid Beijing's export restrictions", "ou": "2e paragraphe", "trad": "L'Ukraine cherche à réduire sa dépendance aux drones chinois face aux restrictions d'exportation de Pékin"},
+{"type": "qcm", "q": "Combien de temps le drone peut-il rester en l'air selon le fabricant ?", "choix": ["Jusqu'à 90 minutes", "Jusqu'à 20 minutes", "Jusqu'à 6 heures", "Jusqu'à 30 minutes"], "bonne": 0, "explication": "C'est une donnée annoncée par l'industriel, à vérifier sur le terrain.", "extrait": "the drone can stay in the air for up to 90 minutes", "ou": "4e paragraphe", "trad": "le drone peut rester en l'air jusqu'à 90 minutes"},
+{"type": "court", "q": "Combien de drones par mois SkyFall dit-il pouvoir produire ?", "reponses": ["50 000", "50000", "cinquante mille"], "explication": "Capacité affichée, conditionnée aux commandes.", "extrait": "The company says it can produce up to 50,000 drones per month if it receives enough orders.", "ou": "7e paragraphe", "trad": "L'entreprise dit pouvoir produire jusqu'à 50 000 drones par mois si elle reçoit assez de commandes."},
+{"type": "qcm", "q": "Avec qui le drone a-t-il été développé ?", "choix": ["Avec les forces de défense et de sécurité ukrainiennes", "Avec DJI", "Avec l'OTAN", "Avec un fabricant turc"], "bonne": 0, "explication": "Le développement conjoint avec les utilisateurs est l'une des forces du modèle ukrainien.", "extrait": "The new drone, named Shrike Selena, was developed in cooperation with Ukraine's defense and security forces.", "ou": "3e paragraphe", "trad": "Le nouveau drone, baptisé Shrike Selena, a été développé en coopération avec les forces de défense et de sécurité ukrainiennes."},
+{"type": "qcm", "q": "Pourquoi un analyste doit-il traiter avec prudence le chiffre de 50 000 drones par mois ?", "choix": ["Parce que c'est une capacité déclarée par l'industriel, conditionnée aux commandes", "Parce que l'armée ukrainienne l'a démenti", "Parce que le drone est déjà produit en Chine", "Parce que l'article dit que le chiffre est faux"], "bonne": 0, "explication": "Raisonnement : une capacité affichée n'est pas une production constatée, et la dépendance aux composants peut la limiter.", "extrait": "SkyFall is currently testing the drone with Ukrainian troops and preparing for mass production.", "ou": "7e paragraphe", "trad": "SkyFall teste actuellement le drone avec les troupes ukrainiennes et prépare la production de masse."}
+],
+"notions": [
+{"terme": "Substitution d'équipement sous contrainte", "alias": ["substitution sous contrainte"], "def": "Remplacement rapide d'un matériel étranger devenu incertain par une production nationale, souvent au prix d'une dépendance persistante aux composants.", "exemple": "Le Shrike Selena ukrainien conçu pour remplacer les DJI chinois.", "theme": "norm"}
+],
+"lexique": [
+{"terme": "DJI", "alias": ["dji"], "def": "Fabricant chinois leader mondial des drones civils, dont les modèles sont massivement utilisés sur le front ukrainien.", "theme": "eco"},
+{"terme": "Drone de reconnaissance", "alias": ["drone de reconnaissance"], "def": "Drone chargé d'observer et de repérer des cibles, sans charge offensive.", "theme": "arme"},
+{"terme": "Guerre électronique", "alias": ["guerre electronique", "brouillage"], "def": "Ensemble des moyens visant à brouiller, leurrer ou exploiter les signaux électromagnétiques de l'adversaire, comme les liaisons de drones ou le GPS.", "theme": "arme"},
+{"terme": "Navigation sans GPS", "alias": ["sans gps"], "def": "Capacité de se repérer sans signal satellite, par vision ou centrale inertielle, pour résister au brouillage.", "theme": "arme"},
+{"terme": "Hryvnia", "alias": ["hryvnia", "hr"], "def": "Monnaie de l'Ukraine.", "theme": "eco"},
+{"terme": "Production de masse", "alias": ["production de masse"], "def": "Passage d'un prototype à une fabrication en grande série à coût réduit, enjeu central de la guerre des drones.", "theme": "eco"}
+]
+}
+],
+"complements": [
+{
+"titre": "The Race for What's Left: The Global Scramble for the World's Last Resources (La course pour ce qui reste)",
+"auteur": "Michael T. Klare",
+"annee": "2012",
+"type": "Livre",
+"url": "https://www.csmonitor.com/Books/Book-Reviews/2012/0425/The-Race-for-What-s-Left",
+"courant": "compet",
+"nat": "eco",
+"fiabilite": "B",
+"credibilite": "1",
+"qualif": "Recension du Christian Science Monitor d'un livre de Michael Klare, spécialiste reconnu de la géopolitique des ressources (Hampshire College). Les faits rapportés (embargo de 2010 vers le Japon, part chinoise) sont établis ; la thèse d'une pénurie généralisée est une interprétation discutée, que le recenseur juge parfois répétitive.",
+"recoupe": [{"source": "IEEE Spectrum (recension)", "url": "https://spectrum.ieee.org/book-review-the-race-for-whats-left"}],
+"resume": "Klare soutient que le monde entre dans une ère de rareté généralisée des matières premières, du pétrole au cuivre et aux terres rares. Les États seront tentés d'obtenir leur « juste part » par tous les moyens, d'où une compétition accrue pour les gisements extrêmes, les terres arables et les métaux critiques. Il cite l'arrêt des exportations chinoises de terres rares vers le Japon en 2010 comme signe avant-coureur.",
+"pourquoi": "C'est le texte à mobiliser pour la une et pour l'amende contre les filiales japonaises : dès 2012, Klare voyait dans l'épisode de 2010 la preuve qu'un monopole sur une ressource se transforme en arme. Dans un écrit, cite-le pour montrer que la vulnérabilité était connue depuis quinze ans, puis discute sa limite : ce n'est pas la rareté physique qui joue, c'est la concentration du raffinage.",
+"quiz": [
+{"type": "qcm", "q": "Quels éléments la recension cite-t-elle comme exemples de terres rares ?", "choix": ["Le cérium, l'europium et le néodyme", "Le cuivre, le zinc et le nickel", "Le lithium, le cobalt et le graphite", "L'uranium, le thorium et le plutonium"], "bonne": 0, "explication": "Ce sont des matériaux « obscurs » mais indispensables, comme le souligne la recension.", "extrait": "an assortment of obscure materials such as cerium, europium, and neodymium", "ou": "1er paragraphe", "trad": "un assortiment de matériaux obscurs comme le cérium, l'europium et le néodyme", "source_reponse": "Christian Science Monitor"},
+{"type": "court", "q": "Vers quel pays la Chine a-t-elle cessé d'exporter des terres rares en 2010 ?", "reponses": ["japon", "le japon", "japan"], "explication": "L'épisode de 2010, lié à un incident en mer de Chine orientale, est le précédent classique de l'arme des terres rares.", "extrait": "in 2010 China stopped exporting this array of industrial ingredients to Japan", "ou": "2e paragraphe", "trad": "en 2010, la Chine a cessé d'exporter cet ensemble d'ingrédients industriels vers le Japon", "source_reponse": "Christian Science Monitor"},
+{"type": "qcm", "q": "Quelle part de l'offre mondiale de terres rares la recension attribue-t-elle à la Chine ?", "choix": ["95 % ou plus", "Environ 50 %", "Environ 20 %", "Moins de 10 %"], "bonne": 0, "explication": "C'est le chiffre de l'époque ; il est aujourd'hui d'environ 91 % pour le raffinage des terres rares magnétiques.", "extrait": "China produces 95 percent or more of the global supply", "ou": "2e paragraphe", "trad": "La Chine produit 95 % ou plus de l'offre mondiale", "source_reponse": "Christian Science Monitor"},
+{"type": "vf", "q": "Selon Klare, le monde entre dans une ère de rareté généralisée et sans précédent des ressources.", "vrai": true, "explication": "C'est le cœur de la thèse, que l'auteur étend au-delà du pétrole à de nombreux métaux.", "extrait": "The world is entering an era of pervasive, unprecedented resource scarcity.", "ou": "3e paragraphe", "trad": "Le monde entre dans une ère de rareté des ressources généralisée et sans précédent.", "source_reponse": "Christian Science Monitor"},
+{"type": "qcm", "q": "Quel exemple la recension donne-t-elle pour montrer l'usage du néodyme ?", "choix": ["Le moteur de la Toyota Prius", "Les panneaux solaires", "Les smartphones", "Les avions de chasse"], "bonne": 0, "explication": "Chaque moteur de Prius exige environ deux livres de néodyme, d'où la dépendance de l'automobile électrique.", "extrait": "Every Toyota Prius motor requires two pounds of neodymium", "ou": "1er paragraphe", "trad": "Chaque moteur de Toyota Prius nécessite deux livres de néodyme", "source_reponse": "Christian Science Monitor"},
+{"type": "qcm", "q": "Quelle limite de la thèse de Klare l'actualité du jour met-elle en évidence ?", "choix": ["Le levier chinois vient moins de la rareté physique que de la concentration du raffinage", "Les terres rares ne servent plus à l'industrie", "La Chine n'exporte plus aucune terre rare", "Le pétrole a cessé d'être stratégique"], "bonne": 0, "explication": "Raisonnement : les gisements existent ailleurs ; c'est la maîtrise de la transformation qui donne le pouvoir de couper.", "extrait": "New supplies must come from new places", "ou": "5e paragraphe", "trad": "Les nouveaux approvisionnements doivent venir de nouveaux endroits", "source_reponse": "Christian Science Monitor"}
+],
+"notions": [
+{"terme": "Rareté construite", "alias": ["rarete construite"], "def": "Rareté qui ne tient pas à l'épuisement physique d'une ressource mais à la concentration de sa production ou de sa transformation entre quelques mains.", "exemple": "Les terres rares existent hors de Chine, mais leur raffinage y est concentré.", "theme": "pensee"}
+],
+"lexique": [
+{"terme": "Michael T. Klare", "alias": ["klare"], "def": "Universitaire américain, spécialiste de la géopolitique des ressources, auteur de Resource Wars (2001).", "theme": "pensee"},
+{"terme": "Néodyme", "alias": ["neodyme", "neodymium"], "def": "Terre rare utilisée dans les aimants permanents les plus puissants, essentiels aux moteurs électriques.", "theme": "eco"},
+{"terme": "Cérium", "alias": ["cerium"], "def": "Terre rare la plus abondante, utilisée dans les catalyseurs et le polissage du verre.", "theme": "eco"},
+{"terme": "Europium", "alias": ["europium"], "def": "Terre rare employée dans les luminophores des écrans et l'éclairage.", "theme": "eco"},
+{"terme": "Embargo de 2010", "alias": ["embargo 2010"], "def": "Arrêt des exportations chinoises de terres rares vers le Japon après un incident maritime près des îles Senkaku, devenu le précédent de référence.", "theme": "eco"},
+{"terme": "Accaparement des terres", "alias": ["accaparement des terres", "land grabbing"], "def": "Achat ou location à grande échelle de terres agricoles dans des pays tiers par des États ou des entreprises étrangers.", "theme": "eco"}
+]
+},
+{
+"titre": "L'art de la guerre (traduction de Lionel Giles, 1910)",
+"auteur": "Sun Tzu",
+"annee": "Ve siècle av. J.-C. (traduction 1910)",
+"type": "Livre",
+"url": "https://classics.mit.edu/Tzu/artwar.html",
+"courant": "guerre",
+"nat": "hyb",
+"fiabilite": "A",
+"credibilite": "1",
+"qualif": "Texte classique dans la traduction anglaise de référence de Lionel Giles, publiée en 1910 et tombée dans le domaine public. L'attribution à un seul auteur est discutée par les historiens, mais le texte lui-même est établi.",
+"recoupe": [{"source": "Marxists Internet Archive (même traduction)", "url": "https://www.marxists.org/reference/archive/sun-tzu/works/art-of-war/index.htm"}],
+"resume": "Sun Tzu fait de la guerre une affaire vitale pour l'État, qui se gagne d'abord par l'intelligence : connaître l'adversaire, le tromper, déjouer ses plans. L'excellence suprême n'est pas de gagner toutes les batailles mais de briser la résistance de l'ennemi sans combattre. La ruse, la surprise et le choix du terrain priment sur la force brute.",
+"pourquoi": "Lis-le à côté de la une : menacer de couper les terres rares, c'est chercher à faire plier Washington et ses alliés sans livrer bataille, et l'amende contre les filiales japonaises montre que l'arme est chargée. Dans un écrit, Sun Tzu sert à montrer que la guerre économique reprend une logique très ancienne : agir sur la volonté de l'autre plutôt que sur ses forces.",
+"quiz": [
+{"type": "court", "q": "Sur quoi toute guerre est-elle fondée selon Sun Tzu ?", "reponses": ["la tromperie", "tromperie", "deception", "la ruse"], "explication": "C'est la maxime la plus célèbre du chapitre I.", "extrait": "All warfare is based on deception.", "ou": "chapitre I, §18", "trad": "Toute guerre est fondée sur la tromperie.", "source_reponse": "Traduction Giles, classics.mit.edu"},
+{"type": "qcm", "q": "En quoi consiste l'excellence suprême selon le chapitre III ?", "choix": ["Briser la résistance de l'ennemi sans combattre", "Gagner toutes les batailles", "Détruire entièrement l'armée adverse", "Occuper la capitale ennemie"], "bonne": 0, "explication": "Sun Tzu oppose la victoire au combat, qui n'est pas l'excellence, à la victoire obtenue sans combattre.", "extrait": "supreme excellence consists in breaking the enemy's resistance without fighting.", "ou": "chapitre III, §2", "trad": "l'excellence suprême consiste à briser la résistance de l'ennemi sans combattre.", "source_reponse": "Traduction Giles, classics.mit.edu"},
+{"type": "qcm", "q": "Quelle est la forme la plus haute de l'art du commandement ?", "choix": ["Déjouer les plans de l'ennemi", "Assiéger ses villes", "Multiplier les batailles rangées", "Négocier une trêve"], "bonne": 0, "explication": "Agir sur l'intention de l'adversaire vaut mieux qu'affronter ses forces.", "extrait": "Thus the highest form of generalship is to balk the enemy's plans;", "ou": "chapitre III, §3", "trad": "Ainsi, la forme la plus haute du commandement est de déjouer les plans de l'ennemi ;", "source_reponse": "Traduction Giles, classics.mit.edu"},
+{"type": "vf", "q": "Sun Tzu conseille d'attaquer l'ennemi là où il est préparé, pour montrer sa force.", "vrai": false, "explication": "Il conseille l'inverse : frapper là où l'ennemi n'est pas préparé et apparaître là où on ne l'attend pas.", "extrait": "Attack him where he is unprepared, appear where you are not expected.", "ou": "chapitre I, §24", "trad": "Attaque-le là où il n'est pas préparé, apparais là où l'on ne t'attend pas.", "source_reponse": "Traduction Giles, classics.mit.edu"},
+{"type": "qcm", "q": "Comment s'ouvre le traité ?", "choix": ["L'art de la guerre est d'une importance vitale pour l'État", "La guerre est la continuation de la politique", "La paix est le but de toute guerre", "Le soldat doit obéir sans réfléchir"], "bonne": 0, "explication": "La première phrase place la guerre au rang des affaires de survie de l'État.", "extrait": "Sun Tzu said: The art of war is of vital importance to the State.", "ou": "chapitre I, §1", "trad": "Sun Tzu dit : l'art de la guerre est d'une importance vitale pour l'État.", "source_reponse": "Traduction Giles, classics.mit.edu"},
+{"type": "qcm", "q": "Pourquoi la menace chinoise sur les terres rares illustre-t-elle le principe du chapitre III ?", "choix": ["Parce qu'elle cherche à faire céder l'adversaire en pesant sur sa volonté, sans affrontement militaire", "Parce qu'elle consiste à livrer une bataille navale", "Parce qu'elle vise à détruire les usines américaines", "Parce qu'elle a été annoncée par une déclaration de guerre"], "bonne": 0, "explication": "Raisonnement : rendre la poursuite du conflit trop coûteuse pour l'autre, c'est gagner sans combattre.", "extrait": "supreme excellence consists in breaking the enemy's resistance without fighting.", "ou": "chapitre III, §2", "trad": "l'excellence suprême consiste à briser la résistance de l'ennemi sans combattre.", "source_reponse": "Traduction Giles, classics.mit.edu"}
+],
+"notions": [
+{"terme": "Vaincre sans combattre", "alias": ["victoire sans combat"], "def": "Principe selon lequel la meilleure victoire est obtenue en brisant la volonté ou les plans de l'adversaire, sans affrontement direct.", "exemple": "Peser sur une loi américaine par la seule menace d'un embargo sur les terres rares.", "theme": "pensee"}
+],
+"lexique": [
+{"terme": "Sun Tzu", "alias": ["sun tzu", "sunzi"], "def": "Stratège chinois de l'époque des Printemps et Automnes, auquel est attribué L'art de la guerre.", "theme": "pensee"},
+{"terme": "Lionel Giles", "alias": ["giles"], "def": "Sinologue britannique du British Museum, auteur en 1910 de la traduction anglaise de référence de Sun Tzu.", "theme": "pensee"},
+{"terme": "Ruse", "alias": ["ruse", "tromperie"], "def": "Action destinée à induire l'adversaire en erreur sur ses intentions ou ses capacités.", "theme": "hyb"},
+{"terme": "Art du commandement", "alias": ["generalship"], "def": "Capacité d'un chef à conduire une campagne, depuis la conception du plan jusqu'à l'emploi des forces.", "theme": "arme"},
+{"terme": "Domaine public", "alias": ["domaine public"], "def": "Statut d'une œuvre dont les droits patrimoniaux ont expiré, librement reproductible.", "theme": "jur"},
+{"terme": "Surprise stratégique", "alias": ["surprise"], "def": "Effet obtenu en agissant là ou quand l'adversaire ne s'y attend pas, ce qui le prive de sa capacité de réaction.", "theme": "arme"}
+]
+}
+],
+"agenda": [
+{"date": "31 déc.-1er janv.", "evenement": "Deuxième pause des fêtes entre la Russie et l'Ukraine", "pourquoi": "Elle dira si la première trêve a tenu et si Moscou répète la séquence « frappes massives puis pause ».", "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"},
+{"date": "10 janv.", "evenement": "Fin de la trêve commerciale sino-américaine et de la suspension des règles chinoises d'octobre 2025 sur les terres rares", "pourquoi": "Moment le plus probable d'une riposte chinoise à la loi américaine sur les puces.", "url": "https://srnnews.com/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"},
+{"date": "27 janv.", "evenement": "Fin de la suspension de l'interdiction chinoise d'exporter gallium, germanium et antimoine vers les États-Unis", "pourquoi": "Deuxième échéance qui permet à Pékin de graduer sa réponse sur les métaux critiques.", "url": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"}
+]
+}
