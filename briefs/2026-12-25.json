@@ -1,0 +1,1448 @@
+{
+ "date": "2026-12-25",
+ "edito": "Jour de Noël, actualité mince, mais un fil rouge net : la puissance qui écrit les règles. Washington prolonge sa trêve avec Pékin et, le lendemain, annonce qu'il signera la loi qui impose à ses alliés de s'aligner sur ses contrôles ; les Européens, eux, demandent à prendre part aux règles du cessez-le-feu ukrainien sans être sûrs d'être écoutés. Retiens la leçon de Drezner : la contrainte la plus efficace vise souvent les amis.",
+ "lectures": [
+  {
+   "titre": "Puces : Trump annonce qu'il signera la loi de contrôle des exportations votée à l'unanimité, malgré ses réserves",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+   "date_evt": "2026-12-24",
+   "date_pub": "24 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Amériques, Europe et Chine",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'un grand média américain qui rapporte des propos tenus devant la presse à Mar-a-Lago ; l'engagement de signer est confirmé de façon indépendante par NBC News (repris par Just the News). La description du texte est factuelle, mais ce que Trump fera de la marge qu'il revendique (« up to the president ») reste une inconnue.",
+   "recoupe": [
+    {
+     "source": "Just the News (propos de Trump à NBC News le 24 déc.)",
+     "url": "https://justthenews.com/politics-policy/all-things-trump/trump-says-hell-sign-chip-export-control-bill-despite-his-concerns"
+    },
+    {
+     "source": "Yahoo News (réactions de Pékin, Tokyo et Bruxelles au vote)",
+     "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"
+    },
+    {
+     "source": "Fox Business (obligation d'alignement des Pays-Bas et du Japon)",
+     "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+    }
+   ],
+   "resume": "Le 24 décembre, Donald Trump a déclaré qu'il signerait la loi sur le contrôle des exportations de puces votée à l'unanimité par le Congrès, deux jours après s'être montré évasif et avoir dit craindre une chute des valeurs technologiques. L'enjeu : la loi crée deux catégories de puces, ferme la Chine aux plus avancées et oblige les alliés, Pays-Bas en tête, à aligner leurs propres contrôles sur Washington.",
+   "pourquoi": "Je la mets à la une parce que c'est le verrou qui saute : depuis une semaine, toute la question était de savoir si Trump bloquerait le texte. Dès sa promulgation, le compte à rebours de l'alignement imposé aux alliés démarre, et c'est l'Europe d'ASML qui est en première ligne.",
+   "regard": "Relis la phrase « a lot of the details are up to the president » : Trump signe, mais garde la main sur l'application. La vraie bataille se déplace donc vers les licences et les dérogations, là où se négocient les intérêts de Nvidia, d'ASML et de Pékin. Note aussi le contexte : la signature est annoncée au lendemain de la prolongation de la trêve avec la Chine, ce qui montre que Washington croit pouvoir faire les deux à la fois.",
+   "france": "Impact direct mais indirect par ricochet : la France n'a pas de fabricant de machines comparable à ASML, mais ses acteurs de la filière (Soitec, STMicroelectronics, le CEA-Leti) dépendent des mêmes équipements et des mêmes marchés chinois. Pour l'État, c'est un test de la capacité européenne à négocier une position commune plutôt que de subir l'extraterritorialité pays par pays.",
+   "acteurs": [
+    {
+     "acteur": "Donald Trump",
+     "veut": "Afficher la fermeté face à Pékin sans casser le marché des puces ni la trêve commerciale, en gardant une marge discrétionnaire sur l'application."
+    },
+    {
+     "acteur": "Congrès américain",
+     "veut": "Inscrire dans la loi des contrôles que l'exécutif ne pourra plus assouplir à sa guise, après l'affaire des puces détournées vers la Chine."
+    },
+    {
+     "acteur": "Pékin (MOFCOM)",
+     "veut": "Dissuader les alliés de s'aligner, en brandissant l'arme des terres rares."
+    },
+    {
+     "acteur": "ASML et La Haye",
+     "veut": "Obtenir un assouplissement de l'application et préserver le marché chinois et la maintenance des machines déjà installées."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qu'a annoncé Donald Trump le 24 décembre au sujet de la loi sur les exportations de puces ?",
+     "choix": [
+      "Qu'il la signera",
+      "Qu'il y opposera son veto",
+      "Qu'il la renverra au Congrès pour amendement",
+      "Qu'il laissera expirer le délai sans signer"
+     ],
+     "bonne": 0,
+     "explication": "Il a dit aux journalistes qu'il signerait le texte, adopté à l'unanimité par le Congrès.",
+     "extrait": "President Donald Trump told reporters Thursday that he will sign the chip export control bill passed unanimously by Congress",
+     "ou": "1er paragraphe",
+     "trad": "Le président Donald Trump a déclaré jeudi aux journalistes qu'il signerait la loi sur le contrôle des exportations de puces adoptée à l'unanimité par le Congrès"
+    },
+    {
+     "type": "vf",
+     "q": "Deux jours plus tôt, mardi, Trump s'était déjà engagé fermement à signer le texte.",
+     "vrai": false,
+     "explication": "Mardi, il s'était montré beaucoup moins affirmatif (« We'll see »). Le changement de ton est le fait nouveau du jour.",
+     "extrait": "On Tuesday, Trump was less definite when asked if he would sign the bill.",
+     "ou": "3e paragraphe",
+     "trad": "Mardi, Trump s'était montré moins catégorique lorsqu'on lui avait demandé s'il signerait la loi."
+    },
+    {
+     "type": "court",
+     "q": "Combien de catégories (tiers) de puces la loi crée-t-elle ?",
+     "reponses": [
+      "deux",
+      "2",
+      "deux categories"
+     ],
+     "explication": "Deux : les puces « restricted » (dont les Blackwell de Nvidia) et les puces « covered » (dont les H200), selon des seuils de performance fixés par le Congrès.",
+     "extrait": "The legislation creates two tiers of chips based on performance metrics established by Congress:",
+     "ou": "6e paragraphe",
+     "trad": "La loi crée deux catégories de puces, fondées sur des critères de performance fixés par le Congrès :"
+    },
+    {
+     "type": "qcm",
+     "q": "Que devient l'exportation des puces de la catégorie « restricted » vers des entreprises situées en Chine ?",
+     "choix": [
+      "Le département du Commerce n'a plus le droit d'accorder de licence",
+      "Elle reste libre",
+      "Elle est soumise à un préavis de 15 jours au Congrès",
+      "Elle dépend d'un vote annuel du Sénat"
+     ],
+     "bonne": 0,
+     "explication": "Pour les puces les plus avancées, l'interdiction est inscrite dans la loi : l'exécutif ne peut plus délivrer de licence. Le préavis de 15 jours concerne l'autre catégorie.",
+     "extrait": "The Commerce Department would be barred from issuing export licenses for restricted chips to companies inside China",
+     "ou": "7e paragraphe",
+     "trad": "Il serait interdit au département du Commerce de délivrer des licences d'exportation de puces « restricted » à des entreprises situées en Chine"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle autre faille la loi cherche-t-elle à combler ?",
+     "choix": [
+      "La location de puces américaines avancées par des entreprises chinoises via des fournisseurs de cloud",
+      "L'importation de voitures électriques chinoises",
+      "Le rachat de start-up américaines par des fonds chinois",
+      "Les ventes de terres rares chinoises aux États-Unis"
+     ],
+     "bonne": 0,
+     "explication": "Le calcul à distance permet de contourner un embargo sur le matériel : la loi s'attaque à ce contournement.",
+     "extrait": "The bill has additional elements including cracking down on Chinese companies renting advanced U.S. chips via cloud providers,",
+     "ou": "10e paragraphe",
+     "trad": "La loi comporte d'autres volets, dont la répression de la location de puces américaines avancées par des entreprises chinoises via des fournisseurs de cloud,"
+    },
+    {
+     "type": "qcm",
+     "q": "Raisonnement : pourquoi la phrase de Trump selon laquelle « beaucoup de détails » relèvent du président compte-t-elle autant pour les Européens ?",
+     "choix": [
+      "Parce qu'elle signifie que l'application, les licences et les dérogations resteront négociables à la Maison-Blanche",
+      "Parce qu'elle annonce un veto à venir",
+      "Parce qu'elle transfère la décision à l'Union européenne",
+      "Parce qu'elle supprime l'obligation d'alignement des alliés"
+     ],
+     "bonne": 0,
+     "explication": "Trump signe mais revendique une marge d'exécution : c'est là que les alliés et les industriels pourront peser, ou être mis sous pression, au cas par cas.",
+     "extrait": "But a lot of the details are up to the president.",
+     "ou": "2e paragraphe",
+     "trad": "Mais beaucoup de détails relèvent du président."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Marge d'exécution",
+     "alias": [
+      "marge d execution",
+      "discretion executive"
+     ],
+     "def": "Pouvoir laissé à l'exécutif d'appliquer une loi de façon plus ou moins stricte (licences, dérogations, calendrier), qui fait de la mise en œuvre un second terrain de négociation après le vote.",
+     "exemple": "Trump signe la loi sur les puces mais affirme que « beaucoup de détails » relèvent du président.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Contournement par le cloud",
+     "alias": [
+      "contournement cloud",
+      "location de calcul"
+     ],
+     "def": "Accès à une ressource contrôlée (puissance de calcul) sans importer le matériel, en la louant à distance chez un fournisseur établi ailleurs.",
+     "exemple": "Des entreprises chinoises louant des puces américaines avancées dans des centres de données hors de Chine.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Export Controls Modernization Act",
+     "alias": [
+      "export controls modernization act",
+      "loi match",
+      "match act"
+     ],
+     "def": "Loi américaine adoptée à l'unanimité les 20 et 21 décembre 2026, qui regroupe plusieurs textes dont le MATCH Act et durcit les contrôles sur les puces et les machines de fabrication.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Département du Commerce",
+     "alias": [
+      "commerce",
+      "department of commerce",
+      "doc"
+     ],
+     "def": "Ministère américain qui délivre les licences d'exportation des biens sensibles, par l'intermédiaire de son Bureau of Industry and Security.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Licence d'exportation",
+     "alias": [
+      "licence",
+      "export license"
+     ],
+     "def": "Autorisation administrative préalable sans laquelle un bien contrôlé ne peut pas être exporté vers une destination donnée.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Blackwell",
+     "alias": [
+      "blackwell"
+     ],
+     "def": "Génération la plus avancée de puces d'IA de Nvidia, classée par la loi dans la catégorie « restricted » interdite à la Chine.",
+     "theme": "norm"
+    },
+    {
+     "terme": "H200",
+     "alias": [
+      "h200"
+     ],
+     "def": "Puce d'IA de Nvidia de génération antérieure, classée « covered » : exportable sous licence avec préavis au Congrès.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Préavis au Congrès",
+     "alias": [
+      "preavis",
+      "notification au congres"
+     ],
+     "def": "Obligation pour l'exécutif d'informer le Congrès avant d'accorder une licence, ce qui lui laisse le temps de réagir ou de s'y opposer politiquement.",
+     "theme": "jur"
+    },
+    {
+     "terme": "ASML",
+     "alias": [
+      "asml"
+     ],
+     "def": "Groupe néerlandais, seul fabricant mondial des machines de lithographie EUV indispensables aux puces les plus fines ; principale cible européenne de l'alignement exigé par Washington.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Extraterritorialité",
+     "alias": [
+      "extraterritorialite",
+      "extraterritorial"
+     ],
+     "def": "Application d'une loi nationale à des personnes ou des entreprises étrangères hors du territoire de l'État qui l'édicte.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Howard Lutnick",
+     "alias": [
+      "lutnick"
+     ],
+     "def": "Secrétaire américain au Commerce, critiqué par les deux partis au Sénat pour sa gestion des détournements de puces vers la Chine.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Trêve de Noël : sept dirigeants européens réclament un cessez-le-feu continu jusqu'au 8 janvier, le Kremlin répond qu'il n'en a pas été question",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+   "date_evt": "2026-12-24",
+   "date_pub": "24 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "arme",
+   "zone": "Europe et Russie",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'un média européen de référence ; l'appel est confirmé par le texte officiel publié par le Conseil européen le 24 décembre et la réponse de Peskov par plusieurs agences. Les bilans des frappes et les comptes de violations divergent selon les sources et ne sont pas vérifiés de façon indépendante.",
+   "recoupe": [
+    {
+     "source": "Conseil européen (texte officiel de la déclaration, 24 déc.)",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+    },
+    {
+     "source": "APA (réponse du Kremlin)",
+     "url": "https://en.apa.az/cis-countries/kremlin-extension-of-christmas-ceasefire-in-ukraine-until-january-8-has-not-been-discussed-544194"
+    },
+    {
+     "source": "Al Jazeera et AFP (violations alléguées, mécanisme de surveillance)",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    }
+   ],
+   "resume": "Le 24 décembre, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, la Commission et le Conseil européen se sont joints à Kiev pour demander que les trois courtes trêves négociées par Washington soient fondues en un cessez-le-feu complet et continu du 24 décembre au 8 janvier, contrôlé et vérifiable ; le Kremlin a répondu qu'aucune prolongation n'avait été discutée. L'enjeu : les Européens tentent de transformer une pause tactique américaine en amorce de processus de paix et de s'inviter à la table où se décide la sécurité du continent.",
+   "pourquoi": "C'est la seule initiative européenne du jour, et elle touche au cœur de notre sécurité : qui négocie la fin de la guerre, et avec quelles garanties. Je la place juste après les puces parce que, pour l'instant, elle dit plus sur la place de l'Europe que sur l'issue du conflit.",
+   "regard": "Regarde la forme : un format restreint (E3, Italie, Pologne, Royaume-Uni et les deux présidents d'institutions) et non les Vingt-Sept, signe que l'unanimité reste introuvable sur l'Ukraine. Et note la demande d'un mécanisme pour « vérifier et attribuer » les violations : sans arbitre, chaque camp publie ses propres chiffres (plus de 300 violations selon Moscou), et la trêve devient une guerre de communiqués.",
+   "france": "Paris est signataire et pousse depuis des mois l'idée d'une présence européenne dans les garanties de sécurité ; un refus russe affaiblit cette ligne, une trêve prolongée la renforcerait. Pour les entreprises françaises engagées en Ukraine (énergie, reconstruction), la question de la continuité du cessez-le-feu conditionne toute reprise d'activité sur le terrain.",
+   "acteurs": [
+    {
+     "acteur": "Volodymyr Zelensky",
+     "veut": "Prolonger les trêves pour soulager le réseau énergétique et montrer à Washington qu'il est le camp de la paix."
+    },
+    {
+     "acteur": "Dirigeants européens (Macron, Merz, Meloni, Tusk, Starmer, Costa, von der Leyen)",
+     "veut": "Obtenir un siège dans les négociations entre Washington, Kiev et Moscou et poser la question de la vérification."
+    },
+    {
+     "acteur": "Kremlin (Peskov, Poutine)",
+     "veut": "S'en tenir aux pauses négociées avec Trump, garder l'initiative militaire et tenir les Européens à l'écart."
+    },
+    {
+     "acteur": "Donald Trump",
+     "veut": "Revendiquer les trêves comme un succès personnel sans s'engager sur un cadre plus contraignant."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que demandent l'Ukraine et ses alliés occidentaux ?",
+     "choix": [
+      "Que la trêve de Noël de 48 heures soit prolongée",
+      "Que les sanctions contre la Russie soient levées",
+      "Que l'OTAN déploie des troupes en Ukraine",
+      "Que les négociations se tiennent à Genève"
+     ],
+     "bonne": 0,
+     "explication": "L'objectif est de relier les trois courtes trêves en un cessez-le-feu continu jusqu'au 8 janvier.",
+     "extrait": "Ukraine and its Western allies are calling for the 48-hour Christmas truce with Russia to be extended",
+     "ou": "1er paragraphe",
+     "trad": "L'Ukraine et ses alliés occidentaux demandent que la trêve de Noël de 48 heures avec la Russie soit prolongée"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui, outre Kiev, a signé l'appel à un cessez-le-feu complet et continu ?",
+     "choix": [
+      "Le Royaume-Uni, la France, l'Allemagne, l'Italie, la Pologne, la Commission et le Conseil européen",
+      "Les Vingt-Sept États membres de l'UE",
+      "Les États-Unis et la Turquie",
+      "Le G7 au complet"
+     ],
+     "bonne": 0,
+     "explication": "C'est un format restreint, pas une position des Vingt-Sept : l'unanimité européenne reste difficile sur ce dossier.",
+     "extrait": "The UK, France, Germany, Italy, Poland, the European Commission and the European Council joined Ukraine",
+     "ou": "6e paragraphe",
+     "trad": "Le Royaume-Uni, la France, l'Allemagne, l'Italie, la Pologne, la Commission européenne et le Conseil européen se sont joints à l'Ukraine"
+    },
+    {
+     "type": "vf",
+     "q": "La trêve de Noël est entrée en vigueur après une journée calme sur le front.",
+     "vrai": false,
+     "explication": "Elle a commencé après un barrage russe de près de 24 heures, qui a fait des victimes civiles.",
+     "extrait": "It came into effect late on Wednesday following a near-24-hour barrage by Russia on Ukraine",
+     "ou": "2e paragraphe",
+     "trad": "Elle est entrée en vigueur mercredi soir, après un barrage russe de près de 24 heures sur l'Ukraine"
+    },
+    {
+     "type": "court",
+     "q": "Quelle est la position du Kremlin sur la prolongation : en a-t-il été discuté (oui ou non) ?",
+     "reponses": [
+      "non",
+      "pas discute",
+      "aucune discussion"
+     ],
+     "explication": "Peskov affirme qu'aucune discussion n'a eu lieu, tout en disant que Moscou s'en tient aux trois trêves convenues.",
+     "extrait": "The Kremlin said on Thursday that it had not discussed prolonging the Christmas ceasefire in Ukraine.",
+     "ou": "9e paragraphe",
+     "trad": "Le Kremlin a déclaré jeudi qu'il n'avait pas discuté d'une prolongation du cessez-le-feu de Noël en Ukraine."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelles autres trêves courtes ont été convenues, selon l'article ?",
+     "choix": [
+      "Une pour le Nouvel An, du 31 décembre au 2 janvier, et une pour le Noël orthodoxe",
+      "Une seule, pour Pâques",
+      "Aucune autre",
+      "Une trêve permanente à partir du 1er janvier"
+     ],
+     "bonne": 0,
+     "explication": "Trois pauses sont prévues ; les Européens veulent combler les trous entre elles.",
+     "extrait": "Two other short-term ceasefires have been agreed to, one for New Year's from 31 December to 2 January",
+     "ou": "3e paragraphe",
+     "trad": "Deux autres cessez-le-feu de courte durée ont été convenus, dont un pour le Nouvel An, du 31 décembre au 2 janvier"
+    },
+    {
+     "type": "qcm",
+     "q": "Raisonnement : que révèle la phrase de Peskov sur la stratégie russe ?",
+     "choix": [
+      "Moscou accepte des pauses ponctuelles négociées avec Washington mais refuse tout cadre continu proposé par Kiev et les Européens",
+      "Moscou rejette toute forme de trêve",
+      "Moscou délègue la décision à l'ONU",
+      "Moscou propose une paix définitive"
+     ],
+     "bonne": 0,
+     "explication": "En s'en tenant aux trois trêves « convenues », le Kremlin garde la maîtrise du calendrier et ne reconnaît que Washington comme interlocuteur.",
+     "extrait": "But we are operating on the assumption that three ceasefires have been agreed upon",
+     "ou": "10e paragraphe",
+     "trad": "Mais nous partons du principe que trois cessez-le-feu ont été convenus"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Trêve fragmentée",
+     "alias": [
+      "treve fragmentee",
+      "pauses humanitaires"
+     ],
+     "def": "Suite de pauses courtes et datées, séparées par des reprises des combats, qui permet à chaque camp de montrer sa bonne volonté sans renoncer à l'option militaire.",
+     "exemple": "Les trois trêves de 48 heures des fêtes 2026-2027 entre la Russie et l'Ukraine.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Vérification et attribution des violations",
+     "alias": [
+      "verification",
+      "attribution des violations"
+     ],
+     "def": "Dispositif indépendant qui constate les manquements à un cessez-le-feu et désigne leur auteur ; sans lui, la trêve se dissout dans des accusations croisées invérifiables.",
+     "exemple": "Les Européens réclament un tel mécanisme ; Moscou annonce plus de 300 violations ukrainiennes, Kiev plus de 100 violations russes.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Cessez-le-feu",
+     "alias": [
+      "cessez le feu",
+      "ceasefire"
+     ],
+     "def": "Arrêt des hostilités convenu entre belligérants, distinct d'un accord de paix qui règle les causes du conflit.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Dmitri Peskov",
+     "alias": [
+      "peskov"
+     ],
+     "def": "Porte-parole du Kremlin, voix officielle de Vladimir Poutine auprès de la presse.",
+     "theme": "info"
+    },
+    {
+     "terme": "Conseil européen",
+     "alias": [
+      "conseil europeen",
+      "european council"
+     ],
+     "def": "Institution de l'UE réunissant les chefs d'État ou de gouvernement, présidée par António Costa ; il fixe les grandes orientations politiques.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Commission européenne",
+     "alias": [
+      "commission",
+      "european commission"
+     ],
+     "def": "Exécutif de l'UE, présidé par Ursula von der Leyen, qui propose les textes et gère les instruments communs comme les sanctions économiques.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Noël orthodoxe",
+     "alias": [
+      "noel orthodoxe"
+     ],
+     "def": "Fête célébrée le 7 janvier par les Églises qui suivent le calendrier julien, dont l'Église orthodoxe russe.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Barrage",
+     "alias": [
+      "barrage d artillerie",
+      "frappes massives"
+     ],
+     "def": "Ici, vague de frappes concentrées (missiles, drones) sur une courte période, destinée à saturer les défenses.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Volodymyr Zelensky",
+     "alias": [
+      "zelensky",
+      "zelenskyy"
+     ],
+     "def": "Président de l'Ukraine depuis 2019.",
+     "theme": "info"
+    },
+    {
+     "terme": "Commandement européen des États-Unis",
+     "alias": [
+      "eucom",
+      "us european command"
+     ],
+     "def": "Commandement militaire américain pour l'Europe, chargé selon Kiev de surveiller le respect de la trêve, ce que le Kremlin dit ignorer.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Cyberattaque au ministère de l'Intérieur : la DGSI saisie, le parquet retient l'intérêt d'une « puissance étrangère »",
+   "source": "AFP (via Boursorama)",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa",
+   "date_evt": "2026-12-24",
+   "date_pub": "24 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en français",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche AFP fondée sur le communiqué du ministère et sur le parquet de Paris : les faits (comptes touchés, système coupé, saisine de la DGSI) sont officiels mais non vérifiables de l'extérieur. La mention d'une « puissance étrangère » est une qualification pénale qui oriente l'enquête, pas une attribution ; Entrevue (note interne) et Selectra confirment les éléments sans source indépendante supplémentaire.",
+   "recoupe": [
+    {
+     "source": "Entrevue (note interne aux agents, bascule vers Tchap et Olvid)",
+     "url": "https://entrevue.fr/cybersecurite/le-ministere-de-linterieur-victime-dune-intrusion-informatique-le-soir"
+    },
+    {
+     "source": "Selectra (fermeture le même jour du site de paiement des amendes)",
+     "url": "https://selectra.info/telecom/actualites/marche/ministere-interieur-2026-cyberattaque-hesperis"
+    },
+    {
+     "source": "France 24 (même dépêche AFP)",
+     "url": "https://www.france24.com/fr/info-en-continu/20261224-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque"
+    }
+   ],
+   "resume": "Alerté par l'ANSSI de connexions malveillantes vers Hesperis, le système qui gère les téléphones professionnels de ses agents, le ministère de l'Intérieur a coupé le système et signalé les faits au parquet de Paris, qui a confié l'enquête à la DGSI pour des atteintes commises au service d'une puissance étrangère ; moins d'une vingtaine de comptes sur 15 000 seraient touchés. L'enjeu : un an après la première intrusion, la place Beauvau est de nouveau visée, cette fois par une opération qui a le profil de l'espionnage plutôt que du vol de données à grande échelle.",
+   "pourquoi": "C'est l'affaire française du jour et elle relève exactement de ton futur métier : une intrusion discrète dans l'appareil de sécurité de l'État, que la justice traite d'emblée comme une affaire de contre-espionnage. Peu de comptes, mais les bons comptes peuvent valoir plus qu'un fichier entier.",
+   "regard": "Ne te laisse pas rassurer par le chiffre de vingt comptes : en espionnage, on ne cherche pas le volume mais la cible, et une messagerie de cadres administratifs renseigne sur les agendas, les circuits de décision et les personnes. Note aussi le choix du parquet de saisir la DGSI plutôt que l'office anticybercriminalité, comme il y a un an : c'est un signal sur l'hypothèse privilégiée, qui n'est pas pour autant une attribution.",
+   "france": "Menace directe pour l'État : c'est le ministère chargé de la sécurité intérieure qui est visé deux fois en un an, ce qui pose la question de l'hygiène numérique et de la gestion des terminaux mobiles dans l'administration. L'affaire renforce l'urgence de la transposition de la directive NIS 2 et de la doctrine de l'ANSSI sur les solutions de gestion de flotte mobile.",
+   "acteurs": [
+    {
+     "acteur": "Ministère de l'Intérieur",
+     "veut": "Montrer que l'incident est circonscrit et que les outils opérationnels de la police et de la gendarmerie sont intacts."
+    },
+    {
+     "acteur": "ANSSI",
+     "veut": "Détecter tôt et faire couper le système compromis avant que l'attaquant ne s'étende."
+    },
+    {
+     "acteur": "DGSI et parquet de Paris",
+     "veut": "Établir l'origine de l'attaque et, le cas échéant, une ingérence étatique."
+    },
+    {
+     "acteur": "Attaquant inconnu",
+     "veut": "Accéder discrètement à des messageries d'agents pour recueillir du renseignement."
+    }
+   ],
+   "dossiers": [
+    "ingerence"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel système du ministère a été visé ?",
+     "choix": [
+      "Un système de messagerie utilisé par les agents administratifs",
+      "Le fichier des antécédents judiciaires",
+      "Les radios des policiers et gendarmes",
+      "Le site de la préfecture de police"
+     ],
+     "bonne": 0,
+     "explication": "C'est la messagerie des agents administratifs, via le système de gestion de leurs téléphones professionnels.",
+     "extrait": "Une enquête a été ouverte après une cyberattaque ayant visé un système de messagerie utilisé par les agents administratifs",
+     "ou": "1er paragraphe",
+     "trad": ""
+    },
+    {
+     "type": "court",
+     "q": "Combien de comptes au total compte la messagerie visée (ordre de grandeur indiqué par le ministère) ?",
+     "reponses": [
+      "15000",
+      "15 000",
+      "15.000",
+      "quinze mille"
+     ],
+     "explication": "Moins d'une vingtaine de comptes touchés sur environ 15 000, selon le bilan provisoire du ministère.",
+     "extrait": "à ce stade moins d'une vingtaine de comptes touchés sur un total de 15.000",
+     "ou": "1er paragraphe",
+     "trad": ""
+    },
+    {
+     "type": "qcm",
+     "q": "Qui a alerté le ministère de connexions suspectes ?",
+     "choix": [
+      "L'ANSSI",
+      "La CNIL",
+      "Europol",
+      "Le Commandement de la cyberdéfense"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'Agence nationale de la sécurité des systèmes d'information qui a donné l'alerte.",
+     "extrait": "le ministère de l'Intérieur a été alerté par l'Agence nationale de la sécurité des systèmes d'information (Anssi)",
+     "ou": "6e paragraphe",
+     "trad": ""
+    },
+    {
+     "type": "court",
+     "q": "Quel est le nom du système de gestion des téléphones mobiles professionnels visé ?",
+     "reponses": [
+      "hesperis"
+     ],
+     "explication": "Hesperis gère la flotte de téléphones professionnels et donnait accès aux boîtes de messagerie.",
+     "extrait": "système d'information de gestion des téléphones mobiles professionnels (Hesperis)",
+     "ou": "6e paragraphe",
+     "trad": ""
+    },
+    {
+     "type": "vf",
+     "q": "Selon le ministère, les moyens opérationnels des policiers et des gendarmes sont touchés.",
+     "vrai": false,
+     "explication": "Le ministère affirme le contraire ; la plupart des terminaux concernés appartiennent à des agents administratifs.",
+     "extrait": "les moyens opérationnels des policiers et gendarmes ne sont pas concernés",
+     "ou": "7e paragraphe",
+     "trad": ""
+    },
+    {
+     "type": "qcm",
+     "q": "Raisonnement : que signifie le fait que l'enquête vise des atteintes commises « dans le but de servir les intérêts d'une puissance étrangère » ?",
+     "choix": [
+      "Le parquet oriente l'enquête vers une ingérence étatique, sans l'avoir encore prouvée",
+      "Un État a été officiellement désigné comme responsable",
+      "L'attaque est revendiquée par un groupe criminel",
+      "L'affaire est classée secret-défense et close"
+     ],
+     "bonne": 0,
+     "explication": "C'est une qualification pénale qui justifie la saisine de la DGSI ; elle ne vaut pas attribution publique à un pays.",
+     "extrait": "dans le but de servir les intérêts d'une puissance étrangère",
+     "ou": "10e paragraphe",
+     "trad": ""
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Espionnage par la cible plutôt que par le volume",
+     "alias": [
+      "ciblage",
+      "espionnage cible"
+     ],
+     "def": "Logique d'une intrusion de renseignement qui privilégie quelques comptes bien placés (agendas, circuits de décision) plutôt que l'exfiltration massive de données.",
+     "exemple": "Moins de vingt comptes touchés sur 15 000 dans la messagerie du ministère de l'Intérieur.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Qualification pénale et attribution",
+     "alias": [
+      "qualification penale",
+      "attribution"
+     ],
+     "def": "Distinction entre le cadre juridique choisi par le parquet pour enquêter (ici l'intérêt d'une puissance étrangère) et la désignation publique, politique, d'un État responsable.",
+     "exemple": "La saisine de la DGSI oriente l'enquête sans attribuer l'attaque à un pays.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "ANSSI",
+     "alias": [
+      "anssi",
+      "agence nationale de la securite des systemes d information"
+     ],
+     "def": "Agence nationale de la sécurité des systèmes d'information, rattachée au SGDSN : elle protège les réseaux de l'État et des opérateurs vitaux et intervient en cas d'incident.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "DGSI",
+     "alias": [
+      "dgsi",
+      "direction generale de la securite interieure"
+     ],
+     "def": "Direction générale de la sécurité intérieure, service de renseignement chargé du contre-espionnage et de la lutte contre les ingérences étrangères sur le territoire.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Article 40",
+     "alias": [
+      "article 40",
+      "article 40 du code de procedure penale"
+     ],
+     "def": "Article du Code de procédure pénale qui oblige tout fonctionnaire ayant connaissance d'un crime ou d'un délit à en aviser le procureur.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Hesperis",
+     "alias": [
+      "hesperis"
+     ],
+     "def": "Système d'information du ministère de l'Intérieur qui gère les téléphones mobiles professionnels de ses agents et donne accès à leurs messageries.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Gestion de flotte mobile",
+     "alias": [
+      "mdm",
+      "mobile device management"
+     ],
+     "def": "Logiciel qui administre à distance les téléphones d'une organisation (applications, accès, certificats) ; sa compromission ouvre l'accès à tous les terminaux qu'il gère.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Certificat de sécurité",
+     "alias": [
+      "certificat",
+      "certificats"
+     ],
+     "def": "Fichier électronique qui authentifie un appareil ou un utilisateur auprès d'un système ; le renouveler coupe l'accès d'un attaquant qui l'aurait volé.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "CNIL",
+     "alias": [
+      "cnil"
+     ],
+     "def": "Commission nationale de l'informatique et des libertés, autorité à qui toute violation de données personnelles doit être notifiée.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Atteinte à un système de traitement automatisé de données",
+     "alias": [
+      "stad",
+      "atteinte stad"
+     ],
+     "def": "Délit du Code pénal qui réprime l'intrusion ou le maintien frauduleux dans un système informatique, aggravé lorsqu'il vise l'État ou sert une puissance étrangère.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Washington et Pékin prolongent leur trêve commerciale de six mois, jusqu'au 10 juillet 2027",
+   "source": "Fox Business",
+   "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+   "date_evt": "2026-12-23",
+   "date_pub": "24 déc.",
+   "rattrapage": true,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Chine et Amériques",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Article d'un média économique américain fondé sur la déclaration conjointe de Scott Bessent et Jamieson Greer publiée sur X ; la prolongation est confirmée par l'AFP. Pékin ne l'avait pas encore confirmée officiellement à la parution, d'où la cote 2 ; le passage sur les terres rares reprend une information de Reuters de source anonyme.",
+   "recoupe": [
+    {
+     "source": "AFP via Free Malaysia Today (pas de confirmation chinoise immédiate)",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/24/us-china-extend-trade-truce-until-july-10-says-bessent"
+    },
+    {
+     "source": "Geo TV (propos de Trump, contexte du veto)",
+     "url": "https://www.geo.tv/latest/696346-trump-says-us-china-trade-truce-will-remain-in-place-until-july-10"
+    }
+   ],
+   "resume": "Le 23 décembre au soir, heure de Paris, le secrétaire au Trésor Scott Bessent et le représentant au Commerce Jamieson Greer ont annoncé la prolongation de six mois de l'accord de Busan, qui devait expirer le 10 janvier : les droits de douane restent plafonnés et les flux chinois de minerais critiques sont préservés jusqu'au 10 juillet 2027. L'enjeu : Washington sécurise ses approvisionnements au moment même où il s'apprête à durcir les contrôles sur les puces, pari risqué alors que Pékin étudie une interdiction des exportations de terres rares.",
+   "pourquoi": "Rattrapage : publié le 23 décembre vers 23 h, heure de Paris, juste avant notre fenêtre, et absent de la veille d'hier. Je le rattrape parce que l'échéance du 10 janvier structurait tout le dossier sino-américain : sans cette pièce, tu ne comprends pas la signature annoncée par Trump à la une.",
+   "regard": "Regarde la séquence : prolongation de la trêve le 23, engagement de signer la loi sur les puces le 24. Washington sépare les deux terrains, tarifs et matières d'un côté, technologie de l'autre, et parie que Pékin fera de même. La question à se poser : la Chine acceptera-t-elle cette séparation, ou liera-t-elle la trêve à la loi en jouant la carte des terres rares ?",
+   "france": "Impact indirect mais réel : une trêve prolongée évite à court terme un choc sur les terres rares qui frapperait aussi les industriels français (aimants pour Safran, Renault, Valeo). Mais elle ne protège que le flux vers les États-Unis : l'Europe reste exposée si Pékin choisit de punir les alliés qui s'aligneront sur la loi américaine.",
+   "acteurs": [
+    {
+     "acteur": "Scott Bessent et Jamieson Greer",
+     "veut": "Garantir les flux de minerais critiques et la stabilité des tarifs pendant que l'industrie américaine se reconstruit."
+    },
+    {
+     "acteur": "Pékin",
+     "veut": "Préserver la trêve tout en gardant les terres rares comme levier contre la loi sur les puces."
+    },
+    {
+     "acteur": "Donald Trump",
+     "veut": "Mettre en avant sa relation avec Xi et éviter une escalade qui ferait chuter les marchés."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle est la durée de la prolongation annoncée ?",
+     "choix": [
+      "Six mois",
+      "Trois mois",
+      "Un an",
+      "Deux ans"
+     ],
+     "bonne": 0,
+     "explication": "La trêve est prolongée de six mois, jusqu'au 10 juillet 2027.",
+     "extrait": "The Trump administration on Wednesday announced a six-month extension of its trade truce with China,",
+     "ou": "1er paragraphe",
+     "trad": "L'administration Trump a annoncé mercredi une prolongation de six mois de sa trêve commerciale avec la Chine,"
+    },
+    {
+     "type": "court",
+     "q": "Quel est le nom de l'accord prolongé (ville où il a été conclu) ?",
+     "reponses": [
+      "busan",
+      "accord de busan"
+     ],
+     "explication": "L'accord de Busan, conclu en Corée du Sud en octobre 2025, devait expirer le 10 janvier 2027.",
+     "extrait": "the Busan Agreement, set to expire Jan. 10, 2027, will now run through July 10, 2027,",
+     "ou": "2e paragraphe",
+     "trad": "l'accord de Busan, qui devait expirer le 10 janvier 2027, s'appliquera désormais jusqu'au 10 juillet 2027,"
+    },
+    {
+     "type": "qcm",
+     "q": "Que garantit concrètement la prolongation, selon l'article ?",
+     "choix": [
+      "Le plafonnement des droits de douane et le maintien des flux chinois de minerais critiques",
+      "La levée de tous les contrôles américains sur les puces",
+      "La fin des achats chinois de soja",
+      "L'ouverture du marché chinois aux banques américaines"
+     ],
+     "bonne": 0,
+     "explication": "Pour Washington, l'essentiel est d'éviter une hausse des tarifs et de sécuriser les minerais critiques.",
+     "extrait": "capping tariffs and preserving Chinese flows of critical minerals.",
+     "ou": "2e paragraphe",
+     "trad": "en plafonnant les droits de douane et en préservant les flux chinois de minerais critiques."
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'article, Pékin envisage de restreindre ses exportations de terres rares si Trump signe la loi sur les puces.",
+     "vrai": true,
+     "explication": "L'article reprend l'information de Reuters : une interdiction pure et simple est même envisagée.",
+     "extrait": "Beijing is weighing sweeping new restrictions, including a possible outright ban, on rare earth exports",
+     "ou": "5e paragraphe",
+     "trad": "Pékin envisage de vastes nouvelles restrictions, y compris une possible interdiction totale, sur les exportations de terres rares"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Bessent et Greer qualifient-ils la relation sino-américaine dans leur déclaration conjointe ?",
+     "choix": [
+      "La plus solide qu'elle ait jamais été",
+      "Une rivalité systémique",
+      "Une relation en crise",
+      "Un partenariat stratégique global"
+     ],
+     "bonne": 0,
+     "explication": "Un ton très positif, qui contraste avec la menace chinoise sur les terres rares : c'est un message aux marchés.",
+     "extrait": "In a joint statement, Bessent and Greer called the U.S.-China relationship \"the strongest it has ever been.\"",
+     "ou": "9e paragraphe",
+     "trad": "Dans une déclaration conjointe, Bessent et Greer ont qualifié la relation sino-américaine de « la plus solide qu'elle ait jamais été »."
+    },
+    {
+     "type": "qcm",
+     "q": "Raisonnement : pourquoi les experts s'inquiètent-ils d'une coupure chinoise des terres rares ?",
+     "choix": [
+      "Parce qu'elle menacerait les chaînes d'approvisionnement technologiques et de sécurité nationale américaines",
+      "Parce qu'elle ferait baisser le prix du pétrole",
+      "Parce qu'elle priverait la Chine de ses recettes douanières",
+      "Parce qu'elle annulerait automatiquement la loi sur les puces"
+     ],
+     "bonne": 0,
+     "explication": "La dépendance aux terres rares chinoises est le point faible qui rend la trêve si précieuse pour Washington.",
+     "extrait": "Experts warn that a Chinese cutoff of rare earth elements could threaten U.S. tech and national security supply chains.",
+     "ou": "13e paragraphe",
+     "trad": "Les experts avertissent qu'une coupure chinoise des terres rares pourrait menacer les chaînes d'approvisionnement américaines de la technologie et de la sécurité nationale."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Découplage des terrains de négociation",
+     "alias": [
+      "decouplage des terrains",
+      "compartimentage"
+     ],
+     "def": "Stratégie qui consiste à traiter séparément deux dossiers d'une même relation (tarifs et technologie) pour avancer sur l'un sans être bloqué par l'autre ; elle ne marche que si l'adversaire accepte la séparation.",
+     "exemple": "Prolongation de la trêve tarifaire le 23 décembre, engagement de signer la loi sur les puces le 24.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Accord de Busan",
+     "alias": [
+      "busan",
+      "accord de busan"
+     ],
+     "def": "Compromis commercial conclu par Trump et Xi en Corée du Sud en octobre 2025, qui gèle les hausses de tarifs et les mesures de rétorsion.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Scott Bessent",
+     "alias": [
+      "bessent"
+     ],
+     "def": "Secrétaire au Trésor des États-Unis, principal négociateur économique avec Pékin.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Jamieson Greer",
+     "alias": [
+      "greer"
+     ],
+     "def": "Représentant américain au Commerce (USTR), chargé des négociations commerciales.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Minerais critiques",
+     "alias": [
+      "minerais critiques",
+      "critical minerals"
+     ],
+     "def": "Matières premières jugées indispensables à l'économie et à la défense et exposées à un risque d'approvisionnement (terres rares, gallium, graphite…).",
+     "theme": "eco"
+    },
+    {
+     "terme": "Droits de douane",
+     "alias": [
+      "tarifs",
+      "droits de douane",
+      "tariffs"
+     ],
+     "def": "Taxes prélevées sur les importations, utilisées par Washington comme instrument de pression commerciale.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Trêve commerciale",
+     "alias": [
+      "treve commerciale",
+      "trade truce"
+     ],
+     "def": "Engagement réciproque et temporaire à suspendre les hausses de tarifs et les mesures de rétorsion pendant la poursuite des négociations.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "The Sanctions Paradox: Economic Statecraft and International Relations (Le paradoxe des sanctions)",
+   "auteur": "Daniel W. Drezner",
+   "annee": "1999",
+   "type": "Livre",
+   "url": "https://assets.cambridge.org/97805216/43320/sample/9780521643320wsc00.pdf",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Extrait officiel de l'éditeur (Cambridge University Press) du livre de Drezner, professeur à la Fletcher School ; la thèse a été publiée dans International Studies Quarterly en 1998. C'est un modèle théorique testé statistiquement, donc une interprétation solide mais discutée.",
+   "recoupe": [
+    {
+     "source": "Fletcher School, résumé de l'article de 1998 (International Studies Quarterly)",
+     "url": "https://fletcher.tufts.edu/research/research-publications/conflict-expectations-paradox-economic-coercion"
+    }
+   ],
+   "resume": "Drezner montre que les États sanctionnent volontiers leurs adversaires et rechignent à contraindre leurs alliés. Or c'est l'inverse qui fonctionne : un adversaire, qui anticipe d'autres conflits, cède peu, de peur d'affaiblir sa position future, alors qu'un allié concède plus facilement. D'où le paradoxe : les sanctions les plus visibles sont les moins efficaces, et la coercition la plus efficace est souvent discrète et vise des partenaires.",
+   "pourquoi": "C'est la clé de lecture de la une : la loi américaine sur les puces fait pression sur la Chine, qui ne cédera pas, mais elle obtiendra des concessions de ses alliés, Pays-Bas et Japon, qui ont trop à perdre à se fâcher avec Washington. Dans un écrit EGE, mobilise Drezner pour expliquer pourquoi l'extraterritorialité vise d'abord les amis.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon Drezner, quelles cibles les États sanctionneurs sont-ils, toutes choses égales par ailleurs, empressés de contraindre ?",
+     "choix": [
+      "Leurs adversaires",
+      "Leurs alliés",
+      "Les pays neutres",
+      "Les organisations internationales"
+     ],
+     "bonne": 0,
+     "explication": "Les États préfèrent sanctionner leurs adversaires et hésitent à contraindre leurs alliés.",
+     "extrait": "Ceteris paribus, senders will be eager to coerce adversaries, and reluctant to coerce allies.",
+     "ou": "chapitre 1, p. 4",
+     "trad": "Toutes choses égales par ailleurs, les pays sanctionneurs seront empressés de contraindre leurs adversaires et réticents à contraindre leurs alliés.",
+     "source_reponse": "Cambridge University Press, extrait du livre"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Drezner, l'empressement du sanctionneur se traduit par davantage de concessions de la cible.",
+     "vrai": false,
+     "explication": "C'est tout le paradoxe : l'empressement ne produit pas plus de concessions.",
+     "extrait": "The sender's enthusiasm does not translate into greater concessions.",
+     "ou": "chapitre 1, p. 4",
+     "trad": "L'empressement du pays sanctionneur ne se traduit pas par davantage de concessions.",
+     "source_reponse": "Cambridge University Press, extrait du livre"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi une cible adversaire cède-t-elle peu ?",
+     "choix": [
+      "Elle s'inquiète des conséquences à long terme d'une capitulation",
+      "Elle ne ressent aucun coût économique",
+      "Elle est protégée par l'OMC",
+      "Elle n'a pas de gouvernement stable"
+     ],
+     "bonne": 0,
+     "explication": "Céder aujourd'hui affaiblirait sa position dans les conflits futurs qu'elle anticipe.",
+     "extrait": "Facing an adversarial sender, the target will be worried about the long-run implications of acquiescing.",
+     "ou": "chapitre 1, p. 4",
+     "trad": "Face à un sanctionneur adversaire, la cible s'inquiétera des conséquences à long terme d'une capitulation.",
+     "source_reponse": "Cambridge University Press, extrait du livre"
+    },
+    {
+     "type": "qcm",
+     "q": "Selon l'article de 1998, quels États cibles font le moins de concessions ?",
+     "choix": [
+      "Ceux qui anticipent des conflits fréquents avec le sanctionneur",
+      "Ceux qui sont ses alliés",
+      "Ceux qui commercent peu",
+      "Ceux qui sont des démocraties"
+     ],
+     "bonne": 0,
+     "explication": "Les « attentes de conflit » sont la variable centrale du modèle.",
+     "extrait": "Target states that anticipate frequent conflict with the sender will make fewer concessions.",
+     "ou": "résumé de l'article",
+     "trad": "Les États cibles qui anticipent des conflits fréquents avec le sanctionneur feront moins de concessions.",
+     "source_reponse": "Fletcher School, résumé de l'article d'International Studies Quarterly"
+    },
+    {
+     "type": "court",
+     "q": "Quel est le nom de la variable centrale du modèle de Drezner (en deux ou trois mots, en français) ?",
+     "reponses": [
+      "attentes de conflit",
+      "anticipation de conflit",
+      "conflict expectations"
+     ],
+     "explication": "Les attentes de conflits futurs déterminent à la fois l'envie de sanctionner et la propension à céder.",
+     "extrait": "expectations of future conflict as well as the short-run opportunity costs of coercion into their behavior",
+     "ou": "résumé de l'article",
+     "trad": "les attentes de conflits futurs ainsi que les coûts d'opportunité de court terme de la coercition",
+     "source_reponse": "Fletcher School, résumé de l'article d'International Studies Quarterly"
+    },
+    {
+     "type": "qcm",
+     "q": "Raisonnement : appliqué à la loi américaine sur les puces, que prédit le modèle ?",
+     "choix": [
+      "Des concessions des alliés (Pays-Bas, Japon) plutôt que de la Chine",
+      "Une capitulation rapide de Pékin",
+      "Aucune réaction de personne",
+      "Un renoncement de Washington"
+     ],
+     "bonne": 0,
+     "explication": "Entre alliés, la menace est rare mais efficace ; contre l'adversaire chinois, elle est fréquente mais obtient peu.",
+     "extrait": "Between allies, the sender will be unwilling to threaten economic coercion",
+     "ou": "chapitre 1, p. 5",
+     "trad": "Entre alliés, le sanctionneur sera peu enclin à brandir la menace de coercition économique",
+     "source_reponse": "Cambridge University Press, extrait du livre"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Paradoxe des sanctions",
+     "alias": [
+      "paradoxe des sanctions",
+      "sanctions paradox"
+     ],
+     "def": "Constat de Drezner : les sanctions visent surtout les adversaires, qui cèdent peu, alors que la coercition est plus efficace contre les alliés, qu'on hésite à menacer.",
+     "exemple": "La loi américaine sur les puces obtient l'alignement de La Haye et Tokyo plus sûrement qu'elle ne fait plier Pékin.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Coercition économique",
+     "alias": [
+      "coercition economique",
+      "economic coercion"
+     ],
+     "def": "Usage de la menace ou de l'application de mesures économiques pour obtenir d'un autre État un changement de politique.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Sender",
+     "alias": [
+      "sender",
+      "sanctionneur"
+     ],
+     "def": "Dans la littérature sur les sanctions, l'État qui impose ou menace d'imposer la mesure.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Cible",
+     "alias": [
+      "cible",
+      "target"
+     ],
+     "def": "L'État visé par la sanction, dont on attend une concession.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Coût d'opportunité",
+     "alias": [
+      "cout d opportunite"
+     ],
+     "def": "Ce à quoi l'on renonce en faisant un choix ; ici, le commerce perdu par le sanctionneur et par la cible.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Gains relatifs",
+     "alias": [
+      "gains relatifs"
+     ],
+     "def": "Préoccupation d'un État pour sa position par rapport à un autre, et non pour son seul gain absolu.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Statecraft économique",
+     "alias": [
+      "statecraft",
+      "art de gouverner economique"
+     ],
+     "def": "Usage des instruments économiques (commerce, finance, aide) au service des objectifs de politique étrangère.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Ripeness (La maturité d'un conflit)",
+   "auteur": "I. William Zartman",
+   "annee": "2003",
+   "type": "Article",
+   "url": "https://www.beyondintractability.org/essay/ripeness",
+   "courant": "diplo",
+   "nat": "arme",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "qualif": "Synthèse de sa propre théorie par Zartman, professeur à Johns Hopkins (SAIS), sur le portail universitaire Beyond Intractability (université du Colorado). La théorie, formulée dès Ripe for Resolution (1985), est une référence de la négociation internationale, mais elle explique mieux après coup qu'elle ne prédit.",
+   "recoupe": [
+    {
+     "source": "National Academies Press, International Conflict Resolution After the Cold War (chapitre de Zartman)",
+     "url": "https://www.nationalacademies.org/read/9897/chapter/7"
+    }
+   ],
+   "resume": "Zartman soutient que les parties ne règlent un conflit que lorsqu'elles y sont prêtes, c'est-à-dire lorsqu'elles perçoivent une impasse mutuellement douloureuse : aucune ne peut gagner et continuer coûte cher à chacune. Il faut aussi qu'elles entrevoient une issue négociée. La maturité est une perception, nécessaire mais non suffisante, et elle doit être saisie par des médiateurs.",
+   "pourquoi": "Elle éclaire la lecture n°2 : la question posée par la trêve de Noël est de savoir si Moscou et Kiev perçoivent l'impasse douloureuse. Le refus russe de prolonger suggère que le Kremlin ne se sent pas dans l'impasse. Dans un écrit, Zartman t'aide à juger une initiative de paix sur ses conditions, pas sur ses bonnes intentions.",
+   "quiz": [
+    {
+     "type": "vf",
+     "q": "Pour Zartman, les parties règlent leur conflit dès qu'un médiateur le leur propose.",
+     "vrai": false,
+     "explication": "Elles ne le règlent que lorsqu'elles sont prêtes à le faire.",
+     "extrait": "Parties resolve their conflict only when they are ready to do so",
+     "ou": "1er paragraphe",
+     "trad": "Les parties ne règlent leur conflit que lorsqu'elles sont prêtes à le faire",
+     "source_reponse": "Beyond Intractability"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Zartman définit-il l'impasse mutuellement douloureuse ?",
+     "choix": [
+      "Aucun camp ne peut gagner et continuer le conflit coûte très cher à chacun",
+      "Un camp a gagné et l'autre refuse de l'admettre",
+      "Les deux camps manquent de munitions",
+      "Une grande puissance impose la paix"
+     ],
+     "bonne": 0,
+     "explication": "C'est la combinaison de l'absence de victoire possible et du coût de la poursuite.",
+     "extrait": "a situation in which neither side can win, yet continuing the conflict will be very harmful to each",
+     "ou": "3e paragraphe",
+     "trad": "une situation dans laquelle aucun camp ne peut gagner, alors que poursuivre le conflit sera très dommageable pour chacun",
+     "source_reponse": "Beyond Intractability"
+    },
+    {
+     "type": "court",
+     "q": "Sur quel type de calcul l'impasse mutuellement douloureuse repose-t-elle ?",
+     "reponses": [
+      "couts avantages",
+      "cout benefice",
+      "analyse couts avantages",
+      "cost benefit"
+     ],
+     "explication": "Chaque camp compare le coût de la poursuite et le gain espéré d'une négociation.",
+     "extrait": "The mutually hurting stalemate is grounded in cost-benefit analysis.",
+     "ou": "4e paragraphe",
+     "trad": "L'impasse mutuellement douloureuse repose sur une analyse coûts-avantages.",
+     "source_reponse": "Beyond Intractability"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel second élément, outre l'impasse, est nécessaire selon Zartman ?",
+     "choix": [
+      "Le sentiment qu'une issue (« way out ») négociée existe",
+      "Une victoire militaire préalable",
+      "Un vote de l'ONU",
+      "La chute d'un des deux dirigeants"
+     ],
+     "bonne": 0,
+     "explication": "Sans perspective d'issue, la pression de l'impasse ne débouche pas sur la négociation.",
+     "extrait": "Without a sense of a Way Out, the push associated with the mutually hurting stalemate",
+     "ou": "7e paragraphe",
+     "trad": "Sans le sentiment qu'il existe une issue, la poussée associée à l'impasse mutuellement douloureuse",
+     "source_reponse": "Beyond Intractability"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Zartman, la maturité suffit à garantir l'ouverture de négociations.",
+     "vrai": false,
+     "explication": "Elle est nécessaire mais pas suffisante : encore faut-il la saisir.",
+     "extrait": "Ripeness is only one condition, necessary but not sufficient, for the initiation of negotiations.",
+     "ou": "8e paragraphe",
+     "trad": "La maturité n'est qu'une condition, nécessaire mais non suffisante, à l'ouverture de négociations.",
+     "source_reponse": "Beyond Intractability"
+    },
+    {
+     "type": "qcm",
+     "q": "Raisonnement : que suggère, dans la grille de Zartman, le refus du Kremlin de prolonger la trêve ?",
+     "choix": [
+      "Que Moscou ne perçoit pas encore d'impasse douloureuse et juge le statu quo tenable",
+      "Que la paix est imminente",
+      "Que l'Ukraine a gagné la guerre",
+      "Que la théorie ne s'applique qu'aux guerres civiles"
+     ],
+     "bonne": 0,
+     "explication": "Un conflit mûrit quand les parties jugent le statu quo intenable ; tant que Moscou pense pouvoir gagner, la maturité manque.",
+     "extrait": "a conflict becomes ripe for resolution when the parties realize that the status quo",
+     "ou": "5e paragraphe",
+     "trad": "un conflit devient mûr pour un règlement lorsque les parties prennent conscience que le statu quo",
+     "source_reponse": "Beyond Intractability"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Impasse mutuellement douloureuse",
+     "alias": [
+      "impasse mutuellement douloureuse",
+      "mutually hurting stalemate",
+      "mhs"
+     ],
+     "def": "Situation où aucun camp ne peut l'emporter et où la poursuite du conflit coûte cher à chacun ; selon Zartman, c'est la condition qui rend un conflit mûr pour la négociation.",
+     "exemple": "La question de savoir si Moscou et Kiev perçoivent une telle impasse au moment des trêves de fin 2026.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Maturité (ripeness)",
+     "alias": [
+      "ripeness",
+      "maturite"
+     ],
+     "def": "Moment où les parties sont disposées à négocier parce qu'elles jugent le statu quo intenable.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Way out",
+     "alias": [
+      "way out",
+      "issue negociee"
+     ],
+     "def": "Perception partagée qu'une solution négociée est possible et que l'autre camp la cherche aussi.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Médiation",
+     "alias": [
+      "mediation",
+      "mediateur"
+     ],
+     "def": "Intervention d'un tiers qui aide les parties à négocier sans imposer de solution.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Statu quo",
+     "alias": [
+      "statu quo",
+      "status quo"
+     ],
+     "def": "État de choses existant, que chaque camp compare au résultat espéré d'une négociation.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Analyse coûts-avantages",
+     "alias": [
+      "couts avantages",
+      "cost benefit"
+     ],
+     "def": "Comparaison des pertes et des gains attendus de chaque option, au cœur du raisonnement de Zartman.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Beyond Intractability",
+     "alias": [
+      "beyond intractability"
+     ],
+     "def": "Portail universitaire de l'université du Colorado consacré aux conflits insolubles, qui publie des synthèses d'auteurs de référence.",
+     "theme": "methode"
+    }
+   ]
+  },
+  {
+   "titre": "The Hacker and the State: Cyber Attacks and the New Normal of Geopolitics (Le hacker et l'État)",
+   "auteur": "Ben Buchanan",
+   "annee": "2020",
+   "type": "Livre",
+   "url": "https://cset.georgetown.edu/article/the-hacker-and-the-state-cyber-attacks-and-the-new-normal-of-geopolitics-by-ben-buchanan-book-review/",
+   "courant": "secu",
+   "nat": "cyber",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "qualif": "Recension du livre de Buchanan (Harvard University Press, 2020) parue dans Geographical et reprise par le CSET de Georgetown, où l'auteur a travaillé. La distinction signalement/façonnage est bien la thèse de Buchanan ; le jugement final sur le livre est celui du recenseur.",
+   "recoupe": [
+    {
+     "source": "SAIS Review (autre recension)",
+     "url": "https://saisreview.sais.jhu.edu/the-hacker-and-the-state-by-ben-buchanan"
+    }
+   ],
+   "resume": "Buchanan soutient que le piratage est devenu un outil ordinaire et permanent de la politique des États, loin de l'image d'une arme rare comparable au nucléaire. Les opérations cyber se prêtent mal au signalement, c'est-à-dire à l'envoi de messages clairs et dosés, mais elles excellent à façonner l'environnement par l'espionnage, le sabotage et la déstabilisation. La compétition cyber est donc continue, discrète et quotidienne.",
+   "pourquoi": "Elle éclaire la lecture n°3 : l'intrusion dans Hesperis n'envoie aucun message, elle recueille du renseignement en silence. C'est exactement le « façonnage » de Buchanan. Dans un écrit, cite-le pour expliquer pourquoi la dissuasion classique fonctionne mal dans le cyber.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon la citation mise en avant par la recension, quel est aujourd'hui l'un des principaux moyens pour les gouvernements de façonner la géopolitique ?",
+     "choix": [
+      "Le piratage d'autres pays",
+      "Les sommets bilatéraux",
+      "Les droits de douane",
+      "Les traités de désarmement"
+     ],
+     "bonne": 0,
+     "explication": "C'est la thèse d'ouverture : le piratage est un instrument central de la politique des États.",
+     "extrait": "Today one of the primary ways governments shape geopolitics is by hacking other countries",
+     "ou": "1er paragraphe",
+     "trad": "Aujourd'hui, l'un des principaux moyens pour les gouvernements de façonner la géopolitique est de pirater d'autres pays",
+     "source_reponse": "CSET, recension de Geographical"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Buchanan, les opérations cyber sont devenues un outil persistant et courant de la politique des États.",
+     "vrai": true,
+     "explication": "Elles ne sont pas des événements rares mais une pratique quotidienne.",
+     "extrait": "cyber operations have instead become a persistent, common and pervasive tool of statecraft",
+     "ou": "2e paragraphe",
+     "trad": "les opérations cyber sont au contraire devenues un outil persistant, courant et omniprésent de l'action des États",
+     "source_reponse": "CSET, recension de Geographical"
+    },
+    {
+     "type": "court",
+     "q": "Quelle distinction est jugée clé par la recension (deux mots anglais, reliés par « and ») ?",
+     "reponses": [
+      "signalling and shaping",
+      "signalling shaping",
+      "signalement et faconnage",
+      "signaling and shaping"
+     ],
+     "explication": "Signaler, c'est envoyer un message ; façonner, c'est modifier le rapport de force concrètement.",
+     "extrait": "A key distinction is between 'signalling' and 'shaping'.",
+     "ou": "3e paragraphe",
+     "trad": "Une distinction clé oppose le « signalement » et le « façonnage ».",
+     "source_reponse": "CSET, recension de Geographical"
+    },
+    {
+     "type": "vf",
+     "q": "Selon la recension, les opérations cyber offrent souvent un moyen clair et dosé de signaler et de contraindre.",
+     "vrai": false,
+     "explication": "C'est l'inverse : elles s'y prêtent rarement, car elles sont secrètes et difficiles à attribuer.",
+     "extrait": "Cyber operations can rarely offer clear and calibrated means of signalling and coercion.",
+     "ou": "3e paragraphe",
+     "trad": "Les opérations cyber offrent rarement un moyen clair et dosé de signalement et de coercition.",
+     "source_reponse": "CSET, recension de Geographical"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quoi reposent les outils de façonnage cyber selon Buchanan ?",
+     "choix": [
+      "L'espionnage, le sabotage et la déstabilisation",
+      "Les sanctions financières",
+      "Les accords de libre-échange",
+      "La propagande télévisée"
+     ],
+     "bonne": 0,
+     "explication": "Ce sont des actions discrètes qui changent la situation sans annonce.",
+     "extrait": "versatile tools for shaping geopolitics rooted in espionage, sabotage, and destabilisation",
+     "ou": "3e paragraphe",
+     "trad": "des outils polyvalents pour façonner la géopolitique, fondés sur l'espionnage, le sabotage et la déstabilisation",
+     "source_reponse": "CSET, recension de Geographical"
+    },
+    {
+     "type": "qcm",
+     "q": "Raisonnement : dans la grille de Buchanan, comment classer l'intrusion dans la messagerie du ministère de l'Intérieur ?",
+     "choix": [
+      "Comme une opération de façonnage par l'espionnage, discrète et sans message",
+      "Comme un signal public de dissuasion",
+      "Comme une déclaration de guerre",
+      "Comme un simple incident technique sans enjeu"
+     ],
+     "bonne": 0,
+     "explication": "Une intrusion ciblée et silencieuse ne cherche pas à être vue : elle recueille du renseignement, ce qui correspond au façonnage.",
+     "extrait": "Ben Buchanan demonstrates how this field has evolved from espionage operations",
+     "ou": "1er paragraphe",
+     "trad": "Ben Buchanan montre comment ce domaine est né des opérations d'espionnage",
+     "source_reponse": "CSET, recension de Geographical"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Signalement et façonnage",
+     "alias": [
+      "signalement faconnage",
+      "signalling shaping"
+     ],
+     "def": "Distinction de Buchanan entre les actions qui envoient un message à l'adversaire (signalement) et celles qui modifient concrètement le rapport de force sans le dire (façonnage) ; le cyber sert surtout la seconde.",
+     "exemple": "Une intrusion silencieuse dans des messageries administratives relève du façonnage.",
+     "theme": "cyber"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "CSET",
+     "alias": [
+      "cset",
+      "center for security and emerging technology"
+     ],
+     "def": "Center for Security and Emerging Technology, centre de recherche de l'université Georgetown sur la sécurité et les technologies émergentes.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Sabotage",
+     "alias": [
+      "sabotage"
+     ],
+     "def": "Action destinée à endommager ou à rendre inutilisable un système ou une infrastructure adverse.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Déstabilisation",
+     "alias": [
+      "destabilisation"
+     ],
+     "def": "Action visant à affaiblir la cohésion ou la confiance d'une société ou d'un État adverse.",
+     "theme": "info"
+    },
+    {
+     "terme": "Coercition",
+     "alias": [
+      "coercition"
+     ],
+     "def": "Usage de la menace ou de la force pour contraindre un adversaire à changer de comportement.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Statecraft",
+     "alias": [
+      "statecraft",
+      "art de gouverner"
+     ],
+     "def": "Ensemble des moyens qu'un État emploie pour atteindre ses objectifs extérieurs.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Espionnage",
+     "alias": [
+      "espionnage"
+     ],
+     "def": "Recueil clandestin d'informations secrètes au profit d'un État ou d'une organisation.",
+     "theme": "cyber"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "25-26 déc.",
+   "evenement": "Fin de la première trêve de 48 heures entre la Russie et l'Ukraine (23 h 01, heure de Kiev, le 25)",
+   "pourquoi": "La reprise ou non des frappes à longue portée dira si l'appel européen à une trêve continue a la moindre prise.",
+   "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+  },
+  {
+   "date": "31 déc.-2 janv.",
+   "evenement": "Deuxième trêve des fêtes en Ukraine",
+   "pourquoi": "Test du mécanisme de surveillance évoqué par Kiev et de la séquence « frappes puis pause ».",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+  },
+  {
+   "date": "3 janv.",
+   "evenement": "Installation du 120e Congrès américain",
+   "pourquoi": "Les démocrates, majoritaires dans les deux chambres, ont annoncé vouloir durcir encore les contrôles sur les puces.",
+   "url": "https://www.tmgm.com/en/analysis/market-insight/trump-chip-export-control-bill"
+  }
+ ]
+}
