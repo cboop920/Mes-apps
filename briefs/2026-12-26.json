@@ -1,0 +1,1564 @@
+{
+ "date": "2026-12-26",
+ "edito": "Noël n'a pas suspendu les rapports de force, il les a rendus plus lisibles. Un missile russe abattu au-dessus de la Finlande, une trêve qui s'achève sous les missiles balistiques, un Japon qui paie la facture de sa protection, un Pentagone qui sous-traite ses opérations cyber : le fil rouge du jour est le prix de la sécurité, qui la paie et qui en garde le contrôle. Retiens une leçon de méthode : derrière chaque incident, cherche la phrase officielle qui dit ce que l'État veut éviter (ici, « pas d'acte délibéré ») autant que ce qu'il affirme.",
+ "lectures": [
+  {
+   "titre": "Finlande : l'objet abattu le 23 décembre était « très probablement » un missile de croisière russe Kh-101, et un avion russe viole à nouveau l'espace aérien",
+   "source": "Reuters (via Yahoo News)",
+   "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html",
+   "date_evt": "2026-12-25",
+   "date_pub": "25 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "hyb",
+   "zone": "Europe (Nordiques et Baltes)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche Reuters qui rapporte une conférence de presse du président Stubb et une déclaration du ministre de la Défense ; l'identification du Kh-101 et la nouvelle violation sont confirmées par The Aviationist et RFE/RL. Le caractère « non délibéré » est une appréciation politique finlandaise, pas un fait établi, et Moscou n'a pas commenté.",
+   "recoupe": [
+    {
+     "source": "The Aviationist (25 déc., détails sur l'interception)",
+     "url": "https://theaviationist.com/2026/12/25/finland-shot-down-russian-kh-101/"
+    },
+    {
+     "source": "RFE/RL (26 déc., nouvelle violation au-dessus du golfe de Finlande)",
+     "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
+    },
+    {
+     "source": "GreekReporter (25 déc., déclaration commune des pays nordiques et baltes)",
+     "url": "https://greekreporter.com/2026/12/25/finland-scrambles-fighter-jets-christmas-russian-incursion/"
+    }
+   ],
+   "resume": "Le 25 décembre, le président finlandais Alexander Stubb a déclaré que l'objet abattu deux jours plus tôt par un F/A-18 était très probablement un missile de croisière russe Kh-101 armé, et le soir même un avion militaire russe est soupçonné d'avoir franchi la frontière maritime finlandaise. L'enjeu : c'est la première interception connue d'un missile de croisière dans la région nordique et balte depuis le début de la guerre, sur le territoire d'un membre de l'OTAN.",
+   "pourquoi": "Je la mets à la une parce qu'un missile russe armé abattu au-dessus d'un pays de l'OTAN, à 30 km d'un dépôt de munitions, change la nature du risque sur le flanc nord : on passe des drones d'intimidation à une arme de frappe réelle. La seconde violation, le soir même, montre que Moscou ne cherche pas à apaiser.",
+   "regard": "Remarque l'équilibre de la parole finlandaise : Stubb confirme l'arme mais écarte l'intention délibérée, ce qui lui évite d'invoquer l'article 4 ou 5 tout en justifiant le tir. C'est une gestion de l'escalade par le récit. Note aussi que la tour de contrôle de Saint-Pétersbourg a prévenu Helsinki : signe que la Russie elle-même voulait éviter le malentendu.",
+   "france": "La France est engagée dans la défense du flanc est de l'OTAN (mission de réassurance, Eastern Sentry, présence en Estonie et en Roumanie) : un missile égaré sur un allié pose la question de la couverture antiaérienne européenne, où MBDA et Thales (SAMP/T, Mistral, radars) ont une offre. Pour l'État, c'est un argument de plus pour accélérer le financement européen de la défense sol-air.",
+   "acteurs": [
+    {
+     "acteur": "Alexander Stubb (président finlandais)",
+     "veut": "Affirmer la fermeté sans être entraîné dans une escalade, en écartant officiellement l'acte délibéré."
+    },
+    {
+     "acteur": "Russie (Kremlin, forces aérospatiales)",
+     "veut": "Maintenir la pression sur le flanc nord de l'OTAN sans assumer, en se taisant jusqu'à l'enquête."
+    },
+    {
+     "acteur": "OTAN (Mark Rutte)",
+     "veut": "Montrer la solidarité alliée et la crédibilité de la défense collective."
+    },
+    {
+     "acteur": "Commission et SEAE (von der Leyen, Kallas)",
+     "veut": "Faire de l'incident un argument pour l'effort de défense européen et la pression sur Moscou."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon le président Stubb, quel type d'arme a été abattu au-dessus de la Finlande ?",
+     "choix": [
+      "Un missile de croisière russe Kh-101 tiré d'un avion",
+      "Un drone de reconnaissance Shahed",
+      "Un missile balistique Iskander",
+      "Un ballon d'observation"
+     ],
+     "bonne": 0,
+     "explication": "Stubb a parlé d'un Kh-101 très probablement tiré depuis un avion et armé d'explosifs, alors que les autorités avaient d'abord pensé à un drone.",
+     "extrait": "suspected to have been a Russian Kh-101 cruise missile fired from an aircraft",
+     "ou": "3e paragraphe",
+     "trad": "soupçonné d'être un missile de croisière russe Kh-101 tiré depuis un avion"
+    },
+    {
+     "type": "court",
+     "q": "À quelle distance environ (en km) du dépôt de munitions de Haapajärvi l'objet a-t-il été abattu ?",
+     "reponses": [
+      "30",
+      "30 km",
+      "trente"
+     ],
+     "explication": "Environ 30 km : la proximité du dépôt est l'une des raisons avancées pour justifier le tir.",
+     "extrait": "around 30 km (20 miles) from the Haapajarvi ammunition depot",
+     "ou": "vers la fin de l'article",
+     "trad": "à environ 30 km du dépôt de munitions de Haapajärvi"
+    },
+    {
+     "type": "vf",
+     "q": "Moscou a immédiatement démenti toute responsabilité dans les deux incidents.",
+     "vrai": false,
+     "explication": "Il n'y a eu aucun commentaire immédiat de Moscou ; l'ambassade russe à Helsinki, fermée pour Noël, n'a pas répondu.",
+     "extrait": "There was no immediate comment from Moscow on Friday on either incident.",
+     "ou": "milieu de l'article",
+     "trad": "Il n'y a eu aucun commentaire immédiat de Moscou vendredi sur l'un ou l'autre incident."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel second incident le ministre finlandais de la Défense a-t-il signalé le 25 décembre au soir ?",
+     "choix": [
+      "Un avion militaire russe soupçonné d'avoir violé l'espace aérien finlandais",
+      "Un nouveau missile abattu près d'Helsinki",
+      "Le sabotage d'un câble sous-marin",
+      "L'intrusion d'un navire russe dans un port finlandais"
+     ],
+     "bonne": 0,
+     "explication": "Antti Häkkänen a annoncé qu'un avion militaire russe était soupçonné d'avoir franchi la frontière maritime finlandaise vendredi soir.",
+     "extrait": "a Russian military aircraft was suspected of violating Finnish airspace on Friday evening",
+     "ou": "2e paragraphe",
+     "trad": "un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais vendredi soir"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel jour l'objet a-t-il été abattu par l'aviation finlandaise ?",
+     "choix": [
+      "Mercredi (23 décembre)",
+      "Vendredi (25 décembre)",
+      "Lundi (21 décembre)",
+      "Jeudi (24 décembre)"
+     ],
+     "bonne": 0,
+     "explication": "Le tir a eu lieu mercredi 23 décembre ; l'identification a été annoncée deux jours plus tard, le jour de Noël.",
+     "extrait": "was shot down by a Finnish air force plane on Wednesday",
+     "ou": "vers la fin de l'article",
+     "trad": "a été abattu par un avion de l'armée de l'air finlandaise mercredi"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Helsinki insiste-t-il sur l'absence d'acte délibéré tout en confirmant l'arme russe ? (raisonnement)",
+     "choix": [
+      "Pour justifier le tir et la fermeté sans se placer dans une logique d'agression qui forcerait une réponse collective de l'OTAN",
+      "Parce que l'enquête a prouvé que le missile visait l'Ukraine",
+      "Pour obtenir une indemnisation de Moscou",
+      "Parce que la Finlande n'est pas membre de l'OTAN"
+     ],
+     "bonne": 0,
+     "explication": "Qualifier l'incident d'agression délibérée appellerait des mesures d'escalade ; Helsinki garde la main en parlant d'un incident grave mais non intentionnel, tout en recevant la solidarité de l'OTAN.",
+     "extrait": "Rutte said NATO stands in full solidarity with member nation Finland",
+     "ou": "dernier paragraphe",
+     "trad": "Rutte a déclaré que l'OTAN se tient en pleine solidarité avec la Finlande, pays membre"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Escalade involontaire",
+     "alias": [
+      "escalade non intentionnelle",
+      "inadvertent escalation"
+     ],
+     "def": "Montée aux extrêmes provoquée par un incident que ni l'un ni l'autre des acteurs n'a voulu (arme égarée, erreur d'identification), parce que chacun interprète le geste de l'autre comme hostile.",
+     "exemple": "Stubb : « le risque d'escalade involontaire est réel » après le Kh-101 abattu en Finlande.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Gestion de l'escalade par le récit",
+     "alias": [
+      "cadrage de l'incident"
+     ],
+     "def": "Choix des mots officiels (accident, provocation, attaque) qui permet à un État de calibrer la riposte qu'il s'oblige à donner.",
+     "exemple": "Helsinki confirme l'arme russe mais écarte l'acte délibéré.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Kh-101",
+     "alias": [
+      "kh 101",
+      "kh101"
+     ],
+     "def": "Missile de croisière russe à longue portée, tiré depuis des bombardiers stratégiques, très utilisé contre l'Ukraine.",
+     "theme": "arme"
+    },
+    {
+     "terme": "F/A-18 Hornet",
+     "alias": [
+      "f-18",
+      "hornet",
+      "fa 18"
+     ],
+     "def": "Avion de combat américain qui équipe l'armée de l'air finlandaise, en cours de remplacement par le F-35.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Alexander Stubb",
+     "alias": [
+      "stubb"
+     ],
+     "def": "Président de la République de Finlande depuis 2024, ancien Premier ministre, chargé de la politique étrangère et de défense.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Antti Häkkänen",
+     "alias": [
+      "hakkanen",
+      "häkkänen"
+     ],
+     "def": "Ministre finlandais de la Défense.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Haapajärvi",
+     "alias": [
+      "haapajarvi"
+     ],
+     "def": "Commune du centre de la Finlande où se trouve un dépôt de munitions d'artillerie et de mortier.",
+     "theme": "arme"
+    },
+    {
+     "terme": "OTAN",
+     "alias": [
+      "otan",
+      "nato"
+     ],
+     "def": "Alliance atlantique ; la Finlande en est membre depuis avril 2023. L'article 5 prévoit la défense collective, l'article 4 des consultations en cas de menace.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Kaja Kallas",
+     "alias": [
+      "kallas"
+     ],
+     "def": "Haute représentante de l'UE pour les affaires étrangères et la politique de sécurité, ancienne Première ministre estonienne.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Golfe de Finlande",
+     "alias": [
+      "golfe de finlande"
+     ],
+     "def": "Bras oriental de la Baltique entre Finlande, Russie et Estonie, axe d'accès maritime de Saint-Pétersbourg.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Japon : un record de 1 660 milliards de yens sur cinq ans pour héberger les troupes américaines, plus de 50 % de hausse après des mois de pression de Washington",
+   "source": "Al Jazeera et Reuters",
+   "url": "https://aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+   "date_evt": "2026-12-25",
+   "date_pub": "25 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "eco",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'Al Jazeera fondé sur une dépêche Reuters et sur un communiqué du ministère japonais des Affaires étrangères ; le montant est confirmé par la version Reuters publiée par The Daily Star. Le chiffre de la demande américaine initiale (3 000 milliards de yens) vient de la presse japonaise et n'est pas confirmé officiellement ; le montant de la période précédente diffère légèrement selon les versions (1 050 ou 1 100 milliards).",
+   "recoupe": [
+    {
+     "source": "Reuters via The Daily Star (25 déc.)",
+     "url": "https://www.thedailystar.net/news/world/news/japan-agrees-record-10-billion-us-troop-hosting-payment-4369236"
+    },
+    {
+     "source": "Clash Report (25 déc.)",
+     "url": "https://clashreport.com/world/articles/japan-to-raise-host-nation-support-for-u-s-forces-to-record-1-66-trillion-yen-txu3e8gmynb"
+    }
+   ],
+   "resume": "Tokyo a annoncé le 25 décembre qu'il consacrera 1 660 milliards de yens (environ 10 milliards de dollars) à l'accueil des forces américaines entre 2027 et 2031, soit plus de la moitié de plus que la période précédente, alors que Washington réclamait jusqu'à 3 000 milliards. L'enjeu : le partage du fardeau de l'alliance devient une négociation de prix sous pression américaine, au moment où le Japon fait de la Chine son principal défi stratégique.",
+   "pourquoi": "Elle est deuxième parce qu'elle montre, chiffres à l'appui, la méthode Trump appliquée aux alliés : exiger le triple, obtenir la moitié en plus. Ce qui se joue à Tokyo se jouera demain à Bruxelles et à l'OTAN.",
+   "regard": "Regarde l'écart entre la demande (3 000 milliards) et le résultat (1 660) : Tokyo a cédé beaucoup tout en pouvant dire qu'il a résisté. C'est la marque d'une négociation où l'ancrage initial exorbitant sert à rendre une forte hausse acceptable. Méfie-toi aussi du chiffre de la période précédente, qui varie selon les versions.",
+   "france": "Impact indirect : la France n'a pas de troupes américaines à financer, mais la logique de facturation de la protection américaine pèse sur les Européens de l'OTAN et nourrit l'argument français de l'autonomie stratégique européenne. Le réarmement japonais ouvre aussi des coopérations industrielles (Naval Group, Thales, MBDA ont déjà des liens avec Tokyo).",
+   "acteurs": [
+    {
+     "acteur": "Gouvernement japonais (ministre Toshimitsu Motegi)",
+     "veut": "Garder les forces américaines comme assurance face à la Chine et la Corée du Nord, au moindre coût politique."
+    },
+    {
+     "acteur": "Administration Trump",
+     "veut": "Faire payer davantage les alliés pour la présence américaine, en ancrant la négociation très haut."
+    },
+    {
+     "acteur": "Chine",
+     "veut": "Dénoncer la militarisation du Japon et tester la solidité de l'alliance nippo-américaine."
+    },
+    {
+     "acteur": "Opposants japonais aux bases (Okinawa notamment)",
+     "veut": "Réduire la présence américaine et son coût pour les contribuables."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien le Japon dépensera-t-il pour accueillir les troupes américaines sur cinq ans ?",
+     "choix": [
+      "1 660 milliards de yens (10,25 milliards de dollars)",
+      "1 100 milliards de yens (6,5 milliards de dollars)",
+      "3 000 milliards de yens (18,5 milliards de dollars)",
+      "66 300 milliards de yens (410 milliards de dollars)"
+     ],
+     "bonne": 0,
+     "explication": "C'est le montant record annoncé le 25 décembre ; 1 100 milliards correspondent à la période précédente, 3 000 à la demande américaine, 66 300 au plan quinquennal de défense.",
+     "extrait": "Japan will spend a record 1.66 trillion yen ($10.25bn) on hosting United States troops over five years",
+     "ou": "1er paragraphe",
+     "trad": "Le Japon dépensera un record de 1 660 milliards de yens (10,25 milliards de dollars) pour accueillir les troupes américaines sur cinq ans"
+    },
+    {
+     "type": "court",
+     "q": "Combien Washington réclamait-il initialement, en milliers de milliards de yens ?",
+     "reponses": [
+      "3",
+      "3 000 milliards",
+      "trois",
+      "3 trillion"
+     ],
+     "explication": "Jusqu'à 3 000 milliards de yens, soit près du double de ce que Tokyo a accordé.",
+     "extrait": "initially sought up to 3 trillion yen ($18.5bn) to station its troops in Japan",
+     "ou": "7e paragraphe",
+     "trad": "réclamait initialement jusqu'à 3 000 milliards de yens (18,5 milliards de dollars) pour stationner ses troupes au Japon"
+    },
+    {
+     "type": "vf",
+     "q": "Cette contribution sert à acheter des armes américaines pour les forces japonaises.",
+     "vrai": false,
+     "explication": "Elle couvre les charges, la maintenance et les salaires du personnel japonais employé sur les bases américaines.",
+     "extrait": "The spending covers utilities, maintenance and pay for Japanese staff at US bases.",
+     "ou": "8e paragraphe",
+     "trad": "Ces dépenses couvrent les charges, la maintenance et la rémunération du personnel japonais sur les bases américaines."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel montant le Japon versait-il sur la période quinquennale précédente ?",
+     "choix": [
+      "1 100 milliards de yens",
+      "1 660 milliards de yens",
+      "500 milliards de yens",
+      "3 000 milliards de yens"
+     ],
+     "bonne": 0,
+     "explication": "1 100 milliards de yens (6,5 milliards de dollars) : d'où une hausse de plus de 50 %.",
+     "extrait": "It is up from 1.1 trillion yen ($6.5bn) over the previous five-year period.",
+     "ou": "3e paragraphe",
+     "trad": "C'est plus que les 1 100 milliards de yens (6,5 milliards de dollars) de la période quinquennale précédente."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel projet immobilier le budget finance-t-il aussi ?",
+     "choix": [
+      "Un nouveau quartier général des forces américaines au Japon, construit de 2030 à 2034",
+      "Une nouvelle base navale à Okinawa dès 2027",
+      "Le déménagement des Marines à Guam",
+      "Un centre de commandement commun à Tokyo dès 2026"
+     ],
+     "bonne": 0,
+     "explication": "Le budget prévoit un nouveau bâtiment pour le quartier général des US Forces Japan, construit entre 2030 et 2034.",
+     "extrait": "a new headquarters building for US Forces Japan, which will be constructed from 2030 to 2034",
+     "ou": "9e paragraphe",
+     "trad": "un nouveau bâtiment de quartier général pour les forces américaines au Japon, qui sera construit de 2030 à 2034"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Tokyo accepte-t-il une hausse aussi forte ? (raisonnement)",
+     "choix": [
+      "Parce qu'il juge indispensable une présence américaine stable face à ses menaces régionales et préfère payer plus que fragiliser l'alliance",
+      "Parce que le Congrès américain l'a imposé par une loi",
+      "Parce que les bases américaines rapportent des recettes fiscales au Japon",
+      "Parce que le Japon prépare le retrait des troupes américaines"
+     ],
+     "bonne": 0,
+     "explication": "Le gouvernement japonais présente la présence américaine comme essentielle ; la hausse est le prix de l'assurance face à la Chine et à la Corée du Nord.",
+     "extrait": "it is essential to maintain a stable US military presence in Japan",
+     "ou": "5e paragraphe",
+     "trad": "il est essentiel de maintenir une présence militaire américaine stable au Japon"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Soutien de la nation hôte",
+     "alias": [
+      "host nation support",
+      "hns",
+      "budget de résilience de l'alliance"
+     ],
+     "def": "Contribution financière d'un pays aux frais de stationnement des forces étrangères qu'il accueille (salaires du personnel local, charges, infrastructures).",
+     "exemple": "Le Japon porte la sienne à 1 660 milliards de yens pour 2027-2031.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Ancrage haut en négociation",
+     "alias": [
+      "demande d'ancrage",
+      "anchoring"
+     ],
+     "def": "Tactique qui consiste à ouvrir par une exigence exorbitante pour que la concession finale, même forte, paraisse modérée.",
+     "exemple": "Washington demande 3 000 milliards de yens, Tokyo en accorde 1 660.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "US Forces Japan",
+     "alias": [
+      "usfj",
+      "forces americaines au japon"
+     ],
+     "def": "Commandement des forces américaines stationnées au Japon, la plus forte concentration de troupes américaines à l'étranger.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Toshimitsu Motegi",
+     "alias": [
+      "motegi"
+     ],
+     "def": "Ministre japonais des Affaires étrangères.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Accord spécial (SMA)",
+     "alias": [
+      "special measures agreement",
+      "sma"
+     ],
+     "def": "Accord nippo-américain de cinq ans qui fixe la part des frais de stationnement payée par le Japon.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Partage du fardeau",
+     "alias": [
+      "burden sharing"
+     ],
+     "def": "Répartition entre alliés du coût de la défense commune, sujet de tension récurrent dans les alliances américaines.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Exercice budgétaire japonais",
+     "alias": [
+      "annee fiscale japonaise",
+      "fiscal year"
+     ],
+     "def": "Année budgétaire allant d'avril à mars ; la période 2027-2031 couvre donc avril 2027 à mars 2032.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Plan quinquennal de défense japonais",
+     "alias": [
+      "plan de defense"
+     ],
+     "def": "Programme pluriannuel d'investissements militaires ; le nouveau atteint 66 300 milliards de yens.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Ukraine : la première trêve de Noël s'achève et Kiev est frappée par des missiles balistiques une heure après",
+   "source": "Radio Free Europe/Radio Liberty",
+   "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+   "date_evt": "2026-12-25",
+   "date_pub": "26 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Russie et espace post-soviétique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article de RFE/RL, média financé par le Congrès américain mais reconnu pour son travail sur la région, qui cite le maire de Kiev, l'état-major ukrainien, le ministère russe de la Défense et l'US EUCOM ; les frappes sont confirmées par Al Jazeera (AFP et Reuters). Les décomptes de violations de la trêve par chaque camp sont invérifiables.",
+   "recoupe": [
+    {
+     "source": "Al Jazeera, avec AFP et Reuters (26 déc.)",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    },
+    {
+     "source": "Al Jazeera (25 déc., violations réciproques)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    }
+   ],
+   "resume": "La trêve de 48 heures négociée par Washington a pris fin le 25 décembre à 23 h, heure de Kiev, et la capitale a été visée par des missiles balistiques environ une heure plus tard, avec des infrastructures touchées. L'enjeu : la pause a gelé les frappes à longue portée mais pas les combats au front, et elle ressemble moins à un premier pas vers la paix qu'à une respiration tactique avant les deux suivantes.",
+   "pourquoi": "Elle répond à la question posée hier dans l'agenda : la reprise des frappes à longue portée était-elle immédiate ? Oui, dans l'heure. C'est un test du sérieux russe à la veille de deux autres trêves.",
+   "regard": "Lis les deux comptes de violations côte à côte : 4 000 frappes de drones selon Kiev, 3 500 violations selon Moscou, et l'EUCOM qui parle de trêve respectée pour les frappes lointaines. Les trois peuvent être vrais en même temps : la trêve ne portait en pratique que sur la profondeur. Retiens qu'une trêve se juge à son périmètre, pas à son nom.",
+   "france": "Pour Paris, qui a signé l'appel des sept dirigeants européens à une trêve continue jusqu'au 8 janvier, c'est un revers diplomatique : Moscou impose son calendrier. Les frappes sur l'énergie ukrainienne pèsent aussi sur EDF et les acteurs français engagés dans la reconstruction du réseau électrique ukrainien.",
+   "acteurs": [
+    {
+     "acteur": "Kremlin",
+     "veut": "Utiliser les trêves comme pauses de communication sans renoncer à frapper l'arrière ukrainien."
+    },
+    {
+     "acteur": "Gouvernement ukrainien",
+     "veut": "Prolonger la pause et documenter les violations russes pour les Occidentaux."
+    },
+    {
+     "acteur": "Administration américaine (médiatrice, EUCOM)",
+     "veut": "Montrer que sa trêve a produit un résultat, d'où l'insistance sur l'absence de frappes à longue portée."
+    },
+    {
+     "acteur": "Dirigeants européens",
+     "veut": "Transformer les pauses ponctuelles en cessez-le-feu continu."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien de trêves des fêtes sont prévues au total ?",
+     "choix": [
+      "Trois",
+      "Une seule",
+      "Deux",
+      "Quatre"
+     ],
+     "bonne": 0,
+     "explication": "La trêve de Noël n'était que la première de trois pauses.",
+     "extrait": "The first of three holiday cease-fires ended at midnight Moscow time",
+     "ou": "5e paragraphe",
+     "trad": "La première des trois trêves des fêtes a pris fin à minuit, heure de Moscou"
+    },
+    {
+     "type": "qcm",
+     "q": "Quand est prévue la trêve suivante ?",
+     "choix": [
+      "Du 31 décembre au 1er janvier",
+      "Du 26 au 27 décembre",
+      "Le 8 janvier",
+      "Du 13 au 14 janvier"
+     ],
+     "bonne": 0,
+     "explication": "La deuxième trêve couvre le Nouvel An ; la troisième, le Noël orthodoxe des 6-7 janvier.",
+     "extrait": "with the next one set for December 31-January 1",
+     "ou": "5e paragraphe",
+     "trad": "la suivante étant prévue du 31 décembre au 1er janvier"
+    },
+    {
+     "type": "court",
+     "q": "Combien de frappes de drones l'état-major ukrainien a-t-il recensées pendant la trêve (ordre de grandeur) ?",
+     "reponses": [
+      "4000",
+      "4 000",
+      "quatre mille"
+     ],
+     "explication": "Environ 4 000 frappes de drones, 101 tentatives d'assaut et au moins 665 bombardements selon Kiev.",
+     "extrait": "there had been 101 Russian attack attempts, some 4,000 drone strikes, and at least 665 incidents",
+     "ou": "8e paragraphe",
+     "trad": "il y a eu 101 tentatives d'assaut russes, quelque 4 000 frappes de drones et au moins 665 incidents"
+    },
+    {
+     "type": "vf",
+     "q": "Selon le commandement américain en Europe, des frappes majeures à longue portée ont eu lieu pendant la trêve.",
+     "vrai": false,
+     "explication": "L'EUCOM a affirmé qu'aucune frappe majeure à longue portée n'avait été signalée de part et d'autre depuis le début de la trêve.",
+     "extrait": "there have been no major long-range strikes reported by either side since the cease-fire began",
+     "ou": "11e paragraphe",
+     "trad": "aucune frappe majeure à longue portée n'a été signalée de part et d'autre depuis le début du cessez-le-feu"
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de temps après la fin de la trêve Kiev a-t-elle été frappée ?",
+     "choix": [
+      "Environ une heure",
+      "Une minute",
+      "Douze heures",
+      "Deux jours"
+     ],
+     "bonne": 0,
+     "explication": "L'alerte a retenti juste avant et après minuit, environ une heure après la fin de la trêve de 48 heures.",
+     "extrait": "about an hour following the end of the US-brokered 48-hour Christmas truce",
+     "ou": "2e paragraphe",
+     "trad": "environ une heure après la fin de la trêve de Noël de 48 heures négociée par les États-Unis"
+    },
+    {
+     "type": "qcm",
+     "q": "Que révèle l'écart entre les chiffres de violations et le constat de l'EUCOM ? (raisonnement)",
+     "choix": [
+      "Que la trêve a surtout gelé les frappes dans la profondeur, pas les combats sur la ligne de front",
+      "Que l'un des deux camps n'a pas combattu du tout",
+      "Que les chiffres russes et ukrainiens ont été vérifiés par l'ONU",
+      "Que la trêve a été étendue à tout le territoire russe"
+     ],
+     "bonne": 0,
+     "explication": "Kiev et Moscou comptent des milliers d'incidents au front alors que Washington ne relève pas de frappe lointaine : la pause était partielle par son périmètre.",
+     "extrait": "recorded more than 3,500 violations of various degrees",
+     "ou": "10e paragraphe",
+     "trad": "a recensé plus de 3 500 violations de divers degrés"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Périmètre d'une trêve",
+     "alias": [
+      "perimetre du cessez-le-feu"
+     ],
+     "def": "Ce qu'un cessez-le-feu couvre réellement (frappes en profondeur, front, mer, énergie) ; deux camps peuvent le respecter et le violer à la fois selon le périmètre retenu.",
+     "exemple": "Pas de frappe lointaine selon l'EUCOM, mais des milliers d'incidents au front.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Missile balistique",
+     "alias": [
+      "balistique"
+     ],
+     "def": "Missile qui suit une trajectoire en cloche à très grande vitesse, plus difficile à intercepter qu'un missile de croisière ; la Russie utilise l'Iskander et le Kinjal.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Vitali Klitschko",
+     "alias": [
+      "klitschko"
+     ],
+     "def": "Maire de Kiev depuis 2014, ancien champion du monde de boxe.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "État-major général ukrainien",
+     "alias": [
+      "etat-major ukrainien",
+      "general staff"
+     ],
+     "def": "Organe de commandement des forces armées ukrainiennes, qui publie un bilan quotidien des combats.",
+     "theme": "arme"
+    },
+    {
+     "terme": "EUCOM",
+     "alias": [
+      "us european command",
+      "commandement europeen"
+     ],
+     "def": "Commandement militaire américain pour l'Europe, dont le chef est aussi commandant suprême des forces alliées de l'OTAN.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Noël orthodoxe",
+     "alias": [
+      "noel orthodoxe"
+     ],
+     "def": "Fête célébrée le 7 janvier par les Églises orthodoxes qui suivent le calendrier julien, dont l'Église russe.",
+     "theme": "info"
+    },
+    {
+     "terme": "RFE/RL",
+     "alias": [
+      "radio free europe",
+      "rferl"
+     ],
+     "def": "Radio Free Europe/Radio Liberty, média financé par le Congrès américain qui couvre l'Europe de l'Est, la Russie et l'Asie centrale.",
+     "theme": "info"
+    }
+   ]
+  },
+  {
+   "titre": "Pentagone : la nouvelle stratégie cyber confiera à des entreprises privées l'exécution d'une partie des opérations, et ne nomme que la Chine",
+   "source": "Nextgov (Defense One)",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/pentagon-firms-cyber-operations-strategy/417985/",
+   "date_evt": "2026-12-24",
+   "date_pub": "24 déc.",
+   "rattrapage": true,
+   "duree": "7 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Amériques",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'un média spécialisé de référence sur la défense américaine, fondé sur le résumé non classifié de la stratégie et un briefing de Katie Sutton, sous-secrétaire adjointe chargée de la politique cyber ; DefenseScoop et SiliconANGLE confirment le dispositif « Cyber Effects as a Service ». Le texte complet est classifié : l'analyse porte sur un résumé public, ce qui limite ce qu'on peut affirmer.",
+   "recoupe": [
+    {
+     "source": "DefenseScoop (24 déc.)",
+     "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+    },
+    {
+     "source": "SiliconANGLE (24 déc.)",
+     "url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/"
+    }
+   ],
+   "resume": "Rattrapage : publié le 24 décembre. La stratégie cyber 2026 du Pentagone prévoit de payer des entreprises présélectionnées pour exécuter une partie des opérations cyber, sous la direction et le contrôle du ministère (« Cyber Effects as a Service »), et son résumé public ne cite ni la Russie ni l'Iran. L'enjeu : la frontière entre État et prestataires privés dans l'usage offensif du cyber se déplace, et la priorité est clairement donnée à la Chine.",
+   "pourquoi": "Rattrapage : publié le 24 décembre, ce texte nous avait échappé et il mérite sa place, car c'est un changement de doctrine durable de la première puissance cyber. Il est au 4e rang parce qu'il est antérieur à la fenêtre, pas parce qu'il est secondaire.",
+   "regard": "Note ce que le résumé ne dit pas : aucune mention de la Russie, de l'Iran ou de la Corée du Nord. Un silence dans un document stratégique est un choix politique, ici cohérent avec la négociation en cours avec Moscou. Note aussi que Sutton prend soin de rejeter le « hack back » : la question n'est pas réglée, elle est encadrée.",
+   "france": "La France a fait le choix inverse : la lutte informatique offensive reste un monopole d'État (COMCYBER, DGSE) et l'ANSSI s'oppose au « hack back » privé. Le modèle américain va pourtant attirer les talents et donner aux prestataires américains (déjà présents chez des opérateurs français) une expérience opérationnelle que les acteurs français comme Thales, Airbus Defence and Space ou Sopra Steria n'auront pas.",
+   "acteurs": [
+    {
+     "acteur": "Département de la Défense (Pete Hegseth, Katie Sutton)",
+     "veut": "Passer à l'offensive dans le cyber en mobilisant la capacité du secteur privé, plus vite que les recrutements militaires."
+    },
+    {
+     "acteur": "Entreprises de cybersécurité américaines",
+     "veut": "Obtenir des contrats d'exécution d'effets, marché nouveau et durable."
+    },
+    {
+     "acteur": "Chine",
+     "veut": "Continuer le prépositionnement dans les infrastructures américaines (Volt Typhoon) tout en dénonçant la militarisation du cyber."
+    },
+    {
+     "acteur": "Congrès et défenseurs des libertés",
+     "veut": "Encadrer juridiquement l'usage d'acteurs privés dans des opérations offensives."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quels adversaires le résumé public de la stratégie ne mentionne-t-il pas nommément ?",
+     "choix": [
+      "La Russie, l'Iran, la Corée du Nord et les groupes extrémistes violents",
+      "La Chine uniquement",
+      "Les groupes criminels de rançongiciels uniquement",
+      "L'Union européenne"
+     ],
+     "bonne": 0,
+     "explication": "Le résumé ne cite ni la Russie, ni l'Iran, ni la Corée du Nord, ni les groupes extrémistes : seule la Chine apparaît.",
+     "extrait": "makes no specific mention of Russia, Iran, North Korea, or violent extremist groups",
+     "ou": "6e paragraphe",
+     "trad": "ne mentionne pas spécifiquement la Russie, l'Iran, la Corée du Nord ni les groupes extrémistes violents"
+    },
+    {
+     "type": "court",
+     "q": "Comment s'appelle le dispositif qui confie à des entreprises l'exécution d'effets cyber ? (en anglais)",
+     "reponses": [
+      "cyber effects as a service",
+      "ceaas"
+     ],
+     "explication": "« Cyber Effects as a Service » : l'industrie fournit des résultats opérationnels, le ministère fixe la cible et contrôle.",
+     "extrait": "Cyber Effects as a Service is not traditional contractor augmentation.",
+     "ou": "26e paragraphe",
+     "trad": "Le dispositif Cyber Effects as a Service n'est pas un simple renfort de prestataires traditionnel."
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Katie Sutton décrit-elle la répartition des rôles entre ministère et entreprises ?",
+     "choix": [
+      "Le ministère définit la cible, l'industrie apporte ses savoir-faire, son infrastructure et ses talents",
+      "Les entreprises choisissent librement leurs cibles",
+      "Le ministère fournit l'infrastructure, les entreprises la supervision",
+      "Les entreprises ne font que former les militaires"
+     ],
+     "bonne": 0,
+     "explication": "La décision et la cible restent au ministère ; l'exécution technique est sous-traitée.",
+     "extrait": "We define the target, and then industry brings its tradecraft, infrastructure and talent",
+     "ou": "27e paragraphe",
+     "trad": "Nous définissons la cible, puis l'industrie apporte son savoir-faire, son infrastructure et ses talents"
+    },
+    {
+     "type": "vf",
+     "q": "Selon le résumé, tous les risques cyber sont traités comme d'égale importance.",
+     "vrai": false,
+     "explication": "Le texte assume une hiérarchie des menaces, ce qui explique la concentration sur la Chine.",
+     "extrait": "not all threats are of equal consequence",
+     "ou": "7e paragraphe",
+     "trad": "toutes les menaces n'ont pas les mêmes conséquences"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel comportement des adversaires la stratégie met-elle en avant dans les infrastructures critiques ?",
+     "choix": [
+      "Le prépositionnement d'effets nuisibles en profondeur",
+      "Le vol de données personnelles uniquement",
+      "La désinformation sur les réseaux sociaux",
+      "Le minage de cryptomonnaies"
+     ],
+     "bonne": 0,
+     "explication": "La crainte est que des adversaires se placent dès aujourd'hui dans les réseaux critiques pour pouvoir les saboter en cas de crise.",
+     "extrait": "seek to exploit our vulnerabilities and pre-position harmful effects deep inside our critical infrastructure",
+     "ou": "13e paragraphe",
+     "trad": "cherchent à exploiter nos vulnérabilités et à prépositionner des effets nuisibles au cœur de nos infrastructures critiques"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle est la logique d'ensemble de la stratégie ? (raisonnement)",
+     "choix": [
+      "Intégrer davantage les opérations cyber aux autres fonctions militaires et mobiliser le privé pour gagner en vitesse",
+      "Réduire les opérations offensives au profit de la seule défense",
+      "Confier entièrement le cyber militaire aux entreprises",
+      "Transférer la mission cyber à l'OTAN"
+     ],
+     "bonne": 0,
+     "explication": "La stratégie lie le cyber aux autres fonctions militaires et compte sur le privé pour l'exécution, sous contrôle de l'État.",
+     "extrait": "calls for tying cyber operations more closely to other military functions",
+     "ou": "1er paragraphe",
+     "trad": "prévoit de lier plus étroitement les opérations cyber aux autres fonctions militaires"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Prépositionnement",
+     "alias": [
+      "pre-positioning",
+      "prepositionnement cyber"
+     ],
+     "def": "Intrusion discrète dans des réseaux adverses, sans effet immédiat, pour pouvoir saboter ou paralyser ces systèmes au moment choisi.",
+     "exemple": "Volt Typhoon, attribué à la Chine, dans les infrastructures critiques américaines.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Externalisation des effets cyber",
+     "alias": [
+      "cyber effects as a service",
+      "ceaas"
+     ],
+     "def": "Recours à des entreprises présélectionnées pour exécuter des opérations cyber sous direction étatique : l'État garde la décision, le privé fournit la capacité.",
+     "exemple": "La stratégie cyber 2026 du Pentagone.",
+     "theme": "cyber"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Katie Sutton",
+     "alias": [
+      "sutton"
+     ],
+     "def": "Sous-secrétaire adjointe à la Défense chargée de la politique cyber, présentée comme l'architecte de la stratégie.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Pete Hegseth",
+     "alias": [
+      "hegseth"
+     ],
+     "def": "Secrétaire à la Défense (dit « à la Guerre ») de l'administration Trump, signataire du mémorandum de présentation daté du 20 novembre.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Hack back",
+     "alias": [
+      "hackback",
+      "contre-attaque privee"
+     ],
+     "def": "Riposte informatique menée par une victime privée contre son agresseur, interdite en droit français et rejetée par la nouvelle stratégie américaine.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Volt Typhoon",
+     "alias": [
+      "volt typhoon"
+     ],
+     "def": "Groupe de hackers attribué à l'État chinois, accusé de prépositionnement dans les infrastructures critiques américaines.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Salt Typhoon",
+     "alias": [
+      "salt typhoon"
+     ],
+     "def": "Groupe attribué à la Chine, auteur d'intrusions massives dans les opérateurs de télécommunications américains.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "CYBERCOM",
+     "alias": [
+      "us cyber command",
+      "cybercom 2.0"
+     ],
+     "def": "Commandement militaire américain du cyber ; CYBERCOM 2.0 est le plan de refonte de ses forces.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Other Transaction Authority",
+     "alias": [
+      "ota"
+     ],
+     "def": "Procédure contractuelle souple du Pentagone qui permet de contracter vite, hors des règles classiques des marchés publics.",
+     "theme": "jur"
+    },
+    {
+     "terme": "COMCYBER",
+     "alias": [
+      "comcyber",
+      "commandement de la cyberdefense"
+     ],
+     "def": "Commandement de la cyberdéfense des armées françaises, chargé notamment de la lutte informatique offensive.",
+     "theme": "cyber"
+    }
+   ]
+  },
+  {
+   "titre": "Yémen : une frappe attribuée à l'Arabie saoudite touche un navire déchargeant du carburant au port houthi de Ras Isa",
+   "source": "Reuters (via Yahoo News)",
+   "url": "https://www.yahoo.com/news/articles/vessel-struck-yemens-ras-isa-122936294.html",
+   "date_evt": "2026-12-25",
+   "date_pub": "25 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche Reuters fondée sur deux sources militaires yéménites anonymes et sur le bilan de la chaîne houthie Al Masirah ; Riyad n'a pas répondu. La frappe est probable, mais son auteur et le bilan ne sont pas confirmés de façon indépendante, d'où la cote 2.",
+   "recoupe": [
+    {
+     "source": "Times of Israel, fil du 25 déc. (bilan Al Masirah)",
+     "url": "https://www.timesofisrael.com/liveblog-december-25-2026/"
+    },
+    {
+     "source": "Pollar (25 déc.)",
+     "url": "https://pollar.news/en/event/ras-isa-fuel-ship-hit"
+    }
+   ],
+   "resume": "Le 25 décembre, une frappe aérienne a touché un navire qui tentait de décharger du carburant à Ras Isa, principal point d'entrée du carburant en zone houthie ; les Houthis parlent de deux morts et d'une attaque saoudienne. L'enjeu : la guerre saoudo-houthie, relancée en juillet, est devenue une guerre des ports et de l'énergie en mer Rouge, après les menaces houthies contre tous les ports saoudiens.",
+   "pourquoi": "Elle ferme la veille parce que c'est une étape de plus d'une escalade déjà suivie : la coalition frappe désormais les navires de ravitaillement eux-mêmes. La mer Rouge, route vitale du commerce européen, reste un théâtre ouvert.",
+   "regard": "Remarque la source du bilan : la chaîne houthie, partie au conflit, et deux militaires anonymes. Garde la frappe pour probable et le bilan pour possible. Remarque aussi le motif saoudien invoqué depuis une semaine : le contournement du mécanisme d'inspection de l'ONU, qui donne à un blocus l'habillage d'une mise en conformité.",
+   "france": "La France a des intérêts directs en mer Rouge : sa base de Djibouti, sa participation à la mission européenne Aspides et le trafic de CMA CGM, qui a déjà dû dérouter des navires. Une guerre des ports entre Riyad et les Houthis renchérit l'assurance et le fret sur la route Asie-Europe.",
+   "acteurs": [
+    {
+     "acteur": "Coalition menée par l'Arabie saoudite",
+     "veut": "Asphyxier l'approvisionnement des Houthis en carburant en invoquant le mécanisme d'inspection de l'ONU."
+    },
+    {
+     "acteur": "Houthis (Ansar Allah)",
+     "veut": "Desserrer le blocus en menaçant les ports et le trafic saoudiens en mer Rouge."
+    },
+    {
+     "acteur": "Iran",
+     "veut": "Garder un allié actif en mer Rouge qui fixe l'Arabie saoudite pendant la crise d'Ormuz."
+    },
+    {
+     "acteur": "Armateurs et assureurs",
+     "veut": "Éviter la zone ou facturer le risque."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qui sont les sources de Reuters pour l'attaque ?",
+     "choix": [
+      "Deux sources militaires yéménites",
+      "Le porte-parole de la coalition saoudienne",
+      "La mission navale européenne Aspides",
+      "Le Conseil de sécurité de l'ONU"
+     ],
+     "bonne": 0,
+     "explication": "Deux sources militaires yéménites, anonymes ; Riyad n'a pas commenté.",
+     "extrait": "two Yemeni military sources told Reuters",
+     "ou": "1er paragraphe",
+     "trad": "ont déclaré deux sources militaires yéménites à Reuters"
+    },
+    {
+     "type": "court",
+     "q": "Combien de morts la chaîne houthie Al Masirah a-t-elle annoncés ?",
+     "reponses": [
+      "2",
+      "deux"
+     ],
+     "explication": "Deux morts et dix blessés selon Al Masirah, qui parle d'une attaque saoudienne : bilan provisoire d'une partie au conflit.",
+     "extrait": "two people were killed and 10 wounded in what it described as a Saudi attack on the port",
+     "ou": "2e paragraphe",
+     "trad": "deux personnes ont été tuées et dix blessées dans ce qu'elle a décrit comme une attaque saoudienne contre le port"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le port de Ras Isa est-il stratégique ?",
+     "choix": [
+      "C'est un point d'entrée clé des importations de carburant en zone houthie",
+      "C'est la principale base navale saoudienne",
+      "C'est le terminal d'exportation du gaz yéménite vers l'Europe",
+      "C'est le siège de la mission d'inspection de l'ONU"
+     ],
+     "bonne": 0,
+     "explication": "Ras Isa alimente en carburant les régions contrôlées par les Houthis : le frapper, c'est viser leur économie de guerre.",
+     "extrait": "is a key entry point for fuel imports into Houthi-controlled areas",
+     "ou": "5e paragraphe",
+     "trad": "est un point d'entrée clé des importations de carburant dans les zones contrôlées par les Houthis"
+    },
+    {
+     "type": "vf",
+     "q": "La coalition saoudienne avait déjà frappé, quelques jours plus tôt, trois navires accusés de contrebande vers ce port.",
+     "vrai": true,
+     "explication": "Elle les accusait de ravitailler le port sans autorisation, en contournant le mécanisme d'inspection de l'ONU.",
+     "extrait": "it took action against three vessels it accused of smuggling supplies to the port",
+     "ou": "6e paragraphe",
+     "trad": "elle a agi contre trois navires qu'elle accusait d'acheminer clandestinement des marchandises vers le port"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle a été la riposte annoncée des Houthis après ces premières frappes ?",
+     "choix": [
+      "La menace d'attaquer les ports saoudiens de la mer Rouge",
+      "Un cessez-le-feu unilatéral",
+      "La fermeture du détroit d'Ormuz",
+      "Un appel à l'ONU pour reprendre les inspections"
+     ],
+     "bonne": 0,
+     "explication": "Les Houthis ont menacé les ports saoudiens et appelé les armateurs à retirer navires et personnel.",
+     "extrait": "threatened to attack Saudi Red Sea ports",
+     "ou": "7e paragraphe",
+     "trad": "ont menacé d'attaquer les ports saoudiens de la mer Rouge"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'indique cette frappe sur la nature du conflit ? (raisonnement)",
+     "choix": [
+      "Que la guerre, relancée en juillet, se joue désormais sur les ports et l'énergie, au détriment de la navigation en mer Rouge",
+      "Que le conflit est sur le point de s'achever par un accord",
+      "Que les Houthis ont perdu tout accès à la mer",
+      "Que l'ONU a pris le contrôle du port"
+     ],
+     "bonne": 0,
+     "explication": "Après plusieurs années de calme relatif, la reprise des combats cible les infrastructures d'approvisionnement des deux camps.",
+     "extrait": "fighting resumed in July after several years of relative calm",
+     "ou": "10e paragraphe",
+     "trad": "les combats ont repris en juillet après plusieurs années de calme relatif"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Blocus habillé en contrôle",
+     "alias": [
+      "blocus par l'inspection"
+     ],
+     "def": "Restriction des approvisionnements d'un adversaire justifiée par le respect d'un mécanisme international (inspection, sanctions) pour lui donner une apparence de légalité.",
+     "exemple": "La coalition saoudienne frappe des navires accusés de contourner l'inspection de l'ONU vers Ras Isa.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Ras Isa",
+     "alias": [
+      "ras isa",
+      "ras issa"
+     ],
+     "def": "Port pétrolier de la province de Hodeïda, sur la mer Rouge, principal point d'entrée du carburant en zone houthie.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Houthis",
+     "alias": [
+      "ansar allah",
+      "houthi"
+     ],
+     "def": "Mouvement armé zaïdite qui contrôle le nord du Yémen et Sanaa, soutenu par l'Iran.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Al Masirah",
+     "alias": [
+      "al masirah"
+     ],
+     "def": "Chaîne de télévision des Houthis, source partisane.",
+     "theme": "info"
+    },
+    {
+     "terme": "UNVIM",
+     "alias": [
+      "mecanisme d'inspection de l'onu",
+      "unvim"
+     ],
+     "def": "Mécanisme de vérification et d'inspection de l'ONU pour le Yémen, qui contrôle les cargaisons à destination des ports houthis.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Coalition menée par l'Arabie saoudite",
+     "alias": [
+      "coalition saoudienne"
+     ],
+     "def": "Alliance militaire intervenue au Yémen depuis 2015 contre les Houthis.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Hodeïda",
+     "alias": [
+      "hodeida",
+      "hodeidah"
+     ],
+     "def": "Province et grand port yéménite de la mer Rouge, sous contrôle houthi.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Perception and Misperception in International Politics (Perception et erreurs de perception en politique internationale)",
+   "auteur": "Robert Jervis",
+   "annee": "1976",
+   "type": "Livre",
+   "url": "https://ocw.mit.edu/courses/17-40-american-foreign-policy-past-present-and-future-fall-2017/c728b4f5e28d681fe763a6e1bfc6ac95_MIT17_40F17_SpiralVsDetern.pdf",
+   "courant": "secu",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Ouvrage classique de Princeton University Press (chapitre 3 sur la spirale et la dissuasion), lu ici à travers un support de cours du MIT (cours 17.40, 2017) qui en résume les deux modèles. C'est une théorie, donc une grille d'interprétation, mais l'une des plus citées des relations internationales.",
+   "recoupe": [
+    {
+     "source": "Robert Jervis, Perception and Misperception, Project MUSE (édition 2017)",
+     "url": "https://muse.jhu.edu/book/64616"
+    }
+   ],
+   "resume": "Jervis montre que les guerres naissent souvent d'erreurs de perception : chacun interprète les gestes de l'autre à travers ses propres attentes. Le modèle de la spirale dit que la fermeté face à un État inquiet provoque l'escalade ; le modèle de la dissuasion dit que la conciliation face à un agresseur l'encourage. Toute la difficulté de l'analyste est de savoir dans lequel des deux mondes il se trouve.",
+   "pourquoi": "C'est la grille de lecture de la une : Helsinki abat un missile russe mais refuse de parler d'acte délibéré, pour éviter la spirale sans renoncer à la dissuasion. Dans un écrit EGE, mobilise-le pour montrer qu'un incident ne vaut que par l'interprétation que les acteurs en font.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon le modèle de la spirale, qu'est-ce qui provoque le conflit ?",
+     "choix": [
+      "Une punition appliquée en croyant à tort qu'elle améliorera le comportement de l'autre",
+      "Une conciliation qui encourage l'agresseur",
+      "Une erreur technique d'identification",
+      "Une crise économique"
+     ],
+     "bonne": 0,
+     "explication": "Dans la spirale, la fermeté inquiète l'autre, qui se durcit à son tour.",
+     "extrait": "The Spiral Model posits that conflicts arise from punishment applied in the false expectation that it will elicit better behavior from the other side",
+     "ou": "section I.A, p. 2",
+     "source_reponse": "Support de cours MIT OpenCourseWare 17.40 (2017) résumant Jervis, chap. 3",
+     "trad": "Le modèle de la spirale postule que les conflits naissent d'une punition appliquée dans l'attente erronée qu'elle suscitera un meilleur comportement de l'autre partie"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle est la prescription du modèle de la dissuasion ?",
+     "choix": [
+      "La menace de punition fonctionne mieux que l'apaisement",
+      "L'apaisement fonctionne mieux que la menace",
+      "Il faut toujours négocier en secret",
+      "Il faut s'en remettre aux alliés"
+     ],
+     "bonne": 0,
+     "explication": "Face à un agresseur, la fermeté est la seule politique crédible.",
+     "extrait": "Prescription: Threat of punishment works better than appeasement.",
+     "ou": "section I.B, p. 2",
+     "source_reponse": "Support de cours MIT 17.40",
+     "trad": "Prescription : la menace de punition fonctionne mieux que l'apaisement."
+    },
+    {
+     "type": "vf",
+     "q": "Les deux modèles reposent sur l'idée qu'un État adopte des politiques qui mènent à la guerre en se trompant sur leurs effets.",
+     "vrai": true,
+     "explication": "C'est le point commun : dans les deux cas, l'erreur porte sur la réaction attendue de l'autre.",
+     "extrait": "both posit that states adopt war-causing policies in the false expectation that these policies will elicit compliance.",
+     "ou": "section I, p. 1",
+     "source_reponse": "Support de cours MIT 17.40",
+     "trad": "tous deux postulent que les États adoptent des politiques qui causent la guerre dans l'attente erronée qu'elles obtiendront la soumission de l'autre."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle question l'analyste doit-il se poser en premier pour choisir entre les deux modèles ?",
+     "choix": [
+      "L'autre État est-il un agresseur ou une puissance attachée au statu quo ?",
+      "L'autre État est-il une démocratie ?",
+      "Quel est son PIB ?",
+      "A-t-il l'arme nucléaire ?"
+     ],
+     "bonne": 0,
+     "explication": "Tout dépend des intentions de fond de l'adversaire : un agresseur exploite la conciliation, une puissance inquiète réagit mal à la fermeté.",
+     "extrait": "Is the other state an aggressor or a status quo power?",
+     "ou": "section III.A, p. 3",
+     "source_reponse": "Support de cours MIT 17.40",
+     "trad": "L'autre État est-il un agresseur ou une puissance du statu quo ?"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le choix entre carotte et bâton est-il décisif selon ce texte ? (raisonnement)",
+     "choix": [
+      "Parce qu'il détermine si la politique réussit ou devient contre-productive",
+      "Parce qu'il fixe le budget de la défense",
+      "Parce qu'il décide de l'appartenance à une alliance",
+      "Parce qu'il est imposé par le droit international"
+     ],
+     "bonne": 0,
+     "explication": "La même politique peut apaiser ou aggraver selon la nature de l'adversaire : se tromper de modèle, c'est provoquer ce qu'on voulait éviter.",
+     "extrait": "In these situations the choice between carrots and sticks is crucial, since that choice determines if policy will succeed or prove counter-productive.",
+     "ou": "introduction, p. 1",
+     "source_reponse": "Support de cours MIT 17.40",
+     "trad": "Dans ces situations, le choix entre la carotte et le bâton est crucial, car il détermine si la politique réussira ou se révélera contre-productive."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Modèle de la spirale et modèle de la dissuasion",
+     "alias": [
+      "spiral model",
+      "deterrence model",
+      "spirale"
+     ],
+     "def": "Deux lectures opposées de la montée des conflits chez Jervis : la fermeté provoque l'escalade (spirale) ou la conciliation encourage l'agresseur (dissuasion).",
+     "exemple": "Le débat européen sur la réponse aux incursions russes oppose implicitement ces deux modèles.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Robert Jervis",
+     "alias": [
+      "jervis"
+     ],
+     "def": "Politiste américain (1940-2021), professeur à Columbia, spécialiste de la perception, du renseignement et de la dissuasion.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Apaisement",
+     "alias": [
+      "appeasement"
+     ],
+     "def": "Politique de concessions pour éviter le conflit, associée aux accords de Munich de 1938.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Puissance du statu quo",
+     "alias": [
+      "status quo power"
+     ],
+     "def": "État qui cherche à conserver l'ordre existant plutôt qu'à le renverser.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Dissuasion",
+     "alias": [
+      "deterrence"
+     ],
+     "def": "Stratégie qui empêche une action adverse par la menace d'un coût supérieur au gain espéré.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Erreur de perception",
+     "alias": [
+      "misperception"
+     ],
+     "def": "Interprétation erronée des intentions ou des capacités d'autrui, souvent dictée par les attentes préalables.",
+     "theme": "methode"
+    },
+    {
+     "terme": "MIT OpenCourseWare",
+     "alias": [
+      "ocw"
+     ],
+     "def": "Plateforme du Massachusetts Institute of Technology qui publie librement les supports de cours.",
+     "theme": "methode"
+    }
+   ]
+  },
+  {
+   "titre": "An Economic Theory of Alliances (Une théorie économique des alliances)",
+   "auteur": "Mancur Olson et Richard Zeckhauser",
+   "annee": "1966",
+   "type": "Article",
+   "url": "https://www.rand.org/pubs/research_memoranda/RM4297.html",
+   "courant": "diplo",
+   "nat": "eco",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Mémorandum de la RAND Corporation publié la même année dans The Review of Economics and Statistics, texte fondateur de l'économie des alliances. Le modèle est théorique et testé sur l'OTAN des années 1960 ; la thèse du « fardeau disproportionné » a été nuancée depuis, mais reste la référence.",
+   "recoupe": [
+    {
+     "source": "Version publiée dans The Review of Economics and Statistics (1966), site de Richard Zeckhauser, Harvard",
+     "url": "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/rzeckhauser/files/economic_theory_of_alliances.pdf"
+    }
+   ],
+   "resume": "Olson et Zeckhauser traitent la défense d'une alliance comme un bien collectif : chaque membre en profite qu'il paie ou non. Il en découle que l'alliance produit moins de défense que nécessaire et que les grands membres paient plus que leur part, les petits se comportant en passagers clandestins. L'OTAN est leur cas d'étude principal.",
+   "pourquoi": "Il éclaire la lecture sur le Japon : la pression américaine pour faire payer les alliés est la réponse politique au problème du passager clandestin qu'ils ont théorisé. Dans un écrit, cite-le pour expliquer pourquoi le partage du fardeau est un conflit permanent des alliances, et non un caprice de Trump.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon les auteurs, comment se répartit le fardeau d'une alliance ?",
+     "choix": [
+      "De façon disproportionnée, les grands membres payant plus que leur part",
+      "Proportionnellement à la population de chaque membre",
+      "À parts égales entre tous les membres",
+      "Au profit des plus grands membres, qui paient moins"
+     ],
+     "bonne": 0,
+     "explication": "Les grands membres, qui valorisent davantage la défense commune, en supportent une part plus que proportionnelle.",
+     "extrait": "the burden of an alliance will be borne in a disproportional way, the larger members paying more than their proportional share",
+     "ou": "résumé, page RAND",
+     "source_reponse": "RAND Corporation, RM-4297",
+     "trad": "le fardeau d'une alliance sera supporté de façon disproportionnée, les plus grands membres payant plus que leur part proportionnelle"
+    },
+    {
+     "type": "court",
+     "q": "Quelle organisation sert de principal cas d'étude ? (sigle français)",
+     "reponses": [
+      "otan",
+      "nato"
+     ],
+     "explication": "L'OTAN, parce qu'elle mobilise plus de ressources que toute autre organisation internationale.",
+     "extrait": "this article emphasizes the North Atlantic Treaty Organization, since it involves larger amounts of resources than any other international organization",
+     "ou": "section I, p. 266",
+     "source_reponse": "Review of Economics and Statistics, 1966",
+     "trad": "cet article met l'accent sur l'OTAN, car elle mobilise davantage de ressources que toute autre organisation internationale"
+    },
+    {
+     "type": "vf",
+     "q": "Les auteurs concluent que l'alliance produit spontanément un niveau optimal de défense.",
+     "vrai": false,
+     "explication": "La production est toujours sous-optimale dès lors que les membres valorisent une unité de défense supplémentaire.",
+     "extrait": "The alliance output will always be suboptimal so long as the members of the alliance place a positive value on additional units of defense.",
+     "ou": "section II, p. 271",
+     "source_reponse": "Review of Economics and Statistics, 1966",
+     "trad": "La production de l'alliance sera toujours sous-optimale tant que ses membres accordent une valeur positive à des unités de défense supplémentaires."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel concept économique est au cœur de leur modèle ?",
+     "choix": [
+      "Le bien collectif",
+      "L'avantage comparatif",
+      "La destruction créatrice",
+      "La rente de monopole"
+     ],
+     "bonne": 0,
+     "explication": "La défense commune est un bien collectif, caractéristique de toute organisation et pas seulement des États.",
+     "extrait": "Collective goods are thus the characteristic outputs not only of governments but of organizations in general.",
+     "ou": "section I, p. 267",
+     "source_reponse": "Review of Economics and Statistics, 1966",
+     "trad": "Les biens collectifs sont ainsi la production caractéristique non seulement des gouvernements mais des organisations en général."
+    },
+    {
+     "type": "qcm",
+     "q": "Que prédit le modèle pour un petit allié protégé par une grande puissance ? (raisonnement)",
+     "choix": [
+      "Il est incité à sous-investir en comptant sur le grand allié, ce qui pousse ce dernier à exiger une contribution",
+      "Il est incité à surinvestir pour impressionner le grand allié",
+      "Il quitte l'alliance dès qu'il le peut",
+      "Il paie toujours exactement sa part"
+     ],
+     "bonne": 0,
+     "explication": "Puisqu'il profite de la défense commune sans payer davantage, le petit allié se comporte en passager clandestin ; la pression américaine sur Tokyo est la réponse politique à ce mécanisme.",
+     "extrait": "to bear a disproportionate share of the burden, as the model of alliances developed below will show.",
+     "ou": "section I, p. 268",
+     "source_reponse": "Review of Economics and Statistics, 1966",
+     "trad": "à supporter une part disproportionnée du fardeau, comme le montrera le modèle des alliances développé ci-dessous."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Passager clandestin d'une alliance",
+     "alias": [
+      "free rider",
+      "passager clandestin"
+     ],
+     "def": "Allié qui profite de la protection commune sans contribuer à la hauteur de ce qu'il en retire, parce que la défense est un bien collectif.",
+     "exemple": "La pression américaine pour que le Japon et les Européens paient davantage.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Mancur Olson",
+     "alias": [
+      "olson"
+     ],
+     "def": "Économiste américain (1932-1998), auteur de La logique de l'action collective (1965).",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Richard Zeckhauser",
+     "alias": [
+      "zeckhauser"
+     ],
+     "def": "Économiste américain, professeur à la Harvard Kennedy School.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Bien collectif",
+     "alias": [
+      "bien public",
+      "public good"
+     ],
+     "def": "Bien dont personne ne peut être exclu et dont la consommation par l'un n'en prive pas l'autre, comme la défense.",
+     "theme": "eco"
+    },
+    {
+     "terme": "RAND Corporation",
+     "alias": [
+      "rand"
+     ],
+     "def": "Think tank américain créé en 1948, historiquement lié à l'US Air Force.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Sous-optimalité",
+     "alias": [
+      "suboptimal"
+     ],
+     "def": "Situation où la quantité produite est inférieure à ce qui maximiserait le bien-être collectif.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Partage du fardeau",
+     "alias": [
+      "burden sharing"
+     ],
+     "def": "Répartition entre alliés du coût de la défense commune.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Corporate Warriors: The Rise and Ramifications of the Privatized Military Industry (Les guerriers d'entreprise)",
+   "auteur": "Peter W. Singer",
+   "annee": "2001",
+   "type": "Article",
+   "url": "https://www.brookings.edu/wp-content/uploads/2016/06/20020128.pdf",
+   "courant": "secu",
+   "nat": "hyb",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Article publié dans International Security (hiver 2001-2002), revue de référence, puis développé en livre (Cornell University Press, 2003) ; mis en ligne par la Brookings Institution. C'est une analyse académique fondée sur des cas des années 1990, dont la typologie fait encore autorité.",
+   "recoupe": [
+    {
+     "source": "Brookings Institution, présentation de l'article",
+     "url": "https://www.brookings.edu/articles/corporate-warriors-the-rise-and-ramifications-of-the-privatized-military-industry/"
+    }
+   ],
+   "resume": "Singer décrit l'essor d'une industrie militaire privée qui vend des services liés à la guerre aux États, aux organisations internationales et aux entreprises. Il la classe en trois types (fournisseurs de combat, conseil, soutien) et y voit l'érosion progressive du monopole wébérien de la violence, sans disparition de l'État. Il en tire des risques : perte de contrôle, dilemmes contractuels, rapports de force plus imprévisibles.",
+   "pourquoi": "Il éclaire la stratégie cyber du Pentagone : confier l'exécution d'effets cyber à des entreprises, c'est étendre au numérique la privatisation que Singer analysait sur le terrain. Dans un écrit EGE, sa typologie permet de situer le modèle « Cyber Effects as a Service » entre conseil et fourniture d'effets.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment Singer définit-il les firmes militaires privées (PMF) ?",
+     "choix": [
+      "Des organisations à but lucratif qui vendent des services professionnels étroitement liés à la guerre",
+      "Des milices financées par des États étrangers",
+      "Des fabricants d'armement",
+      "Des ONG humanitaires en zone de conflit"
+     ],
+     "bonne": 0,
+     "explication": "Ce qui les distingue, c'est la vente de services, pas de matériel.",
+     "extrait": "PMFs are profit-driven organizations that trade in professional services intricately linked to warfare.",
+     "ou": "introduction, p. 1",
+     "source_reponse": "International Security, 2001-2002",
+     "trad": "Les PMF sont des organisations à but lucratif qui vendent des services professionnels étroitement liés à la guerre."
+    },
+    {
+     "type": "court",
+     "q": "En combien de types Singer divise-t-il cette industrie ?",
+     "reponses": [
+      "3",
+      "trois"
+     ],
+     "explication": "Fournisseurs militaires, consultants militaires et firmes de soutien.",
+     "extrait": "The industry is divided into three types: (1) military provider firms, (2) military consulting firms, and (3) military support firms.",
+     "ou": "section sur la classification, p. 16",
+     "source_reponse": "International Security, 2001-2002",
+     "trad": "L'industrie se divise en trois types : (1) les fournisseurs militaires, (2) les consultants militaires et (3) les firmes de soutien militaire."
+    },
+    {
+     "type": "vf",
+     "q": "Pour Singer, l'essor de ces firmes signifie que l'État est en train de disparaître.",
+     "vrai": false,
+     "explication": "Il parle d'érosion du monopole de la violence, mais précise que l'État ne disparaît pas.",
+     "extrait": "This is not to say, however, that the state itself is disappearing.",
+     "ou": "introduction, p. 2",
+     "source_reponse": "International Security, 2001-2002",
+     "trad": "Cela ne veut pas dire, cependant, que l'État lui-même est en train de disparaître."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel monopole est, selon lui, progressivement remis en cause ?",
+     "choix": [
+      "Le monopole wébérien sur les formes de la violence",
+      "Le monopole d'émission monétaire",
+      "Le monopole diplomatique",
+      "Le monopole fiscal"
+     ],
+     "bonne": 0,
+     "explication": "Référence à Max Weber, pour qui l'État se définit par le monopole de la violence légitime.",
+     "extrait": "the start of the twenty-first century is witnessing the gradual breakdown of the Weberian monopoly over the forms of violence.",
+     "ou": "introduction, p. 2",
+     "source_reponse": "International Security, 2001-2002",
+     "trad": "le début du XXIe siècle assiste à l'effondrement progressif du monopole wébérien sur les formes de la violence."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel risque le modèle américain d'externalisation cyber doit-il surtout maîtriser, à la lumière de Singer ? (raisonnement)",
+     "choix": [
+      "La perte de contrôle sur des capacités critiques confiées au privé",
+      "La baisse des profits des entreprises",
+      "Le manque de matériel informatique",
+      "La concurrence des universités"
+     ],
+     "bonne": 0,
+     "explication": "Singer met en garde contre les pertes de contrôle de l'externalisation militaire ; d'où l'insistance du Pentagone sur sa direction et sa supervision.",
+     "extrait": "Military outsourcing risks critical losses of control.",
+     "ou": "tableau 1, p. 21",
+     "source_reponse": "International Security, 2001-2002",
+     "trad": "L'externalisation militaire fait courir le risque de pertes de contrôle critiques."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Typologie des firmes militaires privées",
+     "alias": [
+      "fournisseur, consultant, soutien",
+      "tip of the spear"
+     ],
+     "def": "Classement de Singer selon la proximité du combat : fournisseurs militaires (combat), consultants (conseil, formation), firmes de soutien (logistique).",
+     "exemple": "Executive Outcomes (fournisseur), MPRI (consultant), Brown & Root (soutien).",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Peter W. Singer",
+     "alias": [
+      "singer",
+      "p.w. singer"
+     ],
+     "def": "Politiste américain, chercheur à la Brookings puis à New America, spécialiste de la guerre privée, des drones et du cyber.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "PMF",
+     "alias": [
+      "privatized military firm",
+      "firme militaire privee",
+      "smp"
+     ],
+     "def": "Firme militaire privée ; en France on parle de société militaire privée (SMP) ou d'ESSD.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Executive Outcomes",
+     "alias": [
+      "executive outcomes"
+     ],
+     "def": "Société militaire privée sud-africaine des années 1990, intervenue en Angola et en Sierra Leone.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "MPRI",
+     "alias": [
+      "mpri"
+     ],
+     "def": "Military Professional Resources Inc., société américaine de conseil et de formation militaire, active en Croatie dans les années 1990.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "International Security",
+     "alias": [
+      "international security"
+     ],
+     "def": "Revue académique de Harvard (Belfer Center) et du MIT Press, référence en études de sécurité.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Monopole wébérien",
+     "alias": [
+      "monopole de la violence"
+     ],
+     "def": "Définition de l'État par Max Weber : la communauté qui revendique avec succès le monopole de la violence physique légitime.",
+     "theme": "pensee"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "31 déc.-1er janv.",
+   "evenement": "Deuxième trêve des fêtes entre la Russie et l'Ukraine",
+   "pourquoi": "Après la reprise des frappes une heure après la première, on verra si Moscou en fait une pause réelle ou un simple affichage.",
+   "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
+  },
+  {
+   "date": "1er janv.",
+   "evenement": "Entrée en vigueur de l'interdiction européenne du GNL russe sous contrats de long terme (règlement (UE) 2026/261)",
+   "pourquoi": "Elle intervient alors que les stocks de gaz européens sont au plus bas pour la saison : test grandeur nature de la sortie du gaz russe, où TotalEnergies et Engie sont en première ligne.",
+   "url": "https://www.euinsider.eu/news/europe-gas-storage-record-low-lng-imports-surge-2026"
+  },
+  {
+   "date": "27 janv.",
+   "evenement": "Expiration de la suspension chinoise de l'interdiction d'exporter du gallium vers les États-Unis",
+   "pourquoi": "Pékin pourra utiliser cette échéance comme levier de riposte à la loi américaine sur les puces.",
+   "url": "https://buttondown.com/thechinaherald/archive/the-china-herald-december-25-2026/"
+  }
+ ]
+}
