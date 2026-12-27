@@ -1,0 +1,1169 @@
+{
+ "date": "2026-12-27",
+ "edito": "Dimanche d'entre-deux-fêtes, peu de grands textes : je préfère une veille courte qu'une veille remplie. Le fil rouge, c'est la frontière poreuse entre paix et guerre : des pirates qui menacent les secrets des grands groupes français chez leur avocat, une guerre civile soudanaise qui déborde chez ses voisins, une puissance qui prépare peut-être la force contre Cuba. Retiens une règle : quand l'information officielle est pauvre, cote séparément ce qui est confirmé et ce qui n'est qu'affirmé.",
+ "lectures": [
+  {
+   "titre": "Darrois Villey, cabinet d'affaires de Nicolas Sarkozy, Pavel Durov et Altrad, confirme une cyberattaque : 991 Go de dossiers revendiqués, publication menacée vers le 29 décembre",
+   "source": "Clubic (Mélina Loupia), d'après l'AFP et FrenchBreaches",
+   "url": "https://www.clubic.com/actualite-645823-darrois-cabinet-avocats-cyberattaque-anubis-plainte.html",
+   "date_evt": "2026-12-26",
+   "date_pub": "26 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en français",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "cyber",
+   "zone": "Europe (France)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'un média tech spécialisé qui s'appuie sur une dépêche AFP (confirmation du cabinet, plainte déposée) et sur le site de veille FrenchBreaches pour la revendication ; l'incident lui-même est confirmé par deux sources indépendantes. En revanche, le volume (991 Go), la nature des documents et la présence de noms de clients ne reposent que sur la parole des pirates.",
+   "recoupe": [
+    {
+     "source": "AFP via La Libre Belgique (26 déc.)",
+     "url": "https://www.lalibre.be/international/europe/2026/12/26/un-prestigieux-cabinet-davocats-francais-victime-dune-cyberattaque-les-pirates-menacent-de-devoiler-des-donnees-confidentielles-2MWEPX4VIZGIBAKQC27OKOKXDM/"
+    },
+    {
+     "source": "franceinfo (26 déc.)",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html"
+    },
+    {
+     "source": "FrenchBreaches (alerte sur la revendication)",
+     "url": "https://frenchbreaches.com/alertes/darrois-cabinet-avocats-cyberattaque-piratage-documents-confidentiels-my1u511sdvd8qem64up"
+    }
+   ],
+   "resume": "Le 26 décembre, le cabinet parisien Darrois Villey Maillot Brochier, une référence du droit des affaires (sociétés cotées, fusions-acquisitions, contentieux), a confirmé à l'AFP un « incident de cybersécurité » et une plainte, deux jours après que le groupe Anubis a revendiqué le vol de 991 Go de documents. L'enjeu : un cabinet d'affaires concentre les secrets de dizaines de clients à la fois (pactes d'actionnaires, opérations en cours, procédures pénales), et la menace de publication vise précisément ce capital de confidentialité.",
+   "pourquoi": "Je la mets à la une parce que c'est le cas d'école du jour pour un directeur IE du CAC 40 : on peut blinder son propre système d'information et se faire voler ses secrets chez son avocat. Dans une semaine pauvre en grands textes, c'est l'événement français qui touche le plus directement le patrimoine informationnel des entreprises.",
+   "regard": "Distingue bien les trois étages de l'information : ce que le cabinet confirme (un incident, une plainte), ce que les pirates affirment (991 Go, des noms de clients) et ce que la presse en déduit. Note aussi que le cabinet ne nomme pas Anubis : ne pas reprendre la revendication, c'est refuser de faire la publicité de l'extorqueur. Et retiens le vrai danger immédiat, souvent négligé : la fraude au faux associé, signalée par le cabinet lui-même.",
+   "france": "Les clients du cabinet, grands groupes français et dirigeants, peuvent voir exposés des documents de fusions-acquisitions ou de contentieux, avec un risque boursier et concurrentiel réel si la publication a lieu. Pour l'État, l'affaire relance la question de la protection des professions réglementées (avocats, notaires, commissaires aux comptes), que l'ANSSI signale comme des cibles de plus en plus visées.",
+   "acteurs": [
+    {
+     "acteur": "Darrois Villey Maillot Brochier",
+     "veut": "Protéger le secret professionnel et sa réputation, sans valider la revendication ni négocier publiquement."
+    },
+    {
+     "acteur": "Anubis (groupe de rançongiciel)",
+     "veut": "Obtenir une rançon en faisant monter la pression médiatique avant l'échéance de publication."
+    },
+    {
+     "acteur": "Clients du cabinet (groupes, dirigeants, personnalités)",
+     "veut": "Savoir au plus vite si leurs dossiers sont touchés pour anticiper fuites, fraudes et effets de marché."
+    },
+    {
+     "acteur": "ANSSI et parquet (section cyber)",
+     "veut": "Établir la réalité de l'exfiltration et éviter que l'affaire ne serve de modèle contre les autres cabinets."
+    }
+   ],
+   "dossiers": [
+    "ingerence"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel volume de documents le groupe Anubis affirme-t-il détenir ?",
+     "choix": [
+      "991 Go",
+      "64 Go",
+      "6,3 Go",
+      "15 000 Go"
+     ],
+     "bonne": 0,
+     "explication": "Anubis revendique 991 Go ; 64 Go est le volume qu'il avait revendiqué pour Disneyland Paris.",
+     "extrait": "Le 24 décembre, le groupe de pirates Anubis a affirmé détenir 991 Go de documents",
+     "ou": "2e paragraphe"
+    },
+    {
+     "type": "court",
+     "q": "À quelle agence de presse le cabinet a-t-il reconnu l'incident ?",
+     "reponses": [
+      "AFP",
+      "l'AFP",
+      "agence france presse",
+      "agence france-presse"
+     ],
+     "explication": "C'est interrogé par l'AFP, deux jours après la revendication, que le cabinet a confirmé l'incident.",
+     "extrait": "Deux jours plus tard, interrogé par l'AFP, le cabinet a reconnu l'incident",
+     "ou": "3e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Le cabinet a confirmé que 991 Go de dossiers clients avaient été dérobés.",
+     "vrai": false,
+     "explication": "Le cabinet n'a confirmé qu'un incident et une plainte ; le contenu des 991 Go ne repose que sur la version des pirates.",
+     "extrait": "Pour le contenu de ces 991 Go, il n'existe donc que la version des pirates.",
+     "ou": "5e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'article, rien n'indique pour l'instant qu'Anubis a contacté les clients du cabinet.",
+     "vrai": true,
+     "explication": "Anubis a l'habitude de prévenir clients et autorités avant de publier, mais aucun signe de ce contact n'existe ici à ce stade.",
+     "extrait": "Rien n'indique, pour l'instant, qu'il a contacté ceux du cabinet Darrois.",
+     "ou": "8e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Selon le rapport de l'ANSSI cité, combien de cabinets d'avocats français ont été compromis par un rançongiciel entre 2017 et juin 2023 ?",
+     "choix": [
+      "Une douzaine",
+      "Trois",
+      "Une centaine",
+      "Plus de mille"
+     ],
+     "bonne": 0,
+     "explication": "L'ANSSI parlait d'une douzaine de cas, en précisant que ce chiffre est sans doute sous-estimé.",
+     "extrait": "une douzaine de cabinets d'avocats avaient été compromis par un rançongiciel entre 2017 et juin 2023",
+     "ou": "10e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel risque secondaire, immédiat pour les clients, l'article invite-t-il à anticiper ?",
+     "choix": [
+      "Une fraude au changement de coordonnées bancaires envoyées par e-mail",
+      "Une coupure d'électricité des bureaux",
+      "Une interdiction d'exercer prononcée contre le cabinet",
+      "Une hausse des honoraires"
+     ],
+     "bonne": 0,
+     "explication": "Une fuite permet d'usurper l'identité de l'avocat : le bon réflexe est de vérifier par téléphone tout nouveau RIB. C'est la monétisation la plus rapide d'un vol de données.",
+     "extrait": "Si votre avocat vous envoie un nouveau RIB par e-mail, appelez-le à son numéro habituel avant de payer",
+     "ou": "dernier paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Risque de concentration chez le conseil",
+     "alias": [
+      "concentration chez le conseil",
+      "risque du conseil"
+     ],
+     "def": "Vulnérabilité d'une entreprise qui tient moins à son propre système qu'à celui de ses conseils (avocats, banques d'affaires, auditeurs), lesquels concentrent les secrets de nombreux clients.",
+     "exemple": "Le vol revendiqué chez Darrois Villey peut toucher d'un coup des dossiers de plusieurs groupes cotés.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Les trois étages d'une revendication",
+     "alias": [
+      "etages d une revendication",
+      "revendication cyber"
+     ],
+     "def": "Méthode qui sépare ce que confirme la victime, ce qu'affirme l'attaquant et ce qu'en déduisent les médias, pour coter chaque information séparément.",
+     "exemple": "Incident confirmé par le cabinet ; 991 Go et noms de clients affirmés par Anubis seulement.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Rançongiciel",
+     "alias": [
+      "ransomware",
+      "rancongiciel"
+     ],
+     "def": "Logiciel malveillant qui chiffre ou vole des données pour exiger une rançon, souvent sous menace de publication.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Anubis",
+     "alias": [
+      "anubis"
+     ],
+     "def": "Groupe de rançongiciel apparu fin 2024, qui vend ses services à d'autres pirates et peut effacer les fichiers même après paiement.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "FrenchBreaches",
+     "alias": [
+      "frenchbreaches"
+     ],
+     "def": "Site français de veille qui recense les fuites et revendications de piratage visant des organisations françaises.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "ANSSI",
+     "alias": [
+      "anssi",
+      "agence nationale de la securite des systemes d information"
+     ],
+     "def": "Agence nationale de la sécurité des systèmes d'information, rattachée au SGDSN : elle protège les systèmes de l'État et des opérateurs essentiels.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Secret professionnel de l'avocat",
+     "alias": [
+      "secret professionnel",
+      "secret de l avocat"
+     ],
+     "def": "Obligation d'ordre public qui couvre les échanges entre l'avocat et son client ; sa violation par une fuite engage la confiance qui fonde la profession.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Fusions-acquisitions",
+     "alias": [
+      "m&a",
+      "fusions acquisitions",
+      "ma"
+     ],
+     "def": "Opérations de rachat ou de rapprochement d'entreprises, dont la confidentialité avant annonce conditionne le prix et le succès.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Pacte d'actionnaires",
+     "alias": [
+      "pacte d actionnaires"
+     ],
+     "def": "Contrat privé qui organise les relations entre actionnaires (gouvernance, cessions, droits de veto), en général non public.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CNB",
+     "alias": [
+      "cnb",
+      "conseil national des barreaux"
+     ],
+     "def": "Conseil national des barreaux, institution qui représente la profession d'avocat en France et émet des recommandations, y compris de cybersécurité.",
+     "theme": "jur"
+    },
+    {
+     "terme": "RIB",
+     "alias": [
+      "rib",
+      "releve d identite bancaire"
+     ],
+     "def": "Relevé d'identité bancaire ; la fraude au faux RIB consiste à envoyer de nouvelles coordonnées pour détourner un paiement.",
+     "theme": "cyber"
+    }
+   ]
+  },
+  {
+   "titre": "Soudan : Khartoum parle de « déclaration de guerre » de l'Éthiopie, Addis-Abeba dément, Washington somme les voisins de cesser tout soutien au conflit",
+   "source": "Anadolu (AA), repris par USMuslims",
+   "url": "https://www.usmuslims.com/us-calls-for-immediate-end-to-hostilities-in-sudan-amid-tensions-with-389522h.htm",
+   "date_evt": "2026-12-26",
+   "date_pub": "26-27 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Afrique (Corne)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche d'une agence de presse d'État turque, qui rapporte trois déclarations officielles datées du 26 décembre (Département d'État, Soudan, Éthiopie) ; elles sont confirmées par Sudan Tribune et Kenya Today. Les faits militaires du 25 (attaque depuis l'Éthiopie) restent la version de l'armée soudanaise, que Reuters n'a pas pu vérifier.",
+   "recoupe": [
+    {
+     "source": "Sudan Tribune (26 déc., déclaration américaine)",
+     "url": "https://sudantribune.com/article/322773"
+    },
+    {
+     "source": "Kenya Today (27 déc., démenti éthiopien et ministre soudanais)",
+     "url": "https://kenya-today.com/report-us-says-rsf-launched-ground-and-drone-attacks-from-across-borders-on-sudanese-forces-48124/"
+    },
+    {
+     "source": "Sudan Tribune (25 déc., Égypte et réunion du Conseil de sécurité)",
+     "url": "https://sudantribune.com/article/322727"
+    }
+   ],
+   "resume": "Le 26 décembre, le Soudan a accusé l'Éthiopie de l'attaquer par l'intermédiaire des Forces de soutien rapide (FSR) et parlé de « déclaration de guerre », l'Éthiopie a « catégoriquement » rejeté toute responsabilité, et le Département d'État a appelé à la fin immédiate des hostilités et à l'arrêt de tout soutien des pays voisins. L'enjeu : la guerre civile soudanaise menace de devenir un conflit interétatique dans la Corne de l'Afrique, à la veille d'une réunion d'urgence du Conseil de sécurité le 28.",
+   "pourquoi": "Elle est au deuxième rang parce qu'on assiste peut-être au moment où une guerre civile bascule en guerre régionale, sur une zone qui touche la mer Rouge, l'Égypte et l'Éthiopie. C'est le seul basculement de cette ampleur dans la fenêtre.",
+   "regard": "Lis la déclaration américaine mot à mot : elle condamne des attaques « depuis l'autre côté des frontières » sans nommer l'Éthiopie, et rappelle la souveraineté de « tous les voisins ». C'est l'art de dire sans accuser, pour garder Addis-Abeba dans le jeu. Pose-toi aussi la question des parrains : qui arme les FSR, et qui a intérêt à ce que l'Égypte se range derrière Khartoum ?",
+   "france": "L'impact direct sur la France est limité, mais réel par la mer Rouge : une extension du conflit vers la Corne et l'Égypte fragiliserait encore la route de Suez, déjà menacée par les Houthis, dont dépendent CMA CGM et les approvisionnements européens. La France, avec sa base de Djibouti, est l'acteur européen le plus exposé militairement dans la zone.",
+   "acteurs": [
+    {
+     "acteur": "Armée soudanaise (général al-Burhan)",
+     "veut": "Faire reconnaître l'Éthiopie comme agresseur et obtenir le soutien de l'Égypte, de l'UA et de l'ONU."
+    },
+    {
+     "acteur": "Éthiopie (Abiy Ahmed)",
+     "veut": "Nier tout rôle, rester neutre en apparence et garder une capacité de pression à la frontière."
+    },
+    {
+     "acteur": "Forces de soutien rapide (FSR)",
+     "veut": "Ouvrir un nouveau front à l'est et desserrer l'étau sur leurs positions."
+    },
+    {
+     "acteur": "États-Unis (Département d'État)",
+     "veut": "Éviter la régionalisation de la guerre sans désigner un coupable qui ferait perdre un partenaire."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle entité américaine a publié la déclaration du 26 décembre ?",
+     "choix": [
+      "Le Bureau des affaires africaines du Département d'État",
+      "Le Conseil de sécurité nationale de la Maison-Blanche",
+      "Le Pentagone",
+      "L'ambassade américaine à Khartoum"
+     ],
+     "bonne": 0,
+     "explication": "La déclaration a été publiée sur X par le Bureau des affaires africaines du Département d'État.",
+     "extrait": "In a statement posted on US social media platform X, the US State Department’s Bureau of African Affairs said",
+     "ou": "2e paragraphe",
+     "trad": "Dans une déclaration publiée sur le réseau social américain X, le Bureau des affaires africaines du Département d'État a déclaré"
+    },
+    {
+     "type": "qcm",
+     "q": "Que demandent les États-Unis aux pays voisins du Soudan ?",
+     "choix": [
+      "De cesser leur soutien au conflit",
+      "D'envoyer des troupes de maintien de la paix",
+      "D'accueillir tous les réfugiés",
+      "De fermer leurs frontières aux humanitaires"
+     ],
+     "bonne": 0,
+     "explication": "Washington appelle les voisins à cesser tout soutien matériel aux belligérants.",
+     "extrait": "urged neighboring countries to halt support for the conflict",
+     "ou": "1er paragraphe",
+     "trad": "a exhorté les pays voisins à cesser leur soutien au conflit"
+    },
+    {
+     "type": "court",
+     "q": "Par l'intermédiaire de quelle force paramilitaire le Soudan accuse-t-il l'Éthiopie de viser son territoire ?",
+     "reponses": [
+      "FSR",
+      "RSF",
+      "forces de soutien rapide",
+      "rapid support forces"
+     ],
+     "explication": "Khartoum accuse Addis-Abeba d'agir à travers les Forces de soutien rapide, ennemies de l'armée depuis avril 2023.",
+     "extrait": "The statement came after Sudan on Saturday accused Ethiopia of targeting its territory through the RSF",
+     "ou": "6e paragraphe",
+     "trad": "La déclaration est intervenue après que le Soudan a accusé samedi l'Éthiopie de viser son territoire par l'intermédiaire des FSR"
+    },
+    {
+     "type": "qcm",
+     "q": "Dans quel État de l'est du Soudan l'armée dit-elle avoir repoussé l'attaque du vendredi ?",
+     "choix": [
+      "Gedaref",
+      "Darfour-Nord",
+      "Kordofan",
+      "Khartoum"
+     ],
+     "bonne": 0,
+     "explication": "L'attaque visait l'État de Gedaref, frontalier de la région éthiopienne d'Amhara.",
+     "extrait": "The Sudanese army claimed Friday that it had repelled RSF attacks in the eastern Gedaref state",
+     "ou": "7e paragraphe",
+     "trad": "L'armée soudanaise a affirmé vendredi avoir repoussé des attaques des FSR dans l'État oriental de Gedaref"
+    },
+    {
+     "type": "vf",
+     "q": "L'Éthiopie reconnaît avoir laissé les FSR utiliser son territoire.",
+     "vrai": false,
+     "explication": "Addis-Abeba rejette catégoriquement toute attribution des actes des FSR à l'État éthiopien.",
+     "extrait": "Ethiopia also categorically rejects attempts to attribute the RSF's actions",
+     "ou": "9e paragraphe",
+     "trad": "L'Éthiopie rejette aussi catégoriquement les tentatives d'attribuer les actes des FSR"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la déclaration américaine rappelle-t-elle aussi la souveraineté de tous les voisins du Soudan ?",
+     "choix": [
+      "Pour condamner les attaques sans désigner l'Éthiopie comme agresseur",
+      "Pour annoncer des sanctions contre l'Égypte",
+      "Pour reconnaître l'indépendance d'une région soudanaise",
+      "Pour justifier une intervention américaine"
+     ],
+     "bonne": 0,
+     "explication": "En protégeant symétriquement le Soudan et ses voisins, Washington évite d'accuser Addis-Abeba tout en fixant la règle : pas d'attaque depuis un territoire étranger.",
+     "extrait": "must be respected, as must those of all countries neighboring Sudan.",
+     "ou": "4e paragraphe",
+     "trad": "doivent être respectées, comme celles de tous les pays voisins du Soudan."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Régionalisation d'une guerre civile",
+     "alias": [
+      "regionalisation",
+      "guerre civile regionalisee"
+     ],
+     "def": "Passage d'un conflit interne à un affrontement impliquant des États voisins, par le soutien à des milices, l'usage de leur territoire ou l'entrée directe de leurs forces.",
+     "exemple": "Khartoum accuse l'Éthiopie d'avoir laissé les FSR attaquer Gedaref depuis son sol.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Condamnation sans désignation",
+     "alias": [
+      "condamner sans nommer"
+     ],
+     "def": "Technique diplomatique qui condamne un acte et rappelle une règle sans nommer l'auteur présumé, pour préserver une relation ou une médiation.",
+     "exemple": "Washington dénonce des attaques « depuis l'autre côté des frontières » sans citer l'Éthiopie.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Forces de soutien rapide (FSR)",
+     "alias": [
+      "fsr",
+      "rsf",
+      "rapid support forces"
+     ],
+     "def": "Milice paramilitaire soudanaise dirigée par Mohamed Hamdan Daglo (« Hemetti »), en guerre contre l'armée régulière depuis avril 2023.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Gedaref",
+     "alias": [
+      "gedaref",
+      "gadarif"
+     ],
+     "def": "État agricole de l'est du Soudan, frontalier de l'Éthiopie, où se trouve le poste-frontière de Gallabat.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Gallabat",
+     "alias": [
+      "gallabat",
+      "qallabat",
+      "metemma"
+     ],
+     "def": "Point de passage entre le Soudan et l'Éthiopie (Metemma côté éthiopien), fermé après les combats du 25 décembre.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Abiy Ahmed",
+     "alias": [
+      "abiy",
+      "abiy ahmed"
+     ],
+     "def": "Premier ministre éthiopien depuis 2018, qui affirme la neutralité de son pays dans la guerre soudanaise.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Abdel Fattah al-Burhan",
+     "alias": [
+      "burhan",
+      "al burhan"
+     ],
+     "def": "Chef de l'armée soudanaise et du Conseil de souveraineté, adversaire des FSR.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Bureau des affaires africaines",
+     "alias": [
+      "bureau des affaires africaines",
+      "bureau of african affairs"
+     ],
+     "def": "Direction du Département d'État chargée de la politique américaine en Afrique subsaharienne.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Conseil de paix et de sécurité de l'UA",
+     "alias": [
+      "cps",
+      "conseil de paix et de securite"
+     ],
+     "def": "Organe de l'Union africaine chargé de prévenir et gérer les conflits sur le continent.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Corne de l'Afrique",
+     "alias": [
+      "corne de l afrique"
+     ],
+     "def": "Région du nord-est africain (Éthiopie, Érythrée, Djibouti, Somalie) qui borde la mer Rouge et le golfe d'Aden.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Cuba : un navire-base américain filmé au large de l'île, vols détournés vers la Floride, Trump se donne « quelques semaines » pour décider d'une action militaire",
+   "source": "Al Jazeera (avec Reuters et Anadolu)",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+   "date_evt": "2026-12-24",
+   "date_pub": "26 déc. (nuit)",
+   "rattrapage": true,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "hyb",
+   "zone": "Amériques (Caraïbes)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'un grand média international qui agrège Reuters (vérification de la vidéo du navire) et Anadolu ; les propos de Trump et le retrait de Trinité-et-Tobago sont confirmés par NBC et la presse régionale. L'intention réelle de Washington, en revanche, reste une interprétation : aucune décision n'est annoncée.",
+   "recoupe": [
+    {
+     "source": "Washington Times (23 déc., élus opposés à une action militaire)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/23/lawmakers-express-opposition-us-military-action-cuba/"
+    },
+    {
+     "source": "Infobae (25 déc., préparatifs de défense à La Havane)",
+     "url": "https://infobae.com/cuba/2026/12/25/el-dictador-miguel-diaz-canel-reforzo-la-defensa-militar-durante-la-nochebuena-en-la-habana"
+    }
+   ],
+   "resume": "Le 24 décembre, un navire-base expéditionnaire américain a été filmé à une douzaine de kilomètres des côtes cubaines, tandis que Trump disait vouloir décider « dans les prochaines semaines » d'une opération militaire et que Trinité-et-Tobago retirait ses diplomates ; la FAA a détourné des vols vers le sud de la Floride pour des « opérations spéciales ». L'enjeu : après le Venezuela, Washington prépare peut-être un second changement de régime par la force dans son voisinage.",
+   "pourquoi": "Rattrapage : publié dans la nuit du 26 déc., sur des faits du 24, et absent des deux veilles précédentes. Il mérite une place parce qu'un navire conçu pour les forces spéciales au large de Cuba, des vols détournés et des diplomates évacués sont les signaux classiques qui précèdent une opération.",
+   "regard": "Méthode : additionne les signaux faibles indépendants (déploiement naval, restriction aérienne, évacuations diplomatiques étrangères) plutôt que de commenter les déclarations de Trump. Le plus parlant est le départ de Trinité-et-Tobago : un petit État voisin ne retire pas ses diplomates sans indication. Et remarque l'absence, notée par l'article, de tout plan pour « gouverner » Cuba après.",
+   "france": "L'exposition française est surtout économique : Pernod Ricard commercialise le rhum Havana Club en coentreprise avec l'État cubain, et des groupes français du tourisme et de la construction sont présents sur l'île. Pour la diplomatie française, un recours à la force sans mandat poserait à nouveau la question de la cohérence du discours européen sur la souveraineté.",
+   "acteurs": [
+    {
+     "acteur": "Donald Trump",
+     "veut": "Obtenir l'effondrement du régime cubain, par l'asphyxie économique ou la menace militaire, sans s'enliser."
+    },
+    {
+     "acteur": "Gouvernement cubain (Díaz-Canel)",
+     "veut": "Dissuader une attaque par la mobilisation populaire tout en laissant ouverte une négociation sans changement de régime."
+    },
+    {
+     "acteur": "Congrès américain (élus des deux partis)",
+     "veut": "Rappeler qu'aucune guerre ne peut être lancée sans son autorisation."
+    },
+    {
+     "acteur": "Chine et Russie",
+     "veut": "Dénoncer la menace pour gagner du crédit au Sud, sans s'engager militairement pour La Havane."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel navire américain a été filmé au large de Cuba ?",
+     "choix": [
+      "L'USS Hershel « Woody » Williams",
+      "Le porte-avions USS Gerald Ford",
+      "Le sous-marin USS Ohio",
+      "Le navire-hôpital USNS Comfort"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'USS Hershel « Woody » Williams, filmé depuis un paquebot de croisière.",
+     "extrait": "A video taken by passengers on a cruise ship showed the USS Hershel",
+     "ou": "2e paragraphe",
+     "trad": "Une vidéo prise par des passagers d'un paquebot de croisière montrait l'USS Hershel"
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi sert ce type de navire ?",
+     "choix": [
+      "Base flottante pour hélicoptères, forces spéciales, guerre des mines et commandement",
+      "Ravitaillement en carburant des avions",
+      "Recherche océanographique",
+      "Transport de passagers civils"
+     ],
+     "bonne": 0,
+     "explication": "C'est une base expéditionnaire en mer, donc un outil d'opération, pas de simple démonstration.",
+     "extrait": "is an expeditionary sea base built to act as a floating staging hub",
+     "ou": "3e paragraphe",
+     "trad": "est une base maritime expéditionnaire conçue pour servir de plateforme flottante de déploiement"
+    },
+    {
+     "type": "court",
+     "q": "Quelle administration américaine a détourné les vols à destination du sud de la Floride ? (sigle)",
+     "reponses": [
+      "FAA",
+      "federal aviation administration"
+     ],
+     "explication": "La FAA a invoqué des « opérations spéciales » non précisées.",
+     "extrait": "The US Federal Aviation Administration (FAA) has rerouted flights bound for southern Florida",
+     "ou": "6e paragraphe",
+     "trad": "L'Administration fédérale de l'aviation (FAA) a détourné les vols à destination du sud de la Floride"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel pays a annoncé jeudi le retrait de son personnel diplomatique de Cuba ?",
+     "choix": [
+      "Trinité-et-Tobago",
+      "Le Mexique",
+      "Le Canada",
+      "L'Espagne"
+     ],
+     "bonne": 0,
+     "explication": "Trinité-et-Tobago a retiré ses diplomates, moins de deux semaines après la rupture des relations par la Colombie.",
+     "extrait": "On Thursday, Trinidad and Tobago announced it was pulling its diplomatic personnel out of Cuba",
+     "ou": "9e paragraphe",
+     "trad": "Jeudi, Trinité-et-Tobago a annoncé retirer son personnel diplomatique de Cuba"
+    },
+    {
+     "type": "vf",
+     "q": "L'administration Trump a présenté publiquement un plan pour gouverner Cuba après une intervention.",
+     "vrai": false,
+     "explication": "Elle évoque régulièrement une invasion mais n'a présenté aucun plan pour l'après.",
+     "extrait": "The Trump administration has repeatedly hinted at a possible invasion but has offered no public blueprint",
+     "ou": "16e paragraphe",
+     "trad": "L'administration Trump a plusieurs fois laissé entendre une possible invasion mais n'a présenté aucun plan public"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel levier Washington utilise-t-il depuis des mois, avant toute option militaire ?",
+     "choix": [
+      "La coupure des approvisionnements en carburant de l'île",
+      "Un embargo sur les médicaments seulement",
+      "La saisie des avoirs cubains en Europe",
+      "Un blocus des communications Internet"
+     ],
+     "bonne": 0,
+     "explication": "L'asphyxie énergétique, qui provoque pannes et effondrement du tourisme, prépare le terrain : la menace militaire vient s'ajouter à une guerre économique.",
+     "extrait": "Tensions between Washington and Havana have escalated for months since Washington cut off fuel supplies to Cuba",
+     "ou": "5e paragraphe",
+     "trad": "Les tensions entre Washington et La Havane s'aggravent depuis des mois, depuis que Washington a coupé l'approvisionnement de Cuba en carburant"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Faisceau d'indicateurs d'alerte",
+     "alias": [
+      "indicateurs d alerte",
+      "faisceau d indicateurs"
+     ],
+     "def": "Méthode d'alerte précoce qui croise des signaux indépendants (déploiements, restrictions aériennes, évacuations) plutôt que de se fier aux déclarations des dirigeants.",
+     "exemple": "Navire-base au large de Cuba, vols détournés par la FAA et retrait des diplomates de Trinité-et-Tobago.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Asphyxie énergétique",
+     "alias": [
+      "asphyxie energetique",
+      "blocus energetique"
+     ],
+     "def": "Stratégie qui prive un État de carburant ou d'électricité pour affaiblir son économie et son régime sans combat direct.",
+     "exemple": "La coupure des livraisons de carburant à Cuba depuis le début de 2026.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Base maritime expéditionnaire",
+     "alias": [
+      "esb",
+      "base expeditionnaire",
+      "expeditionary sea base"
+     ],
+     "def": "Navire de l'US Navy servant de plateforme flottante pour hélicoptères, forces spéciales, déminage et commandement.",
+     "theme": "arme"
+    },
+    {
+     "terme": "FAA",
+     "alias": [
+      "faa",
+      "federal aviation administration"
+     ],
+     "def": "Administration fédérale de l'aviation des États-Unis, qui régule l'espace aérien civil.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Guantánamo",
+     "alias": [
+      "guantanamo"
+     ],
+     "def": "Base navale américaine louée à Cuba depuis 1903, dans le sud-est de l'île.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Miguel Díaz-Canel",
+     "alias": [
+      "diaz canel",
+      "diaz-canel"
+     ],
+     "def": "Président cubain depuis 2019 et premier secrétaire du Parti communiste de Cuba.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Doctrine Monroe",
+     "alias": [
+      "monroe",
+      "doctrine monroe"
+     ],
+     "def": "Principe américain de 1823 qui fait de l'hémisphère occidental la zone d'influence exclusive des États-Unis.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Changement de régime",
+     "alias": [
+      "regime change",
+      "changement de regime"
+     ],
+     "def": "Objectif de renverser le pouvoir en place dans un autre État, par la pression, la subversion ou la force.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Pouvoirs de guerre",
+     "alias": [
+      "war powers",
+      "war powers resolution"
+     ],
+     "def": "Loi américaine de 1973 qui encadre l'usage de la force par le président sans autorisation du Congrès.",
+     "theme": "jur"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "The Virtual Weapon and International Order (L'arme virtuelle et l'ordre international)",
+   "auteur": "Lucas Kello",
+   "annee": "2017",
+   "type": "Livre",
+   "url": "https://www.politics.ox.ac.uk/node/670",
+   "courant": "secu",
+   "nat": "cyber",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Ouvrage universitaire (Yale University Press) d'un chercheur d'Oxford, présenté ici par la page de son département ; la notion d'« unpeace » est résumée par la recension de Graham Allison (Wall Street Journal, reprise par le Belfer Center). C'est une théorie, discutée, mais devenue une référence des études cyber.",
+   "recoupe": [
+    {
+     "source": "Graham Allison, recension « Uneasy Unpeace », Belfer Center (21 janv. 2018)",
+     "url": "https://www.belfercenter.org/publication/review-uneasy-unpeace"
+    }
+   ],
+   "resume": "Kello soutient que le cyber a fait naître un état intermédiaire entre la guerre et la paix, l'« unpeace » : une rivalité permanente qui reste sous le seuil de la violence physique. Il montre que cette arme donne du pouvoir à des acteurs non étatiques capables de provoquer des crises. Il en conclut que les concepts classiques, comme la dissuasion, ne suffisent plus.",
+   "pourquoi": "Il éclaire la une : un groupe criminel, sans armée ni État, peut menacer les secrets de grands groupes français en piratant un seul cabinet. Dans un écrit EGE, mobilise l'« unpeace » pour montrer que la guerre économique se mène désormais en continu, sous le seuil, et que l'acteur privé est à la fois cible et ligne de front.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Chez quel éditeur le livre a-t-il paru ?",
+     "choix": [
+      "Yale University Press",
+      "Oxford University Press",
+      "Presses de Sciences Po",
+      "Polity"
+     ],
+     "bonne": 0,
+     "explication": "Le livre a paru en 2017 chez Yale University Press.",
+     "extrait": "Yale University Press",
+     "ou": "fiche de l'ouvrage"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Allison résume-t-il l'« unpeace » de Kello ?",
+     "choix": [
+      "Une rivalité de milieu de spectre, sous le seuil de la violence physique entre États",
+      "Une guerre nucléaire limitée",
+      "Une paix garantie par le commerce",
+      "Un conflit purement militaire"
+     ],
+     "bonne": 0,
+     "explication": "L'unpeace est un entre-deux : ni guerre ouverte ni paix véritable.",
+     "extrait": "mid-spectrum rivalry lying below the physically destructive threshold of interstate violence",
+     "ou": "recension, cinq arguments",
+     "source_reponse": "Graham Allison, « Uneasy Unpeace », Belfer Center, 2018",
+     "trad": "une rivalité de milieu de spectre située sous le seuil de la violence interétatique physiquement destructrice"
+    },
+    {
+     "type": "vf",
+     "q": "Selon la présentation du livre, le cyber renforce des acteurs non étatiques capables de déclencher des crises diplomatiques et militaires.",
+     "vrai": true,
+     "explication": "C'est un argument central : le cyber redistribue la capacité de nuire au-delà des États.",
+     "extrait": "empowers non-state actors who may instigate diplomatic and military crises",
+     "ou": "présentation de l'ouvrage",
+     "trad": "donne du pouvoir à des acteurs non étatiques susceptibles de provoquer des crises diplomatiques et militaires"
+    },
+    {
+     "type": "vf",
+     "q": "Kello estime que la dissuasion classique suffit à traiter les menaces cyber.",
+     "vrai": false,
+     "explication": "Il juge au contraire les concepts classiques, dont la dissuasion, inadaptés.",
+     "extrait": "traditional concepts of statecraft like deterrence are not adequate for addressing cyber threats",
+     "ou": "recension, cinq arguments",
+     "source_reponse": "Graham Allison, « Uneasy Unpeace », Belfer Center, 2018",
+     "trad": "les concepts traditionnels de l'art de gouverner comme la dissuasion ne sont pas adaptés aux menaces cyber"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la notion d'unpeace est-elle utile pour analyser l'attaque contre un cabinet d'avocats d'affaires ?",
+     "choix": [
+      "Parce qu'elle décrit une agression continue, sous le seuil de la guerre, menée aussi par des acteurs non étatiques",
+      "Parce qu'elle concerne seulement les conflits entre armées",
+      "Parce qu'elle prévoit la fin des cyberattaques",
+      "Parce qu'elle réserve le cyber aux États"
+     ],
+     "bonne": 0,
+     "explication": "L'attaque contre Darrois n'est ni la guerre ni la paix : c'est exactement la zone que Kello décrit, où le privé est en première ligne.",
+     "extrait": "cyber conflict among states and nonstate actors has ushered in a new international status",
+     "ou": "recension",
+     "source_reponse": "Graham Allison, « Uneasy Unpeace », Belfer Center, 2018",
+     "trad": "le conflit cyber entre États et acteurs non étatiques a fait naître un nouveau statut international"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Unpeace",
+     "alias": [
+      "unpeace",
+      "non-paix"
+     ],
+     "def": "Chez Lucas Kello, état de rivalité permanente entre la guerre et la paix, propre au cyber, sous le seuil de la violence physique.",
+     "exemple": "Rançongiciels et vols de données contre des entreprises françaises, sans déclaration ni bataille.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Lucas Kello",
+     "alias": [
+      "kello"
+     ],
+     "def": "Chercheur à l'université d'Oxford, spécialiste des relations internationales et de la sécurité cyber.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Graham Allison",
+     "alias": [
+      "allison"
+     ],
+     "def": "Politiste de Harvard (Kennedy School), auteur d'Essence of Decision et de la notion de « piège de Thucydide ».",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Belfer Center",
+     "alias": [
+      "belfer",
+      "belfer center"
+     ],
+     "def": "Centre de recherche en sécurité internationale de la Kennedy School de Harvard.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Dissuasion",
+     "alias": [
+      "dissuasion",
+      "deterrence"
+     ],
+     "def": "Stratégie qui empêche un adversaire d'agir en le menaçant de coûts supérieurs à ses gains.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Seuil de la violence",
+     "alias": [
+      "seuil",
+      "sous le seuil"
+     ],
+     "def": "Limite au-delà de laquelle une action hostile est perçue comme un acte de guerre justifiant une riposte armée.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Acteur non étatique",
+     "alias": [
+      "acteur non etatique",
+      "non state actor"
+     ],
+     "def": "Acteur des relations internationales qui n'est pas un État : groupe criminel, milice, entreprise, ONG.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "New and Old Wars: Organized Violence in a Global Era (Anciennes et nouvelles guerres)",
+   "auteur": "Mary Kaldor",
+   "annee": "1999",
+   "type": "Livre",
+   "url": "https://en.wikipedia.org/wiki/New_wars",
+   "courant": "guerre",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Ouvrage classique de la London School of Economics (1re éd. 1999, rééd. 2012), présenté ici par une notice encyclopédique qui en résume les critères. La thèse est discutée (on lui reproche de surestimer la nouveauté), ce qui en fait un bon objet de dissertation.",
+   "recoupe": [
+    {
+     "source": "LSE Research Online, notice de l'ouvrage",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/12224"
+    }
+   ],
+   "resume": "Kaldor décrit les « nouvelles guerres » de l'après-guerre froide : des violences entre combinaisons d'acteurs étatiques et non étatiques, au nom de l'identité plutôt que d'une idéologie. Elles sont financées par des moyens prédateurs (pillage, trafics, soutiens extérieurs) qui ont intérêt à faire durer la violence. Elles ne se comprennent que dans le cadre de la mondialisation.",
+   "pourquoi": "Il éclaire la lecture n°2 : la guerre soudanaise mêle une armée, une milice, des parrains étrangers et des ressources prédatées, et déborde maintenant les frontières. Dans un écrit EGE, mobilise Kaldor pour montrer qu'une économie de guerre crée des acteurs qui gagnent à la prolongation du conflit.",
+   "quiz": [
+    {
+     "type": "vf",
+     "q": "Le terme de « nouvelles guerres » a été proposé par l'universitaire britannique Mary Kaldor.",
+     "vrai": true,
+     "explication": "Kaldor, professeure à la LSE, a forgé le terme à la fin des années 1990.",
+     "extrait": "New wars is a term advanced by British academic Mary Kaldor",
+     "ou": "introduction"
+    },
+    {
+     "type": "qcm",
+     "q": "Entre quels acteurs se déroulent les « nouvelles guerres » ?",
+     "choix": [
+      "Des combinaisons variables de réseaux étatiques et non étatiques",
+      "Uniquement des armées régulières",
+      "Uniquement des guérillas idéologiques",
+      "Des alliances militaires formelles"
+     ],
+     "bonne": 0,
+     "explication": "Le mélange d'acteurs étatiques et non étatiques est le premier critère.",
+     "extrait": "violence between varying combinations of state and non-state networks",
+     "ou": "liste des caractéristiques",
+     "trad": "violence entre des combinaisons variables de réseaux étatiques et non étatiques"
+    },
+    {
+     "type": "qcm",
+     "q": "Au nom de quoi combat-on dans les nouvelles guerres ?",
+     "choix": [
+      "De la politique identitaire",
+      "D'une idéologie universelle",
+      "De la conquête coloniale",
+      "De la religion d'État uniquement"
+     ],
+     "bonne": 0,
+     "explication": "Kaldor oppose la politique de l'identité aux grandes idéologies des guerres du XXe siècle.",
+     "extrait": "fighting in the name of identity politics as opposed to ideology",
+     "ou": "liste des caractéristiques",
+     "trad": "des combats menés au nom de la politique identitaire plutôt que d'une idéologie"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Kaldor, les nouvelles guerres sont financées surtout par le budget des États.",
+     "vrai": false,
+     "explication": "Elles sont financées par des moyens prédateurs, hors de l'État, qui entretiennent la violence.",
+     "extrait": "conflict financed not necessarily through the state, but through other predatory means that seek the continuation of violence",
+     "ou": "liste des caractéristiques",
+     "trad": "un conflit financé pas nécessairement par l'État, mais par d'autres moyens prédateurs qui cherchent à prolonger la violence"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la grille de Kaldor aide-t-elle à comprendre le risque d'extension de la guerre au Soudan ?",
+     "choix": [
+      "Parce qu'une économie de guerre prédatrice et des soutiens extérieurs donnent à certains acteurs intérêt à prolonger et étendre le conflit",
+      "Parce qu'elle prédit une victoire rapide de l'armée",
+      "Parce qu'elle ne concerne que l'Europe",
+      "Parce qu'elle exclut tout rôle des voisins"
+     ],
+     "bonne": 0,
+     "explication": "Quand la guerre se finance par la prédation et les parrains, ceux qui en vivent n'ont pas intérêt à la paix, et les frontières deviennent poreuses.",
+     "extrait": "new war characteristics must be analyzed within the context of globalization",
+     "ou": "section sur la mondialisation",
+     "trad": "les caractéristiques des nouvelles guerres doivent être analysées dans le contexte de la mondialisation"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Économie de guerre prédatrice",
+     "alias": [
+      "economie de guerre",
+      "economie predatrice"
+     ],
+     "def": "Financement d'un conflit par le pillage, les trafics et les soutiens extérieurs, qui crée des acteurs intéressés à sa prolongation.",
+     "exemple": "Or, bétail et soutiens étrangers dans la guerre entre l'armée soudanaise et les FSR.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Mary Kaldor",
+     "alias": [
+      "kaldor"
+     ],
+     "def": "Professeure britannique à la London School of Economics, spécialiste de la gouvernance mondiale et des conflits.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Nouvelles guerres",
+     "alias": [
+      "new wars",
+      "nouvelles guerres"
+     ],
+     "def": "Concept de Kaldor pour les conflits de l'après-guerre froide, identitaires, mêlant acteurs étatiques et non étatiques et financés par la prédation.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Politique identitaire",
+     "alias": [
+      "identity politics",
+      "politique identitaire"
+     ],
+     "def": "Mobilisation politique fondée sur une appartenance ethnique, religieuse ou communautaire plutôt que sur un projet universel.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "LSE",
+     "alias": [
+      "lse",
+      "london school of economics"
+     ],
+     "def": "London School of Economics and Political Science, université londonienne de sciences sociales.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Guerre par procuration",
+     "alias": [
+      "proxy war",
+      "guerre par procuration"
+     ],
+     "def": "Conflit où une puissance soutient un acteur local pour atteindre ses objectifs sans s'engager directement.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Mondialisation",
+     "alias": [
+      "mondialisation",
+      "globalisation"
+     ],
+     "def": "Intensification des échanges et des interdépendances mondiales, qui facilite aussi trafics et financements des conflits.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Essence of Decision: Explaining the Cuban Missile Crisis (L'essence de la décision)",
+   "auteur": "Graham T. Allison",
+   "annee": "1971",
+   "type": "Livre",
+   "url": "https://en.wikipedia.org/wiki/Essence_of_Decision",
+   "courant": "diplo",
+   "nat": "arme",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Classique de la science politique (Little, Brown, 1971 ; 2e éd. avec Philip Zelikow, 1999), lu ici à travers sa notice encyclopédique. Les trois modèles sont une grille d'analyse, pas une vérité historique, et la notice signale elle-même des limites de sourçage.",
+   "recoupe": [
+    {
+     "source": "RAND, Conceptual Models and the Cuban Missile Crisis (Allison, 1968)",
+     "url": "https://www.rand.org/pubs/papers/P3919.html"
+    }
+   ],
+   "resume": "À partir de la crise des missiles de Cuba de 1962, Allison propose trois façons de lire une décision d'État : l'acteur rationnel unique, le comportement des organisations et le marchandage politique entre responsables. Il montre que le modèle de l'acteur rationnel, le plus utilisé, cache l'essentiel et peut être dangereux. L'analyste doit regarder les routines administratives et les rivalités internes.",
+   "pourquoi": "Il éclaire la lecture n°3 : soixante-quatre ans après la crise des missiles, Cuba redevient un point de crise. Au lieu de lire « Trump veut… », appliquer les trois modèles oblige à regarder le Pentagone, la FAA, le Congrès et les rivalités à la Maison-Blanche. C'est une méthode très mobilisable dans une note EGE.",
+   "quiz": [
+    {
+     "type": "court",
+     "q": "En quelle année Allison a-t-il publié le livre ?",
+     "reponses": [
+      "1971"
+     ],
+     "explication": "Première édition en 1971, réécrite en 1999 avec Philip Zelikow.",
+     "extrait": "Allison originally published the book in 1971.",
+     "ou": "section Second edition",
+     "trad": "Allison a publié le livre pour la première fois en 1971."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle crise sert d'étude de cas au livre ?",
+     "choix": [
+      "La crise des missiles de Cuba de 1962",
+      "La crise de Suez de 1956",
+      "Le blocus de Berlin de 1948",
+      "La guerre du Kippour de 1973"
+     ],
+     "bonne": 0,
+     "explication": "Allison analyse les décisions américaines et soviétiques d'octobre 1962.",
+     "extrait": "analyzing the 1962 Cuban Missile Crisis",
+     "ou": "introduction",
+     "trad": "en analysant la crise des missiles de Cuba de 1962"
+    },
+    {
+     "type": "court",
+     "q": "Avec qui Allison a-t-il cosigné la seconde édition de 1999 ? (nom)",
+     "reponses": [
+      "Zelikow",
+      "philip zelikow"
+     ],
+     "explication": "Philip Zelikow, historien, a coécrit l'édition de 1999 qui intègre les archives ouvertes depuis.",
+     "extrait": "Allison, Graham; Zelikow, Philip (1999).",
+     "ou": "références"
+    },
+    {
+     "type": "vf",
+     "q": "Allison juge le modèle de l'acteur rationnel suffisant et sans danger.",
+     "vrai": false,
+     "explication": "Il juge au contraire dangereux de s'en contenter.",
+     "extrait": "Above all, he described using rational actor models as dangerous.",
+     "ou": "section sur les modèles",
+     "trad": "Avant tout, il a jugé dangereux le recours aux modèles de l'acteur rationnel."
+    },
+    {
+     "type": "qcm",
+     "q": "Que gagne l'analyste à appliquer les modèles organisationnel et politique à la crise cubaine actuelle ?",
+     "choix": [
+      "Il repère les routines et rivalités internes (Pentagone, FAA, Congrès) qui peuvent pousser ou freiner une opération",
+      "Il peut se passer de toute source",
+      "Il connaît d'avance la décision de Trump",
+      "Il n'a plus besoin de suivre les déclarations officielles"
+     ],
+     "bonne": 0,
+     "explication": "Une décision d'État n'est pas celle d'un seul cerveau : elle sort d'organisations et de marchandages. C'est là que se lisent les signaux faibles.",
+     "extrait": "Above all, he described using rational actor models as dangerous.",
+     "ou": "section sur les modèles",
+     "trad": "Avant tout, il a jugé dangereux le recours aux modèles de l'acteur rationnel."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Trois modèles d'Allison",
+     "alias": [
+      "modeles d allison",
+      "acteur rationnel"
+     ],
+     "def": "Grille qui lit une décision d'État selon trois modèles : acteur rationnel unique, comportement organisationnel, politique gouvernementale (marchandage entre responsables).",
+     "exemple": "Lire la menace américaine sur Cuba à travers le Pentagone, la FAA et le Congrès, pas seulement Trump.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Crise des missiles de Cuba",
+     "alias": [
+      "crise des missiles",
+      "cuban missile crisis"
+     ],
+     "def": "Crise d'octobre 1962 provoquée par l'installation de missiles soviétiques à Cuba, résolue par leur retrait contre des concessions américaines.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Modèle de l'acteur rationnel",
+     "alias": [
+      "acteur rationnel",
+      "rational actor"
+     ],
+     "def": "Lecture qui traite l'État comme un acteur unique choisissant l'option la plus avantageuse.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Modèle organisationnel",
+     "alias": [
+      "modele organisationnel",
+      "organizational behavior"
+     ],
+     "def": "Lecture selon laquelle les décisions découlent des routines et procédures des administrations.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Modèle de la politique gouvernementale",
+     "alias": [
+      "politique gouvernementale",
+      "governmental politics"
+     ],
+     "def": "Lecture selon laquelle la décision résulte d'un marchandage entre responsables aux intérêts divergents.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Philip Zelikow",
+     "alias": [
+      "zelikow"
+     ],
+     "def": "Historien américain, coauteur de la seconde édition d'Essence of Decision et directeur de la commission sur le 11-Septembre.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Kennedy School",
+     "alias": [
+      "kennedy school",
+      "harvard kennedy school"
+     ],
+     "def": "École de gouvernement de l'université Harvard, dont Allison fut le doyen fondateur.",
+     "theme": "pensee"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "28 déc.",
+   "evenement": "Réunion d'urgence du Conseil de sécurité de l'ONU sur la frontière soudano-éthiopienne",
+   "pourquoi": "On verra si Khartoum obtient une condamnation de l'Éthiopie ou si les membres permanents s'en tiennent à un appel à la retenue.",
+   "url": "https://sudantribune.com/article/322727"
+  },
+  {
+   "date": "vers le 29 déc.",
+   "evenement": "Échéance de publication fixée par les pirates pour les données revendiquées chez Darrois Villey",
+   "pourquoi": "Une publication réelle confirmerait ou démentirait la revendication et mesurerait l'exposition des clients.",
+   "url": "https://www.lalibre.be/international/europe/2026/12/26/un-prestigieux-cabinet-davocats-francais-victime-dune-cyberattaque-les-pirates-menacent-de-devoiler-des-donnees-confidentielles-2MWEPX4VIZGIBAKQC27OKOKXDM/"
+  },
+  {
+   "date": "1er janv.",
+   "evenement": "Entrée en vigueur de l'interdiction européenne des importations de GNL russe",
+   "pourquoi": "Premier test hivernal de la sortie du gaz russe alors que les stocks européens sont autour de 55 %.",
+   "url": "https://martyau79.substack.com/p/26dec2026-geopolitical-intelligence"
+  }
+ ]
+}
