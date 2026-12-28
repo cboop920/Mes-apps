@@ -1,0 +1,1422 @@
+{
+ "date": "2026-12-28",
+ "edito": "Lundi après Noël, et une leçon de pouvoir en trois actes : un président américain qui ne peut pas arrêter une loi unanime et la laisse passer en la désavouant, un régime serbe qui tombe par les urnes sous la pression d'étudiants, et au Moyen-Orient la force qui remplit le vide laissé par les médiateurs. Retiens que le pouvoir formel ne suffit pas : ce qui compte, c'est qui exécute, qui obéit et qui remplit l'espace.",
+ "lectures": [
+  {
+   "titre": "Puces : Trump refuse de signer la loi de contrôle des exportations, mais la laisse entrer en vigueur et accuse Pékin d'avoir enterré ses achats agricoles",
+   "source": "PBS NewsHour, d'après l'Associated Press (Seung Min Kim et Will Weissert)",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+   "date_evt": "2026-12-27",
+   "date_pub": "27 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Amériques et Chine",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche AP reprise par PBS, appuyée sur le message publié par Trump lui-même (source primaire) ; CBS et Fox Business rapportent la même déclaration de façon indépendante, ce qui atteint le seuil de la une. Le fait (refus de signer sans veto) est établi ; la date d'entrée en vigueur diverge (1er janvier pour AP, 2 janvier pour Chip Dispatch) et le lien de causalité entre la loi et l'arrêt des achats agricoles chinois n'est qu'une affirmation de Trump.",
+   "recoupe": [
+    {
+     "source": "CBS News (27 déc.)",
+     "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+    },
+    {
+     "source": "Fox Business (27 déc.)",
+     "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+    },
+    {
+     "source": "Benzinga (27 déc.)",
+     "url": "https://benzinga.com/markets/tech/26/12/64443171/trump-wont-sign-chip-export-bill-serious-damage-china-chris-mcguire-uncertainty"
+    },
+    {
+     "source": "Chip Dispatch (28 déc.)",
+     "url": "https://chipdispatch.com/articles/senate-passes-chip-export-curbs-331-0-override-proofing-china-law"
+    }
+   ],
+   "resume": "Le dimanche 27 décembre, trois jours après avoir promis de la signer, Donald Trump a annoncé qu'il ne signerait pas l'Export Controls Modernization Act, votée à l'unanimité par le Congrès, mais qu'il ne mettrait pas non plus son veto : la loi entre donc en vigueur début janvier. Il l'accuse d'avoir fait renoncer la Chine à ses promesses d'achats agricoles, ce qui montre que Pékin a déjà commencé à faire payer le texte avant même son application.",
+   "pourquoi": "Je la mets à la une parce que la loi la plus dure jamais votée contre l'accès chinois aux puces devient réalité, avec un volet qui presse l'Europe et le Japon de s'aligner sur les machines de fabrication. Et parce que le président qui doit l'appliquer vient de dire publiquement qu'il la désapprouve : c'est cette contradiction que les industriels européens vont devoir gérer.",
+   "regard": "Ne regarde pas seulement la loi, regarde la marge d'exécution : une administration qui n'en veut pas peut la vider par la lenteur, les licences et les dérogations. Remarque aussi que Trump désigne Taïwan comme faisant partie de la Chine et que Pékin a frappé là où ça fait mal politiquement, chez les agriculteurs : la riposte a précédé la loi.",
+   "france": "Le volet allié concerne directement les fournisseurs européens d'équipements et de matériaux pour semi-conducteurs (ASML aux Pays-Bas, mais aussi des groupes français comme Soitec, Air Liquide ou STMicroelectronics exposés à la Chine) : Paris et Bruxelles devront choisir entre alignement et contentieux. Une riposte chinoise sur les terres rares toucherait aussi l'industrie française.",
+   "acteurs": [
+    {
+     "acteur": "Donald Trump",
+     "veut": "Préserver sa relation personnelle avec Pékin et les ventes agricoles, sans payer le coût politique d'un veto contre une loi unanime"
+    },
+    {
+     "acteur": "Congrès (élus des deux partis)",
+     "veut": "Reprendre la main sur les exportations de puces après le scandale Nvidia et tenir l'exécutif, jugé trop conciliant"
+    },
+    {
+     "acteur": "Chine (ministère du Commerce)",
+     "veut": "Dissuader l'application de la loi et diviser Washington en frappant les intérêts agricoles américains"
+    },
+    {
+     "acteur": "Howard Lutnick, secrétaire au Commerce",
+     "veut": "Garder la maîtrise des licences d'exportation, cœur des critiques du Congrès"
+    }
+   ],
+   "dossiers": [
+    "agro"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon l'article, quand la loi entre-t-elle en vigueur ?",
+     "choix": [
+      "Le 1er janvier",
+      "Le 10 janvier",
+      "Le 3 février",
+      "Dès la signature de Trump"
+     ],
+     "bonne": 0,
+     "explication": "AP indique le 1er janvier ; une autre source parle du 2 janvier, mais l'article lu dit le 1er.",
+     "extrait": "will become law on Jan. 1 after President Donald Trump said Sunday",
+     "ou": "1er paragraphe",
+     "trad": "deviendra loi le 1er janvier après que le président Donald Trump a déclaré dimanche"
+    },
+    {
+     "type": "vf",
+     "q": "Le texte avait été adopté par le Congrès à une courte majorité, sur une ligne partisane.",
+     "vrai": false,
+     "explication": "Il a été adopté à l'unanimité, sous l'effet d'une colère des deux partis liée au scandale Nvidia.",
+     "extrait": "had passed Congress unanimously, spurred by bipartisan anger from lawmakers over the Nvidia scandal",
+     "ou": "2e paragraphe",
+     "trad": "avait été adoptée à l'unanimité par le Congrès, sous l'effet de la colère des élus des deux partis après le scandale Nvidia"
+    },
+    {
+     "type": "court",
+     "q": "Quels produits agricoles l'article cite-t-il dans l'engagement d'achats que la Chine aurait abandonné ? (un des deux)",
+     "reponses": [
+      "soja",
+      "ble",
+      "le soja",
+      "le ble",
+      "soybeans",
+      "wheat"
+     ],
+     "explication": "Trump cite le blé et le soja, deux exportations politiquement sensibles pour son électorat rural.",
+     "extrait": "China ending its pledge to buy American agriculture exports, including wheat and soybeans",
+     "ou": "4e paragraphe",
+     "trad": "la Chine mettant fin à son engagement d'acheter des exportations agricoles américaines, dont le blé et le soja"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle disposition le texte prévoit-il pour éviter le détournement des puces exportées ?",
+     "choix": [
+      "Une technologie de vérification de la localisation",
+      "Un embargo total sur Taïwan",
+      "Un droit de douane de 100 %",
+      "La nationalisation de Nvidia"
+     ],
+     "bonne": 0,
+     "explication": "La loi impose que les puces exportées embarquent une technologie de vérification de leur localisation.",
+     "extrait": "requires exported chips to include location verification technology",
+     "ou": "13e paragraphe",
+     "trad": "exige que les puces exportées intègrent une technologie de vérification de la localisation"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi ce texte concerne-t-il directement les Européens ?",
+     "choix": [
+      "Il oblige les agences américaines à travailler avec les alliés sur les équipements de fabrication de semi-conducteurs",
+      "Il interdit les importations de puces européennes aux États-Unis",
+      "Il supprime les sanctions contre la Russie",
+      "Il ne concerne que le marché intérieur américain"
+     ],
+     "bonne": 0,
+     "explication": "Le volet allié vise les machines de fabrication, domaine où l'Europe (ASML) et le Japon pèsent lourd : l'alignement des alliés devient une obligation de résultat pour Washington.",
+     "extrait": "work more closely with U.S. allies to ensure semiconductor manufacturing equipment",
+     "ou": "14e paragraphe",
+     "trad": "travailler plus étroitement avec les alliés des États-Unis pour garantir que les équipements de fabrication de semi-conducteurs"
+    },
+    {
+     "type": "vf",
+     "q": "La colère du Congrès vise surtout le secrétaire au Commerce Howard Lutnick.",
+     "vrai": true,
+     "explication": "Les élus reprochent au Commerce sa gestion des licences ; Trump a défendu Lutnick.",
+     "extrait": "Most of the fury from Capitol Hill on the chips issue has been trained on Commerce Secretary Howard Lutnick",
+     "ou": "9e paragraphe",
+     "trad": "L'essentiel de la colère du Capitole sur les puces s'est concentré sur le secrétaire au Commerce Howard Lutnick"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Loi sans signature",
+     "alias": [
+      "loi sans signature",
+      "law without signature"
+     ],
+     "def": "Aux États-Unis, un texte que le président ne signe ni ne rejette dans les dix jours (dimanches exclus), Congrès en session, devient loi automatiquement. Le président marque son désaccord sans s'exposer à un veto que le Congrès renverserait.",
+     "exemple": "Trump laisse l'Export Controls Modernization Act entrer en vigueur sans la signer, le 27 décembre 2026.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Riposte par anticipation",
+     "alias": [
+      "riposte anticipee"
+     ],
+     "def": "Mesure de rétorsion prise avant même l'entrée en vigueur d'un texte adverse, pour en élever le coût politique et diviser le camp d'en face.",
+     "exemple": "La Chine renonce à ses achats agricoles promis avant que la loi américaine sur les puces ne s'applique.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Export Controls Modernization Act",
+     "alias": [
+      "export controls modernization act",
+      "ecma"
+     ],
+     "def": "Loi américaine de 2026 qui durcit les contrôles à l'exportation de puces d'IA, impose des garde-fous contre leur détournement et pousse les alliés à s'aligner.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Contrôle des exportations",
+     "alias": [
+      "controle des exportations",
+      "export controls"
+     ],
+     "def": "Régime qui soumet à licence la vente à l'étranger de biens ou technologies sensibles, pour des raisons de sécurité nationale.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Veto présidentiel",
+     "alias": [
+      "veto"
+     ],
+     "def": "Refus du président américain de promulguer une loi ; le Congrès peut le surmonter à la majorité des deux tiers dans chaque chambre.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Truth Social",
+     "alias": [
+      "truth social"
+     ],
+     "def": "Réseau social appartenant à Donald Trump, qu'il utilise comme canal d'annonce officiel.",
+     "theme": "info"
+    },
+    {
+     "terme": "Nvidia",
+     "alias": [
+      "nvidia"
+     ],
+     "def": "Concepteur américain de puces, dominant sur les processeurs graphiques utilisés pour l'IA ; ses ventes à la Chine sont au cœur du débat.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Blackwell",
+     "alias": [
+      "blackwell"
+     ],
+     "def": "Génération avancée de puces d'IA de Nvidia, dont la loi interdit la vente à la Chine.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Vérification de localisation",
+     "alias": [
+      "location verification"
+     ],
+     "def": "Dispositif technique permettant de savoir où se trouve une puce exportée, pour détecter un détournement vers un pays interdit.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Howard Lutnick",
+     "alias": [
+      "lutnick"
+     ],
+     "def": "Secrétaire américain au Commerce, ministère qui délivre les licences d'exportation.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Serbie : le candidat du mouvement étudiant, Radomir Saičić, remporte la présidentielle dès le premier tour, le parti de Vučić avait boycotté",
+   "source": "Al Jazeera, d'après l'AFP, AP et Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+   "date_evt": "2026-12-27",
+   "date_pub": "27 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "hyb",
+   "zone": "Europe (Balkans)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article fondé sur trois agences, recoupé par les résultats partiels de la commission électorale (RIK) compilés par Poliwave : la victoire au premier tour est un fait établi. Les chiffres bougent avec le dépouillement (83,7 % en projection, 87 % à 98,6 % des bureaux) et la participation semble faible, ce qui relativise l'ampleur du score.",
+   "recoupe": [
+    {
+     "source": "Poliwave, résultats de la commission électorale RIK (28 déc.)",
+     "url": "https://www.poliwave.com/rs/live/president-2026"
+    },
+    {
+     "source": "France 24 (27 déc.)",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+    }
+   ],
+   "resume": "Le 27 décembre, Radomir Saičić, professeur de chimie soutenu par le mouvement étudiant, a remporté la présidentielle serbe anticipée avec plus de 80 % des voix, face à deux anciens alliés d'Aleksandar Vučić, le parti de ce dernier ayant boycotté le scrutin après sa défaite aux législatives d'octobre. Après le changement de majorité, la Serbie bascule entièrement hors du système Vučić, avec un nouveau gouvernement attendu en janvier.",
+   "pourquoi": "C'est le basculement politique européen du jour : un pays candidat à l'UE, adossé à la Russie et à la Chine, sort de douze ans de système Vučić par les urnes, sous la pression d'un mouvement né dans la rue. Pour un analyste, c'est un pays dont les grands contrats et les alliances vont être réexaminés.",
+   "regard": "Méfie-toi du score : un boycott du parti sortant et une participation faible donnent un plébiscite en apparence, pas forcément une société unie. Le vrai test viendra quand le nouveau pouvoir touchera aux contrats hérités, à la relation avec Moscou et aux réseaux de l'ancien régime dans la police et les médias. Note aussi que la campagne a été suspendue après des explosions dans une usine de munitions, que le renseignement américain attribuait au GRU (veille du 20 décembre).",
+   "france": "La France a des intérêts directs en Serbie : la vente de 12 Rafale signée en 2024, et la présence de groupes français dans les infrastructures et l'énergie. Un pouvoir plus pro-européen peut ouvrir des opportunités, mais un nouveau gouvernement peut aussi réexaminer les contrats signés par l'ancien, ce qui impose de reconstruire vite les relais politiques à Belgrade.",
+   "acteurs": [
+    {
+     "acteur": "Radomir Saičić et le mouvement étudiant",
+     "veut": "Transformer la contestation en pouvoir institutionnel et démanteler les réseaux de l'ancien régime"
+    },
+    {
+     "acteur": "Aleksandar Vučić et le SNS",
+     "veut": "Délégitimer le scrutin par le boycott et préserver ses relais en vue d'un retour au poste de Premier ministre"
+    },
+    {
+     "acteur": "Russie",
+     "veut": "Garder la Serbie comme point d'appui dans les Balkans (gaz, Église, veto au Conseil de sécurité sur le Kosovo)"
+    },
+    {
+     "acteur": "Union européenne",
+     "veut": "Arrimer la Serbie au processus d'adhésion et l'éloigner de Moscou et de Pékin"
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel score l'article attribue-t-il à Saičić au moment de sa rédaction ?",
+     "choix": [
+      "83,7 %",
+      "51,2 %",
+      "62 %",
+      "97 %"
+     ],
+     "bonne": 0,
+     "explication": "La projection donne 83,7 % ; le décompte quasi complet de la commission électorale monte ensuite à 87 %.",
+     "extrait": "is on course to win the country’s presidential election with 83.7 percent of the vote",
+     "ou": "1er paragraphe",
+     "trad": "est en passe de remporter l'élection présidentielle du pays avec 83,7 % des voix"
+    },
+    {
+     "type": "vf",
+     "q": "Un second tour sera nécessaire.",
+     "vrai": false,
+     "explication": "Saičić dépasse largement les 50 % nécessaires pour éviter un second tour.",
+     "extrait": "The result would mean Saicic comfortably exceeds the 50 percent threshold needed to avoid a run-off.",
+     "ou": "2e paragraphe",
+     "trad": "Ce résultat signifierait que Saičić dépasse confortablement le seuil de 50 % nécessaire pour éviter un second tour."
+    },
+    {
+     "type": "court",
+     "q": "Quel ministre sortant de l'Intérieur affrontait Saičić ?",
+     "reponses": [
+      "Ivica Dacic",
+      "Dacic",
+      "Ivica Dačić",
+      "Dačić"
+     ],
+     "explication": "Ivica Dačić, ancien allié de Vučić, était l'un des deux adversaires.",
+     "extrait": "faced outgoing Interior Minister Ivica Dacic",
+     "ou": "3e paragraphe",
+     "trad": "affrontait le ministre de l'Intérieur sortant Ivica Dačić"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle stratégie le parti de Vučić a-t-il adoptée pour ce scrutin ?",
+     "choix": [
+      "Le boycott",
+      "Une alliance avec les étudiants",
+      "Le soutien à Saičić",
+      "Une candidature de Vučić"
+     ],
+     "bonne": 0,
+     "explication": "Battu aux législatives d'octobre, le parti a boycotté la présidentielle, ce qui gonfle mécaniquement le score du vainqueur.",
+     "extrait": "suffered a heavy defeat in October’s parliamentary elections and boycotted Sunday’s election",
+     "ou": "4e paragraphe",
+     "trad": "a subi une lourde défaite aux législatives d'octobre et a boycotté le scrutin de dimanche"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels pouvoirs le président serbe détient-il selon l'article ?",
+     "choix": [
+      "Il commande les forces armées et propose les Premiers ministres",
+      "Il n'a qu'un rôle protocolaire",
+      "Il dirige la banque centrale",
+      "Il nomme les juges de la Cour européenne"
+     ],
+     "bonne": 0,
+     "explication": "Le président est chef des armées et nomme le Premier ministre : le poste compte pour l'orientation stratégique du pays.",
+     "extrait": "Serbia’s president commands the armed forces and nominates prime ministers",
+     "ou": "6e paragraphe",
+     "trad": "le président serbe commande les forces armées et propose les Premiers ministres"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi ce résultat intéresse-t-il les Européens au-delà de la politique intérieure serbe ?",
+     "choix": [
+      "Parce que la Serbie, candidate à l'UE, entretient des liens étroits avec la Russie",
+      "Parce que la Serbie est membre de l'OTAN",
+      "Parce que la Serbie a quitté l'ONU",
+      "Parce que la Serbie utilise l'euro"
+     ],
+     "bonne": 0,
+     "explication": "Pays candidat mais proche de Moscou, la Serbie est un terrain de rivalité entre l'UE et la Russie : un changement de pouvoir peut déplacer cet équilibre.",
+     "extrait": "Serbia, a candidate for European Union membership, has maintained close ties with Russia",
+     "ou": "11e paragraphe",
+     "trad": "La Serbie, candidate à l'adhésion à l'Union européenne, a maintenu des liens étroits avec la Russie"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Boycott électoral",
+     "alias": [
+      "boycott electoral"
+     ],
+     "def": "Refus d'un parti de participer à un scrutin pour en contester la légitimité ; il gonfle le score du vainqueur mais prive le boycotteur de représentation.",
+     "exemple": "Le SNS de Vučić boycotte la présidentielle serbe du 27 décembre 2026.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Radomir Saičić",
+     "alias": [
+      "saicic",
+      "radomir saicic"
+     ],
+     "def": "Professeur de chimie de 65 ans, candidat soutenu par le mouvement étudiant serbe, élu président le 27 décembre 2026.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Aleksandar Vučić",
+     "alias": [
+      "vucic"
+     ],
+     "def": "Homme fort de la Serbie depuis 2012, président jusqu'à sa démission en septembre 2026.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "SNS",
+     "alias": [
+      "sns",
+      "parti progressiste serbe"
+     ],
+     "def": "Parti progressiste serbe, formation de Vučić, battue aux législatives d'octobre 2026.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Ivica Dačić",
+     "alias": [
+      "dacic"
+     ],
+     "def": "Ministre de l'Intérieur sortant, ancien allié de Vučić, candidat malheureux à la présidentielle.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "RIK",
+     "alias": [
+      "rik",
+      "commission electorale"
+     ],
+     "def": "Commission électorale de la République de Serbie, qui publie les résultats officiels.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Pays candidat à l'UE",
+     "alias": [
+      "pays candidat"
+     ],
+     "def": "État officiellement engagé dans le processus d'adhésion à l'Union européenne, soumis à des négociations par chapitres.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Dejan Šoškić",
+     "alias": [
+      "soskic"
+     ],
+     "def": "Ancien gouverneur de la banque centrale serbe, appelé à diriger le nouveau gouvernement en janvier 2027.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Liban : Israël tue le chef d'état-major du Hezbollah près de Beyrouth, première frappe de ce niveau depuis l'arrivée d'Eisenkot",
+   "source": "Al Jazeera, d'après Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+   "date_evt": "2026-12-26",
+   "date_pub": "27 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient (Liban)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'agence qui s'appuie sur l'armée israélienne, l'agence libanaise NNA et la confirmation du Hezbollah lui-même : la mort du chef militaire est établie par les deux camps, et recoupée par le Times of Israel. Le nom diffère selon les sources (Mohammad Ali Sharaf, nom de guerre Abu Issa) et l'idée qu'il « reconstruisait » le Hezbollah est une affirmation israélienne.",
+   "recoupe": [
+    {
+     "source": "Times of Israel (26-27 déc.)",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+    },
+    {
+     "source": "Al Jazeera, « What we know » (27 déc.)",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+    }
+   ],
+   "resume": "Le 26 décembre, une frappe israélienne sur un immeuble de Dohet al-Hoss, au sud de Beyrouth, a tué le chef d'état-major du Hezbollah, connu sous le nom d'Abu Issa, ce que le mouvement a confirmé le lendemain. C'est le troisième chef militaire du Hezbollah visé, et la frappe intervient au moment où les casques bleus de l'ONU commencent à se retirer et où le cadre américain de juin, qui lie le retrait israélien au désarmement du Hezbollah, reste bloqué.",
+   "pourquoi": "Le nouveau gouvernement israélien de Gadi Eisenkot montre sa ligne : frapper le Hezbollah au plus haut niveau, près de la capitale, au moment même où la FINUL se retire. Cinq jours après les adieux de Macron au Liban, c'est l'espace où la France a encore une voix qui se rétrécit.",
+   "regard": "Remarque qui parle : Israël dit avoir « prévenu » Washington sans demander son accord, et le Hezbollah confirme la mort sans promettre de vengeance. Ce silence vaut signal : faiblesse militaire, ou volonté de ne pas offrir un prétexte à une offensive plus large alors qu'il se bat aussi sur le front politique intérieur libanais.",
+   "france": "La France perd un levier avec le retrait de la FINUL, où elle déployait un des principaux contingents, et sa proposition de mission multinationale de relève devient plus difficile à vendre si l'escalade reprend. L'impact économique direct est limité, mais la stabilité du Liban conditionne la présence française (CMA CGM au port de Beyrouth, TotalEnergies sur l'exploration gazière en mer).",
+   "acteurs": [
+    {
+     "acteur": "Gouvernement israélien (Eisenkot, Liberman)",
+     "veut": "Empêcher la reconstruction militaire du Hezbollah avant qu'aucune force internationale ne s'interpose"
+    },
+    {
+     "acteur": "Hezbollah (Naim Qassem)",
+     "veut": "Survivre comme force armée sans déclencher une guerre ouverte, et garder la main sur la scène politique libanaise"
+    },
+    {
+     "acteur": "États-Unis",
+     "veut": "Préserver le cadre de juin liant retrait israélien et désarmement, sans se dissocier d'Israël"
+    },
+    {
+     "acteur": "État libanais (Joseph Aoun)",
+     "veut": "Affirmer son monopole de la force et obtenir un retrait israélien sans guerre civile"
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Quel nom l'armée israélienne donne-t-elle au commandant tué (un nom ou le surnom) ?",
+     "reponses": [
+      "Mohammad Ali Sharaf",
+      "Abu Issa",
+      "Hajj Abu Issa",
+      "sharaf"
+     ],
+     "explication": "Il est identifié comme Mohammad Ali Sharaf, dit Hajj Abu Issa.",
+     "extrait": "the Israeli military said on Telegram that it killed Mohammad Ali Sharaf, or Hajj Abu Issa",
+     "ou": "2e paragraphe",
+     "trad": "l'armée israélienne a déclaré sur Telegram avoir tué Mohammad Ali Sharaf, ou Hajj Abu Issa"
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de chefs militaires du Hezbollah Israël a-t-il visés dans cette guerre, selon l'article ?",
+     "choix": [
+      "Trois",
+      "Un",
+      "Deux",
+      "Cinq"
+     ],
+     "bonne": 0,
+     "explication": "Abu Issa est le troisième chef militaire visé, signe de la profondeur de pénétration du renseignement israélien.",
+     "extrait": "He is the third Hezbollah military chief Israel has targeted in its war with Lebanon.",
+     "ou": "7e paragraphe",
+     "trad": "Il est le troisième chef militaire du Hezbollah qu'Israël vise dans sa guerre avec le Liban."
+    },
+    {
+     "type": "qcm",
+     "q": "Que prévoit le cadre négocié sous l'égide des États-Unis en juin ?",
+     "choix": [
+      "Il lie tout retrait israélien au désarmement du Hezbollah",
+      "Il impose un retrait israélien immédiat et sans condition",
+      "Il intègre le Hezbollah à l'armée libanaise",
+      "Il déploie une force de l'OTAN au Liban"
+     ],
+     "bonne": 0,
+     "explication": "Le retrait israélien est conditionné au désarmement du Hezbollah, que le mouvement rejette.",
+     "extrait": "which ties any Israeli withdrawal from Lebanon to Hezbollah’s disarmament",
+     "ou": "13e paragraphe",
+     "trad": "qui lie tout retrait israélien du Liban au désarmement du Hezbollah"
+    },
+    {
+     "type": "vf",
+     "q": "Le chef du Hezbollah, Naim Qassem, soutient l'accord de juin.",
+     "vrai": false,
+     "explication": "Il l'a déclaré « nul et non avenu ».",
+     "extrait": "The group’s leader, Naim Qassem, called the deal “null and void”.",
+     "ou": "13e paragraphe",
+     "trad": "Le chef du groupe, Naim Qassem, a qualifié l'accord de « nul et non avenu »."
+    },
+    {
+     "type": "qcm",
+     "q": "Quand Gadi Eisenkot est-il devenu Premier ministre d'Israël ?",
+     "choix": [
+      "Le 10 décembre",
+      "Le 18 décembre",
+      "En juin",
+      "En avril"
+     ],
+     "bonne": 0,
+     "explication": "La frappe est la première de ce niveau depuis son entrée en fonction le 10 décembre.",
+     "extrait": "Israeli Prime Minister Gadi Eisenkot took office on December 10.",
+     "ou": "8e paragraphe",
+     "trad": "Le Premier ministre israélien Gadi Eisenkot a pris ses fonctions le 10 décembre."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le calendrier de cette frappe est-il significatif pour la sécurité du Sud-Liban ?",
+     "choix": [
+      "Les casques bleus de l'ONU doivent se retirer par étapes après une résolution du 18 décembre",
+      "Le Liban vient d'adhérer à l'OTAN",
+      "Le Hezbollah vient de signer la paix avec Israël",
+      "Les élections libanaises ont lieu le lendemain"
+     ],
+     "bonne": 0,
+     "explication": "Le retrait de la force de l'ONU laisse un vide qu'Israël occupe par la force, au détriment de toute médiation internationale.",
+     "extrait": "withdraw in phases from Lebanon after a Security Council resolution adopted on December 18.",
+     "ou": "18e paragraphe",
+     "trad": "se retirer par étapes du Liban après une résolution du Conseil de sécurité adoptée le 18 décembre."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Décapitation",
+     "alias": [
+      "decapitation",
+      "strategie de decapitation"
+     ],
+     "def": "Stratégie qui vise à éliminer les chefs d'une organisation armée pour désorganiser son commandement ; son efficacité dépend de la capacité de l'organisation à remplacer ses cadres.",
+     "exemple": "Israël tue un troisième chef militaire du Hezbollah le 26 décembre 2026.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Hezbollah",
+     "alias": [
+      "hezbollah",
+      "hizbollah"
+     ],
+     "def": "Mouvement chiite libanais, à la fois parti politique et force armée, soutenu par l'Iran.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Naim Qassem",
+     "alias": [
+      "qassem"
+     ],
+     "def": "Secrétaire général du Hezbollah depuis 2024.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Gadi Eisenkot",
+     "alias": [
+      "eisenkot"
+     ],
+     "def": "Ancien chef d'état-major de l'armée israélienne, Premier ministre depuis le 10 décembre 2026.",
+     "theme": "arme"
+    },
+    {
+     "terme": "NNA",
+     "alias": [
+      "nna",
+      "national news agency"
+     ],
+     "def": "Agence de presse officielle libanaise.",
+     "theme": "info"
+    },
+    {
+     "terme": "FINUL",
+     "alias": [
+      "finul",
+      "unifil"
+     ],
+     "def": "Force intérimaire des Nations unies au Liban, déployée au sud du pays depuis 1978, dont le retrait progressif a été décidé en décembre 2026.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Mont-Liban",
+     "alias": [
+      "mont liban",
+      "mount lebanon"
+     ],
+     "def": "Région montagneuse du centre du Liban, qui jouxte Beyrouth au sud et à l'est.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Israel Hayom",
+     "alias": [
+      "israel hayom"
+     ],
+     "def": "Quotidien israélien gratuit, l'un des plus lus du pays.",
+     "theme": "info"
+    }
+   ]
+  },
+  {
+   "titre": "Arabie saoudite : les débris d'un missile houthi tuent deux femmes à Riyad, les Houthis disent avoir visé des centrales électriques",
+   "source": "Al Jazeera, d'après AP et Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+   "date_evt": "2026-12-26",
+   "date_pub": "26 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient (Arabie saoudite, Yémen)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Le bilan (deux morts, 24 blessés) vient de la défense civile saoudienne et il est repris à l'identique par The National et The Defense Post : fait établi. Le type de missile (de croisière selon la coalition) et les cibles revendiquées par les Houthis (centrales électriques, radar) ne sont pas vérifiés de façon indépendante.",
+   "recoupe": [
+    {
+     "source": "The National (26 déc.)",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/"
+    },
+    {
+     "source": "The Defense Post (27 déc.)",
+     "url": "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/"
+    }
+   ],
+   "resume": "Le 26 décembre, les débris d'un missile houthi intercepté au-dessus de Riyad ont tué deux femmes et blessé 24 personnes ; les Houthis affirment avoir visé deux centrales électriques de la capitale et exigent la fin des frappes saoudiennes et la levée des restrictions sur leurs ports. La guerre entre l'Arabie saoudite et les Houthis, gelée depuis la trêve d'avril 2022, a bel et bien repris, jusque dans la capitale du royaume.",
+   "pourquoi": "Après la désignation des ports saoudiens comme cibles (veille du 21) et la frappe saoudienne sur Ras Isa (veille du 26), voici la première attaque meurtrière sur Riyad dans cette nouvelle phase : le conflit yéménite redevient une guerre directe entre l'Arabie saoudite et les Houthis, au cœur du système pétrolier mondial.",
+   "regard": "Regarde les cibles revendiquées : des centrales électriques, pas des bases. Les Houthis appliquent au Golfe la stratégie russe en Ukraine, frapper l'énergie civile pour peser sur la société. Et note que la coalition se justifie par le mécanisme d'inspection de l'ONU : chacun habille sa coercition en légalité.",
+   "france": "Les entreprises françaises très présentes en Arabie saoudite (TotalEnergies, associé à Aramco dans la raffinerie de Jubail, EDF et Engie dans l'électricité et l'eau, Thales et MBDA dans la défense aérienne) voient le risque sécuritaire remonter sur leurs sites et leurs expatriés. Pour l'industrie de défense française, la demande saoudienne en interception peut aussi augmenter.",
+   "acteurs": [
+    {
+     "acteur": "Houthis (Ansar Allah)",
+     "veut": "Forcer Riyad à cesser ses frappes et à lever le contrôle de leurs ports, en frappant la population et l'énergie saoudiennes"
+    },
+    {
+     "acteur": "Arabie saoudite et la coalition",
+     "veut": "Asphyxier l'approvisionnement des Houthis sans s'enliser à nouveau dans une guerre au sol"
+    },
+    {
+     "acteur": "Iran",
+     "veut": "Garder les Houthis comme levier de pression sur le Golfe sans s'exposer directement"
+    },
+    {
+     "acteur": "Gouvernement yéménite reconnu",
+     "veut": "Reprendre l'avantage militaire sur les Houthis grâce au soutien saoudien"
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel est le bilan humain de l'attaque à Riyad ?",
+     "choix": [
+      "Deux femmes tuées et 24 blessés",
+      "Treize morts",
+      "Aucune victime",
+      "Deux soldats tués"
+     ],
+     "bonne": 0,
+     "explication": "Les débris du missile intercepté ont tué deux femmes, de nationalités égyptienne et syrienne, et blessé 24 personnes.",
+     "extrait": "Debris from an intercepted missile has killed two women and injured 24 people in the Saudi capital",
+     "ou": "1er paragraphe",
+     "trad": "Les débris d'un missile intercepté ont tué deux femmes et blessé 24 personnes dans la capitale saoudienne"
+    },
+    {
+     "type": "court",
+     "q": "Quel type de cible les Houthis disent-ils avoir visé à Riyad ?",
+     "reponses": [
+      "centrales electriques",
+      "deux centrales electriques",
+      "power stations",
+      "centrales"
+     ],
+     "explication": "Ils revendiquent deux centrales électriques : la cible est l'énergie civile.",
+     "extrait": "The Houthis said separately on Saturday that they had attacked two power stations in Riyadh.",
+     "ou": "6e paragraphe",
+     "trad": "Les Houthis ont déclaré séparément samedi avoir attaqué deux centrales électriques à Riyad."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelles sont les conditions posées par les Houthis pour cesser leurs attaques ?",
+     "choix": [
+      "La fin des attaques saoudiennes au Yémen et la levée des restrictions sur leurs ports",
+      "Le départ des troupes américaines du Golfe",
+      "La reconnaissance d'un État houthi par l'ONU",
+      "Le paiement d'une rançon"
+     ],
+     "bonne": 0,
+     "explication": "Ils exigent l'arrêt des frappes et la levée du contrôle de leurs ports, c'est-à-dire de l'étau sur leur ravitaillement.",
+     "extrait": "unless Saudi Arabia ended its attacks in Yemen and lifted restrictions on Houthi-controlled ports",
+     "ou": "7e paragraphe",
+     "trad": "à moins que l'Arabie saoudite ne mette fin à ses attaques au Yémen et ne lève les restrictions sur les ports contrôlés par les Houthis"
+    },
+    {
+     "type": "vf",
+     "q": "La coalition saoudienne a précisé quelle action elle avait menée contre les quatre navires accusés de ravitailler les Houthis.",
+     "vrai": false,
+     "explication": "Son porte-parole Turki al-Maliki ne l'a pas précisé.",
+     "extrait": "Coalition spokesperson Turki al-Maliki did not specify what action had been taken.",
+     "ou": "9e paragraphe",
+     "trad": "Le porte-parole de la coalition, Turki al-Maliki, n'a pas précisé quelle action avait été menée."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle trêve avait apporté un calme relatif avant la reprise des combats ?",
+     "choix": [
+      "Une trêve conclue en avril 2022",
+      "L'accord de Stockholm de 2018",
+      "Un accord de paix signé en 2025",
+      "Aucune trêve n'a jamais existé"
+     ],
+     "bonne": 0,
+     "explication": "La trêve d'avril 2022 avait gelé la guerre ; les combats ont repris en juillet.",
+     "extrait": "A truce agreed in April 2022 brought relative calm before fighting resumed in July.",
+     "ou": "17e paragraphe",
+     "trad": "Une trêve conclue en avril 2022 avait apporté un calme relatif avant la reprise des combats en juillet."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de personnes la reprise du conflit a-t-elle déplacées au Yémen, selon les agences de l'ONU ?",
+     "choix": [
+      "Environ 440 000",
+      "Environ 4 400",
+      "Environ 4 millions",
+      "Environ 44 000"
+     ],
+     "bonne": 0,
+     "explication": "Le chiffre de 440 000 déplacés donne la mesure humanitaire de la nouvelle phase de guerre.",
+     "extrait": "The renewed conflict has displaced about 440,000 people in Yemen, according to United Nations agencies.",
+     "ou": "18e paragraphe",
+     "trad": "La reprise du conflit a déplacé environ 440 000 personnes au Yémen, selon les agences des Nations unies."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Ciblage des infrastructures énergétiques",
+     "alias": [
+      "ciblage energetique"
+     ],
+     "def": "Choix de frapper centrales, réseaux ou raffineries pour faire peser le coût de la guerre sur la population et l'économie adverses, plutôt que sur ses forces armées.",
+     "exemple": "Les Houthis revendiquent deux centrales électriques à Riyad le 26 décembre 2026.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Houthis",
+     "alias": [
+      "houthis",
+      "ansar allah"
+     ],
+     "def": "Mouvement armé zaïdite qui contrôle le nord du Yémen et Sanaa, allié de l'Iran.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Coalition menée par l'Arabie saoudite",
+     "alias": [
+      "coalition saoudienne",
+      "coalition"
+     ],
+     "def": "Alliance militaire intervenue au Yémen depuis 2015 en soutien au gouvernement reconnu contre les Houthis.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Gouvernement reconnu du Yémen",
+     "alias": [
+      "gouvernement yemenite"
+     ],
+     "def": "Autorité yéménite reconnue par l'ONU, opposée aux Houthis et soutenue par Riyad.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Défense civile saoudienne",
+     "alias": [
+      "defense civile"
+     ],
+     "def": "Service saoudien de protection des populations, source officielle des bilans d'attaques.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Mécanisme de vérification et d'inspection de l'ONU",
+     "alias": [
+      "unvim",
+      "mecanisme d'inspection"
+     ],
+     "def": "Dispositif onusien qui contrôle les cargaisons à destination des ports houthis pour faire respecter l'embargo sur les armes.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Missile de croisière",
+     "alias": [
+      "missile de croisiere"
+     ],
+     "def": "Missile autopropulsé volant à basse altitude sur une trajectoire guidée, plus lent qu'un missile balistique mais difficile à détecter.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Interception",
+     "alias": [
+      "interception"
+     ],
+     "def": "Destruction en vol d'un missile ou d'un drone par la défense aérienne ; ses débris peuvent quand même tuer au sol.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Mistral AI reconnaît une intrusion dans des espaces de travail Vibe et prévient ses utilisateurs, sept semaines après les faits",
+   "source": "FrenchBreaches (Sébastien F.)",
+   "url": "https://frenchbreaches.com/en/blog/cyberattack-at-mistral-ai-the-french-artificial-intelligence-giant-alerts-its-users",
+   "date_evt": "2026-12-27",
+   "date_pub": "27 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Europe (France)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Site de veille spécialisé dans les fuites de données françaises, qui s'appuie sur la notification de Mistral du 24 décembre ; l'incident est confirmé par Mistral à l'AFP le 27 (rapporté par Maccus et Startup Fortune) et par la copie du courriel publiée par cyberattaque.org. Le vol effectif des données, l'auteur et le nombre de victimes restent inconnus : tout ce qui va au-delà de l'accès non autorisé est hypothèse.",
+   "recoupe": [
+    {
+     "source": "cyberattaque.org, texte du courriel de Mistral (27 déc.)",
+     "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/"
+    },
+    {
+     "source": "Maccus, citant l'AFP et franceinfo (28 déc.)",
+     "url": "https://maccus.fr/en/mistral-vibe-breach/"
+    },
+    {
+     "source": "franceinfo (27 déc.)",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+    }
+   ],
+   "resume": "Le 24 décembre, Mistral AI a averti certains utilisateurs qu'un tiers non identifié avait accédé à un nombre limité d'environnements isolés de son outil Vibe créés les 3 et 4 novembre, puis l'a confirmé publiquement à l'AFP le 27 : code source, fichiers et historiques de conversation ont pu être exposés. Pour le champion français de l'IA, qui vend sa souveraineté comme argument, l'enjeu est la confiance des entreprises qui lui confient leur code.",
+   "pourquoi": "C'est un incident chez l'entreprise que l'État présente comme l'alternative européenne aux IA américaines, et dont les clients sont des développeurs et des entreprises qui y déposent du code. Je la classe après les événements géopolitiques parce que l'ampleur reste inconnue et que rien n'indique pour l'instant une attaque étatique.",
+   "regard": "Le chiffre qui compte, c'est le délai : environ cinquante jours entre les faits et l'alerte, quand le RGPD impose de notifier la CNIL sous 72 heures après la découverte. La bonne question n'est donc pas « qui a attaqué ? » mais « quand Mistral l'a-t-il su ? ». Remarque aussi qu'une notification envoyée la veille de Noël est rarement un hasard de calendrier.",
+   "france": "Mistral AI est un actif stratégique français, partenaire de l'État et de grands groupes comme Airbus : toute brèche fragilise le récit de l'IA souveraine que Paris défend face aux offres américaines. Les entreprises françaises qui utilisent Vibe doivent vérifier si des secrets ou des clés d'accès ont été déposés dans ces espaces et les renouveler.",
+   "acteurs": [
+    {
+     "acteur": "Mistral AI",
+     "veut": "Contenir l'incident et préserver sa réputation de fournisseur de confiance, au moment où elle lève des fonds"
+    },
+    {
+     "acteur": "Auteur inconnu de l'intrusion",
+     "veut": "Accéder à du code et à des identifiants d'entreprises clientes, pour revente, espionnage ou attaque en rebond"
+    },
+    {
+     "acteur": "Entreprises clientes",
+     "veut": "Savoir précisément ce qui a été exposé pour réduire leur propre risque"
+    },
+    {
+     "acteur": "CNIL et autorités compétentes",
+     "veut": "Vérifier le respect des délais de notification et l'ampleur de l'atteinte aux données personnelles"
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quand Mistral AI a-t-il envoyé sa notification à certains utilisateurs ?",
+     "choix": [
+      "Le 24 décembre 2026",
+      "Le 4 novembre 2026",
+      "Le 12 mai 2026",
+      "Le 1er janvier 2027"
+     ],
+     "bonne": 0,
+     "explication": "La notification part le 24 décembre ; elle est confirmée publiquement à l'AFP le 27.",
+     "extrait": "In a notification sent to certain users on December 24, 2026,",
+     "ou": "section « The French competitor to ChatGPT falls victim to a cyberattack »",
+     "trad": "Dans une notification envoyée à certains utilisateurs le 24 décembre 2026,"
+    },
+    {
+     "type": "court",
+     "q": "Quels jours de novembre les environnements touchés avaient-ils été créés ? (ex. « 3 et 4 »)",
+     "reponses": [
+      "3 et 4",
+      "3 et 4 novembre",
+      "3 4",
+      "les 3 et 4 novembre"
+     ],
+     "explication": "Seuls les environnements créés les 3 et 4 novembre sont concernés.",
+     "extrait": "created on November 3 and 4",
+     "ou": "section « The French competitor to ChatGPT falls victim to a cyberattack »",
+     "trad": "créés les 3 et 4 novembre"
+    },
+    {
+     "type": "vf",
+     "q": "Le vol effectif des données exposées est établi.",
+     "vrai": false,
+     "explication": "Les données ont pu être exposées, mais leur vol n'est pas établi : il faut distinguer accès et exfiltration.",
+     "extrait": "The actual theft of this data has not, however, been established.",
+     "ou": "section « What data may have been stolen? »",
+     "trad": "Le vol effectif de ces données n'est cependant pas établi."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de jours séparent la création des derniers environnements touchés et la notification ?",
+     "choix": [
+      "Environ cinquante",
+      "Trois",
+      "Environ cent",
+      "Soixante-douze heures"
+     ],
+     "bonne": 0,
+     "explication": "Environ cinquante jours, ce qui pose la question du respect de l'obligation de notification rapide.",
+     "extrait": "Fifty days separate the creation of the last affected environments, on November 4,",
+     "ou": "section « Users informed 50 days after the dates concerned »",
+     "trad": "Cinquante jours séparent la création des derniers environnements touchés, le 4 novembre,"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel lien l'article établit-il avec la cyberattaque subie par Mistral en mai ?",
+     "choix": [
+      "Aucun lien n'est établi",
+      "Il s'agit du même groupe de pirates",
+      "C'est la même faille non corrigée",
+      "Les deux attaques ont été attribuées à la Chine"
+     ],
+     "bonne": 0,
+     "explication": "L'article refuse de relier les deux incidents faute d'élément : bonne discipline face à la tentation du récit.",
+     "extrait": "No link has been established between these two cyberattacks.",
+     "ou": "section « Mistral AI had already been the victim of a cyberattack in May »",
+     "trad": "Aucun lien n'a été établi entre ces deux cyberattaques."
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui reste inconnu à la date de l'article ?",
+     "choix": [
+      "Le nombre de victimes, le volume de données et l'origine de l'intrusion",
+      "Le nom de l'entreprise touchée",
+      "L'outil concerné",
+      "La date de la notification"
+     ],
+     "bonne": 0,
+     "explication": "Les trois éléments qui permettraient de mesurer la gravité restent inconnus : la cotation doit en tenir compte.",
+     "extrait": "The number of victims, the volume of potentially stolen data and the origin of the intrusion remain unknown.",
+     "ou": "encadré « Update of December 27, 2026 »",
+     "trad": "Le nombre de victimes, le volume de données potentiellement volées et l'origine de l'intrusion restent inconnus."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Délai de notification",
+     "alias": [
+      "delai de notification",
+      "notification de violation"
+     ],
+     "def": "Temps entre la découverte d'une violation de données et l'information des autorités et des personnes concernées ; le RGPD impose de prévenir l'autorité (la CNIL en France) dans les 72 heures après en avoir pris connaissance.",
+     "exemple": "Mistral prévient ses utilisateurs environ cinquante jours après les faits.",
+     "theme": "cyber"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Mistral AI",
+     "alias": [
+      "mistral",
+      "mistral ai"
+     ],
+     "def": "Entreprise française d'intelligence artificielle fondée en 2023, présentée comme le champion européen des grands modèles de langage.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Vibe",
+     "alias": [
+      "vibe",
+      "mistral vibe"
+     ],
+     "def": "Assistant de Mistral AI, ex-Le Chat, avec des modules de travail (Vibe Work) et de programmation (Vibe Code).",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Bac à sable",
+     "alias": [
+      "sandbox",
+      "bac a sable"
+     ],
+     "def": "Environnement informatique isolé où l'on exécute du code ou des tâches sans toucher au reste du système.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Jeton d'accès",
+     "alias": [
+      "token",
+      "jeton"
+     ],
+     "def": "Clé numérique qui donne accès à un service (par exemple un dépôt GitHub) sans mot de passe ; son vol permet d'agir au nom de l'utilisateur.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "GitHub",
+     "alias": [
+      "github"
+     ],
+     "def": "Plateforme d'hébergement de code source, propriété de Microsoft.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "RGPD",
+     "alias": [
+      "rgpd",
+      "gdpr"
+     ],
+     "def": "Règlement général sur la protection des données de l'UE (2016), qui encadre le traitement des données personnelles et impose de notifier les violations.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CNIL",
+     "alias": [
+      "cnil"
+     ],
+     "def": "Commission nationale de l'informatique et des libertés, autorité française de protection des données.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Exfiltration",
+     "alias": [
+      "exfiltration"
+     ],
+     "def": "Copie et sortie de données hors du système attaqué ; un accès non autorisé n'implique pas forcément une exfiltration.",
+     "theme": "cyber"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Presidential Power: The Politics of Leadership (Le pouvoir présidentiel)",
+   "auteur": "Richard E. Neustadt",
+   "annee": "1960",
+   "type": "Livre",
+   "url": "https://en.wikipedia.org/wiki/Richard_Neustadt",
+   "courant": "diplo",
+   "nat": "jur",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Classique de science politique américaine, sans cesse réédité et discuté ; présenté ici d'après des sources de référence sur l'auteur et l'ouvrage. La thèse est une interprétation, mais elle fait consensus comme point de départ des études présidentielles.",
+   "recoupe": [
+    {
+     "source": "Notes de lecture sur Presidential Power (Adam Brown)",
+     "url": "https://adambrown.info/p/notes/neustadt_presidential_power"
+    }
+   ],
+   "resume": "Neustadt, qui avait servi Truman à la Maison-Blanche, soutient que les pouvoirs formels du président américain ne suffisent pas à gouverner : son pouvoir réel est celui de persuader et de négocier. Il repose sur sa réputation professionnelle auprès des acteurs de Washington et sur son prestige dans l'opinion. Commander ne marche pas, car chaque institution a ses propres intérêts et sa propre légitimité.",
+   "pourquoi": "Trump qui laisse passer sans la signer une loi votée à l'unanimité, c'est exactement le cas d'école de Neustadt : quand le Congrès est uni, le président ne commande plus, il négocie la mise en œuvre. Dans un écrit EGE, mobilise-le pour montrer que l'exécution d'une sanction ou d'un contrôle compte autant que son vote.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "En quelle année Presidential Power a-t-il été publié ?",
+     "choix": [
+      "1960",
+      "1945",
+      "1986",
+      "1973"
+     ],
+     "bonne": 0,
+     "explication": "Le livre paraît en 1960, juste avant l'élection de Kennedy, qui le lira.",
+     "extrait": "(1960) in which he examined the decision-making process at the highest levels of government.",
+     "ou": "section sur sa carrière",
+     "trad": "(1960), dans lequel il examinait le processus de décision au plus haut niveau de l'État.",
+     "source_reponse": "Wikipédia, Richard Neustadt"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Neustadt, le pouvoir premier du président est de commander.",
+     "vrai": false,
+     "explication": "C'est l'inverse : il doit persuader et négocier.",
+     "extrait": "The president's primary power is to persuade and bargain, not to command.",
+     "ou": "section Argument",
+     "trad": "Le pouvoir premier du président est de persuader et de négocier, pas de commander.",
+     "source_reponse": "Notes de lecture, adambrown.info"
+    },
+    {
+     "type": "court",
+     "q": "Avec quoi Neustadt combine-t-il la persuasion personnelle comme ressource du président ? (un des deux)",
+     "reponses": [
+      "reputation professionnelle",
+      "prestige public",
+      "reputation",
+      "prestige"
+     ],
+     "explication": "La réputation professionnelle (ce que les acteurs attendent de lui) et le prestige dans l'opinion.",
+     "extrait": "in practice must rely on a combination of personal persuasion, professional reputation",
+     "ou": "paragraphe sur Presidential Power",
+     "trad": "doit en pratique s'appuyer sur une combinaison de persuasion personnelle et de réputation professionnelle",
+     "source_reponse": "Wikipédia, Richard Neustadt"
+    },
+    {
+     "type": "qcm",
+     "q": "Que désigne la « réputation professionnelle » du président chez Neustadt ?",
+     "choix": [
+      "Ce que les autres acteurs s'attendent à le voir faire",
+      "Sa popularité dans les sondages",
+      "Son diplôme",
+      "Sa fortune personnelle"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'anticipation de ses réactions par Washington : un président imprévisible ou qui recule l'abîme.",
+     "extrait": "The president's professional reputation involves how others expect him to react.",
+     "ou": "section Argument, sources du pouvoir",
+     "trad": "La réputation professionnelle du président tient à la façon dont les autres s'attendent à le voir réagir.",
+     "source_reponse": "Notes de lecture, adambrown.info"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels présidents Neustadt a-t-il conseillés ?",
+     "choix": [
+      "Truman, Kennedy et Johnson",
+      "Roosevelt et Eisenhower",
+      "Nixon et Ford",
+      "Reagan et Bush"
+     ],
+     "bonne": 0,
+     "explication": "Il a été conseiller officiel de Truman, Kennedy et Johnson.",
+     "extrait": "Neustadt was an official advisor to Harry S. Truman, John F. Kennedy and Lyndon B. Johnson",
+     "ou": "paragraphe sur ses fonctions de conseil",
+     "trad": "Neustadt a été conseiller officiel de Harry S. Truman, John F. Kennedy et Lyndon B. Johnson",
+     "source_reponse": "Wikipédia, Richard Neustadt"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Pouvoir de persuasion",
+     "alias": [
+      "power to persuade",
+      "pouvoir de persuader"
+     ],
+     "def": "Thèse de Neustadt selon laquelle le pouvoir du président tient moins à ses prérogatives formelles qu'à sa capacité à convaincre et à négocier avec des acteurs qui ont leurs propres intérêts.",
+     "exemple": "Trump ne peut pas empêcher une loi unanime, il ne peut qu'en négocier l'application.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Richard Neustadt",
+     "alias": [
+      "neustadt"
+     ],
+     "def": "Politiste américain (1919-2003), conseiller de Truman, Kennedy et Johnson, auteur de Presidential Power.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Pouvoirs formels",
+     "alias": [
+      "pouvoirs formels"
+     ],
+     "def": "Prérogatives que la Constitution donne au président (veto, nomination, commandement des armées).",
+     "theme": "jur"
+    },
+    {
+     "terme": "Prestige public",
+     "alias": [
+      "prestige public"
+     ],
+     "def": "Chez Neustadt, soutien populaire du président hors de Washington, qui pèse sur les élus.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Thinking in Time",
+     "alias": [
+      "thinking in time"
+     ],
+     "def": "Livre de Neustadt et Ernest May (1986) sur le bon usage de l'histoire par les décideurs.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Séparation des pouvoirs",
+     "alias": [
+      "separation des pouvoirs"
+     ],
+     "def": "Principe qui répartit les fonctions législative, exécutive et judiciaire entre des institutions distinctes qui se contrôlent mutuellement.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Harry S. Truman",
+     "alias": [
+      "truman"
+     ],
+     "def": "Président des États-Unis de 1945 à 1953, que Neustadt a servi à la Maison-Blanche.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "From Dictatorship to Democracy (De la dictature à la démocratie)",
+   "auteur": "Gene Sharp",
+   "annee": "1993",
+   "type": "Livre",
+   "url": "https://en.wikipedia.org/wiki/From_Dictatorship_to_Democracy",
+   "courant": "guerre",
+   "nat": "info",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Petit manuel de stratégie non violente, traduit dans des dizaines de langues ; présenté d'après une source de référence sur l'ouvrage. Son influence réelle sur les mouvements est attestée mais discutée : Moscou et Pékin y voient un outil d'ingérence occidentale, ce qui est une interprétation politique.",
+   "recoupe": [
+    {
+     "source": "Wikipédia, Gene Sharp",
+     "url": "https://en.wikipedia.org/wiki/Gene_Sharp"
+    }
+   ],
+   "resume": "Écrit pour les opposants birmans, le texte de Gene Sharp soutient que tout pouvoir, même dictatorial, dépend de l'obéissance et de la coopération des gouvernés. Retirer méthodiquement cette coopération, par une stratégie planifiée et non violente, peut faire tomber un régime. Il fournit en annexe 198 méthodes d'action non violente.",
+   "pourquoi": "La victoire du mouvement étudiant serbe renvoie directement à Sharp : en 2000, le mouvement Otpor s'en était servi contre Milošević. Dans un écrit EGE, il sert à penser la guerre de l'information et la contestation comme des stratégies, et à comprendre pourquoi Moscou qualifie ces mouvements de « révolutions de couleur » téléguidées.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Où le texte a-t-il été publié pour la première fois ?",
+     "choix": [
+      "À Bangkok, en Thaïlande, en birman et en anglais",
+      "À Belgrade, en serbe",
+      "À Paris, en français",
+      "À Moscou, en russe"
+     ],
+     "bonne": 0,
+     "explication": "Il paraît en 1993 en feuilleton dans un journal d'exilés birmans à Bangkok.",
+     "extrait": "The book was first published in 1993 in installments in Burmese and English in Khit Pyaing in Bangkok, Thailand.",
+     "ou": "section sur la publication",
+     "trad": "Le livre a d'abord été publié en 1993, en feuilleton, en birman et en anglais dans Khit Pyaing, à Bangkok, en Thaïlande.",
+     "source_reponse": "Wikipédia, From Dictatorship to Democracy"
+    },
+    {
+     "type": "court",
+     "q": "Combien de méthodes d'action non violente l'annexe du livre recense-t-elle ?",
+     "reponses": [
+      "198"
+     ],
+     "explication": "198 méthodes, reprises de son grand ouvrage de 1973.",
+     "extrait": "Its first appendix includes 198 Methods Of Nonviolent Action that were taken from Gene Sharp's",
+     "ou": "section sur le contenu",
+     "trad": "Sa première annexe contient 198 méthodes d'action non violente tirées de l'œuvre de Gene Sharp",
+     "source_reponse": "Wikipédia, From Dictatorship to Democracy"
+    },
+    {
+     "type": "vf",
+     "q": "Le livre a servi de manuel aux militants d'Otpor en Serbie.",
+     "vrai": true,
+     "explication": "Selon la BBC (2004), il était utilisé presque comme un manuel lors de formations suivies par des membres d'Otpor en 2000.",
+     "extrait": "was used practically as a textbook",
+     "ou": "section sur l'influence",
+     "trad": "a été utilisé pratiquement comme un manuel",
+     "source_reponse": "Wikipédia, From Dictatorship to Democracy"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel mouvement le texte est-il réputé avoir influencé entre 2010 et 2012 ?",
+     "choix": [
+      "Les printemps arabes",
+      "Mai 68",
+      "La révolution iranienne",
+      "Solidarność"
+     ],
+     "bonne": 0,
+     "explication": "Il est souvent cité comme une influence des printemps arabes.",
+     "extrait": "cited repeatedly as influencing movements such as the Arab Spring of 2010–2012.",
+     "ou": "introduction",
+     "trad": "cité à plusieurs reprises comme ayant influencé des mouvements comme le printemps arabe de 2010-2012.",
+     "source_reponse": "Wikipédia, From Dictatorship to Democracy"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi des régimes comme la Russie présentent-ils ce livre comme une arme d'ingérence ?",
+     "choix": [
+      "Parce qu'il fournit une méthode pour retirer au pouvoir la coopération dont il dépend",
+      "Parce qu'il appelle à la lutte armée",
+      "Parce qu'il a été écrit par la CIA",
+      "Parce qu'il défend les dictatures"
+     ],
+     "bonne": 0,
+     "explication": "En donnant une méthode reproductible de contestation, il devient aux yeux des régimes autoritaires un outil de déstabilisation, d'où le discours sur les « révolutions de couleur ».",
+     "extrait": "3. Whence Comes the Power?",
+     "ou": "liste des chapitres",
+     "trad": "3. D'où vient le pouvoir ?",
+     "source_reponse": "Wikipédia, From Dictatorship to Democracy"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Retrait de la coopération",
+     "alias": [
+      "retrait de cooperation",
+      "non-cooperation"
+     ],
+     "def": "Idée de Gene Sharp selon laquelle un pouvoir tombe lorsque ceux dont il dépend (fonctionnaires, forces de sécurité, travailleurs, population) cessent de lui obéir.",
+     "exemple": "Le mouvement étudiant serbe isole le système Vučić jusqu'à sa défaite électorale en 2026.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Gene Sharp",
+     "alias": [
+      "sharp"
+     ],
+     "def": "Politiste américain (1928-2018), théoricien de l'action non violente comme stratégie de lutte.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Otpor",
+     "alias": [
+      "otpor"
+     ],
+     "def": "Mouvement étudiant serbe (« Résistance ») qui a contribué à la chute de Slobodan Milošević en 2000.",
+     "theme": "info"
+    },
+    {
+     "terme": "Révolution de couleur",
+     "alias": [
+      "revolution de couleur",
+      "revolutions de couleur"
+     ],
+     "def": "Nom donné aux soulèvements non violents des années 2000 dans l'espace post-soviétique ; Moscou y voit des opérations occidentales.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Printemps arabes",
+     "alias": [
+      "printemps arabe"
+     ],
+     "def": "Vague de soulèvements dans le monde arabe à partir de fin 2010.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Action non violente",
+     "alias": [
+      "non-violence",
+      "action non violente"
+     ],
+     "def": "Ensemble de méthodes de lutte (grève, boycott, désobéissance) qui n'emploient pas la force physique.",
+     "theme": "info"
+    },
+    {
+     "terme": "Slobodan Milošević",
+     "alias": [
+      "milosevic"
+     ],
+     "def": "Dirigeant serbe puis yougoslave de 1989 à 2000, renversé après une élection contestée et un soulèvement populaire.",
+     "theme": "hyb"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "1er janv.",
+   "evenement": "Entrée en vigueur de l'Export Controls Modernization Act (le 2 selon certaines sources)",
+   "pourquoi": "On verra si le département du Commerce publie vite ses textes d'application et si Pékin riposte, notamment sur les terres rares.",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+  },
+  {
+   "date": "janvier",
+   "evenement": "Installation du nouveau gouvernement serbe de Dejan Šoškić",
+   "pourquoi": "Premier signal sur la relation avec Moscou, la candidature européenne et les grands contrats hérités.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+  }
+ ],
+ "note_semaine": {
+  "commanditaire": "Direction des affaires internationales et stratégiques d'un groupe français de matériaux pour semi-conducteurs (type Soitec), à la demande de son comité exécutif",
+  "question": "La loi américaine sur les contrôles à l'exportation, qui entre en vigueur début janvier sans la signature de Trump, va-t-elle obliger les fournisseurs européens à réduire leurs ventes à la Chine, et quel plan le groupe doit-il préparer d'ici mars 2027 entre conformité, dialogue avec Bercy et Bruxelles et exposition à une riposte chinoise ?",
+  "pistes": [
+   "Texte de l'Export Controls Modernization Act sur congress.gov et règles d'application du Bureau of Industry and Security (BIS)",
+   "Déclarations du ministère chinois du Commerce des 22 et 25 décembre 2026 et règles chinoises de contrôle des exportations sur les terres rares",
+   "Règlement (UE) 2021/821 sur les biens à double usage et position de la Commission sur l'alignement des alliés",
+   "Rapports annuels des groupes concernés (part du chiffre d'affaires en Chine) et doctrine du SISSE sur la sécurité économique"
+  ]
+ }
+}
