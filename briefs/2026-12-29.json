@@ -1,0 +1,296 @@
+{
+"date": "2026-12-29",
+"edito": "Le 28 décembre, Washington a bombardé La Havane : c'est la première frappe américaine directe sur Cuba depuis la baie des Cochons, et elle montre une puissance qui traite son voisinage comme une zone réservée. Regarde aussitôt la réponse européenne : Paris condamne, Bruxelles appelle à la retenue, mais les Vingt-Sept ne trouvent pas de texte commun en huit heures. Au même moment, Poutine reconnaît un missile égaré en Finlande et le détroit d'Ormuz reste une zone de tir. Le fil rouge du jour, c'est la force qui précède le droit, et l'Europe qui commente au lieu de peser.",
+"lectures": [
+{
+"titre": "Cuba : les États-Unis bombardent le port de La Havane, Cuba rompt ses relations diplomatiques avec Washington",
+"source": "CBS News (James LaPorta, Jennifer Jacobs et al., avec l'Associated Press)",
+"url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+"date_evt": "2026-12-28",
+"date_pub": "28 déc.",
+"rattrapage": false,
+"duree": "6 min, en anglais",
+"format": "Article",
+"courant": "guerre",
+"nat": "arme",
+"zone": "Amériques",
+"fiabilite": "B",
+"credibilite": "1",
+"opinion": false,
+"qualif": "Grand média américain qui cite des responsables américains et les déclarations publiques de Trump, de Hegseth et de Díaz-Canel ; Al Jazeera et Euronews rapportent le même fait de façon indépendante et Security Council Report confirme la saisine du Conseil de sécurité, ce qui atteint le seuil de la une. La frappe, ses cibles déclarées et le bilan d'un blessé sont établis ; la menace « offensive » des drones cubains n'est qu'une affirmation de Washington, démentie par La Havane et non étayée selon un analyste cité par Al Jazeera (l'heure locale diffère aussi d'une heure entre les deux médias).",
+"recoupe": [
+{"source": "Al Jazeera (28 déc.)", "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"},
+{"source": "Euronews (28 déc.)", "url": "https://fr.euronews.com/2026/12/28/frappes-americaines-sur-cuba-lue-appelle-trump-a-la-retenue"},
+{"source": "Security Council Report (28 déc.)", "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"}
+],
+"resume": "Dans la nuit du 27 au 28 décembre, des F-35 américains tirés hors de l'espace aérien cubain ont largué 32 bombes guidées sur quatre entrepôts du port de La Havane qui, selon Washington, abritaient des drones aériens et sous-marins de l'armée cubaine ; La Havane parle d'un blessé et a rompu ses relations diplomatiques. Après des mois de blocus pétrolier, les États-Unis franchissent le seuil de la force armée contre Cuba, sans autorisation du Congrès, et ouvrent une crise au Conseil de sécurité.",
+"pourquoi": "Je la mets à la une parce qu'une grande puissance bombarde un État souverain de son voisinage pour forcer un changement de régime, et que cela touche directement la France, membre permanent du Conseil de sécurité qui doit se prononcer ce mardi. C'est aussi l'aboutissement logique de la stratégie d'asphyxie que nous suivions : quand le blocus ne suffit plus, la frappe arrive.",
+"regard": "Regarde le vocabulaire choisi : « limitée », « localisée », « précision ». Washington calibre la frappe pour rester sous le seuil de la guerre et contourner le Congrès, tout en envoyant un message politique (Rubio dit que le changement « doit commencer »). Et remarque que la preuve de la menace n'est jamais montrée : c'est l'affirmation d'un acteur sur ses propres raisons, pas un fait.",
+"france": "La France perd encore un peu de crédibilité si elle ne défend pas au Conseil de sécurité le principe de non-recours à la force qu'elle invoque pour l'Ukraine. Pour les entreprises françaises présentes à Cuba, à commencer par Pernod Ricard, associé de l'État cubain dans Havana Club, le risque n'est plus seulement celui des sanctions extraterritoriales mais celui d'un pays en guerre.",
+"acteurs": [
+{"acteur": "Donald Trump et Marco Rubio", "veut": "Obtenir la chute ou la capitulation du régime cubain par la pression maximale, et montrer que l'hémisphère occidental est une chasse gardée."},
+{"acteur": "Miguel Díaz-Canel", "veut": "Se poser en victime d'une agression illégale, internationaliser la crise à l'ONU et éviter une escalade qu'il ne peut pas gagner."},
+{"acteur": "Congrès américain (Mike Lee, Hakeem Jeffries)", "veut": "Récupérer son pouvoir de déclarer la guerre ; la nouvelle majorité qui siège le 3 janvier pourra tenter de couper les crédits."},
+{"acteur": "Russie et Chine", "veut": "Dénoncer une violation de la Charte pour retourner contre Washington l'argument du droit international qu'on leur oppose."}
+],
+"dossiers": [],
+"quiz": [
+{"type": "qcm", "q": "Selon les responsables américains cités par CBS, qu'abritaient les quatre entrepôts frappés à La Havane ?", "choix": ["Des drones aériens et sous-marins de l'armée cubaine", "Des missiles balistiques fournis par la Russie", "Un radar d'écoute chinois", "Des stocks de carburant de l'armée"], "bonne": 0, "explication": "Washington justifie la frappe par la présence de drones militaires ; c'est sa version, contestée par Cuba.", "extrait": "U.S. forces hit four warehouse units in Havana that housed the Cuban military's underwater and aerial drones", "ou": "5e paragraphe", "trad": "Les forces américaines ont frappé quatre entrepôts à La Havane qui abritaient les drones sous-marins et aériens de l'armée cubaine"},
+{"type": "court", "q": "Quel avion de combat américain a mené la frappe ?", "reponses": ["F-35", "f35", "f 35"], "explication": "Hegseth précise que l'opération a été dirigée par le Commandement Sud et exécutée par des F-35.", "extrait": "The strikes were led by U.S. Southern Command and delivered by U.S. F-35 fighter jets", "ou": "9e paragraphe", "trad": "Les frappes ont été dirigées par le Commandement Sud des États-Unis et exécutées par des chasseurs F-35"},
+{"type": "qcm", "q": "Combien de bombes guidées Trump dit-il avoir fait larguer ?", "choix": ["32", "12", "64", "4"], "bonne": 0, "explication": "Trump l'a dit sur Fox News ; quatre est le nombre d'entrepôts visés, pas de bombes.", "extrait": "U.S. fighter jets dropped 32 guided bombs on targets", "ou": "14e paragraphe", "trad": "Les chasseurs américains ont largué 32 bombes guidées sur des cibles"},
+{"type": "vf", "q": "Selon deux responsables américains, d'autres frappes étaient déjà programmées après celle du 28 décembre.", "vrai": false, "explication": "Ils parlent au contraire d'une opération limitée, sans autre frappe prévue : un message destiné autant au Congrès qu'à La Havane.", "extrait": "The operation was limited and no further strikes were planned, two of the officials said.", "ou": "6e paragraphe", "trad": "L'opération était limitée et aucune autre frappe n'était prévue, ont dit deux des responsables."},
+{"type": "qcm", "q": "Que reproche le sénateur républicain Mike Lee à l'administration ?", "choix": ["De ne pas avoir demandé d'autorisation de recours à la force ni de déclaration de guerre au Congrès", "D'avoir frappé trop tard", "D'avoir prévenu les autorités cubaines", "D'avoir utilisé des troupes au sol"], "bonne": 0, "explication": "La Constitution donne au Congrès le pouvoir de déclarer la guerre ; l'AUMF est l'autorisation qui en tient lieu.", "extrait": "why no AUMF or declaration of war was sought from Congress.", "ou": "12e paragraphe", "trad": "pourquoi aucune autorisation de recours à la force (AUMF) ni déclaration de guerre n'a été demandée au Congrès."},
+{"type": "qcm", "q": "Pourquoi Hegseth insiste-t-il sur des armes « à portée de nos côtes » ?", "choix": ["Pour présenter la frappe comme de la légitime défense et non comme une guerre de changement de régime", "Pour annoncer une invasion terrestre", "Pour demander l'aide de l'OTAN", "Pour justifier des sanctions contre la Russie"], "bonne": 0, "explication": "Le registre de la défense du territoire permet d'agir sans le Congrès et de répondre aux accusations d'agression ; Cuba affirme n'avoir aucune arme offensive.", "extrait": "The U.S. will not tolerate such weapons in reach of our shores and homeland.", "ou": "10e paragraphe", "trad": "Les États-Unis ne toléreront pas de telles armes à portée de nos côtes et de notre territoire."}
+],
+"notions": [
+{"terme": "Seuil d'emploi de la force", "alias": ["seuil", "sous le seuil de la guerre"], "def": "Limite au-delà de laquelle une action de coercition devient un acte de guerre, juridiquement et politiquement. Un acteur qui « calibre » une frappe cherche à rester juste en dessous pour éviter les contraintes qu'entraîne la guerre.", "exemple": "Une frappe « limitée », sans troupes au sol et annoncée sans suite, permet à Washington de soutenir qu'il n'a pas besoin d'une autorisation du Congrès.", "theme": "arme"},
+{"terme": "Coercition graduée", "alias": ["escalade graduee"], "def": "Stratégie qui monte la pression par paliers (sanctions, blocus, démonstration navale, frappe) pour obtenir une capitulation sans guerre ouverte. Chaque palier doit être crédible pour que le suivant fasse peur.", "exemple": "Contre Cuba : sanctions, interception du carburant, navire-base au large, puis frappe sur La Havane.", "theme": "hyb"}
+],
+"lexique": [
+{"terme": "AUMF", "alias": ["authorization for use of military force"], "def": "Authorization for Use of Military Force : vote du Congrès américain autorisant le président à employer la force armée, à défaut d'une déclaration de guerre.", "theme": "jur"},
+{"terme": "Commandement Sud", "alias": ["southcom", "us southern command"], "def": "Commandement militaire américain chargé de l'Amérique latine et des Caraïbes, sauf le Mexique.", "theme": "arme"},
+{"terme": "F-35", "alias": ["f35"], "def": "Avion de combat furtif américain de Lockheed Martin, conçu pour pénétrer des défenses aériennes.", "theme": "arme"},
+{"terme": "Pete Hegseth", "alias": ["hegseth"], "def": "Secrétaire à la Défense (appelé aussi « à la Guerre ») de l'administration Trump.", "theme": "arme"},
+{"terme": "Miguel Díaz-Canel", "alias": ["diaz-canel", "diaz canel"], "def": "Président de Cuba depuis 2019 et premier secrétaire du Parti communiste cubain.", "theme": "info"},
+{"terme": "Baie des Cochons", "alias": ["bay of pigs"], "def": "Débarquement d'exilés cubains soutenu par la CIA en avril 1961, échec qui a renforcé Castro ; référence de la dernière attaque américaine directe contre Cuba.", "theme": "arme"},
+{"terme": "Truth Social", "alias": [], "def": "Réseau social de Donald Trump, sur lequel il annonce souvent ses décisions avant tout communiqué officiel.", "theme": "info"},
+{"terme": "Conseil de sécurité", "alias": ["csnu", "conseil de securite de l'onu"], "def": "Organe de l'ONU chargé de la paix et de la sécurité internationales ; cinq membres permanents, dont la France, y disposent d'un droit de veto.", "theme": "jur"}
+]
+},
+{
+"titre": "Frappes sur Cuba : von der Leyen et Costa appellent à la retenue, mais les Vingt-Sept ne trouvent pas de position commune",
+"source": "Euronews (Shona Murray)",
+"url": "https://fr.euronews.com/2026/12/28/frappes-americaines-sur-cuba-lue-appelle-trump-a-la-retenue",
+"date_evt": "2026-12-28",
+"date_pub": "28 déc.",
+"rattrapage": false,
+"duree": "5 min, en français",
+"format": "Article",
+"courant": "diplo",
+"nat": "jur",
+"zone": "Europe et France",
+"fiabilite": "B",
+"credibilite": "1",
+"opinion": false,
+"qualif": "Média européen de référence, correspondante à Bruxelles, qui cite les déclarations publiques de von der Leyen et Costa et des sources proches de Kallas ; Al Jazeera rapporte de façon indépendante les mêmes déclarations et celle de Macron. Les citations sont des faits établis ; l'absence de position commune repose sur des sources anonymes et ne vaut que pour les huit premières heures.",
+"recoupe": [
+{"source": "Al Jazeera, réactions internationales (28 déc.)", "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"},
+{"source": "Security Council Report (28 déc.)", "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"}
+],
+"resume": "Le 28 décembre, la présidente de la Commission et le président du Conseil européen ont appelé à la désescalade après la frappe américaine sur La Havane, António Costa rappelant que chaque violation du droit international rend le monde plus dangereux ; mais plus de huit heures après l'attaque, les États membres ne s'accordaient toujours pas sur un texte commun, que préparait Kaja Kallas. L'Europe, qui fonde sa position sur l'Ukraine sur le respect de la Charte, se retrouve divisée quand c'est son allié américain qui frappe.",
+"pourquoi": "Je la place juste après la frappe parce que c'est la question qui compte pour nous : que vaut la parole européenne sur le droit international quand Washington l'enfreint ? Macron a parlé d'une violation du droit international ; les institutions de l'Union, elles, ont choisi le mot « retenue ».",
+"regard": "Compare les mots : Paris dit « violation », Bruxelles dit « retenue », Londres dit seulement « préoccupation ». Ce dégradé est un indicateur précieux des dépendances de chacun envers Washington. Méfie-toi aussi des « sources proches » : elles disent ce qui se prépare, pas ce qui sera décidé.",
+"france": "La France se retrouve en pointe, seule grande capitale européenne à qualifier juridiquement la frappe, ce qui la place en première ligne au Conseil de sécurité ce mardi. Elle peut y gagner en crédibilité auprès du Sud global, mais au prix d'une friction de plus avec Washington au moment où elle a besoin des Américains sur l'Ukraine.",
+"acteurs": [
+{"acteur": "Ursula von der Leyen", "veut": "Ménager Washington, dont dépend l'Ukraine et le commerce, tout en ne paraissant pas cautionner l'usage de la force."},
+{"acteur": "António Costa", "veut": "Tenir une ligne de principe sur le droit international, cohérente avec la position européenne face à la Russie."},
+{"acteur": "Kaja Kallas", "veut": "Obtenir un texte à vingt-sept, ce qui suppose de rallier les capitales les plus atlantistes."},
+{"acteur": "Emmanuel Macron", "veut": "Affirmer une autonomie française et une cohérence juridique, en parlant avant et plus fort que Bruxelles."}
+],
+"dossiers": [],
+"quiz": [
+{"type": "qcm", "q": "Qu'est-ce que l'Union européenne n'avait pas réussi à faire au moment de la publication ?", "choix": ["Dégager une position commune sur les frappes américaines", "Convoquer un Conseil européen extraordinaire", "Rappeler ses ambassadeurs à Washington", "Adopter des sanctions contre les États-Unis"], "bonne": 0, "explication": "C'est le cœur de l'article : les institutions parlent, les États membres ne s'accordent pas.", "extrait": "L'Union européenne n'a toutefois pas encore réussi à dégager une position commune sur les frappes américaines.", "ou": "9e paragraphe", "trad": ""},
+{"type": "court", "q": "Plus de combien d'heures après l'attaque les États membres n'étaient-ils toujours pas d'accord sur la formulation ?", "reponses": ["huit", "8", "huit heures", "8 heures"], "explication": "Huit heures sans texte commun : un délai long en communication de crise.", "extrait": "Mais plus de huit heures après l'attaque, les États membres ne s'étaient toujours pas accordés sur sa formulation.", "ou": "10e paragraphe", "trad": ""},
+{"type": "qcm", "q": "Qui a déclaré que chaque violation du droit international rend le monde plus dangereux ?", "choix": ["António Costa, président du Conseil européen", "Ursula von der Leyen", "Kaja Kallas", "Emmanuel Macron"], "bonne": 0, "explication": "Le président du Conseil européen a tenu la ligne la plus juridique des institutions européennes.", "extrait": "chaque fois que le droit international est violé, le monde devient un endroit plus dangereux.", "ou": "6e paragraphe", "trad": ""},
+{"type": "qcm", "q": "Selon Washington, qu'ont détruit les frappes à La Havane ?", "choix": ["Une installation militaire et un chantier naval", "Le palais présidentiel", "Une centrale électrique", "Une base aérienne russe"], "bonne": 0, "explication": "Euronews rapporte la version américaine en l'attribuant clairement à Washington.", "extrait": "détruisant, selon Washington, une installation militaire et un chantier naval dans la capitale, La Havane.", "ou": "11e paragraphe", "trad": ""},
+{"type": "vf", "q": "La commissaire européenne Hadja Lahbib s'est inquiétée des conséquences des frappes pour les civils cubains.", "vrai": true, "explication": "La commissaire chargée des crises porte le registre humanitaire, qui permet de parler sans qualifier juridiquement la frappe.", "extrait": "Hadja Lahbib, s'est inquiétée des conséquences des frappes pour les civils cubains", "ou": "17e paragraphe", "trad": ""},
+{"type": "qcm", "q": "Pourquoi la réponse de l'Union est-elle si lente ?", "choix": ["Parce qu'une position de politique étrangère suppose l'accord des Vingt-Sept, aux dépendances très inégales envers Washington", "Parce que la Commission était en vacances", "Parce que Cuba n'a pas saisi l'ONU", "Parce que le Parlement européen doit voter d'abord"], "bonne": 0, "explication": "La politique étrangère commune se décide à l'unanimité des États membres : il suffit d'une capitale réticente pour bloquer le texte.", "extrait": "Le Conseil européen réunit les dirigeants des 27 États membres de l'Union européenne.", "ou": "8e paragraphe", "trad": ""}
+],
+"notions": [
+{"terme": "Gradation du langage diplomatique", "alias": ["dégradé diplomatique", "echelle des mots"], "def": "Les mots d'une réaction officielle (préoccupation, retenue, regret, condamnation, violation) forment une échelle codée. Lire où chaque acteur se place révèle ses dépendances et ses priorités.", "exemple": "Le 28 décembre : Londres « préoccupé », Bruxelles « retenue », Paris « violation du droit international ».", "theme": "methode"}
+],
+"lexique": [
+{"terme": "Ursula von der Leyen", "alias": ["von der leyen", "vdl"], "def": "Présidente de la Commission européenne depuis 2019.", "theme": "jur"},
+{"terme": "António Costa", "alias": ["costa", "antonio costa"], "def": "Ancien Premier ministre portugais, président du Conseil européen depuis décembre 2024.", "theme": "jur"},
+{"terme": "Kaja Kallas", "alias": ["kallas"], "def": "Ancienne Première ministre estonienne, haute représentante de l'Union pour les affaires étrangères et la politique de sécurité.", "theme": "jur"},
+{"terme": "Conseil européen", "alias": [], "def": "Réunion des chefs d'État ou de gouvernement des 27 États membres, qui fixe les orientations politiques de l'Union.", "theme": "jur"},
+{"terme": "PESC", "alias": ["politique etrangere et de securite commune"], "def": "Politique étrangère et de sécurité commune de l'Union, décidée en principe à l'unanimité des États membres.", "theme": "jur"},
+{"terme": "Hadja Lahbib", "alias": ["lahbib"], "def": "Commissaire européenne chargée de la préparation, de la gestion des crises et de l'aide humanitaire.", "theme": "jur"},
+{"terme": "Marco Rubio", "alias": ["rubio"], "def": "Secrétaire d'État américain, d'origine cubaine, partisan de longue date d'une ligne dure contre le régime de La Havane.", "theme": "info"},
+{"terme": "Bruno Rodríguez", "alias": ["bruno rodriguez"], "def": "Ministre cubain des Affaires étrangères.", "theme": "info"}
+]
+},
+{
+"titre": "Finlande : Poutine reconnaît que le missile abattu était russe et parle d'une « défaillance technique », Helsinki prépare des mesures",
+"source": "ABC News, d'après l'Associated Press",
+"url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+"date_evt": "2026-12-28",
+"date_pub": "28 déc.",
+"rattrapage": false,
+"duree": "4 min, en anglais",
+"format": "Article",
+"courant": "secu",
+"nat": "hyb",
+"zone": "Russie et Europe du Nord",
+"fiabilite": "B",
+"credibilite": "1",
+"opinion": false,
+"qualif": "Dépêche AP fondée sur les propos de Poutine à la presse et sur le communiqué de la présidence finlandaise (sources primaires des deux parties) ; le Kyiv Independent rapporte l'appel de façon indépendante. L'aveu de Poutine est un fait établi ; la thèse de l'accident est la déclaration intéressée d'un acteur, que rien ne permet encore de vérifier.",
+"recoupe": [
+{"source": "Kyiv Independent (28 déc.)", "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"},
+{"source": "Kyiv Post, fil du 28 déc.", "url": "https://www.kyivpost.com/thread/94070"}
+],
+"resume": "Le 28 décembre, au téléphone avec Alexander Stubb, Vladimir Poutine a admis que le missile de croisière Kh-101 abattu par la chasse finlandaise le 23 décembre était russe, a invoqué une défaillance technique et promis une enquête ; il a aussi reconnu un survol de trois minutes par un An-124, tout en niant la violation polonaise. Moscou désamorce un incident qui pouvait mettre en jeu l'article 4 de l'OTAN, mais Helsinki maintient la responsabilité russe et annonce des mesures.",
+"pourquoi": "Nous avions traité l'interception le 26 ; le fait nouveau, c'est l'aveu du Kremlin, rare chez Poutine. Je la classe haut parce qu'elle dit comment Moscou gère le risque d'escalade avec l'OTAN : reconnaître l'accident pour empêcher qu'on parle d'attaque.",
+"regard": "Remarque qui a pris l'initiative de l'appel : Poutine. Celui qui appelle le premier veut fixer le récit avant que l'autre ne le fasse. Et note le tri : il admet le missile et l'avion, que Helsinki pouvait prouver, et nie le drone polonais, moins documenté.",
+"france": "Impact indirect mais réel : la France est engagée dans la défense du flanc nord-est de l'OTAN, et chaque incident de ce type pèse sur le débat européen sur la défense aérienne, où MBDA et Thales ont des produits à placer. Il rappelle aussi que la doctrine d'un « accident » russe sert à tester la cohésion alliée sans en payer le prix.",
+"acteurs": [
+{"acteur": "Vladimir Poutine", "veut": "Éviter qu'un incident technique soit qualifié d'agression contre un membre de l'OTAN, tout en continuant ses frappes sur l'Ukraine."},
+{"acteur": "Alexander Stubb", "veut": "Obtenir la reconnaissance de la responsabilité russe et garder la main sur les « mesures » à venir, sans escalade militaire."},
+{"acteur": "OTAN", "veut": "Montrer que son espace aérien est défendu, sans transformer un incident en crise ouverte avec Moscou."}
+],
+"dossiers": [],
+"quiz": [
+{"type": "qcm", "q": "Qu'a promis Poutine après sa conversation avec Stubb ?", "choix": ["Que Moscou enquêterait sur l'incident", "Que la Russie indemniserait la Finlande", "Qu'il retirerait ses bombardiers de la région", "Qu'il rencontrerait Stubb en personne"], "bonne": 0, "explication": "Promettre une enquête permet de reconnaître sans s'engager à rien de vérifiable.", "extrait": "Putin promised that Moscow will investigate the incident", "ou": "2e paragraphe", "trad": "Poutine a promis que Moscou enquêterait sur l'incident"},
+{"type": "vf", "q": "C'est Alexander Stubb qui a pris l'initiative de l'appel téléphonique.", "vrai": false, "explication": "Selon la présidence finlandaise, c'est Poutine : il voulait fixer le récit de l'accident le premier.", "extrait": "it was Putin who took the initiative in organizing the phone call", "ou": "6e paragraphe", "trad": "c'est Poutine qui a pris l'initiative d'organiser l'appel téléphonique"},
+{"type": "qcm", "q": "Quelle charge militaire peut emporter le missile Kh-101 ?", "choix": ["450 kg", "45 kg", "1 tonne nucléaire", "4,5 tonnes"], "bonne": 0, "explication": "Une ogive de 450 kg : de quoi faire de gros dégâts si le missile était tombé sur une zone habitée.", "extrait": "It can carry a 450-kilogram (1,000-pound) warhead", "ou": "4e paragraphe", "trad": "Il peut emporter une ogive de 450 kilogrammes (1 000 livres)"},
+{"type": "qcm", "q": "Où les forces russes ont-elles tenté, sans succès, d'abattre leur propre missile ?", "choix": ["Au-dessus du lac Ladoga", "Au-dessus du golfe de Botnie", "Au-dessus de Saint-Pétersbourg", "Au-dessus de la mer Baltique près de Kaliningrad"], "bonne": 0, "explication": "Selon Stubb, cité par l'agence finlandaise STT : la Russie savait donc que le missile s'égarait.", "extrait": "Russian forces themselves attempted to shoot down the missile over Lake Ladoga but failed.", "ou": "7e paragraphe", "trad": "Les forces russes ont elles-mêmes tenté d'abattre le missile au-dessus du lac Ladoga, mais ont échoué."},
+{"type": "qcm", "q": "Qu'a eu d'inédit l'interception par la chasse finlandaise ?", "choix": ["C'était sans doute la première fois depuis la Seconde Guerre mondiale que la Finlande tirait sur une cible hostile à l'intérieur de ses frontières", "C'était le premier tir d'un missile français par la Finlande", "C'était la première interception par l'OTAN depuis 1949", "C'était le premier missile russe à tomber en Europe"], "bonne": 0, "explication": "Le commandant de l'armée de l'air finlandaise l'a souligné : un seuil symbolique pour un pays membre de l'OTAN depuis 2023.", "extrait": "It was believed to be the first time that Finland had opened fire on a hostile target within its borders", "ou": "8e paragraphe", "trad": "On pense que c'était la première fois que la Finlande ouvrait le feu sur une cible hostile à l'intérieur de ses frontières"},
+{"type": "qcm", "q": "Pourquoi la suite de l'affaire reste-t-elle ouverte malgré l'aveu de Poutine ?", "choix": ["Parce que Stubb a annoncé que la Finlande déciderait bientôt de mesures supplémentaires", "Parce que la Russie nie toujours que le missile soit russe", "Parce que l'OTAN a invoqué l'article 5", "Parce que la Finlande a rappelé son ambassadeur"], "bonne": 0, "explication": "L'aveu ne clôt pas l'incident : Helsinki garde la main et peut demander des consultations alliées ou des mesures de rétorsion.", "extrait": "Finland will shortly decide on further measures", "ou": "6e paragraphe", "trad": "la Finlande décidera prochainement de mesures supplémentaires"}
+],
+"notions": [
+{"terme": "Aveu de désamorçage", "alias": ["aveu tactique"], "def": "Reconnaissance d'un fait déjà prouvable par l'adversaire, présentée comme accidentelle, pour fermer la voie à une qualification plus grave (attaque, agression). On concède le fait pour garder la maîtrise de l'interprétation.", "exemple": "Poutine admet le Kh-101 et le survol de l'An-124, que la Finlande pouvait prouver, et nie le drone polonais.", "theme": "info"}
+],
+"lexique": [
+{"terme": "Kh-101", "alias": ["kh101", "x-101"], "def": "Missile de croisière russe tiré depuis des bombardiers stratégiques, très utilisé contre l'Ukraine.", "theme": "arme"},
+{"terme": "Alexander Stubb", "alias": ["stubb"], "def": "Président de la Finlande depuis 2024, ancien Premier ministre.", "theme": "jur"},
+{"terme": "An-124", "alias": ["an124", "antonov"], "def": "Avion-cargo militaire lourd russe (Antonov).", "theme": "arme"},
+{"terme": "Lac Ladoga", "alias": ["ladoga"], "def": "Plus grand lac d'Europe, en Russie, près de la frontière finlandaise et au nord-est de Saint-Pétersbourg.", "theme": "arme"},
+{"terme": "Article 4 de l'OTAN", "alias": ["article 4"], "def": "Clause qui permet à un allié de demander des consultations quand il juge menacée son intégrité territoriale ou sa sécurité.", "theme": "jur"},
+{"terme": "STT", "alias": [], "def": "Agence de presse nationale finlandaise.", "theme": "info"},
+{"terme": "Associated Press", "alias": ["ap"], "def": "Agence de presse américaine coopérative, l'une des trois grandes agences mondiales.", "theme": "info"}
+]
+},
+{
+"titre": "Ormuz : Washington détruit un nouveau drone iranien poseur de mines, deux pétroliers touchés et Téhéran exclut toute négociation sous blocus",
+"source": "gCaptain (Mike Schuler)",
+"url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+"date_evt": "2026-12-28",
+"date_pub": "28 déc.",
+"rattrapage": false,
+"duree": "4 min, en anglais",
+"format": "Article",
+"courant": "guerre",
+"nat": "hyb",
+"zone": "Moyen-Orient",
+"fiabilite": "B",
+"credibilite": "1",
+"opinion": false,
+"qualif": "Média maritime spécialisé qui s'appuie sur les communiqués du CENTCOM, de l'UKMTO et du JMIC (sources primaires) ; Reuters (via le Jerusalem Post) et Anadolu confirment indépendamment les pétroliers touchés et le refus iranien de négocier. La destruction du drone et les tirs sont établis ; les « mines » revendiquées par les Gardiens de la révolution ne sont confirmées par personne, et les sources divergent sur le nombre de navires touchés le 28 (deux ou trois).",
+"recoupe": [
+{"source": "Reuters, via le Jerusalem Post (28 déc.)", "url": "https://jpost.com/middle-east/iran-news/article-919633"},
+{"source": "Anadolu, via The Express Tribune (29 déc.)", "url": "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz"}
+],
+"resume": "Le 28 décembre, un avion américain a détruit un drone de surface lancé par les Gardiens de la révolution et soupçonné de poser des mines, tandis que l'UKMTO signalait des pétroliers frappés par des projectiles au large d'Oman et que Téhéran faisait de la levée du blocus naval une condition préalable à toute discussion. Quatre jours après que le Trésor américain a tourné en dérision la menace iranienne, le détroit reste une zone de tir où 16 navires ont été touchés depuis début décembre.",
+"pourquoi": "Je ne la mets pas pour alimenter le dossier Iran, mais parce que c'est le premier passage pétrolier du monde et que la journée y apporte deux faits nouveaux : une escalade vérifiée et une condition iranienne qui ferme la porte aux négociations. Le Brent autour de 90 dollars en dépend.",
+"regard": "Mets côte à côte le tweet de Bessent (« la flotte iranienne, ce sont des bateaux de pêche ») et les avis de l'UKMTO : le discours politique minimise, les données maritimes alarment. Un analyste croit d'abord les assureurs et les centres de veille maritime, pas les ministres, qui parlent aux marchés.",
+"france": "La France commande depuis Abou Dhabi la mission européenne de surveillance maritime EMASoH-Agénor, directement concernée par ces attaques. TotalEnergies, présente au Qatar et aux Émirats, et CMA CGM paient le risque en primes d'assurance et en détours, et l'électricité ou le carburant français suivent le prix du baril.",
+"acteurs": [
+{"acteur": "Gardiens de la révolution (marine)", "veut": "Rendre le détroit coûteux pour quiconque respecte le blocus américain, en revendiquant des « mines » invérifiables qui effraient les assureurs."},
+{"acteur": "Scott Bessent (Trésor américain)", "veut": "Rassurer les marchés pétroliers en minimisant la menace."},
+{"acteur": "CENTCOM", "veut": "Montrer que le passage reste sous contrôle militaire américain."},
+{"acteur": "Ministère iranien des Affaires étrangères", "veut": "Échanger la levée du blocus contre l'ouverture de discussions, sans rien céder sur les sanctions."}
+],
+"dossiers": ["iran", "energie"],
+"atlas": {"dimension": 5, "texte": "À la fin de décembre 2026, le détroit d'Ormuz demeure le principal terrain d'affrontement entre l'Iran et les États-Unis. Le blocus naval américain n'a pas fait cesser les attaques contre la navigation : une seizaine de navires ont été touchés depuis le début du mois, et les forces américaines détruisent régulièrement des drones de surface soupçonnés de poser des mines. Téhéran mise sur l'incertitude, en revendiquant des explosions de mines qu'aucune source indépendante ne confirme, pour renchérir l'assurance et dissuader les armateurs. Sur le plan diplomatique, il fait de la levée du blocus une condition préalable à toute négociation et refuse de discuter des sanctions, ce qui fige le rapport de force : chacun parie que l'autre cédera le premier, l'un par l'asphyxie économique, l'autre par le coût imposé au marché pétrolier. (gCaptain, 28 décembre 2026 ; Reuters via le Jerusalem Post, 28 décembre 2026 ; Anadolu, 29 décembre 2026)", "sources": "gCaptain, 28 déc. 2026 ; Reuters (Jerusalem Post), 28 déc. 2026 ; Anadolu (The Express Tribune), 29 déc. 2026"},
+"quiz": [
+{"type": "qcm", "q": "D'où le drone de surface détruit par les Américains a-t-il été lancé, selon le CENTCOM ?", "choix": ["De la région côtière centrale de l'Iran", "Du port de Bandar Abbas", "De l'île de Kharg", "D'un navire iranien en haute mer"], "bonne": 0, "explication": "Le CENTCOM attribue explicitement le lancement aux Gardiens de la révolution.", "extrait": "after the Islamic Revolutionary Guard Corps (IRGC) launched it from Iran’s central coastal region.", "ou": "2e paragraphe", "trad": "après que les Gardiens de la révolution islamique (CGRI) l'ont lancé depuis la région côtière centrale de l'Iran."},
+{"type": "qcm", "q": "Combien de navires ont été touchés dans le détroit depuis le début de décembre, selon le JMIC ?", "choix": ["16", "6", "36", "160"], "bonne": 0, "explication": "Le chiffre vient du centre d'information maritime conjoint, une source de veille et non un ministère.", "extrait": "which said 16 vessels had been struck in the Strait of Hormuz since the beginning of December", "ou": "14e paragraphe", "trad": "qui indiquait que 16 navires avaient été touchés dans le détroit d'Ormuz depuis le début de décembre"},
+{"type": "vf", "q": "Les explosions de mines revendiquées par l'Iran ont été confirmées par des sources indépendantes.", "vrai": false, "explication": "Aucune ne l'a été : c'est précisément l'arme informationnelle iranienne, faire peur sans avoir à prouver.", "extrait": "none of its claimed mine strikes has been independently confirmed.", "ou": "8e paragraphe", "trad": "aucune des frappes de mines qu'il revendique n'a été confirmée de façon indépendante."},
+{"type": "qcm", "q": "Comment Scott Bessent a-t-il décrit la flotte iranienne ?", "choix": ["Comme des bateaux de pêche locaux", "Comme une menace sérieuse pour le commerce mondial", "Comme une flotte reconstruite avec l'aide chinoise", "Comme une force sous-marine redoutable"], "bonne": 0, "explication": "Un ministre des Finances parle d'abord aux marchés : minimiser la menace calme les prix.", "extrait": "The Iranian armada consists of local fishing boats.", "ou": "6e paragraphe", "trad": "L'armada iranienne se compose de bateaux de pêche locaux."},
+{"type": "court", "q": "À quel niveau le JMIC maintient-il son évaluation de la menace dans le détroit ?", "reponses": ["severe", "sévère", "severe niveau"], "explication": "Le niveau le plus élevé : il pèse directement sur les primes d'assurance des armateurs.", "extrait": "maintained its maritime threat assessment for the waterway at SEVERE.", "ou": "14e paragraphe", "trad": "a maintenu son évaluation de la menace maritime pour la voie d'eau au niveau SÉVÈRE."},
+{"type": "qcm", "q": "Qu'est-ce qui contredit le plus nettement le discours rassurant de Bessent le jour même ?", "choix": ["Les trois nouveaux avis de l'UKMTO signalant des pétroliers frappés par des projectiles", "Une hausse du Brent au-delà de 120 dollars", "La fermeture officielle du détroit par l'Iran", "Un communiqué de l'OPEP"], "bonne": 0, "explication": "Les données de veille maritime démentent le discours politique : c'est la source à croire en premier.", "extrait": "issued three new warnings involving tankers struck by unidentified projectiles", "ou": "13e paragraphe", "trad": "a émis trois nouveaux avertissements concernant des pétroliers frappés par des projectiles non identifiés"}
+],
+"notions": [
+{"terme": "Guerre de l'incertitude maritime", "alias": ["menace invérifiable"], "def": "Stratégie qui consiste à rendre un passage dangereux non par la destruction mais par le doute (mines revendiquées, tirs non attribués), pour faire monter l'assurance et dissuader les armateurs. Le coût économique compte plus que les dégâts réels.", "exemple": "Les Gardiens de la révolution revendiquent des mines qu'aucune source ne confirme, et le JMIC maintient la menace au niveau sévère.", "theme": "hyb"},
+{"terme": "Hiérarchie des sources en zone de crise", "alias": ["sources maritimes"], "def": "Dans une crise, les centres de veille techniques (UKMTO, JMIC, assureurs) sont plus fiables que les ministres, qui parlent pour un public (marchés, opinion). Il faut savoir à qui chaque source s'adresse.", "exemple": "Bessent minimise la menace le 24 décembre ; l'UKMTO publie trois alertes le 28.", "theme": "methode"}
+],
+"lexique": [
+{"terme": "CENTCOM", "alias": ["us central command", "commandement central"], "def": "Commandement militaire américain chargé du Moyen-Orient, de l'Asie centrale et du golfe Persique.", "theme": "arme"},
+{"terme": "CGRI", "alias": ["irgc", "gardiens de la revolution", "pasdaran"], "def": "Corps des Gardiens de la révolution islamique : force armée idéologique de l'Iran, distincte de l'armée régulière, qui dispose de sa propre marine.", "theme": "arme"},
+{"terme": "UKMTO", "alias": ["united kingdom maritime trade operations"], "def": "Centre de la Royal Navy qui recueille et diffuse les alertes de sûreté pour la navigation marchande dans la région.", "theme": "info"},
+{"terme": "JMIC", "alias": ["joint maritime information center"], "def": "Centre conjoint d'information maritime, lié aux forces navales combinées, qui évalue le niveau de menace dans le Golfe et la mer Rouge.", "theme": "info"},
+{"terme": "Drone de surface", "alias": ["usv", "unmanned surface vessel"], "def": "Embarcation sans équipage, téléguidée ou autonome, utilisée pour la surveillance, l'attaque ou la pose de mines.", "theme": "arme"},
+{"terme": "Scott Bessent", "alias": ["bessent"], "def": "Secrétaire au Trésor des États-Unis, responsable des sanctions financières.", "theme": "eco"},
+{"terme": "Khasab", "alias": [], "def": "Port de la péninsule omanaise de Musandam, sur la rive sud du détroit d'Ormuz.", "theme": "arme"},
+{"terme": "EMASoH-Agénor", "alias": ["emasoh", "agenor"], "def": "Mission européenne de surveillance maritime dans le détroit d'Ormuz, lancée à l'initiative de la France et commandée depuis Abou Dhabi.", "theme": "arme"}
+]
+}
+],
+"complements": [
+{
+"titre": "Of Paradise and Power: America and Europe in the New World Order (La puissance et la faiblesse)",
+"auteur": "Robert Kagan",
+"annee": "2003",
+"type": "Livre",
+"url": "https://policyoptions.irpp.org/2003/12/of-paradise-and-power-america-and-europe-in-the-new-world-order-book-review/",
+"courant": "diplo",
+"nat": "jur",
+"fiabilite": "B",
+"credibilite": "1",
+"qualif": "Essai néoconservateur très discuté, présenté ici d'après le compte rendu de la revue Policy Options (IRPP, décembre 2003). La description du fossé transatlantique fait largement consensus ; son explication par la seule puissance militaire est une interprétation contestée.",
+"recoupe": [{"source": "Policy Options (IRPP), compte rendu, 2003", "url": "https://policyoptions.irpp.org/2003/12/of-paradise-and-power-america-and-europe-in-the-new-world-order-book-review/"}],
+"resume": "Écrit pendant la crise irakienne, l'essai soutient que, sur les grandes questions stratégiques, les Américains « viennent de Mars » et les Européens « de Vénus ». L'Europe, sortie de l'histoire violente grâce à la construction européenne et sous protection américaine, vit dans un « paradis » kantien du droit et de la négociation, tandis que les États-Unis agissent dans un monde hobbesien où la force reste décisive. La préférence européenne pour le droit serait moins une vertu qu'un effet de sa faiblesse militaire.",
+"pourquoi": "Le 28 décembre en est l'illustration : Washington frappe Cuba, l'Europe appelle à la « retenue » sans même s'accorder sur un texte. Dans un écrit EGE, mobilise Kagan pour poser la question de la puissance européenne, puis discute-le : le droit n'est pas seulement l'arme des faibles, c'est aussi ce qui fonde la position européenne contre la Russie.",
+"quiz": [
+{"type": "qcm", "q": "Selon la formule célèbre de Kagan, d'où « viennent » les Européens ?", "choix": ["De Vénus", "De Mars", "De Jupiter", "De Saturne"], "bonne": 0, "explication": "Mars pour les Américains, dieu de la guerre ; Vénus pour les Européens, déesse de l'amour et de la paix.", "extrait": "on major strategic and international questions today, Americans are from Mars and Europeans are from Venus.", "ou": "1er paragraphe", "trad": "sur les grandes questions stratégiques et internationales aujourd'hui, les Américains viennent de Mars et les Européens de Vénus.", "source_reponse": "Policy Options (IRPP), décembre 2003"},
+{"type": "court", "q": "À quel philosophe Kagan associe-t-il le monde violent et anarchique où vivent les États-Unis ?", "reponses": ["hobbes", "thomas hobbes"], "explication": "Hobbes décrit l'état de nature comme une guerre de tous contre tous ; Kant, à l'inverse, rêvait d'une paix perpétuelle par le droit.", "extrait": "remains inside a violent, anarchic Hobbesian world.", "ou": "1er paragraphe", "trad": "reste à l'intérieur d'un monde hobbesien violent et anarchique.", "source_reponse": "Policy Options (IRPP), décembre 2003"},
+{"type": "qcm", "q": "Comment les Européens préfèrent-ils résoudre les conflits, selon Kagan ?", "choix": ["Par les lois, les traités et une diplomatie prolongée", "Par la dissuasion nucléaire", "Par les sanctions économiques seules", "Par des coalitions militaires ad hoc"], "bonne": 0, "explication": "C'est la culture stratégique que Kagan attribue à l'Europe, et qu'il relie à sa faiblesse militaire.", "extrait": "ideologically, they prefer to resolve conflicts through laws, treaties, and extended exercises in diplomacy.", "ou": "4e paragraphe", "trad": "idéologiquement, ils préfèrent résoudre les conflits par des lois, des traités et de longs exercices de diplomatie.", "source_reponse": "Policy Options (IRPP), décembre 2003"},
+{"type": "vf", "q": "Le compte rendu juge que Kagan précise clairement quand l'emploi de la force militaire est justifié.", "vrai": false, "explication": "C'est la principale critique : l'essai décrit bien mais ne donne aucun critère normatif.", "extrait": "Kagan offers no practical insight into when the use of military power is warranted.", "ou": "7e paragraphe", "trad": "Kagan n'offre aucun éclairage pratique sur le moment où l'emploi de la force militaire est justifié.", "source_reponse": "Policy Options (IRPP), décembre 2003"},
+{"type": "qcm", "q": "Qu'est-ce qui, selon la lecture de Kagan, a éloigné l'Europe du monde violent de Hobbes ?", "choix": ["La création de l'Union européenne", "La fin de la colonisation", "La dissuasion française", "La chute du mur de Berlin seule"], "bonne": 0, "explication": "L'intégration européenne a pacifié le continent, mais sous la protection militaire américaine.", "extrait": "The establishment of the EU has helped move Europe away from the bloody, violent world of Hobbes", "ou": "5e paragraphe", "trad": "La création de l'UE a aidé l'Europe à s'éloigner du monde sanglant et violent de Hobbes", "source_reponse": "Policy Options (IRPP), décembre 2003"},
+{"type": "qcm", "q": "Comment utiliser Kagan sur la réaction européenne aux frappes sur Cuba ?", "choix": ["Pour expliquer la retenue européenne par sa dépendance stratégique envers Washington, puis montrer les limites de cette explication", "Pour prouver que l'Europe soutient toujours les États-Unis", "Pour démontrer que le droit international n'existe pas", "Pour justifier une alliance avec la Russie"], "bonne": 0, "explication": "Kagan éclaire le fossé ; le compte rendu rappelle qu'il ne faut pas réduire les alternatives diplomatiques à de la naïveté.", "extrait": "The chief shortcoming with this analysis is that it refuses to take seriously the possibility", "ou": "8e paragraphe", "trad": "Le principal défaut de cette analyse est qu'elle refuse de prendre au sérieux la possibilité", "source_reponse": "Policy Options (IRPP), décembre 2003"}
+],
+"notions": [
+{"terme": "Fossé de puissance transatlantique", "alias": ["power gap", "mars et venus"], "def": "Thèse selon laquelle les divergences stratégiques entre l'Europe et les États-Unis tiennent d'abord à l'écart de leurs moyens militaires : le faible préfère le droit, le fort la liberté d'action.", "exemple": "En 2003 sur l'Irak, en 2026 sur Cuba : Washington agit, l'Europe en appelle à la Charte.", "theme": "pensee"}
+],
+"lexique": [
+{"terme": "Robert Kagan", "alias": ["kagan"], "def": "Historien et essayiste américain, figure du néoconservatisme puis critique de Trump, chercheur à la Brookings Institution.", "theme": "pensee"},
+{"terme": "Thomas Hobbes", "alias": ["hobbes"], "def": "Philosophe anglais (1588-1679), auteur du Léviathan, pour qui l'état de nature est une guerre de tous contre tous.", "theme": "pensee"},
+{"terme": "Emmanuel Kant", "alias": ["kant"], "def": "Philosophe allemand (1724-1804), auteur du Projet de paix perpétuelle, qui fonde la paix sur le droit et une fédération d'États.", "theme": "pensee"},
+{"terme": "Néoconservatisme", "alias": ["neocons"], "def": "Courant américain qui prône l'usage de la puissance, y compris militaire, pour défendre et diffuser la démocratie.", "theme": "pensee"},
+{"terme": "Policy Options", "alias": ["irpp"], "def": "Revue de l'Institute for Research on Public Policy, think tank canadien de politiques publiques.", "theme": "methode"},
+{"terme": "Guerre d'Irak", "alias": ["irak 2003"], "def": "Invasion de l'Irak par une coalition menée par les États-Unis en 2003, à laquelle la France et l'Allemagne se sont opposées à l'ONU.", "theme": "arme"}
+]
+},
+{
+"titre": "Völkerrechtliche Großraumordnung mit Interventionsverbot für raumfremde Mächte (L'ordre des grands espaces en droit international)",
+"auteur": "Carl Schmitt",
+"annee": "1939",
+"type": "Article",
+"url": "https://www.kas.de/de/web/geschichtsbewusst/essay/-/content/carl-schmitt-verloren-im-grossraum-liberale-weltordnung",
+"courant": "compet",
+"nat": "jur",
+"fiabilite": "B",
+"credibilite": "1",
+"qualif": "Texte de 1939 d'un juriste compromis avec le nazisme, présenté ici d'après l'essai de Matthias Oppermann pour la Fondation Konrad-Adenauer (2024), recoupé par Stuart Elden dans Radical Philosophy (2010). La filiation entre la doctrine Monroe et le Großraum est un fait d'histoire des idées ; son application au monde actuel est une interprétation.",
+"recoupe": [{"source": "Stuart Elden, Radical Philosophy n° 161, 2010", "url": "https://www.radicalphilosophy.com/article/reading-schmitt-geopolitically"}],
+"resume": "Schmitt propose de remplacer l'universalisme libéral par un monde de « grands espaces » (Großräume), chacun dominé par une puissance qui y interdit toute intervention des puissances extérieures à la région. Son modèle avoué est la doctrine Monroe de 1823, qui fermait les Amériques aux Européens. Écrit en 1939, le texte servait à justifier l'hégémonie allemande en Europe, et il est aujourd'hui repris par des penseurs russes et chinois.",
+"pourquoi": "La frappe sur Cuba ressemble à une doctrine Monroe sans complexe : l'hémisphère occidental traité comme un grand espace réservé où l'influence russe ou chinoise est inacceptable. Dans un écrit EGE, Schmitt sert à nommer cette logique des sphères d'influence et à montrer qu'elle légitime aussi les prétentions de Moscou sur son « étranger proche » : c'est un piège pour l'Europe.",
+"quiz": [
+{"type": "qcm", "q": "Quel précédent Schmitt prend-il pour modèle de son principe de grand espace ?", "choix": ["La doctrine Monroe", "Le traité de Westphalie", "Le congrès de Vienne", "La charte de l'Atlantique"], "bonne": 0, "explication": "Pour Schmitt, Monroe avait posé un principe exemplaire de grand espace avec interdiction d'intervention.", "extrait": "Aus Schmitts Sicht hatte Monroe auf vorbildliche Weise ein Großraumprinzip mit Interventionsverbot aufgestellt.", "ou": "12e paragraphe", "trad": "Aux yeux de Schmitt, Monroe avait établi de manière exemplaire un principe de grand espace assorti d'une interdiction d'intervention.", "source_reponse": "M. Oppermann, Fondation Konrad-Adenauer, 2024"},
+{"type": "vf", "q": "Dans la lecture de Schmitt, la doctrine Monroe interdisait aussi aux puissances américaines d'intervenir en Europe.", "vrai": true, "explication": "La règle est réciproque : chaque grand espace est fermé aux puissances étrangères à la région.", "extrait": "Amerikanische Mächte dürften nicht in Europa und europäische Mächte nicht in Amerika intervenieren.", "ou": "11e paragraphe", "trad": "Les puissances américaines ne devaient pas intervenir en Europe, ni les puissances européennes en Amérique.", "source_reponse": "M. Oppermann, Fondation Konrad-Adenauer, 2024"},
+{"type": "court", "q": "En quelle année paraissent les deux essais de Schmitt sur le grand espace cités par Oppermann ?", "reponses": ["1939"], "explication": "L'année de l'invasion de la Pologne : la théorie sert alors l'expansion allemande.", "extrait": "Im selben Band finden sich zwei erstmals 1939 erschienene Aufsätze", "ou": "4e paragraphe", "trad": "Le même volume contient deux essais parus pour la première fois en 1939", "source_reponse": "M. Oppermann, Fondation Konrad-Adenauer, 2024"},
+{"type": "qcm", "q": "Selon Oppermann, qu'est-ce qui caractérise réellement l'ordre international qui se dessine ?", "choix": ["Deux universalismes concurrents", "Un monde multipolaire de grands espaces", "Le retour de l'équilibre européen", "La fin des États"], "bonne": 0, "explication": "Oppermann récuse le rêve schmittien de multipolarité : il voit un affrontement entre l'universalisme libéral occidental et celui de la Chine autoritaire.", "extrait": "Stattdessen ist die internationale Ordnung, die sich abzeichnet, von zwei Universalismen gekennzeichnet", "ou": "chapeau (1er paragraphe)", "trad": "Au lieu de cela, l'ordre international qui se dessine est marqué par deux universalismes", "source_reponse": "M. Oppermann, Fondation Konrad-Adenauer, 2024"},
+{"type": "qcm", "q": "Que signifie, chez Schmitt, l'interdiction d'intervention des puissances « raumfremde » ?", "choix": ["Les puissances extérieures à la région n'ont aucun droit d'intervenir dans le grand espace", "Les petites puissances doivent rester neutres", "Aucun État ne peut intervenir chez un voisin", "Les puissances maritimes doivent rester en mer"], "bonne": 0, "explication": "« Raumfremd » désigne la puissance étrangère à l'espace : seule la puissance dominante de la région a droit de regard.", "extrait": "These should have no right of intervention within it.", "ou": "8e paragraphe", "trad": "Celles-ci ne devraient avoir aucun droit d'intervention à l'intérieur de celui-ci.", "source_reponse": "S. Elden, Radical Philosophy, 2010"},
+{"type": "qcm", "q": "Pourquoi la grille de Schmitt est-elle un piège pour l'Europe quand on l'applique à Cuba ?", "choix": ["Parce que si Washington a droit à sa sphère réservée, Moscou peut revendiquer la même chose sur l'Ukraine", "Parce que l'Europe n'a aucun intérêt à Cuba", "Parce que Schmitt était favorable à l'Union européenne", "Parce que la doctrine Monroe a été abrogée"], "bonne": 0, "explication": "Accepter les sphères d'influence pour l'un, c'est les accepter pour tous : l'Europe défend au contraire la souveraineté des petits États.", "extrait": "This was not universalism, but competing spheres: what would be called a multipolar rather than unified or unipolar world.", "ou": "10e paragraphe", "trad": "Ce n'était pas de l'universalisme, mais des sphères concurrentes : ce qu'on appellerait un monde multipolaire plutôt qu'unifié ou unipolaire.", "source_reponse": "S. Elden, Radical Philosophy, 2010"}
+],
+"notions": [
+{"terme": "Grand espace (Großraum)", "alias": ["grossraum", "sphere d'influence"], "def": "Chez Carl Schmitt, espace régional dominé par une puissance qui y exclut toute intervention extérieure. C'est la théorie juridique de la sphère d'influence, opposée à l'universalisme du droit international.", "exemple": "La doctrine Monroe hier, l'« étranger proche » russe ou le traitement de Cuba aujourd'hui.", "theme": "pensee"}
+],
+"lexique": [
+{"terme": "Carl Schmitt", "alias": ["schmitt"], "def": "Juriste allemand (1888-1985), théoricien de l'état d'exception et de la distinction ami-ennemi, rallié au nazisme en 1933.", "theme": "pensee"},
+{"terme": "Doctrine Monroe", "alias": ["monroe"], "def": "Principe énoncé par le président James Monroe en 1823 : les Amériques sont fermées à la colonisation européenne et les États-Unis ne se mêlent pas des affaires européennes.", "theme": "jur"},
+{"terme": "Raumfremde Mächte", "alias": ["raumfremd", "puissances etrangeres a l'espace"], "def": "« Puissances étrangères à l'espace » : chez Schmitt, les États extérieurs à une région, privés de tout droit d'y intervenir.", "theme": "pensee"},
+{"terme": "Nomos de la Terre", "alias": ["nomos der erde"], "def": "Ouvrage de Schmitt publié en 1950, histoire de l'ordre spatial du droit international européen.", "theme": "pensee"},
+{"terme": "Fondation Konrad-Adenauer", "alias": ["kas", "konrad adenauer stiftung"], "def": "Fondation politique allemande proche de la CDU, qui publie analyses et essais.", "theme": "methode"},
+{"terme": "Corollaire Roosevelt", "alias": ["roosevelt corollary"], "def": "Ajout de Theodore Roosevelt à la doctrine Monroe (1904) : les États-Unis s'arrogent un droit de police dans les Amériques.", "theme": "jur"}
+]
+}
+],
+"agenda": [
+{"date": "29 déc.", "evenement": "Réunion d'urgence du Conseil de sécurité de l'ONU sur les frappes américaines à Cuba", "pourquoi": "Écoute la France, que Security Council Report attend sur une position ferme, et compare-la au Royaume-Uni.", "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"},
+{"date": "30 déc.-1er janv.", "evenement": "Trêve du Nouvel An en Ukraine et échange de 700 prisonniers annoncé pour le 30", "pourquoi": "Deuxième test des trêves partielles après celle de Noël, rompue presque aussitôt.", "url": "https://www.kyivpost.com/thread/94070"},
+{"date": "1er janv.", "evenement": "Entrée en vigueur de la loi américaine de contrôle des exportations de puces", "pourquoi": "Surveille la riposte chinoise sur les terres rares et l'exposition des fabricants coréens, japonais et européens.", "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry"},
+{"date": "3 janv.", "evenement": "Installation du nouveau Congrès américain", "pourquoi": "La nouvelle majorité pourra voter une résolution sur les pouvoirs de guerre ou couper les crédits d'une opération contre Cuba.", "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"}
+]
+}
