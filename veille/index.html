@@ -201,7 +201,7 @@ table.am{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.am t
   <h3>La grille de l'Amirauté</h3>
   <table class="am"><tr><td>A</td><td>Totalement fiable : institution, texte officiel</td><td>1</td><td>Confirmée par une autre source indépendante</td></tr><tr><td>B</td><td>Généralement fiable : agence, presse de référence, think tank</td><td>2</td><td>Probablement vraie</td></tr><tr><td>C</td><td>Plutôt fiable</td><td>3</td><td>Possiblement vraie, ou opinion</td></tr><tr><td>D</td><td>Pas toujours fiable</td><td>4</td><td>Douteuse</td></tr><tr><td>E</td><td>Peu sûre</td><td>5</td><td>Improbable</td></tr><tr><td>F</td><td>Fiabilité inconnue</td><td>6</td><td>Invérifiable</td></tr></table>
   <h3>Répartition du travail</h3>
-  <p>La collecte, la lecture, la cotation et la préparation des questions sont faites chaque matin par Claude, l'assistant d'Anthropic, selon un cahier des charges que j'ai défini. Les définitions demandées en cours de lecture sont aussi rédigées par Claude. L'apprentissage, la vérification et l'analyse sont les miens.</p>
+  <p>La collecte, la lecture, la cotation et la préparation des questions sont faites chaque matin par Claude, l'assistant d'Anthropic, selon un cahier des charges que j'ai défini. Les définitions demandées en cours de lecture viennent du lexique de la veille, puis de Wikipédia et du Wiktionnaire (et de Claude quand l'appli est ouverte sur claude.ai). L'apprentissage, la vérification et l'analyse sont les miens.</p>
   <div class="stats" id="mStats"></div>
 </section>
 </main>
@@ -385,7 +385,7 @@ function startQuiz(B,x){const qs=topUp(B,x),k=dk(B,x.k),u0=url(x.a.url);qs.forEa
   if(!qs.length){if(!S.done[k]){gain(5);S.done[k]={s:0,n:0,xp:5};save();renderAll()}return}
   runQuiz(x.a.titre,qs,(s,xp)=>{const prev=S.done[k],bonus=prev?0:xp+5;if(bonus)gain(bonus);S.done[k]={s,n:qs.length,xp:prev?prev.xp:bonus};save();renderAll();return bonus})}
 
-/* ---------- explication d'une notion (Claude) ---------- */
+/* ---------- explication d'une notion (lexique, Wikipédia, Wiktionnaire, Claude si disponible) ---------- */
 const exE=$("#ex"),exB=$("#exB");
 function exOpen(h){exB.innerHTML=`<div class="grab"></div>`+h;exE.classList.add("on")}
 function exClose(){exE.classList.remove("on")}
@@ -401,8 +401,8 @@ Thèmes : ${themeList()}.`;
   let r;try{r=await s.json(prompt,{modelTier:"default"})}catch(e){if(e&&e.code&&e.code!=="invalid_json")throw e;const t=await s(prompt,{modelTier:"default"});r=JSON.parse(t.text.replace(/^[^{]*/,"").replace(/[^}]*$/,""))}
   return{terme:String(r.terme||term),def:String(r.def||""),ex:String(r.exemple||""),theme:THEMES[r.theme]?r.theme:guessTheme(String(r.terme||term)+" "+String(r.def||"")),raison:String(r.raison||""),alias:Array.isArray(r.alias)?r.alias.map(String).slice(0,6):[]}}
 function themeChips(sel,sug){return `<div class="chips" id="thC">${Object.entries(THEMES).map(([k,T])=>`<button type="button" data-th="${k}" aria-pressed="${k===sel}"><i style="background:${T[1]}"></i>${esc(T[0])}${k===sug?`<span class="sug">suggéré</span>`:""}</button>`).join("")}</div>`}
-function defCard(d,{editable,existing}){return `<div class="def">${existing?`<p class="src2">${esc(THEMES[themeOf(d)][0])} · dans tes notions</p>`:`<p class="src2">${d.src==="lexique"?"Lexique de ta veille":"Définition rédigée par Claude"}</p>`}
-  <h3>${esc(d.terme)}</h3>${editable?`<textarea class="in" id="exDef" aria-label="Définition">${esc(d.def)}</textarea>`:`<p>${esc(d.def)}</p>`}${d.ex?`<p class="sm mut"><b>Exemple.</b> ${esc(d.ex)}</p>`:""}</div>`}
+function defCard(d,{editable,existing}){return `<div class="def">${existing?`<p class="src2">${esc(THEMES[themeOf(d)][0])} · dans tes notions</p>`:`<p class="src2">${esc(SRC[d.src]||SRC.claude)}${d.nat?` · ${esc(d.nat)}`:""}</p>`}
+  <h3>${esc(d.terme)}</h3>${editable?`<textarea class="in" id="exDef" aria-label="Définition">${esc(d.def)}</textarea>`:`<p>${esc(d.def)}</p>`}${d.ex?`<p class="sm mut"><b>Exemple.</b> ${esc(d.ex)}</p>`:""}${d.url?`<a class="sm" href="${esc(d.url)}" target="_blank" rel="noopener">Lire la suite sur ${esc(SRC[d.src]||"la source")}</a>`:""}${d.alt?`<details class="sm"><summary>Voir aussi ${esc(SRC[d.alt.src])} : ${esc(d.alt.terme)}</summary><p class="mut" style="margin-top:6px">${esc(d.alt.def)}</p>${d.alt.url?`<a href="${esc(d.alt.url)}" target="_blank" rel="noopener">Ouvrir</a>`:""}</details>`:""}${d.src==="wiki"||d.src==="wikt"?`<p class="hint">Définition générale : vérifie qu'elle correspond au sens de ta lecture, et corrige-la avant de l'ajouter si besoin.</p>`:""}</div>`}
 const KW={arme:["arme","militaire","armee","missile","drone","frappe","front","offensive","otan","defense","guerre","munition","troupe","naval","nucleaire","dissuasion"],eco:["commerce","commercial","export","import","excedent","deficit","tarif","douane","prix","marche","industrie","investissement","energie","gaz","petrole","metaux","terres rares","cobalt","dollar","monnaie","banque","croissance","pib","subvention","surcapacite","chaine"],jur:["loi","droit","sanction","reglement","directive","tribunal","juridique","extraterritorial","traite","accord","convention","commission","conseil","parlement","cour","ofac","proces","contentieux"],info:["information","desinformation","influence","propagande","recit","narratif","opinion","media","manipulation","perception","cognitif","ingerence","viginum","faux"],cyber:["cyber","piratage","hacker","ransomware","logiciel","donnees","serveur","cloud","rancon","malveillant","numerique"],norm:["norme","standard","technologie","semi conducteur","puce","ia","intelligence artificielle","5g","brevet","espace","satellite","quantique"],hyb:["hybride","zone grise","proxy","procuration","sabotage","milice","clandestin"],methode:["analyse","renseignement","veille","source","cotation","hypothese","signal","osint","methode","biais"],pensee:["theorie","doctrine","ecole","auteur","pensee","penseur","philosophe","economiste"]};
 const themeList=()=>Object.entries(THEMES).map(([k,T])=>`${k} = ${T[2]||T[0]}`).join(" ; ");
 function themeWords(k){const T=THEMES[k]||[];return(KW[k]||[]).concat((T[3]||[]).map(norm),norm(T[0]).split(" ").filter(w=>w.length>4)).filter(Boolean)}
@@ -418,31 +418,60 @@ function lexHit(term){const t=norm(term);if(!t)return null;const L=lexicon();
 async function explain(term,ctx){term=String(term||"").trim();if(!term)return;
   const lx=!findNotion(term)&&lexHit(term);if(lx){showDef(lx,term,ctx);return}
   const hit=findNotion(term);
-  if(hit){const [id,n]=hit;exOpen(`<div class="exH"><h3>Notion</h3><button id="exX" aria-label="Fermer">×</button></div>${defCard(n,{existing:true})}<button class="sec2" id="exMore">Demander une explication plus complète à Claude</button>`);
+  if(hit){const [id,n]=hit;exOpen(`<div class="exH"><h3>Notion</h3><button id="exX" aria-label="Fermer">×</button></div>${defCard(n,{existing:true})}<button class="sec2" id="exMore">Chercher une explication plus complète</button>`);
     $("#exX").onclick=exClose;$("#exMore").onclick=()=>fetchShow(term,ctx,true);return}
   fetchShow(term,ctx,false)}
+/* définitions sans Claude : Wikipédia et Wiktionnaire (accessibles depuis l'iPhone) */
+const isSigle=t=>/^[A-Z0-9ÀÂÉÈÊÎÔÛÇ.\-]{2,8}$/.test(t.trim());
+async function jget(u,ms=7000){const c=new AbortController(),tm=setTimeout(()=>c.abort(),ms);try{const r=await fetch(u,{signal:c.signal});if(!r.ok)return null;return await r.json()}catch(e){return null}finally{clearTimeout(tm)}}
+const cut=(t,n=480)=>{t=String(t||"").replace(/\s+/g," ").trim();if(t.length<=n)return t;const p=t.slice(0,n),i=Math.max(p.lastIndexOf(". "),p.lastIndexOf(" ; "));return(i>120?p.slice(0,i+1):p.replace(/\s\S*$/,"")+" …")};
+async function wpSum(title){const j=await jget("https://fr.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(title.replace(/ /g,"_"))+"?redirect=true");
+  if(!j||j.type!=="standard"||!j.extract)return null;return{terme:j.title,def:cut(j.extract),url:(j.content_urls&&j.content_urls.mobile&&j.content_urls.mobile.page)||"",src:"wiki"}}
+async function wikipedia(term,ctx){let d=await wpSum(term);if(d)return d;
+  const k=norm(term).split(" ").filter(w=>w.length>2),cx=norm(ctx||"").split(" ").filter(w=>w.length>4).slice(0,25);
+  const j=await jget("https://fr.wikipedia.org/w/api.php?action=query&list=search&srlimit=5&format=json&origin=*&srsearch="+encodeURIComponent(term));
+  const hits=(j&&j.query&&j.query.search)||[];if(!hits.length)return null;
+  /* on préfère un article dont le titre contient le mot et dont l'extrait partage du vocabulaire avec le contexte */
+  const sc=h=>{const t=norm(h.title),sn=norm(String(h.snippet||"").replace(/<[^>]+>/g,""));return(k.every(w=>t.includes(w))?4:k.some(w=>t.includes(w))?2:0)+cx.filter(w=>sn.includes(w)).length*.5};
+  hits.sort((a,b)=>sc(b)-sc(a));for(const h of hits.slice(0,3)){if(sc(h)<1)break;d=await wpSum(h.title);if(d)return d}return null}
+function wtClean(l){let t=l.replace(/^#+\s*/,"");for(let i=0;i<4;i++)t=t.replace(/\{\{(?:lien|l|w|ws)\|([^|{}]+)[^{}]*\}\}/g,"$1").replace(/\{\{([^|{}]+)\}\}/g,(m,a)=>/^(term|lexique|figuré|familier|vieilli|politique|droit|économie|militaire|finance|commerce)$/i.test(a)?"("+a+")":"").replace(/\{\{[^{}]*\}\}/g,"");
+  return t.replace(/\[\[(?:[^|\]]*\|)?([^\]]+)\]\]/g,"$1").replace(/'{2,}/g,"").replace(/<[^>]+>/g,"").replace(/\s+/g," ").replace(/^[\s,.;:]+/,"").trim()}
+const WNAT={nom:"nom",verbe:"verbe",adjectif:"adjectif",adverbe:"adverbe","locution nominale":"locution","nom propre":"nom propre",sigle:"sigle"};
+async function wiktionnaire(term){const tries=isSigle(term)?[term]:[term.toLowerCase(),term];
+  for(const t of [...new Set(tries)]){const j=await jget("https://fr.wiktionary.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&redirects=1&origin=*&page="+encodeURIComponent(t));
+    const w=j&&j.parse&&j.parse.wikitext;if(!w)continue;const a=w.indexOf("{{langue|fr}}");if(a<0)continue;const b=w.indexOf("{{langue|",a+10),sec=w.slice(a,b<0?undefined:b);
+    const out=[];let nat="";for(const l of sec.split("\n")){const m=l.match(/\{\{S\|([^|}]+)\|fr/);if(m&&!/étymologie|prononciation|références|voir aussi|traductions|synonymes|dérivés|apparentés|anagrammes|hyperonymes|vocabulaire/i.test(m[1]))nat=WNAT[m[1]]||m[1];
+      if(/^#\s/.test(l)&&!/^#[*:]/.test(l)){const c=wtClean(l);if(c.length>8)out.push(c)}if(out.length>=3)break}
+    if(out.length)return{terme:j.parse.title||t,def:cut(out.map((x,i)=>out.length>1?`${i+1}. ${x}`:x).join(" ")),nat,url:"https://fr.m.wiktionary.org/wiki/"+encodeURIComponent(j.parse.title||t),src:"wikt"}}
+  return null}
+/* un mot courant (un seul mot en minuscules) : le dictionnaire d'abord ; un nom, un sigle, une institution : l'encyclopédie d'abord */
+async function webDef(term,ctx){const [wp,wt]=await Promise.all([wikipedia(term,ctx),wiktionnaire(term)]);
+  const word=!/\s/.test(term.trim())&&term.trim()===term.trim().toLowerCase();let main=word?(wt||wp):(wp||wt),alt=main===wp?wt:wp;if(!main)return null;
+  return{terme:main.terme,def:main.def,ex:"",theme:guessTheme(term+" "+main.def+" "+(ctx||"")),alias:[],src:main.src,url:main.url,nat:main.nat||"",alt:alt?{src:alt.src,terme:alt.terme,def:alt.def,url:alt.url}:null}}
+const SRC={wiki:"Wikipédia",wikt:"Wiktionnaire",lexique:"Lexique de ta veille",claude:"Définition rédigée par Claude"};
 let SPC;async function canAsk(){if(SPC!==undefined)return SPC;SPC=!!(await getSample());return SPC}
 function manual(term,ctx,msg){const q=`Explique-moi la notion « ${term} »${ctx?` dans ce contexte : « ${ctx} »`:""}, en 3 phrases, niveau master en intelligence économique, avec un exemple.`,g=guessTheme(term+" "+(ctx||""));
   exOpen(`<div class="exH"><h3>${term?`« ${esc(term)} »`:"Ma notion"}</h3><button id="exX" aria-label="Fermer">×</button></div>${msg?`<p class="err">${esc(msg)}</p>`:""}
-  ${term?`<div class="def"><p>Ce mot n'est pas encore dans le lexique de ta veille.</p><a class="pri" href="https://claude.ai/new?q=${encodeURIComponent(q)}" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none">${ico("bulb")} Demander à Claude</a><p class="hint">Claude s'ouvre avec la question déjà posée. Colle ensuite sa définition ci-dessous.</p></div>`:""}
+  ${term?`<div class="def"><p>Je n'ai trouvé ce mot ni dans le lexique de tes veilles, ni sur Wikipédia, ni dans le Wiktionnaire${navigator.onLine===false?" (tu sembles hors connexion)":""}. Vérifie l'orthographe ou essaie une forme plus courte (le nom seul, sans article), sinon écris ta propre définition ci-dessous.</p><button class="sec2" id="mRetry">Réessayer</button></div>`:""}
   <input class="in" id="mT" value="${esc(term)}" placeholder="La notion" aria-label="Notion"><textarea class="in" id="mD" placeholder="Sa définition" aria-label="Définition"></textarea>
   <b style="font-size:15px">Thème</b>${themeChips(g,g)}<p class="hint">Thème suggéré d'après les mots ; il s'ajuste quand tu écris la définition.</p><button class="pri" id="mAdd">${ico("plus")} Ajouter à mes notions</button>`);
-  $("#exX").onclick=exClose;let th=g,touched=false;const setTh=k=>{th=k;$("#thC").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.th===k))};
+  $("#exX").onclick=exClose;const rt=$("#mRetry");if(rt)rt.onclick=()=>fetchShow(term,ctx,true);let th=g,touched=false;const setTh=k=>{th=k;$("#thC").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.th===k))};
   $("#thC").onclick=e=>{const b=e.target.closest("[data-th]");if(b){touched=true;setTh(b.dataset.th)}};
   $("#mD").oninput=$("#mT").oninput=()=>{if(!touched)setTh(guessTheme($("#mT").value+" "+$("#mD").value))};
   $("#mAdd").onclick=()=>{const t=$("#mT").value.trim(),d=$("#mD").value.trim();if(!t||!d){(t?$("#mD"):$("#mT")).focus();return}const id=nid(t);S.notions[id]={terme:t,def:d,ex:"",theme:th,alias:[],date:TODAY(),src:"ajout",b:0,due:add(TODAY(),1)};S.removed=(S.removed||[]).filter(x=>x!==id);gain(3);save();renderAll();
     exOpen(`<div class="exH"><h3>Ajoutée</h3><button id="exX" aria-label="Fermer">×</button></div><p><b>${esc(t)}</b> rejoint le thème <b style="color:${THEMES[th][1]}">${esc(THEMES[th][0])}</b>.</p><button class="pri" id="exOk">Continuer</button>`);$("#exX").onclick=exClose;$("#exOk").onclick=exClose};if(!term)$("#mT").focus()}
-async function fetchShow(term,ctx,force){const key=norm(term);
-  if(!(await canAsk())){manual(term,ctx,"");return}
-  exOpen(`<div class="exH"><h3>« ${esc(term)} »</h3><button id="exX" aria-label="Fermer">×</button></div><div class="load">Claude rédige la définition…</div>`);$("#exX").onclick=exClose;
+async function fetchShow(term,ctx,force){const key=norm(term),ai=await canAsk();
+  exOpen(`<div class="exH"><h3>« ${esc(term)} »</h3><button id="exX" aria-label="Fermer">×</button></div><div class="load">${ai?"Claude rédige la définition…":"Je cherche la définition…"}</div>`);$("#exX").onclick=exClose;
   let d=!force&&S.lex[key];
-  if(!d){try{d=await askClaude(term,ctx);S.lex[key]=d;save()}catch(e){manual(term,ctx,e&&e.code==="rate_limited"?"Trop de demandes d'un coup, réessaie dans une minute.":"");return}}
-  showDef(d,term,ctx)}
+  if(!d&&ai){try{d=await askClaude(term,ctx);d.src="claude"}catch(e){d=null}}
+  if(!d){d=await webDef(term,ctx);if(!d&&/\s/.test(term)){const h=term.replace(/^(l'|la |le |les |un |une |des |du |de la |d')/i,"").split(/\s+/).sort((a,b)=>b.length-a.length)[0];if(h&&h.length>3&&norm(h)!==key)d=await webDef(h,ctx)}}
+  if(!d){manual(term,ctx,"");return}
+  S.lex[key]=d;save();showDef(d,term,ctx)}
 function showDef(d,term,ctx){
   const has=findNotion(d.terme)||findNotion(term);
   exOpen(`<div class="exH"><h3>Notion</h3><button id="exX" aria-label="Fermer">×</button></div>${defCard(d,{editable:!has})}
   ${has?`<p class="sm mut">Déjà dans tes notions.</p>`:`<b style="font-size:15px">Ajouter à mes révisions, dans le thème :</b>${themeChips(d.theme,d.theme)}${d.raison?`<p class="hint">${esc(d.raison)}</p>`:""}<button class="pri" id="exAdd">${ico("plus")} Ajouter à mes notions</button>`}`);
-  $("#exX").onclick=exClose;if(d.src==="lexique"&&!has){const m=document.createElement("button");m.className="sec2";m.textContent="Pas clair ? Demander à Claude";m.onclick=()=>fetchShow(term,ctx,true);exB.appendChild(m)}if(has)return;
+  $("#exX").onclick=exClose;{const ta=$("#exDef");if(ta)ta.style.height=Math.min(ta.scrollHeight+4,320)+"px"}if(d.src==="lexique"&&!has){const m=document.createElement("button");m.className="sec2";m.textContent="Pas clair ? Chercher une autre définition";m.onclick=()=>fetchShow(term,ctx,true);exB.appendChild(m)}if(has)return;
   let th=d.theme;$("#thC").onclick=e=>{const b=e.target.closest("[data-th]");if(!b)return;th=b.dataset.th;$("#thC").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
   $("#exAdd").onclick=()=>{const id=nid(d.terme);S.notions[id]={terme:d.terme,def:$("#exDef").value.trim()||d.def,ex:d.ex,theme:th,alias:d.alias,date:TODAY(),src:"ajout",b:0,due:add(TODAY(),1)};S.removed=(S.removed||[]).filter(x=>x!==id);gain(3);save();renderAll();
     exOpen(`<div class="exH"><h3>Ajoutée</h3><button id="exX" aria-label="Fermer">×</button></div><p><b>${esc(d.terme)}</b> rejoint le thème <b style="color:${THEMES[th][1]}">${esc(THEMES[th][0])}</b>. Elle reviendra dans tes révisions dès demain.</p><button class="pri" id="exOk">Continuer</button>`);$("#exX").onclick=exClose;$("#exOk").onclick=exClose}}
@@ -450,7 +479,7 @@ function showDef(d,term,ctx){
 /* recherche globale */
 function openSearch(){exOpen(`<div class="exH"><h3>Chercher, expliquer, ajouter</h3><button id="exX" aria-label="Fermer">×</button></div>
   <input class="in" id="gq" type="search" placeholder="Une notion, un sigle, un acteur…" autocomplete="off" aria-label="Notion à chercher">
-  <div class="res" id="gRes"></div><button class="pri" id="gAsk" disabled>${ico("bulb")} Expliquer</button><button class="sec2" id="gOwn">${ico("plus")} Ajouter ma propre notion</button><p class="hint">Cherche d'abord dans tes notions et dans le lexique de tes veilles, puis demande à Claude.</p>`);$("#gOwn").onclick=()=>manual("","","");
+  <div class="res" id="gRes"></div><button class="pri" id="gAsk" disabled>${ico("bulb")} Expliquer</button><button class="sec2" id="gOwn">${ico("plus")} Ajouter ma propre notion</button><p class="hint">Cherche d'abord dans tes notions et dans le lexique de tes veilles, puis sur Wikipédia et dans le Wiktionnaire.</p>`);$("#gOwn").onclick=()=>manual("","","");
   $("#exX").onclick=exClose;const q=$("#gq");q.focus();
   const upd=()=>{const t=norm(q.value);$("#gAsk").disabled=!t;$("#gAsk").innerHTML=`${ico("bulb")} ${t?`Expliquer « ${esc(q.value.trim())} »`:"Expliquer"}`;
     const L=t?Object.entries(S.notions).filter(([,n])=>norm(n.terme+" "+(n.alias||[]).join(" ")+" "+n.def).includes(t)).slice(0,6):[];
@@ -527,7 +556,7 @@ function renderNotions(){const V=$("#v-notions"),all=Object.entries(S.notions),d
   V.innerHTML=`<div class="nh"><div><h2>Notions</h2><p class="sm mut" style="margin:4px 0 0">${all.length} notion${all.length>1?"s":""} · ${due} à réviser aujourd'hui</p></div><div class="btns"><button class="qadd" id="nTh">Thèmes</button><button class="qadd" id="nAdd">${ico("plus")} Ajouter</button><button class="qall" id="nAll" ${all.length?"":"disabled"}>Quiz général</button></div></div>
   ${rsBanner()}
   <input class="srch" id="nq" type="search" placeholder="Chercher dans mes notions…" aria-label="Chercher dans mes notions" value="${esc(q?q.value:"")}">
-  <div>${t?(all.filter(([,n])=>norm(n.terme+" "+n.def).includes(t)).map(ntHTML).join("")||`<p class="empty">Aucune notion ne correspond. <button class="redo" id="nAsk">Demander à Claude</button></p>`):`<div class="tiles">${Object.entries(THEMES).map(([k,T],i)=>{const L=all.filter(([,n])=>themeOf(n)===k),m=L.length?L.reduce((s,[,n])=>s+n.b,0)/(L.length*5):0;return `<button class="tile" data-t="${k}" style="--c:${T[1]};--d:${i}"><span class="n">${L.length}</span><b>${esc(T[0])}</b><span class="mb"><i style="width:${Math.round(m*100)}%"></i></span><small>${L.length?`${Math.round(m*100)} % maîtrisé`:"vide pour l'instant"}</small></button>`}).join("")}</div>`}</div>`;
+  <div>${t?(all.filter(([,n])=>norm(n.terme+" "+n.def).includes(t)).map(ntHTML).join("")||`<p class="empty">Aucune notion ne correspond. <button class="redo" id="nAsk">Chercher sa définition</button></p>`):`<div class="tiles">${Object.entries(THEMES).map(([k,T],i)=>{const L=all.filter(([,n])=>themeOf(n)===k),m=L.length?L.reduce((s,[,n])=>s+n.b,0)/(L.length*5):0;return `<button class="tile" data-t="${k}" style="--c:${T[1]};--d:${i}"><span class="n">${L.length}</span><b>${esc(T[0])}</b><span class="mb"><i style="width:${Math.round(m*100)}%"></i></span><small>${L.length?`${Math.round(m*100)} % maîtrisé`:"vide pour l'instant"}</small></button>`}).join("")}</div>`}</div>`;
   const inp=$("#nq");inp.oninput=()=>{const pos=inp.selectionStart;renderNotions();const n2=$("#nq");n2.focus();try{n2.setSelectionRange(pos,pos)}catch(e){}};
   $("#nAll").onclick=()=>notionQuiz(all,"Quiz général");$("#nAdd").onclick=openSearch;$("#nTh").onclick=()=>openThemes("");
   const rg=$("#rsGo"),rn=$("#rsNo");if(rg)rg.onclick=reshape;if(rn)rn.onclick=()=>{S.reshape=false;S.newTh=[];S.rsSkip=orphans();save();renderNotions()};const na=$("#nAsk");if(na)na.onclick=()=>fetchShow(inp.value.trim(),"",false);
