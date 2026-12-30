@@ -1,0 +1,1418 @@
+{
+ "date": "2026-12-30",
+ "edito": "Le fil rouge du jour, c'est le droit comme champ de bataille. À New York, Paris et Londres refusent de couvrir la frappe américaine sur Cuba ; à Pékin, Wang Yi condamne la même frappe tout en célébrant la détente avec Washington ; à Oulan-Bator, la Chine conteste le droit d'un autre à désigner un chef spirituel. Retiens ceci : la puissance qui veut durer cherche toujours à faire dire le droit et le récit en sa faveur, et un analyste lit ce que chacun dit, mais aussi ce qu'il tait.",
+ "lectures": [
+  {
+   "titre": "Frappes sur Cuba : au Conseil de sécurité, Paris et Londres refusent de couvrir Washington, Guterres parle de « violation du droit international »",
+   "source": "Al Jazeera (Joseph Stepansky)",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+   "date_evt": "2026-12-29",
+   "date_pub": "29 déc.",
+   "rattrapage": false,
+   "duree": "7 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "jur",
+   "zone": "Amériques",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Compte rendu d'un grand média international présent à la séance ; la tenue de la 10314e séance et sa convocation à la demande de la Chine et de la Russie, après une requête cubaine, figurent sur le site de presse de l'ONU, et l'Associated Press rapporte de façon indépendante les positions de Guterres, de Paris et de Londres. Les prises de parole sont des faits établis ; la menace invoquée par l'ambassadeur américain reste une affirmation de partie, sans preuve présentée, et aucun projet de résolution n'a été mis aux voix.",
+   "recoupe": [
+    {
+     "source": "ONU, Security Council 10314th Meeting, 29 déc. (fiche de séance)",
+     "url": "https://press.un.org/en/blog/sc16560"
+    },
+    {
+     "source": "Associated Press via KSAT, « The Latest » (29 déc.)",
+     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+    },
+    {
+     "source": "Ministère de l'Europe et des Affaires étrangères, déclaration du 28 déc.",
+     "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/cuba-frappes-americaines"
+    }
+   ],
+   "resume": "Réuni en urgence le 29 décembre à la demande de Cuba, appuyée par la Chine et la Russie, le Conseil de sécurité a entendu António Guterres qualifier la frappe américaine du 28 décembre de violation du droit international ; la France a « déploré » l'action militaire et le Royaume-Uni a dit n'avoir vu aucune preuve qui la justifie, tandis que l'ambassadeur américain Mike Waltz a défendu une frappe préventive. Aucun texte n'a été voté, veto américain oblige, mais deux alliés permanents de Washington se sont désolidarisés publiquement, ce qui isole les États-Unis au Conseil.",
+   "pourquoi": "Je la mets à la une parce que c'est le premier test public de la solidarité occidentale après la frappe : la France, membre permanent, a choisi le droit plutôt que l'alignement, au lendemain d'une attaque personnelle de Trump contre Macron. Ce qui se joue ici, c'est la crédibilité de Paris quand il défendra demain l'intégrité territoriale de l'Ukraine ou du Groenland.",
+   "regard": "Observe le vocabulaire britannique : Londres ne condamne pas, il dit ne pas avoir « vu la preuve ». C'est une formule d'avocat qui laisse une porte ouverte si Washington produit des éléments ; la France est allée un cran plus loin. Et note que le seul soutien régional est venu de la Colombie, ce qui en dit long sur la carte des alignements dans l'hémisphère.",
+   "france": "Paris gagne en cohérence juridique et en audience auprès des pays du Sud, mais s'expose à des représailles politiques ou commerciales de Washington, dont la pique de Trump contre Macron donne le ton. Les groupes français présents à Cuba, comme Pernod Ricard avec Havana Club, voient s'aggraver le risque pays et celui de sanctions secondaires américaines.",
+   "acteurs": [
+    {
+     "acteur": "États-Unis (Mike Waltz)",
+     "veut": "Faire admettre un droit d'agir avant toute montée en puissance d'un adversaire et obtenir un changement de régime à La Havane sans passer par le Congrès."
+    },
+    {
+     "acteur": "Chine et Russie",
+     "veut": "Se poser en défenseurs de la Charte et retourner contre Washington l'argument du droit international qu'il leur oppose sur l'Ukraine et Taïwan."
+    },
+    {
+     "acteur": "France et Royaume-Uni",
+     "veut": "Préserver le principe de non-recours à la force sans rompre avec l'allié américain, chacun avec un degré de fermeté différent."
+    },
+    {
+     "acteur": "Cuba",
+     "veut": "Internationaliser la crise, obtenir une condamnation et dissuader de nouvelles frappes."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment António Guterres a-t-il qualifié la frappe américaine devant le Conseil ?",
+     "choix": [
+      "Une violation du droit international",
+      "Un acte de légitime défense discutable",
+      "Une opération de police maritime",
+      "Une riposte proportionnée"
+     ],
+     "bonne": 0,
+     "explication": "Le secrétaire général a ouvert la séance en parlant de violation du droit international, une qualification reprise par plusieurs membres permanents.",
+     "extrait": "violation of international law.",
+     "ou": "2e paragraphe",
+     "trad": "violation du droit international."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle formule l'ambassadrice britannique a-t-elle employée ?",
+     "choix": [
+      "Elle n'a pas vu de preuve qui justifie l'action en droit international",
+      "Elle condamne une agression caractérisée",
+      "Elle soutient pleinement l'action américaine",
+      "Elle demande l'exclusion des États-Unis du Conseil"
+     ],
+     "bonne": 0,
+     "explication": "Londres se place sur le terrain de la preuve : sans éléments probants, l'action ne peut être justifiée juridiquement.",
+     "extrait": "not seen the evidence that would justify in international law the military action taken on 28 December.",
+     "ou": "17e paragraphe",
+     "trad": "pas vu la preuve qui justifierait en droit international l'action militaire du 28 décembre."
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'article, la France a déclaré « déplorer » l'action militaire américaine contre Cuba.",
+     "vrai": true,
+     "explication": "L'envoyé français a répété que Paris déplorait l'action militaire, dans la ligne de la déclaration du Quai d'Orsay du 28 décembre.",
+     "extrait": "deplored the US military action against Cuba",
+     "ou": "16e paragraphe",
+     "trad": "déplorait l'action militaire américaine contre Cuba"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quel argument repose la défense américaine présentée par Mike Waltz ?",
+     "choix": [
+      "Ne pas attendre qu'un ennemi achève sa montée en puissance militaire",
+      "Un mandat du Conseil de sécurité",
+      "Une demande d'aide du gouvernement cubain",
+      "Une décision de l'Organisation des États américains"
+     ],
+     "bonne": 0,
+     "explication": "C'est la logique de la guerre préventive, que la plupart des juristes ne rattachent pas à la légitime défense.",
+     "extrait": "The president is not going to wait until an enemy of the United States conducts a military buildup",
+     "ou": "26e paragraphe",
+     "trad": "Le président ne va pas attendre qu'un ennemi des États-Unis procède à une montée en puissance militaire"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel pays membre du Conseil a défendu la frappe américaine ?",
+     "choix": [
+      "La Colombie",
+      "Le Panama",
+      "La France",
+      "La Chine"
+     ],
+     "bonne": 0,
+     "explication": "Le représentant colombien a justifié la frappe au nom de la lutte contre la tyrannie, ce qui isole d'autant plus Washington parmi les autres membres.",
+     "extrait": "sovereignty is never again used as a shield for tyranny",
+     "ou": "28e paragraphe",
+     "trad": "que la souveraineté ne serve plus jamais de bouclier à la tyrannie"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'expression chinoise de « boîte de Pandore » sert-elle Pékin au-delà de Cuba ?",
+     "choix": [
+      "Elle permet de présenter l'usage unilatéral de la force américain comme un précédent dangereux, argument réutilisable sur Taïwan ou ailleurs",
+      "Elle annonce une intervention militaire chinoise à Cuba",
+      "Elle prépare un vote chinois en faveur de Washington",
+      "Elle vise d'abord la Russie"
+     ],
+     "bonne": 0,
+     "explication": "En dénonçant le précédent, la Chine retourne contre Washington le registre du droit international et s'en sert de bouclier pour ses propres dossiers.",
+     "extrait": "any abusive force will only open Pandora's box",
+     "ou": "14e paragraphe",
+     "trad": "tout usage abusif de la force ne fera qu'ouvrir la boîte de Pandore"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Guerre préventive et frappe préemptive",
+     "alias": [
+      "guerre preventive",
+      "preemption"
+     ],
+     "def": "La frappe préemptive répond à une attaque imminente et peut relever de la légitime défense ; la guerre préventive vise à empêcher une menace future de se constituer et n'a pas de base dans la Charte des Nations unies.",
+     "exemple": "Washington justifie la frappe sur Cuba par la volonté de ne pas attendre une montée en puissance militaire cubaine : c'est une logique préventive.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Désolidarisation calibrée",
+     "alias": [
+      "desolidarisation"
+     ],
+     "def": "Manière pour un allié de se distancier publiquement d'une action de son partenaire en choisissant des mots qui marquent le désaccord sans rompre l'alliance.",
+     "exemple": "Londres dit ne pas avoir vu de preuve, Paris « déplore » : deux degrés de distance différents face à Washington.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Conseil de sécurité des Nations unies",
+     "alias": [
+      "csnu",
+      "conseil de securite"
+     ],
+     "def": "Organe de l'ONU chargé du maintien de la paix, composé de quinze membres dont cinq permanents (Chine, États-Unis, France, Royaume-Uni, Russie) disposant d'un droit de veto.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Droit de veto",
+     "alias": [
+      "veto"
+     ],
+     "def": "Pouvoir d'un membre permanent du Conseil de sécurité d'empêcher l'adoption d'une résolution de fond par son seul vote contraire.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Article 51 de la Charte",
+     "alias": [
+      "article 51",
+      "legitime defense"
+     ],
+     "def": "Disposition qui reconnaît le droit de légitime défense individuelle ou collective en cas d'agression armée, jusqu'à ce que le Conseil de sécurité agisse.",
+     "theme": "jur"
+    },
+    {
+     "terme": "António Guterres",
+     "alias": [
+      "guterres"
+     ],
+     "def": "Secrétaire général de l'ONU depuis 2017, dont le second mandat s'achève fin 2026.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Mike Waltz",
+     "alias": [
+      "waltz"
+     ],
+     "def": "Ambassadeur des États-Unis auprès des Nations unies, ancien conseiller à la sécurité nationale de Donald Trump.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Fu Cong",
+     "alias": [
+      "fu cong"
+     ],
+     "def": "Représentant permanent de la Chine auprès des Nations unies.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Vassili Nebenzia",
+     "alias": [
+      "nebenzia"
+     ],
+     "def": "Représentant permanent de la Russie auprès des Nations unies.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Charte des Nations unies",
+     "alias": [
+      "charte",
+      "charte de l'onu"
+     ],
+     "def": "Traité fondateur de l'ONU (1945) qui interdit le recours à la force dans les relations internationales, sauf légitime défense ou autorisation du Conseil de sécurité.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Séance d'urgence",
+     "alias": [
+      "reunion d'urgence"
+     ],
+     "def": "Réunion du Conseil de sécurité convoquée à bref délai à la demande d'un ou plusieurs États pour examiner une menace à la paix.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Wang Yi dresse le bilan de 2026 : « année historique » avec Washington, condamnation de la frappe sur Cuba et promesse d'un partenariat « plus constructif » avec l'UE",
+   "source": "Ministère chinois des Affaires étrangères (discours intégral)",
+   "url": "https://www.fmprc.gov.cn/mfa_eng/wjbzhd/202612/t20261229_12088173.html",
+   "date_evt": "2026-12-29",
+   "date_pub": "29 déc.",
+   "rattrapage": false,
+   "duree": "20 min, en anglais",
+   "format": "Discours",
+   "courant": "diplo",
+   "nat": "eco",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Texte officiel publié par le ministère chinois, recoupé par Al Jazeera (avec l'AFP et Reuters) et par le Global Times : le contenu du discours est certain. En revanche, ses bilans (quatre rencontres Xi-Trump, 160 soutiens à l'Initiative pour la gouvernance mondiale) sont des affirmations de Pékin sur ses propres succès, et le Global Times prête à la « Déclaration pour la paix » un volet sur la Cour pénale internationale absent du texte officiel.",
+   "recoupe": [
+    {
+     "source": "Al Jazeera, avec l'AFP et Reuters (29 déc.)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+    },
+    {
+     "source": "Global Times (29 déc.)",
+     "url": "https://www.globaltimes.cn/page/202612/1377134.shtml"
+    }
+   ],
+   "resume": "Dans son discours annuel du 29 décembre, Wang Yi présente 2026 comme une année charnière : quatre rencontres entre Xi Jinping et Donald Trump, un cadre réciproque de baisse des droits de douane sur 30 milliards de dollars d'importations, un premier sommet Chine-Russie-États-Unis, et une condamnation de la force employée contre Cuba. Pékin y fixe ses priorités 2027 : présidence des BRICS, Taïwan comme « ligne rouge », lutte contre la « juridiction extraterritoriale » et un partenariat « plus constructif » avec l'Union européenne.",
+   "pourquoi": "C'est la grille de lecture officielle de la Chine pour l'année qui vient, et elle parle de nous : l'Europe y apparaît comme un partenaire à ménager pendant que Pékin stabilise sa relation avec Washington. Un analyste lit ce texte une fois par an, crayon en main.",
+   "regard": "Regarde ce qui manque : le mot « trêve », les contrôles d'exportation, les terres rares et la loi américaine sur les puces, qui entre en vigueur dans deux jours. Ce silence est un message : Pékin ne veut pas abîmer le récit de la détente, mais garde l'arme en réserve. Et note la double posture : saluer Washington tout en condamnant sa frappe sur Cuba.",
+   "france": "Impact indirect mais réel : si Pékin et Washington stabilisent leur relation, la France et l'UE risquent d'être la variable d'ajustement, cibles de la pression chinoise sur le commerce (véhicules électriques, cognac, produits laitiers) et de la demande américaine d'alignement. La promesse d'un partenariat « plus constructif » est à tester dès les prochains contentieux commerciaux.",
+   "acteurs": [
+    {
+     "acteur": "Wang Yi et la diplomatie chinoise",
+     "veut": "Installer le récit d'une Chine stabilisatrice, égale des États-Unis, au cœur d'un Sud global qu'elle prétend représenter."
+    },
+    {
+     "acteur": "États-Unis",
+     "veut": "Obtenir des concessions commerciales chinoises tout en gardant les contrôles technologiques comme levier."
+    },
+    {
+     "acteur": "Union européenne",
+     "veut": "Réduire ses dépendances envers la Chine sans perdre l'accès à son marché ni être marginalisée dans le duo Pékin-Washington."
+    },
+    {
+     "acteur": "Russie",
+     "veut": "Rester le « pilier » de la relation stratégique chinoise malgré le rapprochement sino-américain."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Sur quel montant d'importations porte le cadre réciproque de baisse des droits de douane conclu entre la Chine et les États-Unis ?",
+     "choix": [
+      "30 milliards de dollars dans chaque sens",
+      "300 milliards de dollars au total",
+      "3 milliards de dollars",
+      "100 milliards d'euros"
+     ],
+     "bonne": 0,
+     "explication": "Le chiffre est modeste au regard du commerce bilatéral : c'est un geste politique plus qu'un accord de libre-échange.",
+     "extrait": "concluded a reciprocal framework to reduce tariffs on US$30 billion worth of imports from each other",
+     "ou": "Highlight Two, 2e paragraphe",
+     "trad": "conclu un cadre réciproque pour réduire les droits de douane sur 30 milliards de dollars d'importations de part et d'autre"
+    },
+    {
+     "type": "vf",
+     "q": "Wang Yi affirme avoir présidé le premier sommet trilatéral Chine-Russie-États-Unis de l'histoire.",
+     "vrai": true,
+     "explication": "Le discours revendique ce sommet, tenu en marge de l'APEC à Shenzhen ; c'est une affirmation de Pékin sur son rôle de pivot.",
+     "extrait": "chaired the first China-Russia-U.S. summit in history",
+     "ou": "Highlight Four, 2e paragraphe",
+     "trad": "a présidé le premier sommet Chine-Russie-États-Unis de l'histoire"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Wang Yi qualifie-t-il la question de Taïwan dans ses priorités pour 2027 ?",
+     "choix": [
+      "Une ligne rouge qui ne doit pas être franchie",
+      "Un sujet ouvert à la négociation avec Washington",
+      "Une affaire relevant de l'ONU",
+      "Un dossier secondaire"
+     ],
+     "bonne": 0,
+     "explication": "Pékin associe la détente avec Washington à un verrouillage explicite de Taïwan.",
+     "extrait": "a red line and bottom line that must not be tampered with",
+     "ou": "Priorités 2027, cinquième point",
+     "trad": "une ligne rouge et une limite à ne pas transgresser"
+    },
+    {
+     "type": "qcm",
+     "q": "Que dit le discours à propos de Cuba ?",
+     "choix": [
+      "La Chine s'oppose à l'usage arbitraire de la force par les États-Unis contre Cuba",
+      "La Chine propose une médiation militaire",
+      "La Chine soutient la frappe américaine",
+      "Le discours n'évoque pas Cuba"
+     ],
+     "bonne": 0,
+     "explication": "Pékin condamne la frappe tout en saluant l'année « historique » avec Washington : c'est une double posture assumée.",
+     "extrait": "We oppose the arbitrary use of force by the U.S. against Cuba, condemn all flagrant violations of international law",
+     "ou": "Bloc « Apart from these seven highlights », 5e paragraphe",
+     "trad": "Nous nous opposons à l'usage arbitraire de la force par les États-Unis contre Cuba, condamnons toutes les violations flagrantes du droit international"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel objectif Wang Yi fixe-t-il à la relation avec l'Union européenne pour 2027 ?",
+     "choix": [
+      "Développer un partenariat stratégique global « plus constructif »",
+      "Signer un accord de libre-échange",
+      "Suspendre le dialogue jusqu'à la levée des droits antidumping",
+      "Créer une alliance militaire"
+     ],
+     "bonne": 0,
+     "explication": "La formule ménage l'Europe au moment où Pékin stabilise sa relation avec Washington.",
+     "extrait": "We will develop a more constructive China-EU comprehensive strategic partnership",
+     "ou": "Priorités 2027, deuxième point",
+     "trad": "Nous développerons un partenariat stratégique global Chine-UE plus constructif"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'absence de toute mention des contrôles d'exportation et des terres rares est-elle significative ?",
+     "choix": [
+      "Pékin protège le récit de la détente sans renoncer à son levier, qu'il garde en réserve",
+      "Ces dossiers sont réglés",
+      "La Chine a renoncé à toute riposte",
+      "Le discours ne traite que de politique intérieure"
+     ],
+     "bonne": 0,
+     "explication": "Le discours insiste sur la stabilité et la lutte contre le découplage ; se taire sur le levier des intrants critiques permet de le garder intact sans le brandir.",
+     "extrait": "we need head-of-state diplomacy as the compass, mutual respect as the anchor, and practical action as the engine",
+     "ou": "Highlight Two, 3e paragraphe",
+     "trad": "il nous faut la diplomatie des chefs d'État comme boussole, le respect mutuel comme ancre et l'action concrète comme moteur"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Diplomatie des chefs d'État",
+     "alias": [
+      "diplomatie au sommet"
+     ],
+     "def": "Conduite de la relation bilatérale par les rencontres directes entre dirigeants, qui fixent le cap et court-circuitent les administrations.",
+     "exemple": "Wang Yi fait des quatre rencontres Xi-Trump la « boussole » de la relation sino-américaine.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Silence stratégique",
+     "alias": [
+      "silence strategique"
+     ],
+     "def": "Choix délibéré de ne pas mentionner un sujet sensible dans un texte officiel, pour préserver un récit ou garder un levier sans l'exposer.",
+     "exemple": "Aucun mot sur les terres rares dans le bilan annuel de Wang Yi, à deux jours de l'entrée en vigueur de la loi américaine sur les puces.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Wang Yi",
+     "alias": [
+      "wang yi"
+     ],
+     "def": "Ministre chinois des Affaires étrangères et chef du bureau de la commission des affaires étrangères du Parti communiste chinois.",
+     "theme": "info"
+    },
+    {
+     "terme": "APEC",
+     "alias": [
+      "apec",
+      "cooperation economique asie-pacifique"
+     ],
+     "def": "Forum de coopération économique Asie-Pacifique regroupant 21 économies ; son sommet de novembre 2026 s'est tenu à Shenzhen.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Initiative pour la gouvernance mondiale",
+     "alias": [
+      "igm",
+      "global governance initiative",
+      "ggi"
+     ],
+     "def": "Initiative chinoise lancée en 2026 pour promouvoir une réforme de l'ordre international conforme aux vues de Pékin, après les initiatives sur le développement, la sécurité et la civilisation.",
+     "theme": "info"
+    },
+    {
+     "terme": "BRICS",
+     "alias": [
+      "brics"
+     ],
+     "def": "Groupe de grandes économies émergentes (Brésil, Russie, Inde, Chine, Afrique du Sud et nouveaux membres) dont la Chine assurera la présidence en 2027.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Juridiction extraterritoriale (« long-arm jurisdiction »)",
+     "alias": [
+      "extraterritorialite",
+      "long arm jurisdiction"
+     ],
+     "def": "Application par un État de son droit à des personnes ou entreprises étrangères pour des actes commis hors de son territoire ; Pékin désigne ainsi les sanctions américaines.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Sud global",
+     "alias": [
+      "sud global",
+      "global south"
+     ],
+     "def": "Ensemble hétérogène de pays en développement dont la Chine se présente comme membre et porte-parole.",
+     "theme": "info"
+    },
+    {
+     "terme": "Organisation internationale pour la médiation",
+     "alias": [
+      "iomed"
+     ],
+     "def": "Organisation intergouvernementale de médiation promue par la Chine, basée à Hong Kong, que Pékin dit rejointe par 52 pays.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Partenariat stratégique global",
+     "alias": [
+      "partenariat strategique global"
+     ],
+     "def": "Formule diplomatique chinoise désignant un haut niveau de relation bilatérale, sans engagement d'alliance.",
+     "theme": "info"
+    }
+   ]
+  },
+  {
+   "titre": "Espagne : le roi propose Feijóo à l'investiture, Vox promet ses 52 voix mais laisse ouverte sa participation au gouvernement",
+   "source": "Vozpópuli (Beatriz Jiménez Pérez)",
+   "url": "https://www.vozpopuli.com/espana/politica/el-rey-propone-a-feijoo-como-candidato-a-la-presidencia-del-gobierno.html",
+   "date_evt": "2026-12-29",
+   "date_pub": "29 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en espagnol",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "jur",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Quotidien national espagnol en ligne qui rapporte l'annonce officielle de la présidente du Congrès ; Mallorcadiario, avec son propre reporter, confirme la proposition du roi, l'appui des 52 députés de Vox et le refus du PSOE. La proposition est un fait établi ; la date de l'investiture (deuxième semaine de janvier) et l'entrée de Vox au gouvernement restent des hypothèses, et l'article ne donne pas les totaux de sièges du PP et du PSOE.",
+   "recoupe": [
+    {
+     "source": "Mallorcadiario (29 déc.)",
+     "url": "https://www.mallorcadiario.com/el-rey-propone-a-feijoo-candidato-a-la-investidura-como-presidente-del-gobierno"
+    },
+    {
+     "source": "Demócrata, calendrier de l'investiture (27 déc.)",
+     "url": "https://www.democrata.es/en/current-events/feijoo-s-investiture-the-dates-on-which-he-could-become-prime-minister-in-january/"
+    }
+   ],
+   "resume": "Au terme de deux jours de consultations, Felipe VI a proposé le 29 décembre Alberto Núñez Feijóo, chef du Parti populaire, comme candidat à la présidence du gouvernement ; Santiago Abascal garantit les voix des 52 députés de Vox, sans dire s'il entrera au Conseil des ministres, et le PSOE votera contre. L'Espagne, quatrième économie de la zone euro, s'apprête à passer d'un gouvernement socialiste à une droite dont la majorité dépend de l'extrême droite, ce qui rebat les équilibres au Conseil européen.",
+   "pourquoi": "Un changement de majorité à Madrid compte pour Paris : l'Espagne pèse dans les votes européens sur le commerce, l'agriculture, la migration et l'énergie. Je la place ici parce que c'est l'événement européen du jour, et que Feijóo veut être en fonctions avant le Conseil européen du 21 janvier.",
+   "regard": "Lis entre les lignes d'Abascal : il dit qu'il n'entrera pas au gouvernement pour « trois, cinq ou dix ministères ». C'est une manière de faire monter les enchères programmatiques, pas un refus. Et remarque que la frappe américaine sur Cuba s'invite dans la négociation : PP et Vox n'ont pas la même position, signe que la politique étrangère n'est plus un sujet de consensus à droite.",
+   "france": "Pour Paris, l'enjeu est la composition des majorités au Conseil de l'UE : sur l'accord avec le Mercosur, la politique agricole ou les interconnexions électriques et gazières transpyrénéennes, la ligne d'un gouvernement Feijóo reste à préciser, et l'article ne la décrit pas. L'impact est donc indirect à ce stade, mais à suivre de près pour les filières agricoles françaises.",
+   "acteurs": [
+    {
+     "acteur": "Alberto Núñez Feijóo (PP)",
+     "veut": "Être investi rapidement, si possible avant le Conseil européen du 21 janvier, sans paraître otage de Vox."
+    },
+    {
+     "acteur": "Santiago Abascal (Vox)",
+     "veut": "Monnayer ses 52 voix en engagements programmatiques et garder le choix entre entrée au gouvernement et soutien au cas par cas."
+    },
+    {
+     "acteur": "PSOE (Francina Armengol)",
+     "veut": "S'installer comme principal parti d'opposition et dénoncer un gouvernement de « coupes » dépendant de l'extrême droite."
+    },
+    {
+     "acteur": "PNV et partis régionaux",
+     "veut": "Négocier leurs conditions territoriales ; le PNV refuse un gouvernement dépendant de Vox."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qui a été proposé par le roi comme candidat à la présidence du gouvernement ?",
+     "choix": [
+      "Alberto Núñez Feijóo, chef du Parti populaire",
+      "Santiago Abascal, chef de Vox",
+      "Francina Armengol, du PSOE",
+      "Cayetana Álvarez de Toledo"
+     ],
+     "bonne": 0,
+     "explication": "Le roi propose le candidat après les consultations ; c'est ensuite le Congrès qui vote l'investiture.",
+     "extrait": "ha propuesto este martes a Alberto Núñez Feijóo, líder del Partido Popular",
+     "ou": "1er paragraphe",
+     "trad": "a proposé ce mardi Alberto Núñez Feijóo, chef du Parti populaire"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui a annoncé la décision du roi ?",
+     "choix": [
+      "La présidente du Congrès, après l'avoir rencontré à la Zarzuela",
+      "Le porte-parole du gouvernement sortant",
+      "Le roi lui-même à la télévision",
+      "Le président du Sénat"
+     ],
+     "bonne": 0,
+     "explication": "En Espagne, c'est la présidence du Congrès qui communique la proposition royale, ici Cayetana Álvarez de Toledo.",
+     "extrait": "la encargada de comunicar la decisión del monarca tras reunirse con él en el Palacio de la Zarzuela",
+     "ou": "2e paragraphe",
+     "trad": "chargée de communiquer la décision du monarque après l'avoir rencontré au palais de la Zarzuela"
+    },
+    {
+     "type": "vf",
+     "q": "Abascal annonce que Vox votera pour l'investiture de Feijóo.",
+     "vrai": true,
+     "explication": "Vox garantit ses voix à l'investiture, tout en gardant ouverte la question de son entrée au gouvernement.",
+     "extrait": "votaremos a favor de la investidura de Alberto Núñez Feijóo",
+     "ou": "6e paragraphe",
+     "trad": "nous voterons pour l'investiture d'Alberto Núñez Feijóo"
+    },
+    {
+     "type": "vf",
+     "q": "Abascal a annoncé que Vox entrerait au gouvernement en échange de plusieurs ministères.",
+     "vrai": false,
+     "explication": "Il dit au contraire que Vox n'entrera pas au gouvernement pour quelques portefeuilles : il place la négociation sur le programme.",
+     "extrait": "Vox no estará en un Gobierno a cambio de tres, cinco o diez sillones ministeriales",
+     "ou": "7e paragraphe",
+     "trad": "Vox ne sera pas dans un gouvernement en échange de trois, cinq ou dix fauteuils ministériels"
+    },
+    {
+     "type": "qcm",
+     "q": "Quand le débat d'investiture devrait-il avoir lieu ?",
+     "choix": [
+      "Probablement la deuxième semaine de janvier, sans date arrêtée",
+      "Le 31 décembre",
+      "Au printemps 2027",
+      "Il a déjà eu lieu"
+     ],
+     "bonne": 0,
+     "explication": "La date n'est pas fixée ; le PP vise la semaine du 11 janvier.",
+     "extrait": "Aunque la previsión es que se celebre durante la segunda semana de enero, todavía no existe una fecha cerrada.",
+     "ou": "3e paragraphe",
+     "trad": "Bien qu'il soit prévu qu'il ait lieu la deuxième semaine de janvier, aucune date n'est encore arrêtée."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la position du PSOE ne suffit-elle pas à bloquer Feijóo ?",
+     "choix": [
+      "Parce que l'appui de Vox lui apporte les voix qui manquent, le PSOE ne pouvant que voter contre",
+      "Parce que le PSOE s'abstiendra",
+      "Parce que le roi peut nommer seul le chef du gouvernement",
+      "Parce que le Sénat vote à la place du Congrès"
+     ],
+     "bonne": 0,
+     "explication": "Avec Vox, le PP s'assure l'investiture ; le refus du PSOE le cantonne au rôle d'opposition.",
+     "extrait": "que su formación no apoyará un Gobierno encabezado por Feijóo",
+     "ou": "8e paragraphe",
+     "trad": "que son parti ne soutiendra pas un gouvernement dirigé par Feijóo"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Soutien sans participation",
+     "alias": [
+      "soutien sans participation",
+      "appui externe"
+     ],
+     "def": "Configuration où un parti vote l'investiture d'un gouvernement sans y entrer, en négociant son appui texte par texte.",
+     "exemple": "Abascal laisse ouverte l'option de soutenir Feijóo « loi par loi, budget par budget ».",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Investiture",
+     "alias": [
+      "investidura"
+     ],
+     "def": "Vote par lequel le Congrès des députés espagnol accorde sa confiance au candidat à la présidence du gouvernement : majorité absolue (176 voix sur 350) au premier tour, majorité simple au second.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Parti populaire (PP)",
+     "alias": [
+      "pp",
+      "partido popular"
+     ],
+     "def": "Principal parti de centre droit espagnol, dirigé par Alberto Núñez Feijóo.",
+     "theme": "info"
+    },
+    {
+     "terme": "Vox",
+     "alias": [
+      "vox"
+     ],
+     "def": "Parti espagnol de droite radicale dirigé par Santiago Abascal.",
+     "theme": "info"
+    },
+    {
+     "terme": "PSOE",
+     "alias": [
+      "psoe",
+      "parti socialiste ouvrier espagnol"
+     ],
+     "def": "Parti socialiste espagnol, au pouvoir sous Pedro Sánchez, désormais dirigé par une direction intérimaire.",
+     "theme": "info"
+    },
+    {
+     "terme": "Zarzuela",
+     "alias": [
+      "palais de la zarzuela"
+     ],
+     "def": "Résidence officielle du roi d'Espagne, où se tiennent les consultations avant l'investiture.",
+     "theme": "info"
+    },
+    {
+     "terme": "PNV",
+     "alias": [
+      "pnv",
+      "parti nationaliste basque"
+     ],
+     "def": "Parti nationaliste basque de centre droit, partenaire habituel des majorités à Madrid, qui refuse un gouvernement dépendant de Vox.",
+     "theme": "info"
+    },
+    {
+     "terme": "Conseil européen",
+     "alias": [
+      "conseil europeen"
+     ],
+     "def": "Réunion des chefs d'État ou de gouvernement de l'UE, qui fixe les grandes orientations ; le prochain est prévu le 21 janvier.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "Corée du Nord : le renseignement sud-coréen chiffre à un record de 9 300 milliards de wons les cryptoactifs volés en 2026",
+   "source": "Seoul Economic Daily (Kim Su-ho)",
+   "url": "https://en.sedaily.com/politics/2026/12/29/north-korea-stole-record-93-trillion-won-in-crypto-this",
+   "date_evt": "2026-12-29",
+   "date_pub": "29 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "cyber",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Quotidien économique sud-coréen (version anglaise traduite automatiquement) qui rend compte du rapport annuel du NIS publié le 29 décembre ; BreachNews et Reuters rapportent le même chiffre, mais tous remontent au même rapport. La publication et le chiffre du NIS sont établis ; le montant lui-même est une évaluation d'un service de renseignement, partie prenante, que je cote 2 faute de vérification indépendante (l'essentiel tiendrait au vol contre Binance d'octobre, attribué par le FBI).",
+   "recoupe": [
+    {
+     "source": "BreachNews (29 déc.)",
+     "url": "https://breachnews.com/cyber-attacks/north-korea-record-6-95-billion-crypto-theft-2026-nis/"
+    },
+    {
+     "source": "Reuters via US News (29 déc.)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-29/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says"
+    }
+   ],
+   "resume": "Le Service national de renseignement sud-coréen estime dans son évaluation annuelle, publiée le 29 décembre, que la Corée du Nord a volé 9 300 milliards de wons (près de 7 milliards de dollars) de cryptoactifs à des plateformes étrangères en 2026, dont Binance, un record. Le vol numérique est devenu une ressource stratégique du régime pour contourner les sanctions et financer ses programmes, et le NIS annonce pour 2027 des attaques automatisées par l'intelligence artificielle.",
+   "pourquoi": "C'est la démonstration qu'un État sous sanctions peut se financer à l'échelle d'un budget national par le cyber : près de 7 milliards de dollars, c'est un ordre de grandeur comparable à ses exportations légales d'avant les sanctions. Je la mets ici parce que la menace touche toutes les plateformes, européennes comprises.",
+   "regard": "Méfie-toi du chiffre rond repris partout : il vient d'un seul rapport, celui d'un service qui a intérêt à souligner la menace, et la conversion en dollars est faite par la presse. Pose-toi la question de la répartition : si l'essentiel vient d'un seul casse, celui de Binance, la « tendance » est surtout un événement.",
+   "france": "Les prestataires de services sur actifs numériques agréés en France et dans l'UE sous le règlement MiCA sont des cibles potentielles, et la technique décrite (infiltration par des sous-traitants mal sécurisés, faux entretiens d'embauche) concerne aussi les entreprises de défense françaises. L'impact est indirect, mais la menace sur la chaîne de sous-traitance est la même.",
+   "acteurs": [
+    {
+     "acteur": "Corée du Nord (groupes liés à l'État)",
+     "veut": "Obtenir des devises hors du système financier sous sanctions et des technologies de défense."
+    },
+    {
+     "acteur": "NIS sud-coréen",
+     "veut": "Alerter sur la menace et justifier des moyens accrus de cyberdéfense et de coopération internationale."
+    },
+    {
+     "acteur": "Plateformes de cryptoactifs (Binance)",
+     "veut": "Limiter l'atteinte à leur réputation et récupérer les fonds, sans forcément attribuer publiquement."
+    },
+    {
+     "acteur": "FBI et partenaires",
+     "veut": "Attribuer, saisir des infrastructures et tarir le blanchiment des fonds volés."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel montant de cryptoactifs la Corée du Nord aurait-elle volé en 2026 selon le NIS ?",
+     "choix": [
+      "9 300 milliards de wons",
+      "930 milliards de wons",
+      "93 000 milliards de wons",
+      "9,3 milliards de dollars"
+     ],
+     "bonne": 0,
+     "explication": "Soit près de 7 milliards de dollars après conversion, un record selon le NIS.",
+     "extrait": "North Korea stole 9.3 trillion won worth of digital assets from overseas crypto firms this year",
+     "ou": "1er paragraphe",
+     "trad": "La Corée du Nord a volé cette année l'équivalent de 9 300 milliards de wons d'actifs numériques à des entreprises de cryptomonnaies étrangères"
+    },
+    {
+     "type": "court",
+     "q": "Quelle plateforme d'échange est nommément citée parmi les victimes ?",
+     "reponses": [
+      "binance"
+     ],
+     "explication": "Binance a subi en octobre un vol que le FBI a attribué à la Corée du Nord.",
+     "extrait": "from overseas crypto exchanges including Binance, the largest sum ever",
+     "ou": "2e paragraphe",
+     "trad": "auprès de plateformes étrangères dont Binance, la somme la plus élevée jamais enregistrée"
+    },
+    {
+     "type": "qcm",
+     "q": "À quoi sert ce piratage pour Pyongyang, selon le NIS ?",
+     "choix": [
+      "Contourner les sanctions internationales et obtenir des devises",
+      "Financer des partis politiques étrangers",
+      "Acheter du pétrole russe exclusivement",
+      "Rémunérer des influenceurs"
+     ],
+     "bonne": 0,
+     "explication": "Le cyber est devenu un instrument de contournement des sanctions.",
+     "extrait": "The NIS said North Korea continues to abuse hacking as a key means of circumventing international sanctions",
+     "ou": "2e paragraphe",
+     "trad": "Le NIS indique que la Corée du Nord continue d'utiliser le piratage comme moyen essentiel de contourner les sanctions internationales"
+    },
+    {
+     "type": "vf",
+     "q": "Selon le NIS, les courriels piégés ont augmenté en 2026, tandis que les intrusions par logiciels malveillants ont reculé.",
+     "vrai": false,
+     "explication": "C'est l'inverse : les courriels de piratage ont diminué et les intrusions par infection et accès non autorisé ont augmenté.",
+     "extrait": "Hacking emails declined, while infiltration attacks using malware infections and unauthorized access increased.",
+     "ou": "4e paragraphe",
+     "trad": "Les courriels de piratage ont diminué, tandis que les intrusions par infection de logiciels malveillants et accès non autorisé ont augmenté."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien d'actifs numériques la technique dite « face stealer » aurait-elle permis de voler, selon le FBI cité par l'article ?",
+     "choix": [
+      "Plus de 400 millions de dollars",
+      "Plus de 4 milliards de dollars",
+      "40 millions de dollars",
+      "Aucun montant n'est donné"
+     ],
+     "bonne": 0,
+     "explication": "La technique enregistre la vidéo des victimes pour usurper leur identité auprès de leurs proches.",
+     "extrait": "more than $400 million in digital assets has been stolen through the face stealer scheme",
+     "ou": "12e paragraphe",
+     "trad": "plus de 400 millions de dollars d'actifs numériques ont été volés grâce au procédé face stealer"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi faut-il manier ce record avec prudence ?",
+     "choix": [
+      "Parce qu'il repose sur l'évaluation d'un seul service de renseignement, sans ventilation publique",
+      "Parce que la Corée du Nord l'a démenti chiffres à l'appui",
+      "Parce qu'il porte sur 2025",
+      "Parce que Binance a publié un chiffre supérieur"
+     ],
+     "bonne": 0,
+     "explication": "Le chiffre vient d'une seule évaluation du NIS, sans ventilation publique, et un seul vol (Binance) semble en concentrer l'essentiel : c'est une estimation, pas un fait comptable.",
+     "extrait": "from overseas crypto exchanges including Binance, the largest sum ever",
+     "ou": "2e paragraphe",
+     "trad": "auprès de plateformes étrangères dont Binance, la somme la plus élevée jamais enregistrée"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Cybercriminalité d'État",
+     "alias": [
+      "cybercriminalite d'etat"
+     ],
+     "def": "Usage par un État de moyens criminels (vol, rançongiciel, fraude) pour se procurer des ressources financières, au-delà de l'espionnage.",
+     "exemple": "La Corée du Nord finance son régime par le vol de cryptoactifs, près de 7 milliards de dollars en 2026 selon le NIS.",
+     "theme": "cyber"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "NIS",
+     "alias": [
+      "nis",
+      "service national de renseignement"
+     ],
+     "def": "Service national de renseignement de la Corée du Sud, chargé du renseignement extérieur, de la lutte contre l'espionnage nord-coréen et de la cybersécurité nationale.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Cryptoactif",
+     "alias": [
+      "cryptoactifs",
+      "actifs numeriques",
+      "cryptomonnaie"
+     ],
+     "def": "Représentation numérique de valeur fondée sur une chaîne de blocs, échangeable sur des plateformes spécialisées.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Binance",
+     "alias": [
+      "binance"
+     ],
+     "def": "Première plateforme mondiale d'échange de cryptoactifs par volume, victime en octobre 2026 d'un vol attribué par le FBI à la Corée du Nord.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Won",
+     "alias": [
+      "krw",
+      "won sud-coreen"
+     ],
+     "def": "Monnaie de la Corée du Sud ; 9 300 milliards de wons valent un peu moins de 7 milliards de dollars.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Face stealer",
+     "alias": [
+      "facestealer"
+     ],
+     "def": "Technique qui enregistre secrètement la vidéo d'une victime pour se faire passer pour elle auprès de ses proches et leur faire installer un logiciel malveillant.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "MiCA",
+     "alias": [
+      "mica"
+     ],
+     "def": "Règlement européen sur les marchés de cryptoactifs, applicable depuis 2024, qui encadre les prestataires de services sur actifs numériques.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Attaque par la chaîne d'approvisionnement",
+     "alias": [
+      "supply chain",
+      "sous-traitant"
+     ],
+     "def": "Intrusion qui passe par un fournisseur ou un prestataire moins protégé pour atteindre la cible finale.",
+     "theme": "cyber"
+    }
+   ]
+  },
+  {
+   "titre": "Mongolie : intronisation du 10e Bogd Gegeen, soutenu par le dalaï-lama, Pékin dénonce l'« ingérence » et le gouvernement mongol s'abstient",
+   "source": "Associated Press via PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
+   "date_evt": "2026-12-29",
+   "date_pub": "29 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "info",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Dépêche de l'Associated Press depuis Oulan-Bator, avec une correspondante à Pékin pour la réaction chinoise ; Euronews rapporte les mêmes faits mais à partir de l'AP, ce qui ne fait pas une source indépendante. L'intronisation, l'absence d'officiels mongols et la déclaration de la porte-parole chinoise sont des faits rapportés ; l'interprétation (éviter de fâcher Pékin) est celle de l'agence, d'où la cote 2.",
+   "recoupe": [
+    {
+     "source": "Euronews, d'après l'AP (29 déc.)",
+     "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+    }
+   ],
+   "resume": "Le 29 décembre, au monastère de Gandantegchenling à Oulan-Bator, un garçon de 11 ans né aux États-Unis a été intronisé comme 10e Jebtsundamba Khutuktu, chef du bouddhisme tibétain mongol, avec l'appui du dalaï-lama ; Pékin a appelé les Mongols à « s'opposer à l'ingérence des forces extérieures », et aucun responsable gouvernemental mongol n'était présent. La cérémonie est un épisode de la bataille sur la succession du dalaï-lama, où Pékin revendique le droit de désigner les réincarnations.",
+   "pourquoi": "C'est un cas d'école de guerre d'influence par le religieux, qui préfigure la succession du dalaï-lama, enjeu majeur pour Pékin. Je la place en fin de liste parce que son poids immédiat est faible, mais sa valeur pédagogique est forte.",
+   "regard": "Regarde qui n'est pas là : aucun ministre mongol. Un État enclavé, dépendant de la Chine pour ses exportations minières, se met en retrait de l'événement le plus populaire du pays. Rappelle-toi qu'en 2016 Pékin avait fermé sa frontière après une visite du dalaï-lama : la dépendance commerciale dicte la prudence politique.",
+   "france": "Impact faible et indirect pour la France. La leçon vaut pour les entreprises françaises engagées dans des pays très dépendants de la Chine : un différend politique ou religieux peut s'y traduire par une pression commerciale, comme la fermeture de la frontière sino-mongole en 2016.",
+   "acteurs": [
+    {
+     "acteur": "Chine (ministère des Affaires étrangères)",
+     "veut": "Imposer son autorité sur la désignation des réincarnations du bouddhisme tibétain, en vue de la succession du dalaï-lama."
+    },
+    {
+     "acteur": "Dalaï-lama",
+     "veut": "Affirmer une autorité religieuse indépendante de Pékin et préparer une succession hors de son contrôle."
+    },
+    {
+     "acteur": "Gouvernement mongol",
+     "veut": "Préserver sa relation avec la Chine, son principal débouché, sans heurter une population attachée au Bogd."
+    },
+    {
+     "acteur": "Clergé mongol",
+     "veut": "Restaurer une institution religieuse nationale et sa légitimité historique."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel âge a le nouveau chef spirituel mongol ?",
+     "choix": [
+      "11 ans",
+      "8 ans",
+      "16 ans",
+      "21 ans"
+     ],
+     "bonne": 0,
+     "explication": "Le garçon avait été présenté par le dalaï-lama en 2023, à 8 ans.",
+     "extrait": "Mongolia welcomed an 11-year-old boy as the country's spiritual leader on Tuesday",
+     "ou": "1er paragraphe",
+     "trad": "La Mongolie a accueilli mardi un garçon de 11 ans comme chef spirituel du pays"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui a soutenu la sélection et l'intronisation ?",
+     "choix": [
+      "Le dalaï-lama",
+      "Le gouvernement chinois",
+      "Le président mongol",
+      "Le panchen-lama désigné par Pékin"
+     ],
+     "bonne": 0,
+     "explication": "C'est précisément ce soutien qui provoque la réaction de Pékin.",
+     "extrait": "His selection and enthronement were supported by the Dalai Lama, the spiritual leader of Tibetan Buddhism.",
+     "ou": "3e paragraphe",
+     "trad": "Sa sélection et son intronisation ont été soutenues par le dalaï-lama, chef spirituel du bouddhisme tibétain."
+    },
+    {
+     "type": "vf",
+     "q": "Plusieurs ministres mongols ont assisté à la cérémonie.",
+     "vrai": false,
+     "explication": "Aucun responsable gouvernemental ni politique n'était présent, sans doute pour ne pas irriter Pékin.",
+     "extrait": "No Mongolian government officials or politicians were present at the ceremony",
+     "ou": "4e paragraphe",
+     "trad": "Aucun responsable gouvernemental ou politique mongol n'était présent à la cérémonie"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'a demandé Pékin aux Mongols ?",
+     "choix": [
+      "De tenir compte de la position chinoise et de s'opposer à l'ingérence de forces extérieures",
+      "De boycotter la cérémonie par une grève",
+      "D'expulser l'ambassadeur américain",
+      "De reconnaître Taïwan"
+     ],
+     "bonne": 0,
+     "explication": "La « force extérieure » visée est la « clique du dalaï-lama ».",
+     "extrait": "We urge the Mongolians to value China's position on this and to resolutely oppose interference from external forces",
+     "ou": "5e paragraphe",
+     "trad": "Nous exhortons les Mongols à tenir compte de la position de la Chine et à s'opposer résolument à l'ingérence de forces extérieures"
+    },
+    {
+     "type": "court",
+     "q": "Dans quel pays le garçon est-il né ?",
+     "reponses": [
+      "etats-unis",
+      "etats unis",
+      "usa",
+      "amerique"
+     ],
+     "explication": "Il a un frère jumeau, et sa famille est fortunée.",
+     "extrait": "He was born in the U.S. to a wealthy family, and has a twin brother.",
+     "ou": "6e paragraphe",
+     "trad": "Il est né aux États-Unis dans une famille aisée et a un frère jumeau."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le gouvernement mongol reste-t-il en retrait, à la lumière de 2016 ?",
+     "choix": [
+      "Parce qu'en 2016 la Chine avait réagi à l'annonce du dalaï-lama en fermant sa frontière, ce qui avait frappé les exportations mongoles",
+      "Parce que la Constitution mongole interdit toute présence officielle",
+      "Parce que la Russie l'a exigé",
+      "Parce que le garçon est citoyen américain"
+     ],
+     "bonne": 0,
+     "explication": "La dépendance commerciale envers la Chine sert de levier de pression politique.",
+     "extrait": "The Dalai Lama announced the selection of the 10th Bogd during a 2016 visit.",
+     "ou": "18e paragraphe",
+     "trad": "Le dalaï-lama a annoncé la sélection du 10e Bogd lors d'une visite en 2016."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Contrôle des successions religieuses",
+     "alias": [
+      "succession religieuse",
+      "reincarnation"
+     ],
+     "def": "Stratégie par laquelle un État cherche à désigner ou valider les chefs religieux pour contrôler une source de légitimité concurrente.",
+     "exemple": "Pékin revendique le droit de choisir les réincarnations tibétaines, comme avec le panchen-lama en 1995, et conteste le 10e Bogd mongol.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Jebtsundamba Khutuktu (Bogd Gegeen)",
+     "alias": [
+      "bogd",
+      "bogd gegeen",
+      "jebtsundamba"
+     ],
+     "def": "Titre du chef du bouddhisme tibétain en Mongolie, dont la lignée remonte à Zanabazar (1639) ; le 8e Bogd a régné sur la Mongolie indépendante à partir de 1911.",
+     "theme": "info"
+    },
+    {
+     "terme": "Dalaï-lama",
+     "alias": [
+      "dalai-lama",
+      "dalai lama"
+     ],
+     "def": "Chef spirituel du bouddhisme tibétain, en exil en Inde depuis 1959, dont Pékin conteste l'autorité sur les réincarnations.",
+     "theme": "info"
+    },
+    {
+     "terme": "Panchen-lama",
+     "alias": [
+      "panchen lama"
+     ],
+     "def": "Deuxième dignitaire du bouddhisme tibétain ; en 1995, Pékin a désigné son propre candidat contre celui du dalaï-lama.",
+     "theme": "info"
+    },
+    {
+     "terme": "Gandantegchenling",
+     "alias": [
+      "gandan"
+     ],
+     "def": "Principal monastère bouddhiste d'Oulan-Bator, où s'est tenue l'intronisation.",
+     "theme": "info"
+    },
+    {
+     "terme": "Mao Ning",
+     "alias": [
+      "mao ning"
+     ],
+     "def": "Porte-parole du ministère chinois des Affaires étrangères.",
+     "theme": "info"
+    },
+    {
+     "terme": "Dharamsala",
+     "alias": [
+      "dharamsala"
+     ],
+     "def": "Ville du nord de l'Inde où siège l'administration tibétaine en exil et où réside le dalaï-lama.",
+     "theme": "info"
+    },
+    {
+     "terme": "Pays enclavé",
+     "alias": [
+      "enclave"
+     ],
+     "def": "État sans accès à la mer, dépendant de ses voisins pour ses échanges ; la Mongolie exporte l'essentiel de ses minerais vers la Chine.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Just and Unjust Wars (Guerres justes et injustes), chapitre « Anticipations »",
+   "auteur": "Michael Walzer",
+   "annee": "1977",
+   "type": "Livre",
+   "url": "https://archive.law.upenn.edu/live/files/5463-just-and-unjust-warspdf",
+   "courant": "guerre",
+   "nat": "jur",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Texte original de Walzer (extrait des pages 80 à 85, éditions BasicBooks) mis en ligne par la faculté de droit de l'université de Pennsylvanie. C'est une œuvre de philosophie politique de référence : ses critères relèvent de l'argumentation normative, pas du droit positif.",
+   "recoupe": [],
+   "resume": "Walzer distingue la frappe préemptive, qui anticipe une attaque imminente, de la guerre préventive, qui vise une menace seulement future et qu'il juge illégitime. Il propose un critère de « menace suffisante » : intention manifeste de nuire, préparatifs actifs qui rendent cette intention dangereuse, et situation où attendre aggrave fortement le risque. Il en tire que la frappe israélienne de juin 1967 est une anticipation légitime, ce qui révise le « paradigme légaliste ».",
+   "pourquoi": "C'est l'outil exact pour juger l'argument de Mike Waltz à l'ONU : « ne pas attendre une montée en puissance » relève de la prévention, que Walzer rejette, et non de la préemption. Dans une copie, oppose les trois critères de Walzer au dossier américain sur Cuba, où l'intention manifeste et l'imminence ne sont pas démontrées.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quels sont les éléments de la « menace suffisante » selon Walzer ?",
+     "choix": [
+      "Une intention manifeste de nuire, des préparatifs actifs et une situation où attendre aggrave le risque",
+      "Une simple supériorité militaire de l'adversaire",
+      "Une résolution du Conseil de sécurité",
+      "Un régime politique hostile"
+     ],
+     "bonne": 0,
+     "explication": "Ces trois critères cumulés fondent pour lui une frappe anticipée légitime.",
+     "extrait": "a manifest intent to injure, a degree of active preparation that makes that intent a positive danger",
+     "ou": "p. 81",
+     "trad": "une intention manifeste de nuire, un degré de préparation active qui fait de cette intention un danger réel",
+     "source_reponse": "Walzer, Just and Unjust Wars, BasicBooks, p. 80-85"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Walzer, la limite entre premières frappes légitimes et illégitimes se situe exactement au moment de l'attaque imminente.",
+     "vrai": false,
+     "explication": "Il élargit un peu la notion au-delà de l'imminence stricte, sans aller jusqu'à la prévention.",
+     "extrait": "The line between legitimate and illegitimate first strikes is not going to be drawn at the point of imminent attack",
+     "ou": "p. 81",
+     "trad": "La ligne entre premières frappes légitimes et illégitimes ne sera pas tracée au point de l'attaque imminente",
+     "source_reponse": "Walzer, Just and Unjust Wars, BasicBooks, p. 80-85"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel exemple historique Walzer juge-t-il comme une anticipation légitime ?",
+     "choix": [
+      "La frappe israélienne du 5 juin 1967",
+      "L'invasion de l'Irak en 2003",
+      "Pearl Harbor",
+      "La crise des missiles de Cuba"
+     ],
+     "bonne": 0,
+     "explication": "Walzer considère la guerre des Six Jours comme un cas clair de préemption justifiée.",
+     "extrait": "The Israeli first strike is, I think, a clear case of legitimate anticipation.",
+     "ou": "p. 85",
+     "trad": "La première frappe israélienne est, je crois, un cas clair d'anticipation légitime.",
+     "source_reponse": "Walzer, Just and Unjust Wars, BasicBooks, p. 80-85"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Walzer oppose-t-il guerre préventive et réflexe de Webster ?",
+     "choix": [
+      "La guerre préventive regarde le passé et l'avenir, le réflexe de Webster l'instant immédiat",
+      "Les deux sont identiques",
+      "La guerre préventive est plus étroite",
+      "Le réflexe de Webster autorise toute guerre"
+     ],
+     "bonne": 0,
+     "explication": "Webster limitait la légitime défense à une nécessité instantanée ; la prévention raisonne sur l'équilibre futur des forces.",
+     "extrait": "Preventive war looks to the past and future, Webster's reflex action to the immediate moment",
+     "ou": "p. 81",
+     "trad": "La guerre préventive regarde vers le passé et l'avenir, la réaction réflexe de Webster vers le moment immédiat",
+     "source_reponse": "Walzer, Just and Unjust Wars, BasicBooks, p. 80-85"
+    },
+    {
+     "type": "qcm",
+     "q": "En quoi l'argument américain sur Cuba se heurte-t-il à Walzer ?",
+     "choix": [
+      "Il invoque une montée en puissance future, logique préventive que Walzer juge illégitime",
+      "Il respecte exactement les critères de Walzer",
+      "Walzer interdit toute frappe, même en cas d'attaque",
+      "Walzer ne traite que des guerres civiles"
+     ],
+     "bonne": 0,
+     "explication": "Sans intention manifeste démontrée ni danger qui s'aggrave à attendre, la frappe relève de la prévention.",
+     "extrait": "We don't want to fight until we are threatened, because only then can we rightly fight.",
+     "ou": "p. 80",
+     "trad": "Nous ne voulons pas combattre avant d'être menacés, car c'est seulement alors que nous pouvons combattre à bon droit.",
+     "source_reponse": "Walzer, Just and Unjust Wars, BasicBooks, p. 80-85"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Menace suffisante",
+     "alias": [
+      "menace suffisante",
+      "sufficient threat"
+     ],
+     "def": "Chez Walzer, seuil qui justifie une frappe anticipée : intention manifeste de nuire, préparatifs actifs et situation où attendre aggrave fortement le risque.",
+     "exemple": "Le dossier américain sur Cuba n'établit publiquement ni l'intention manifeste ni l'imminence.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Michael Walzer",
+     "alias": [
+      "walzer"
+     ],
+     "def": "Philosophe politique américain, né en 1935, auteur de référence de la théorie contemporaine de la guerre juste.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Guerre juste",
+     "alias": [
+      "guerre juste",
+      "jus ad bellum"
+     ],
+     "def": "Tradition de pensée qui fixe les conditions dans lesquelles entrer en guerre (jus ad bellum) et la conduire (jus in bello) peut être moralement justifié.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Formule de Webster (affaire de la Caroline)",
+     "alias": [
+      "webster",
+      "caroline"
+     ],
+     "def": "Critère posé en 1841-1842 par le secrétaire d'État américain Daniel Webster : la légitime défense exige une nécessité « instantanée, irrésistible », ne laissant aucun choix des moyens.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Paradigme légaliste",
+     "alias": [
+      "paradigme legaliste"
+     ],
+     "def": "Chez Walzer, modèle qui transpose aux États les règles de la société domestique : toute agression est un crime, seule la défense est légitime.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Guerre des Six Jours",
+     "alias": [
+      "six jours",
+      "1967"
+     ],
+     "def": "Guerre de juin 1967 ouverte par une frappe israélienne contre l'Égypte, après la fermeture du détroit de Tiran et des mouvements de troupes égyptiennes.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Frappe préemptive",
+     "alias": [
+      "preemption",
+      "frappe preemptive"
+     ],
+     "def": "Attaque déclenchée pour devancer une attaque adverse jugée imminente.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Antonio Gramsci (notice de la Stanford Encyclopedia of Philosophy, sur les Cahiers de prison)",
+   "auteur": "Antonio Gramsci",
+   "annee": "1929-1935",
+   "type": "Livre",
+   "url": "https://plato.stanford.edu/entries/gramsci/",
+   "courant": "guerre",
+   "nat": "info",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Notice académique de James Martin (2023) dans une encyclopédie de philosophie à comité éditorial ; elle restitue et commente les Cahiers de prison rédigés entre 1929 et 1935. C'est une interprétation savante, fidèle mais sélective, d'une œuvre fragmentaire.",
+   "recoupe": [],
+   "resume": "Emprisonné par le régime fasciste, Gramsci analyse pourquoi la domination d'une classe ne repose pas seulement sur la force de l'État mais sur l'hégémonie, c'est-à-dire la direction intellectuelle et morale qui obtient le consentement. Dans les sociétés où la société civile est dense, la conquête du pouvoir passe par une « guerre de position » culturelle plutôt que par l'assaut frontal de la « guerre de mouvement ». Les intellectuels organiques et le « sens commun » sont les leviers de cette bataille.",
+   "pourquoi": "Le discours de Wang Yi et la querelle sur le Bogd mongol relèvent de la guerre de position : imposer son récit et ses autorités spirituelles plutôt que contraindre. Mobilise Gramsci dans un écrit sur la guerre informationnelle pour montrer que la puissance se gagne par le consentement avant la coercition.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que signifie le terme d'hégémonie chez Gramsci ?",
+     "choix": [
+      "À la fois direction et domination",
+      "Uniquement la force militaire",
+      "Le monopole économique",
+      "La propagande d'État"
+     ],
+     "bonne": 0,
+     "explication": "L'hégémonie associe la direction intellectuelle et morale à la domination.",
+     "extrait": "is “hegemony” (egemonia), signifying both leadership and domination.",
+     "ou": "section 3.1",
+     "trad": "est l'« hégémonie » (egemonia), signifiant à la fois direction et domination.",
+     "source_reponse": "James Martin, « Antonio Gramsci », Stanford Encyclopedia of Philosophy, 2023"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle formule résume la conception gramscienne de l'État ?",
+     "choix": [
+      "État = société politique + société civile",
+      "État = armée + police",
+      "État = parti + syndicat",
+      "État = marché + droit"
+     ],
+     "bonne": 0,
+     "explication": "L'hégémonie est protégée par la coercition : la cuirasse de la contrainte.",
+     "extrait": "State = political society + civil society (in other words hegemony protected by the armour of coercion)",
+     "ou": "section 3.2",
+     "trad": "État = société politique + société civile (autrement dit l'hégémonie protégée par l'armure de la coercition)",
+     "source_reponse": "James Martin, « Antonio Gramsci », Stanford Encyclopedia of Philosophy, 2023"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle stratégie Gramsci juge-t-il adaptée aux sociétés à société civile dense ?",
+     "choix": [
+      "La guerre de position",
+      "La guerre de mouvement",
+      "L'insurrection immédiate",
+      "La neutralité"
+     ],
+     "bonne": 0,
+     "explication": "Contrairement à la Russie de 1917, l'Occident exige une conquête lente des institutions culturelles.",
+     "extrait": "a “war of manoeuvre”—a direct and violent assault on the forces of the state—to a “war of position”",
+     "ou": "fin de la section 3.2",
+     "trad": "d'une « guerre de mouvement », assaut direct et violent contre les forces de l'État, à une « guerre de position »",
+     "source_reponse": "James Martin, « Antonio Gramsci », Stanford Encyclopedia of Philosophy, 2023"
+    },
+    {
+     "type": "vf",
+     "q": "Selon la notice, les intellectuels organiques émergent d'une classe sociale déterminée.",
+     "vrai": true,
+     "explication": "Ils organisent la conscience de leur classe, à la différence des intellectuels traditionnels.",
+     "extrait": "organic intellectuals emerged from a specific social class",
+     "ou": "section 3.3",
+     "trad": "les intellectuels organiques émergeaient d'une classe sociale déterminée",
+     "source_reponse": "James Martin, « Antonio Gramsci », Stanford Encyclopedia of Philosophy, 2023"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle est la période de rédaction des Cahiers de prison selon la notice ?",
+     "choix": [
+      "Entre 1929 et 1935",
+      "Entre 1917 et 1921",
+      "Entre 1945 et 1950",
+      "Entre 1891 et 1910"
+     ],
+     "bonne": 0,
+     "explication": "Gramsci écrit en détention ; l'œuvre est fragmentaire et publiée après sa mort.",
+     "extrait": "written between 1929 and 1935",
+     "ou": "introduction de la section 3",
+     "trad": "rédigés entre 1929 et 1935",
+     "source_reponse": "James Martin, « Antonio Gramsci », Stanford Encyclopedia of Philosophy, 2023"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Guerre de position",
+     "alias": [
+      "guerre de position"
+     ],
+     "def": "Chez Gramsci, conquête progressive des institutions de la société civile et du sens commun, par opposition à l'assaut direct contre l'État.",
+     "exemple": "Pékin installe son récit de puissance stabilisatrice et ses autorités religieuses plutôt que d'imposer par la force.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Antonio Gramsci",
+     "alias": [
+      "gramsci"
+     ],
+     "def": "Penseur et dirigeant communiste italien (1891-1937), emprisonné par le régime fasciste à partir de 1926.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Cahiers de prison",
+     "alias": [
+      "quaderni",
+      "cahiers de prison",
+      "prison notebooks"
+     ],
+     "def": "Environ trois mille pages de notes rédigées par Gramsci en détention entre 1929 et 1935, publiées après sa mort.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Hégémonie",
+     "alias": [
+      "hegemonie",
+      "egemonia"
+     ],
+     "def": "Chez Gramsci, capacité d'un groupe à diriger la société en obtenant le consentement, adossée à la coercition.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Société civile",
+     "alias": [
+      "societe civile"
+     ],
+     "def": "Ensemble des institutions privées (Églises, écoles, presse, associations) par lesquelles se forme le consentement.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Sens commun",
+     "alias": [
+      "sens commun"
+     ],
+     "def": "Chez Gramsci, conscience fragmentaire et peu critique, terrain sur lequel se joue la bataille hégémonique.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Intellectuel organique",
+     "alias": [
+      "intellectuel organique"
+     ],
+     "def": "Intellectuel issu d'une classe sociale et qui en organise la vision du monde.",
+     "theme": "pensee"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "1er janv.",
+   "evenement": "Entrée en vigueur de l'interdiction européenne des importations de GNL russe, contrats de long terme compris",
+   "pourquoi": "La France a reçu la plus grosse part du GNL de Yamal en 2026 (Dunkerque, Montoir) : surveille le dernier cargo, les prix du gaz en plein hiver et le maintien par TotalEnergies de ventes hors de l'UE.",
+   "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/"
+  },
+  {
+   "date": "1er janv.",
+   "evenement": "Entrée en vigueur de la loi américaine de contrôle des exportations de puces",
+   "pourquoi": "Le silence de Wang Yi sur le sujet rend la riposte chinoise, notamment sur les terres rares, d'autant plus à surveiller.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+  },
+  {
+   "date": "Semaine du 11 janv.",
+   "evenement": "Débat d'investiture d'Alberto Núñez Feijóo au Congrès espagnol",
+   "pourquoi": "Regarde si Vox entre au gouvernement et ce que le programme dit de l'agriculture, du Mercosur et de la politique étrangère.",
+   "url": "https://www.democrata.es/en/current-events/feijoo-s-investiture-the-dates-on-which-he-could-become-prime-minister-in-january/"
+  }
+ ]
+}
