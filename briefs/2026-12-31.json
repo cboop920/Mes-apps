@@ -1,0 +1,1530 @@
+{
+ "date": "2026-12-31",
+ "edito": "Dernier jour de l'année, et le fil rouge est la tenue des systèmes : l'État français admet qu'il doit d'abord protéger ce qu'il a, l'Europe met en service une arme normative contre la déforestation, et Washington laisse vides des sièges que d'autres prennent. Retiens la leçon de méthode de la frappe sur Cuba : une décision de force n'est jamais plus solide que le renseignement qui la justifie, et un démenti ne dit que ce qu'il dit.",
+ "lectures": [
+  {
+   "titre": "Vague de cyberattaques « sans précédent » : Lecornu fait passer la sécurité des systèmes de l'État avant tout nouveau projet numérique",
+   "source": "Le Monde Informatique (Mohamed Ali Souissi)",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+   "date_evt": "2026-12-30",
+   "date_pub": "30 déc.",
+   "rattrapage": false,
+   "duree": "6 min, en français",
+   "format": "Article",
+   "courant": "secu",
+   "nat": "cyber",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Presse spécialisée reconnue qui détaille, chiffres et échéances à l'appui, la prise de parole du Premier ministre du 30 décembre ; l'annonce est rapportée de façon concordante par cyberattaque.org et France Mag, qui cite franceinfo, et le piratage de l'Assemblée nationale la même nuit par Ouest-France. Les mesures et les dates sont des faits ; le caractère « sans précédent » de la vague et le rôle de l'IA sont l'appréciation du gouvernement, et aucune attribution à un État n'est faite dans le texte.",
+   "recoupe": [
+    {
+     "source": "Cyberattaque.org, « Lecornu prévient les Français que de nouvelles coupures sont à prévoir » (30 déc.)",
+     "url": "https://www.cyberattaque.org/cyberattaques-sebastien-lecornu-previent-les-francais-que-de-nouvelles-coupures-sont-a-prevoir/"
+    },
+    {
+     "source": "France Mag, d'après franceinfo (30 déc.)",
+     "url": "https://www.francemag.fr/article/4618/vague-cyberattaques-sebastien-lecornu-accelerer-securisation-systemes-etat"
+    },
+    {
+     "source": "Ouest-France, piratage des sites de l'Assemblée nationale et des législatives (30 déc.)",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287"
+    }
+   ],
+   "resume": "Au lendemain du piratage nocturne des sites de l'Assemblée nationale et des élections législatives, Sébastien Lecornu a reconnu le 30 décembre une vague de cyberattaques d'une ampleur inédite et annoncé qu'il fixerait lui-même, dès janvier, les priorités cyber de chaque ministre, avec au moins 5 % des budgets numériques consacrés à la sécurité en 2027 et 10 % en 2030. L'enjeu : l'État admet qu'il doit d'abord tenir ses systèmes existants, quitte à couper des services, avant de numériser davantage.",
+   "pourquoi": "À la une parce que c'est un changement de doctrine au sommet de l'État : le chef du gouvernement prend la cybersécurité en main, la hisse au-dessus de la modernisation et prépare l'opinion à des coupures. Après un mois où le Trésor, l'Intérieur, le cadastre et maintenant le Parlement ont été touchés, c'est la résilience de l'État lui-même qui est en jeu.",
+   "regard": "Remarque le moment : l'annonce tombe quelques heures après une revendication visant le Parlement, et elle ne nomme aucun attaquant. Un gouvernement qui parle de capacités et de budgets sans parler d'attribution choisit la défense plutôt que la riposte ; demande-toi si c'est par manque de preuves ou pour ne pas avoir à répondre.",
+   "france": "Pour l'État, c'est un arbitrage budgétaire contraint : chaque point de budget numérique fléché vers la sécurité se prend sur des projets. Pour les entreprises, la loi Résilience promulguée le 23 décembre et ses décrets attendus en quelques semaines ouvrent un marché aux acteurs français (Thales, Airbus Defence and Space, Sopra Steria, Mistral AI cité comme partenaire) et des obligations nouvelles pour des milliers d'entités.",
+   "acteurs": [
+    {
+     "acteur": "Sébastien Lecornu (Matignon)",
+     "veut": "Reprendre la main politique sur une crise qui touche l'État, montrer qu'il agit avant que l'opinion ne lui impute les pannes, et imposer ses arbitrages aux ministres."
+    },
+    {
+     "acteur": "ANSSI",
+     "veut": "Obtenir les moyens et l'autorité d'intervenir dans les ministères, et faire appliquer vite NIS 2."
+    },
+    {
+     "acteur": "Les attaquants (non identifiés)",
+     "veut": "Humilier l'État en frappant des cibles symboliques, voler des données monnayables et user la confiance des citoyens."
+    },
+    {
+     "acteur": "Mistral AI et la filière française",
+     "veut": "Se placer comme fournisseurs de confiance de l'État, alors même que Mistral a subi une intrusion fin décembre."
+    }
+   ],
+   "dossiers": [
+    "ingerence"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle part minimale de leur budget numérique les ministères devront-ils consacrer à la cybersécurité dès 2027 ?",
+     "choix": [
+      "5 %",
+      "2 %",
+      "10 %",
+      "15 %"
+     ],
+     "bonne": 0,
+     "explication": "Le plancher est de 5 % en 2027 ; les 10 % sont l'objectif pour 2030.",
+     "extrait": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027.",
+     "ou": "chapeau"
+    },
+    {
+     "type": "vf",
+     "q": "Selon le Premier ministre, la sécurisation des systèmes existants doit désormais passer après le lancement de nouveaux usages numériques.",
+     "vrai": false,
+     "explication": "C'est l'inverse : la sécurité de l'existant doit primer sur les nouveaux usages, ce qui est le cœur de l'annonce.",
+     "extrait": "doit désormais primer sur le développement de nouveaux usages numériques",
+     "ou": "1er paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle faille l'attaquant a-t-il exploitée pour pénétrer la direction générale du Trésor dans la nuit du 9 au 10 décembre ?",
+     "choix": [
+      "Une faille critique d'un logiciel Microsoft",
+      "Un mot de passe volé à un agent",
+      "Une clé USB piégée",
+      "Une faille d'un logiciel libre français"
+     ],
+     "bonne": 0,
+     "explication": "L'article relie l'intrusion au Trésor à une faille critique d'un produit Microsoft, ce qui rappelle la dépendance de l'État à des éditeurs étrangers.",
+     "extrait": "un attaquant a exploité une faille critique affectant un logiciel Microsoft",
+     "ou": "4e paragraphe"
+    },
+    {
+     "type": "court",
+     "q": "Quelle date de promulgation donne l'article pour la loi qui transpose NIS 2 ?",
+     "reponses": [
+      "23 décembre 2026",
+      "23 decembre 2026",
+      "23 decembre",
+      "23/12/2026"
+     ],
+     "explication": "Promulguée le 23 décembre et publiée le lendemain au Journal officiel ; Matignon veut les décrets en quelques semaines.",
+     "extrait": "Promulguée le 23 décembre 2026 et publiée le lendemain au Journal officiel",
+     "ou": "7e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Que demande Sébastien Lecornu aux Français d'accepter encore ?",
+     "choix": [
+      "Des interruptions temporaires de services numériques",
+      "Une hausse d'impôt dédiée à la cybersécurité",
+      "Le contrôle de leurs messageries",
+      "La fermeture définitive des démarches en ligne"
+     ],
+     "bonne": 0,
+     "explication": "Couper préventivement un service limite les dégâts d'une intrusion : le gouvernement prépare l'opinion à ces coupures.",
+     "extrait": "Il faudra encore accepter ces interruptions temporaires",
+     "ou": "5e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'ANSSI recommande-t-elle aux DSI de définir l'ordre de reconstruction des systèmes ? (raisonnement)",
+     "choix": [
+      "Parce qu'il faut se préparer à reconstruire après une attaque réussie, pas seulement à l'empêcher",
+      "Parce que les systèmes doivent être remplacés par des logiciels français",
+      "Parce que la loi interdit les sauvegardes",
+      "Parce que tous les systèmes seront coupés le 1er janvier"
+     ],
+     "bonne": 0,
+     "explication": "C'est la logique de résilience : on admet que l'attaque passera et l'on organise la reprise en priorisant les fonctions vitales.",
+     "extrait": "l'Anssi recommande aux DSI de définir l'ordre de reconstruction des systèmes",
+     "ou": "6e paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Résilience numérique",
+     "alias": [
+      "resilience",
+      "resilience numerique",
+      "resilience cyber"
+     ],
+     "def": "Capacité d'une organisation à continuer de fonctionner pendant une attaque et à se rétablir ensuite, plutôt qu'à prétendre l'empêcher à coup sûr.",
+     "exemple": "Couper un service pour limiter une intrusion, puis reconstruire dans un ordre fixé à l'avance.",
+     "theme": "cyber"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "ANSSI",
+     "alias": [
+      "anssi",
+      "agence nationale de la securite des systemes d'information"
+     ],
+     "def": "Agence nationale de la sécurité des systèmes d'information, rattachée au SGDSN : autorité française de cyberdéfense et de protection des systèmes de l'État et des opérateurs.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "NIS 2",
+     "alias": [
+      "nis2",
+      "nis 2",
+      "directive nis 2"
+     ],
+     "def": "Directive européenne de 2022 sur la sécurité des réseaux et de l'information, qui étend les obligations de cybersécurité à des milliers d'entités publiques et privées.",
+     "theme": "norm"
+    },
+    {
+     "terme": "DSI",
+     "alias": [
+      "dsi",
+      "directeur des systemes d'information"
+     ],
+     "def": "Direction ou directeur des systèmes d'information, responsable de l'informatique d'une organisation.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "DINUM",
+     "alias": [
+      "dinum"
+     ],
+     "def": "Direction interministérielle du numérique, qui pilote la transformation numérique de l'État.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Cryptographie post-quantique",
+     "alias": [
+      "post-quantique",
+      "pqc",
+      "cryptographie post quantique"
+     ],
+     "def": "Algorithmes de chiffrement conçus pour résister aux futurs ordinateurs quantiques, capables de casser les chiffrements actuels.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "France 2030",
+     "alias": [
+      "france 2030"
+     ],
+     "def": "Plan d'investissement public lancé en 2021 pour financer des technologies jugées stratégiques.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Authentification multifacteur",
+     "alias": [
+      "mfa",
+      "authentification multifacteur",
+      "double authentification"
+     ],
+     "def": "Connexion qui exige au moins deux preuves d'identité distinctes, par exemple un mot de passe et un code reçu sur un appareil.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Matignon",
+     "alias": [
+      "matignon"
+     ],
+     "def": "Hôtel où siège le Premier ministre ; par extension, les services du chef du gouvernement.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Déforestation importée : le règlement européen s'applique enfin aux grandes et moyennes entreprises, après deux reports",
+   "source": "World Resources Institute (déclaration de Hans Bruyninckx)",
+   "url": "https://www.wri.org/news/statement-eu-deforestation-law-takes-effect-consistent-enforcement-key",
+   "date_evt": "2026-12-30",
+   "date_pub": "30 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Document officiel",
+   "courant": "compet",
+   "nat": "norm",
+   "zone": "Europe",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Déclaration d'un think tank environnemental reconnu, favorable au texte : l'entrée en application au 30 décembre et le délai accordé aux petites entreprises sont confirmés indépendamment par Greenpeace France et par la presse logistique. Les dates et le périmètre sont des faits ; l'affirmation que le règlement « change déjà » les filières est une appréciation militante non chiffrée.",
+   "recoupe": [
+    {
+     "source": "Greenpeace France, communiqué (28 déc.)",
+     "url": "https://www.greenpeace.fr/espace-presse/deforestation-importee-apres-des-annees-de-mobilisation-le-reglement-europeen-entre-enfin-en-application/"
+    },
+    {
+     "source": "SDEX Courier (31 déc.)",
+     "url": "https://sdexcourier.com/eu-deforestation-import-rules-exemptions.html"
+    }
+   ],
+   "resume": "Depuis le 30 décembre, les grandes et moyennes entreprises qui mettent sur le marché européen du café, du cacao, du soja, de l'huile de palme, du bois, du caoutchouc ou des produits bovins doivent prouver qu'ils ne viennent pas de terres déboisées après 2020 ; les petites ont jusqu'au 30 juin 2027. L'Europe impose ainsi sa norme à des filières mondiales, mais la force du texte dépendra de contrôles que chaque État membre organise à sa manière.",
+   "pourquoi": "Deuxième parce que c'est une arme normative qui entre en service aujourd'hui, après des années de pressions des exportateurs et de reports : c'est l'effet Bruxelles appliqué à l'agriculture mondiale, avec des gagnants et des perdants à l'export comme en Europe.",
+   "regard": "La source est un défenseur du texte : son satisfecit est attendu. Le signal faible est dans sa dernière phrase, sur les interprétations divergentes entre États : une norme européenne appliquée de vingt-sept façons crée des « ports de complaisance » où les importateurs iront déclarer leurs marchandises.",
+   "france": "Les importateurs et industriels français du cacao, du café et du bois (chocolatiers, torréfacteurs, négoce de bois tropical) supportent désormais le coût de la traçabilité jusqu'à la parcelle. L'État doit armer ses contrôles, ce que réclame Greenpeace France, et la France, qui a défendu le texte, se trouve exposée aux reproches de ses partenaires d'Afrique de l'Ouest et du Mercosur.",
+   "acteurs": [
+    {
+     "acteur": "Commission européenne",
+     "veut": "Prouver que le Pacte vert survit à la simplification et exporter sa norme aux pays producteurs."
+    },
+    {
+     "acteur": "Pays producteurs (Brésil, Indonésie, Côte d'Ivoire...)",
+     "veut": "Limiter le coût de conformité pour leurs petits producteurs et dénoncer un protectionnisme vert."
+    },
+    {
+     "acteur": "Industriels et importateurs",
+     "veut": "Des règles uniformes dans les vingt-sept États et le moins de paperasse possible."
+    },
+    {
+     "acteur": "ONG (WRI, Greenpeace)",
+     "veut": "Des contrôles effectifs et des sanctions dissuasives, et étendre le texte aux savanes."
+    }
+   ],
+   "dossiers": [
+    "agro"
+   ],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Jusqu'à quelle date la plupart des micro et petites entreprises ont-elles pour se conformer ?",
+     "reponses": [
+      "30 juin 2027",
+      "juin 2027",
+      "30/06/2027"
+     ],
+     "explication": "Le texte s'applique d'abord aux grandes et moyennes entreprises ; les plus petites ont six mois de plus.",
+     "extrait": "Most micro and small enterprises have until June 30, 2027, to comply.",
+     "ou": "2e paragraphe",
+     "trad": "La plupart des micro et petites entreprises ont jusqu'au 30 juin 2027 pour se conformer."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien d'hectares de forêt primaire tropicale le monde a-t-il perdus en 2025, selon le WRI ?",
+     "choix": [
+      "4,3 millions",
+      "430 000",
+      "43 millions",
+      "1,3 million"
+     ],
+     "bonne": 0,
+     "explication": "Le WRI compare cette surface à celle du Danemark pour justifier l'urgence du texte.",
+     "extrait": "The world lost 4.3 million hectares of tropical primary forest in 2025 alone, an area roughly the size of Denmark.",
+     "ou": "3e paragraphe",
+     "trad": "Le monde a perdu 4,3 millions d'hectares de forêt primaire tropicale rien qu'en 2025, une surface proche de celle du Danemark."
+    },
+    {
+     "type": "vf",
+     "q": "Selon le WRI, le règlement couvre sept matières premières.",
+     "vrai": true,
+     "explication": "Bovins, cacao, café, palmier à huile, caoutchouc, soja et bois.",
+     "extrait": "The EUDR is already driving change across every major producing region and all seven commodities it covers.",
+     "ou": "6e paragraphe",
+     "trad": "Le RDUE change déjà les pratiques dans toutes les grandes régions productrices et pour les sept matières premières qu'il couvre."
+    },
+    {
+     "type": "qcm",
+     "q": "À qui le WRI attribue-t-il le mérite d'avoir mené le règlement jusqu'à son application ?",
+     "choix": [
+      "La Commission européenne",
+      "Le Parlement européen",
+      "La présidence irlandaise du Conseil",
+      "La Cour de justice de l'UE"
+     ],
+     "bonne": 0,
+     "explication": "Le WRI salue la Commission, qui a maintenu le texte malgré les reports et les demandes d'abandon.",
+     "extrait": "The European Commission deserves credit for seeing the regulation through to implementation.",
+     "ou": "7e paragraphe",
+     "trad": "La Commission européenne mérite d'être saluée pour avoir mené le règlement jusqu'à sa mise en œuvre."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle inquiétude des industriels le WRI rapporte-t-il, et pourquoi compte-t-elle ? (raisonnement)",
+     "choix": [
+      "Des interprétations différentes selon les États membres, qui fausseraient la concurrence et ouvriraient des portes d'entrée laxistes",
+      "Un prix du café trop bas",
+      "L'interdiction totale du bois tropical",
+      "La fin des accords commerciaux avec l'Asie"
+     ],
+     "bonne": 0,
+     "explication": "Une norme appliquée inégalement pousse les importateurs vers les douanes les plus souples et vide le texte de sa portée.",
+     "extrait": "Industry groups have raised concerns that the rules could be interpreted differently from one member state to the next.",
+     "ou": "8e paragraphe",
+     "trad": "Les organisations professionnelles craignent que les règles soient interprétées différemment d'un État membre à l'autre."
+    },
+    {
+     "type": "vf",
+     "q": "Le WRI estime que la force du règlement dépendra de son application concrète.",
+     "vrai": true,
+     "explication": "C'est le message central de la déclaration : sans contrôles cohérents, le texte reste lettre morte.",
+     "extrait": "Even a landmark law is only as strong as its enforcement.",
+     "ou": "8e paragraphe",
+     "trad": "Même une loi historique ne vaut que par son application."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Effet Bruxelles",
+     "alias": [
+      "effet bruxelles",
+      "brussels effect"
+     ],
+     "def": "Capacité de l'UE à imposer ses normes au monde entier parce que les entreprises étrangères préfèrent s'aligner sur une règle unique pour garder l'accès au marché européen.",
+     "exemple": "Un exportateur de cacao ivoirien trace toutes ses parcelles, y compris pour ses ventes hors d'Europe.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "RDUE",
+     "alias": [
+      "rdue",
+      "eudr",
+      "reglement deforestation"
+     ],
+     "def": "Règlement européen contre la déforestation et la dégradation des forêts (2023), qui interdit sur le marché de l'UE les produits liés à une déforestation postérieure au 31 décembre 2020.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Diligence raisonnée",
+     "alias": [
+      "diligence raisonnee",
+      "due diligence",
+      "devoir de diligence"
+     ],
+     "def": "Obligation pour une entreprise de collecter des informations, d'évaluer et de réduire le risque qu'un produit soit lié à une infraction avant de le vendre.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Géolocalisation des parcelles",
+     "alias": [
+      "geolocalisation",
+      "coordonnees geographiques"
+     ],
+     "def": "Coordonnées des terrains où une matière première a été produite, exigées pour prouver l'absence de déforestation.",
+     "theme": "norm"
+    },
+    {
+     "terme": "WRI",
+     "alias": [
+      "wri",
+      "world resources institute"
+     ],
+     "def": "World Resources Institute, think tank environnemental américain qui produit notamment des données mondiales sur les forêts.",
+     "theme": "info"
+    },
+    {
+     "terme": "Forêt primaire",
+     "alias": [
+      "foret primaire"
+     ],
+     "def": "Forêt jamais exploitée ni défrichée par l'homme, la plus riche en biodiversité et en carbone stocké.",
+     "theme": "eco"
+    },
+    {
+     "terme": "RBUE",
+     "alias": [
+      "rbue",
+      "reglement bois",
+      "eutr"
+     ],
+     "def": "Règlement européen sur le bois de 2010, prédécesseur du RDUE, limité au bois illégal.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Protectionnisme vert",
+     "alias": [
+      "protectionnisme vert"
+     ],
+     "def": "Accusation selon laquelle une norme environnementale sert en réalité à protéger un marché contre des concurrents étrangers.",
+     "theme": "eco"
+    }
+   ]
+  },
+  {
+   "titre": "Frappe sur Cuba : Netanyahou nie avoir alerté Trump d'une menace de drones iraniens, le renseignement américain ne l'a jamais corroborée",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+   "date_evt": "2026-12-30",
+   "date_pub": "30 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "info",
+   "zone": "Amériques et Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Grand média international qui rapporte le démenti du porte-parole de Netanyahou, relayé par la presse israélienne, en réponse à l'exclusivité de Reuters du 29 décembre ; l'absence de corroboration américaine est rapportée aussi par Israel Hayom et Latin Times, mais toutes ces versions remontent aux mêmes sources anonymes de Reuters. Le démenti est une déclaration de partie ; l'existence de drones iraniens à Cuba reste non vérifiée.",
+   "recoupe": [
+    {
+     "source": "Israel Hayom (30 déc.)",
+     "url": "https://www.israelhayom.com/2026/12/30/israeli-intelligence-iran-drones-cuba-trump/"
+    },
+    {
+     "source": "Latin Times (30 déc.)",
+     "url": "https://www.latintimes.com/trump-briefed-iran-drones-cuba-intelligence-603668"
+    }
+   ],
+   "resume": "Après une exclusivité de Reuters affirmant que le renseignement israélien avait signalé à Trump dès juin 2025 des drones iraniens à Cuba capables de frapper les États-Unis, Benjamin Netanyahou a démenti le 30 décembre avoir jamais parlé d'une menace cubaine au président, tandis que deux sources disent que les services américains n'ont jamais confirmé cette alerte. La justification de la frappe américaine du 28 décembre repose donc sur une information non corroborée, que son prétendu émetteur désavoue.",
+   "pourquoi": "Elle est ici parce que la légitimité d'une frappe contre un État souverain, déjà contestée à l'ONU, se joue désormais sur la qualité d'un renseignement : c'est l'Irak de 2003 en miniature, et chaque allié doit décider s'il croit Washington.",
+   "regard": "Méthode : un démenti de Netanyahou, qui n'est plus Premier ministre, ne dément pas que des services israéliens aient transmis l'information ; il dit seulement que lui n'en a pas parlé à Trump. Lis toujours la portée exacte d'un démenti, et note que le gouvernement Eisenkot, lui, se tait.",
+   "france": "Paris, qui a « déploré » la frappe au Conseil de sécurité, trouve là un argument : une justification fondée sur un renseignement non partagé ni confirmé. Pour la DGSE et la DRM, c'est aussi un rappel de ce qu'un partage de renseignement peut coûter politiquement quand il sert à justifier l'action d'un autre.",
+   "acteurs": [
+    {
+     "acteur": "Benjamin Netanyahou",
+     "veut": "Éviter qu'Israël soit vu comme l'instigateur d'une frappe contestée et protéger son image avant un éventuel retour politique."
+    },
+    {
+     "acteur": "Administration Trump",
+     "veut": "Justifier après coup la frappe par une menace directe sur le territoire américain, sans publier ses preuves."
+    },
+    {
+     "acteur": "Iran",
+     "veut": "Nier tout transfert de drones et retourner l'affaire en preuve de l'agressivité américaine."
+    },
+    {
+     "acteur": "Cuba (Díaz-Canel)",
+     "veut": "Discréditer le prétexte de la frappe pour obtenir une condamnation internationale."
+    }
+   ],
+   "dossiers": [
+    "iran"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "À quel article Netanyahou répondait-il par ce démenti ?",
+     "choix": [
+      "Une exclusivité de l'agence Reuters",
+      "Un rapport de la CIA publié au Congrès",
+      "Une enquête du New York Times",
+      "Un communiqué du gouvernement cubain"
+     ],
+     "bonne": 0,
+     "explication": "Toute l'affaire part d'une exclusivité de Reuters fondée sur des sources anonymes.",
+     "extrait": "The statement on Wednesday came in response to an exclusive report from the Reuters news agency.",
+     "ou": "2e paragraphe",
+     "trad": "La déclaration de mercredi répondait à une information exclusive de l'agence Reuters."
+    },
+    {
+     "type": "court",
+     "q": "En quel mois et quelle année le renseignement israélien aurait-il transmis ces informations aux États-Unis ?",
+     "reponses": [
+      "juin 2025",
+      "06/2025"
+     ],
+     "explication": "Juin 2025, juste après la guerre des douze jours, soit plus d'un an avant la frappe.",
+     "extrait": "Israeli intelligence had, in June 2025, provided information to the US government",
+     "ou": "3e paragraphe",
+     "trad": "Le renseignement israélien avait, en juin 2025, fourni des informations au gouvernement américain"
+    },
+    {
+     "type": "vf",
+     "q": "Le bureau du Premier ministre en exercice, Gadi Eisenkot, a confirmé l'information de Reuters.",
+     "vrai": false,
+     "explication": "Il n'a fait aucun commentaire : c'est l'ancien Premier ministre qui dément, l'actuel se tait.",
+     "extrait": "The office of his successor, Prime Minister Gadi Eisenkot, has not yet commented on the report.",
+     "ou": "5e paragraphe",
+     "trad": "Le bureau de son successeur, le Premier ministre Gadi Eisenkot, n'a pas encore commenté l'information."
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'ont conclu, selon deux sources de Reuters, les services américains ?",
+     "choix": [
+      "Ils n'ont pas corroboré les rapports israéliens de juin 2025",
+      "Ils ont confirmé l'arrivée de drones iraniens à Cuba",
+      "Ils ont identifié Mar-a-Lago comme cible certaine",
+      "Ils ont attribué les drones à la Russie"
+     ],
+     "bonne": 0,
+     "explication": "Les services américains jugent seulement que Cuba cherchait des technologies iraniennes, sans confirmer l'alerte israélienne.",
+     "extrait": "Two sources told Reuters that US intelligence has not corroborated the Israeli reports from June 2025",
+     "ou": "16e paragraphe",
+     "trad": "Deux sources ont dit à Reuters que le renseignement américain n'a pas corroboré les rapports israéliens de juin 2025"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment le président cubain a-t-il qualifié les accusations américaines ?",
+     "choix": [
+      "De « ridicules »",
+      "De « crime de guerre »",
+      "De « malentendu »",
+      "De « provocation iranienne »"
+     ],
+     "bonne": 0,
+     "explication": "Miguel Díaz-Canel a balayé les accusations le jour même.",
+     "extrait": "Cuban President Miguel Diaz-Canel on Wednesday called the Trump administration's claims “ridiculous”.",
+     "ou": "14e paragraphe",
+     "trad": "Le président cubain Miguel Díaz-Canel a qualifié mercredi les accusations de l'administration Trump de « ridicules »."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi le doute des experts sur la sophistication des drones affaiblit-il la position américaine ? (raisonnement)",
+     "choix": [
+      "Parce qu'une frappe préventive exige une menace grave et crédible, et des drones rudimentaires la rendent moins plausible",
+      "Parce que le droit interdit toute frappe contre des drones",
+      "Parce que les drones appartenaient à Israël",
+      "Parce que les experts travaillent pour Cuba"
+     ],
+     "bonne": 0,
+     "explication": "Plus la menace paraît faible, plus l'argument de légitime défense anticipée devient fragile au regard du droit international.",
+     "extrait": "Several experts have cast doubt on the sophistication of the drones in Cuba targeted in the US strike,",
+     "ou": "9e paragraphe",
+     "trad": "Plusieurs experts ont mis en doute la sophistication des drones visés à Cuba par la frappe américaine,"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Renseignement de justification",
+     "alias": [
+      "renseignement de justification",
+      "intelligence to policy"
+     ],
+     "def": "Usage d'une information de renseignement, souvent non publiée, pour légitimer après coup une décision déjà prise, au risque de la politiser.",
+     "exemple": "Les armes de destruction massive irakiennes invoquées en 2003.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Reuters",
+     "alias": [
+      "reuters"
+     ],
+     "def": "Agence de presse internationale britannique, l'une des trois grandes agences mondiales avec l'AFP et AP.",
+     "theme": "info"
+    },
+    {
+     "terme": "Mar-a-Lago",
+     "alias": [
+      "mar-a-lago",
+      "mar a lago"
+     ],
+     "def": "Résidence de Donald Trump à Palm Beach, en Floride, qui lui sert aussi de lieu de travail.",
+     "theme": "info"
+    },
+    {
+     "terme": "Guerre des douze jours",
+     "alias": [
+      "guerre des douze jours",
+      "12-day war"
+     ],
+     "def": "Affrontement de juin 2025 entre Israël et l'Iran, marqué par des frappes américaines sur des sites nucléaires iraniens.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Gadi Eisenkot",
+     "alias": [
+      "eisenkot",
+      "gadi eisenkot"
+     ],
+     "def": "Ancien chef d'état-major israélien devenu Premier ministre le 10 décembre 2026, à la place de Netanyahou.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Miguel Díaz-Canel",
+     "alias": [
+      "diaz-canel",
+      "diaz canel"
+     ],
+     "def": "Président de Cuba depuis 2018.",
+     "theme": "info"
+    },
+    {
+     "terme": "Corroboration",
+     "alias": [
+      "corroboration",
+      "corroborer"
+     ],
+     "def": "Confirmation d'une information par une source indépendante de celle qui l'a fournie.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Frappe préventive",
+     "alias": [
+      "frappe preventive",
+      "guerre preventive"
+     ],
+     "def": "Attaque contre une menace jugée future et non imminente, généralement contraire au droit international, à distinguer de la frappe préemptive contre une attaque imminente.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Loi MATCH en vigueur ce week-end : les conseillers de Pékin annoncent une riposte graduée et gardent les terres rares en réserve",
+   "source": "Bloomberg News (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
+   "date_evt": "2026-12-30",
+   "date_pub": "30 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Chine et Amériques",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Analyse d'une grande agence financière fondée sur des chercheurs liés au ministère chinois des Affaires étrangères et au MOFCOM, nommés ; Quartz la reprend sans apport propre, ce qui ne fait pas une seconde source. Le calendrier de la loi est un fait ; la stratégie chinoise reste une interprétation de conseillers, qui peuvent aussi servir de canal de signalement officieux.",
+   "recoupe": [
+    {
+     "source": "Quartz, reprise de Bloomberg (30 déc.)",
+     "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+    }
+   ],
+   "resume": "À l'approche de l'entrée en vigueur, le 2 janvier, de la loi américaine qui restreint l'accès de la Chine aux puces d'IA et aux machines de gravure, des conseillers proches du pouvoir chinois indiquent à Bloomberg que Pékin commencera par des représailles modestes et gardera ses armes lourdes, terres rares en tête, pour le cas où Washington appliquerait vraiment le texte. La Chine dose sa réponse à la mise en œuvre, qui s'étalera sur des mois.",
+   "pourquoi": "Elle est ici parce qu'elle corrige le signal de la semaine dernière, quand Pékin laissait filtrer une interdiction pure et simple des exportations de terres rares : la riposte sera graduée, ce qui laisse aux Européens, et à ASML, une fenêtre pour négocier.",
+   "regard": "Remarque le canal : ce ne sont pas des officiels qui parlent, mais des universitaires conseillers. C'est un signalement calculé, que Pékin peut désavouer. Et note la liste des options, achats agricoles et médicaments : la Chine vise les circonscriptions de Trump, pas seulement sa technologie.",
+   "france": "La France est exposée par deux canaux : la loi presse les alliés de s'aligner dans les 150 jours, ce qui touche l'écosystème européen des semi-conducteurs (STMicroelectronics, Soitec), et une riposte sur l'yttrium ou les terres rares toucherait l'aéronautique et la défense françaises, dépendantes de ces matériaux.",
+   "acteurs": [
+    {
+     "acteur": "Pékin (MOFCOM, Affaires étrangères)",
+     "veut": "Dissuader Washington d'appliquer pleinement la loi sans rompre la trêve commerciale prolongée jusqu'en juillet."
+    },
+    {
+     "acteur": "Administration Trump",
+     "veut": "Laisser la loi du Congrès s'appliquer tout en gardant des marges (dérogations, lenteur du Commerce) pour négocier avec Xi."
+    },
+    {
+     "acteur": "Congrès américain",
+     "veut": "Forcer l'exécutif et les alliés à fermer l'accès chinois aux puces avancées."
+    },
+    {
+     "acteur": "Alliés (Pays-Bas, Japon, Taïwan)",
+     "veut": "Retarder l'alignement et protéger leurs industriels comme ASML ou TSMC."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle forme de riposte la Chine devrait-elle adopter d'abord, selon l'article ?",
+     "choix": [
+      "De petites mesures de représailles",
+      "Un embargo total sur les terres rares",
+      "La rupture de la trêve commerciale",
+      "Des sanctions contre ASML"
+     ],
+     "bonne": 0,
+     "explication": "Pékin commencerait petit et garderait les mesures lourdes en réserve.",
+     "extrait": "China is likely to take small steps of retaliation when sweeping US chip curbs take effect this weekend",
+     "ou": "1er paragraphe",
+     "trad": "La Chine devrait prendre de petites mesures de représailles quand les vastes restrictions américaines sur les puces entreront en vigueur ce week-end"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Wu Xinbo, des réponses plus substantielles suivront si l'administration Trump met la loi en œuvre.",
+     "vrai": true,
+     "explication": "La riposte est indexée sur l'application réelle de la loi, pas sur son vote.",
+     "extrait": "More substantive responses will follow if the Trump administration starts to implement the law.",
+     "ou": "3e paragraphe",
+     "trad": "Des réponses plus substantielles suivront si l'administration Trump commence à appliquer la loi."
+    },
+    {
+     "type": "court",
+     "q": "Combien de jours la loi MATCH laisse-t-elle aux responsables américains pour chercher un accord avec les alliés ?",
+     "reponses": [
+      "150",
+      "150 jours",
+      "cent cinquante"
+     ],
+     "explication": "Ce délai repousse plusieurs restrictions clés au printemps 2027, voire au second semestre avec une dérogation.",
+     "extrait": "The Match Act includes a 150-day deadline for US officials to seek agreement from allies before enacting key restrictions.",
+     "ou": "16e paragraphe",
+     "trad": "La loi MATCH prévoit un délai de 150 jours pour que les responsables américains cherchent un accord avec les alliés avant d'appliquer les restrictions clés."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel matériau critique est cité parmi les options de riposte chinoises ?",
+     "choix": [
+      "L'yttrium",
+      "Le lithium",
+      "Le cobalt",
+      "L'uranium"
+     ],
+     "bonne": 0,
+     "explication": "L'yttrium, terre rare utilisée dans les revêtements de moteurs d'avion, les lasers et l'électronique, est un levier ciblé.",
+     "extrait": "restricting exports of critical materials such as yttrium",
+     "ou": "19e paragraphe",
+     "trad": "restreindre les exportations de matériaux critiques comme l'yttrium"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi évoquer les achats agricoles américains et les médicaments plutôt que les seules terres rares ? (raisonnement)",
+     "choix": [
+      "Pour viser des intérêts politiques et économiques américains sans abattre tout de suite l'atout le plus fort",
+      "Parce que la Chine n'a plus de terres rares",
+      "Parce que l'OMC interdit de toucher aux terres rares",
+      "Parce que les agriculteurs américains soutiennent la loi"
+     ],
+     "bonne": 0,
+     "explication": "Une riposte graduée et diversifiée frappe l'électorat agricole de Trump et garde la menace maximale en réserve, ce qui renforce la dissuasion.",
+     "extrait": "Adjusting US agricultural purchases, opening or tightening trade remedies against pharmaceuticals,",
+     "ou": "19e paragraphe",
+     "trad": "Ajuster les achats agricoles américains, ouvrir ou durcir des mesures de défense commerciale contre les produits pharmaceutiques,"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Riposte graduée",
+     "alias": [
+      "riposte graduee",
+      "escalade graduee"
+     ],
+     "def": "Stratégie qui proportionne les représailles à l'action adverse et garde les mesures les plus fortes en réserve pour qu'elles restent dissuasives.",
+     "exemple": "Pékin réagit d'abord par des mesures ciblées et menace des terres rares seulement si la loi est appliquée.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Loi MATCH",
+     "alias": [
+      "match act",
+      "loi match"
+     ],
+     "def": "Loi américaine votée en décembre 2026 qui durcit le contrôle des exportations de puces avancées et de machines de fabrication vers la Chine et somme les alliés de s'aligner.",
+     "theme": "norm"
+    },
+    {
+     "terme": "MOFCOM",
+     "alias": [
+      "mofcom",
+      "ministere chinois du commerce"
+     ],
+     "def": "Ministère chinois du Commerce, qui gère notamment les licences d'exportation et les mesures de rétorsion commerciale.",
+     "theme": "eco"
+    },
+    {
+     "terme": "CAITEC",
+     "alias": [
+      "caitec"
+     ],
+     "def": "Académie chinoise du commerce international et de la coopération économique, think tank rattaché au MOFCOM.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Terres rares",
+     "alias": [
+      "terres rares",
+      "rare earths"
+     ],
+     "def": "Groupe de 17 métaux indispensables aux aimants, à l'électronique et à la défense, dont la Chine domine l'extraction et surtout le raffinage.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Yttrium",
+     "alias": [
+      "yttrium"
+     ],
+     "def": "Terre rare utilisée dans les revêtements thermiques des moteurs d'avion, les lasers et les supraconducteurs.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Défense commerciale",
+     "alias": [
+      "defense commerciale",
+      "trade remedies"
+     ],
+     "def": "Mesures autorisées par l'OMC (antidumping, antisubventions, sauvegardes) pour répondre à des importations jugées déloyales.",
+     "theme": "jur"
+    },
+    {
+     "terme": "ASML",
+     "alias": [
+      "asml"
+     ],
+     "def": "Groupe néerlandais, seul fabricant mondial des machines de lithographie EUV nécessaires aux puces les plus avancées.",
+     "theme": "norm"
+    }
+   ]
+  },
+  {
+   "titre": "Ukraine : 55 missiles et près de 350 drones sur l'énergie juste avant la trêve du Nouvel An, 223 mineurs bloqués sous terre",
+   "source": "Al Jazeera (avec AFP)",
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+   "date_evt": "2026-12-30",
+   "date_pub": "30 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Russie et espace post-soviétique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche d'un grand média nourrie de l'AFP et des autorités ukrainiennes nommées ; ABC News rapporte de façon indépendante l'échange de prisonniers du même jour, confirmé par Moscou et Kiev, et la trêve programmée. Les bilans viennent d'une partie au conflit et ne sont pas vérifiés de façon indépendante.",
+   "recoupe": [
+    {
+     "source": "ABC News, Isabella Murray (30 déc.)",
+     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+    },
+    {
+     "source": "ABC News Australia, d'après AP (30 déc.)",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    }
+   ],
+   "resume": "Dans la nuit du 29 au 30 décembre, la Russie a lancé selon Zelensky environ 55 missiles et près de 350 drones contre l'énergie, le chauffage et l'eau, provoquant des coupures à Kyiv et dans neuf régions et bloquant 223 mineurs à Kryvyi Rih, quelques heures avant une trêve de 48 heures et un échange de 700 prisonniers par camp. Moscou frappe fort avant chaque pause pour arriver en position de force dans la négociation américaine.",
+   "pourquoi": "Elle est ici parce qu'elle montre la mécanique de ces trêves : une salve massive juste avant, puis un geste humanitaire, pendant que Trump affirme avoir le « sentiment » que Poutine veut finir la guerre. La paix se négocie sous le feu.",
+   "regard": "Regarde la cible : l'énergie, le chauffage et l'eau en plein hiver, c'est une stratégie contre la population et l'économie, pas contre l'armée. Et méfie-toi des bilans : ils viennent tous d'une partie, aucune source indépendante n'a pu les vérifier sur place.",
+   "france": "Indirect mais réel : la France contribue aux livraisons d'équipements de défense aérienne et énergétique à l'Ukraine, et chaque salve en épuise les stocks. Pour les entreprises françaises engagées dans la reconstruction de l'énergie ukrainienne (EDF, Engie, Schneider Electric), le risque s'accroît sur des réseaux détruits puis reconstruits.",
+   "acteurs": [
+    {
+     "acteur": "Russie",
+     "veut": "Arriver aux pourparlers d'Abou Dhabi en position de force en usant l'endurance ukrainienne."
+    },
+    {
+     "acteur": "Ukraine (Zelensky)",
+     "veut": "Montrer la mauvaise foi russe pour obtenir défense aérienne et garanties."
+    },
+    {
+     "acteur": "États-Unis (Trump, Witkoff, Kushner)",
+     "veut": "Engranger des succès visibles, échanges et trêves, pour avancer vers un accord."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Combien de missiles et de drones la Russie a-t-elle lancés selon Zelensky ?",
+     "choix": [
+      "Environ 55 missiles et près de 350 drones",
+      "Environ 15 missiles et 100 drones",
+      "Environ 550 missiles et 35 drones",
+      "Environ 100 missiles et 1 000 drones"
+     ],
+     "bonne": 0,
+     "explication": "Une salve massive, dirigée contre l'énergie, l'eau et le chauffage.",
+     "extrait": "about 55 missiles and nearly 350 drones",
+     "ou": "début de l'article (déclaration de Zelensky)",
+     "trad": "environ 55 missiles et près de 350 drones"
+    },
+    {
+     "type": "court",
+     "q": "Combien de mineurs ont été bloqués sous terre à Kryvyi Rih ?",
+     "reponses": [
+      "223",
+      "deux cent vingt-trois"
+     ],
+     "explication": "Le blackout complet a coupé les ascenseurs des mines, d'où le passage aux alimentations de secours.",
+     "extrait": "In central Ukraine, 223 miners were trapped underground after a Russian attack",
+     "ou": "9e paragraphe",
+     "trad": "Dans le centre de l'Ukraine, 223 mineurs ont été bloqués sous terre après une attaque russe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle durée avait la trêve qui devait commencer le 30 décembre au soir ?",
+     "choix": [
+      "48 heures",
+      "24 heures",
+      "Une semaine",
+      "Jusqu'au 8 janvier"
+     ],
+     "bonne": 0,
+     "explication": "C'est la deuxième des trois trêves de fêtes négociées par Washington.",
+     "extrait": "The Russian assault comes ahead of a 48-hour truce set to begin at 21:01 GMT on Wednesday.",
+     "ou": "13e paragraphe",
+     "trad": "L'assaut russe intervient avant une trêve de 48 heures qui doit commencer à 21 h 01 GMT mercredi."
+    },
+    {
+     "type": "vf",
+     "q": "Pour Zelensky, Poutine ne veut pas accorder la moindre minute de répit dans cette guerre.",
+     "vrai": true,
+     "explication": "Kiev utilise la salve d'avant-trêve pour démontrer la mauvaise foi russe.",
+     "extrait": "Putin does not want to allow even a single minute of relief in this war",
+     "ou": "5e paragraphe",
+     "trad": "Poutine ne veut pas accorder ne serait-ce qu'une minute de répit dans cette guerre"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi frapper massivement juste avant une trêve, du point de vue russe ? (raisonnement)",
+     "choix": [
+      "Pour infliger le maximum de dégâts avant la pause et peser sur la négociation",
+      "Parce que la trêve interdit seulement les drones",
+      "Pour tester la défense aérienne française",
+      "Parce que l'échange de prisonniers l'exigeait"
+     ],
+     "bonne": 0,
+     "explication": "La pause gèle la situation : frapper avant permet d'y entrer avec un avantage et de maintenir la pression sur la population.",
+     "extrait": "The Russian assault comes ahead of a 48-hour truce set to begin at 21:01 GMT on Wednesday.",
+     "ou": "13e paragraphe",
+     "trad": "L'assaut russe intervient avant une trêve de 48 heures qui doit commencer à 21 h 01 GMT mercredi."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Négocier sous le feu",
+     "alias": [
+      "negocier sous le feu",
+      "fight and talk"
+     ],
+     "def": "Pratique qui consiste à intensifier les opérations militaires pendant une négociation pour améliorer sa position à la table.",
+     "exemple": "Les salves russes juste avant chaque trêve de décembre 2026.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Ukrenergo",
+     "alias": [
+      "ukrenergo"
+     ],
+     "def": "Opérateur public du réseau de transport d'électricité ukrainien.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Kryvyi Rih",
+     "alias": [
+      "kryvyi rih",
+      "krivoi rog"
+     ],
+     "def": "Grande ville minière et sidérurgique du centre de l'Ukraine.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Prisonniers de guerre",
+     "alias": [
+      "prisonniers de guerre",
+      "pow"
+     ],
+     "def": "Combattants capturés, protégés par la troisième convention de Genève.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Accord d'Abou Dhabi",
+     "alias": [
+      "abou dhabi",
+      "abu dhabi"
+     ],
+     "def": "Cadre de discussions russo-ukrainiennes sous médiation américaine et émiratie qui a organisé les échanges de prisonniers de décembre 2026.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Trêve",
+     "alias": [
+      "treve",
+      "cessez-le-feu"
+     ],
+     "def": "Suspension temporaire et limitée des hostilités, sans règlement politique du conflit.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Frappes sur l'énergie",
+     "alias": [
+      "frappes sur l'energie"
+     ],
+     "def": "Campagne visant centrales, réseaux et chauffage pour affaiblir l'économie et le moral d'une population en hiver.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Les États-Unis quittent l'UNESCO ce 31 décembre en laissant 757 millions de dollars d'arriérés, la Chine occupe le siège vide",
+   "source": "Al Jazeera (Kristen Talman, analyse)",
+   "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
+   "date_evt": "2026-12-31",
+   "date_pub": "31 déc.",
+   "rattrapage": false,
+   "duree": "9 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "norm",
+   "zone": "Amériques et Europe",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Analyse d'un grand média qui cite une déclaration de l'UNESCO et des acteurs nommés ; la date de retrait découle de l'annonce américaine de juillet 2025, mais je n'ai pu ouvrir ni le communiqué du département d'État ni une seconde source indépendante, d'où la cote 2. Le montant des arriérés est un chiffre de l'UNESCO ; le rôle de la Chine relève de l'appréciation d'anciens responsables américains.",
+   "recoupe": [],
+   "resume": "Le retrait américain de l'UNESCO, annoncé en juillet 2025, prend effet le 31 décembre : c'est le troisième de l'histoire et le second sous Trump, et Washington laisse selon l'organisation 757,1 millions de dollars d'impayés. D'anciens diplomates américains le disent sans détour : là où l'Amérique part, la Chine, déjà premier contributeur, s'installe et oriente l'agenda.",
+   "pourquoi": "Elle est ici pour la leçon de guerre normative : ceux qui siègent écrivent les règles du patrimoine, de l'éducation et désormais de l'éthique de l'IA. La chaise vide est un cadeau stratégique, et l'organisation est à Paris.",
+   "regard": "Le chiffre de 757 millions vient de l'UNESCO, partie intéressée qui réclame son dû : demande-toi ce qu'il comprend et à quelle date il est arrêté. Et remarque que les plus inquiets sont des Américains, élus des deux bords et anciens diplomates : la critique du départ vient de l'intérieur.",
+   "france": "La France, pays hôte du siège et pays d'Audrey Azoulay, ancienne directrice générale, perd un contributeur majeur dans une organisation qu'elle considère comme un levier d'influence. Elle doit compenser avec ses partenaires européens si elle ne veut pas que Pékin pèse davantage sur les normes de l'UNESCO, en particulier sur l'IA et l'éducation.",
+   "acteurs": [
+    {
+     "acteur": "Administration Trump",
+     "veut": "Sortir des organisations jugées hostiles ou idéologiques et cesser de financer un agenda qu'elle rejette."
+    },
+    {
+     "acteur": "Chine",
+     "veut": "Remplir le vide, financer et placer ses priorités et ses candidats."
+    },
+    {
+     "acteur": "UNESCO",
+     "veut": "Combler le manque budgétaire et garder la porte ouverte à un retour américain."
+    },
+    {
+     "acteur": "Élus et anciens diplomates américains",
+     "veut": "Préserver l'influence américaine et préparer un futur retour."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "vf",
+     "q": "L'UNESCO affirme que la porte reste ouverte à un retour des États-Unis.",
+     "vrai": true,
+     "explication": "L'organisation regrette le départ et ménage la suite : deux retours ont déjà eu lieu, en 2003 et en 2023.",
+     "extrait": "The door remains open to the United States’ return.",
+     "ou": "6e paragraphe",
+     "trad": "La porte reste ouverte au retour des États-Unis."
+    },
+    {
+     "type": "qcm",
+     "q": "Selon Antony Blinken, quel pays est aujourd'hui le premier contributeur de l'UNESCO ?",
+     "choix": [
+      "La Chine",
+      "La France",
+      "Le Japon",
+      "L'Arabie saoudite"
+     ],
+     "bonne": 0,
+     "explication": "C'est l'argument central : le retrait américain renforce mécaniquement le poids chinois.",
+     "extrait": "China right now is the single largest contributor to UNESCO.",
+     "ou": "21e paragraphe",
+     "trad": "La Chine est aujourd'hui le premier contributeur de l'UNESCO."
+    },
+    {
+     "type": "qcm",
+     "q": "Que dit Christopher Hegadorn de l'attitude de la Chine pendant l'absence américaine ?",
+     "choix": [
+      "Elle a pris le siège abandonné par les États-Unis",
+      "Elle a elle aussi quitté l'organisation",
+      "Elle a gelé ses contributions",
+      "Elle a proposé une réforme de la gouvernance"
+     ],
+     "bonne": 0,
+     "explication": "L'ancien chef de la mission américaine décrit une substitution directe d'influence.",
+     "extrait": "In our absence, China has very clearly stepped in to take our abandoned seat,",
+     "ou": "22e paragraphe",
+     "trad": "En notre absence, la Chine s'est très clairement avancée pour prendre notre siège abandonné,"
+    },
+    {
+     "type": "qcm",
+     "q": "Que craint le sénateur Chris Coons quand les États-Unis partent ? (raisonnement)",
+     "choix": [
+      "Que l'agenda de l'organisation change sans eux",
+      "Que l'UNESCO ferme",
+      "Que la France quitte aussi l'organisation",
+      "Que les sites du patrimoine américains soient déclassés"
+     ],
+     "bonne": 0,
+     "explication": "L'influence normative appartient à ceux qui sont présents : partir, c'est laisser d'autres fixer les priorités.",
+     "extrait": "I am convinced that when we leave, the menu changes, the agenda shifts,",
+     "ou": "25e paragraphe",
+     "trad": "Je suis convaincu que lorsque nous partons, le menu change, l'agenda se déplace,"
+    },
+    {
+     "type": "vf",
+     "q": "Selon Christopher Hegadorn, le multilatéralisme bien conduit exige compétence et engagement.",
+     "vrai": true,
+     "explication": "Il plaide pour une présence active et qualifiée plutôt que pour le départ.",
+     "extrait": "Multilateralism, done right, requires competence and commitment.",
+     "ou": "11e paragraphe",
+     "trad": "Le multilatéralisme, bien conduit, exige compétence et engagement."
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Politique de la chaise vide",
+     "alias": [
+      "chaise vide",
+      "politique de la chaise vide"
+     ],
+     "def": "Stratégie qui consiste à quitter ou boycotter une instance pour peser sur elle, au risque de laisser d'autres en prendre le contrôle.",
+     "exemple": "De Gaulle à Bruxelles en 1965 ; les États-Unis à l'UNESCO en 1984, 2018 et 2026.",
+     "theme": "norm"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "UNESCO",
+     "alias": [
+      "unesco"
+     ],
+     "def": "Organisation des Nations unies pour l'éducation, la science et la culture, dont le siège est à Paris.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Audrey Azoulay",
+     "alias": [
+      "azoulay",
+      "audrey azoulay"
+     ],
+     "def": "Ancienne ministre française de la Culture, directrice générale de l'UNESCO de 2017 à 2025.",
+     "theme": "info"
+    },
+    {
+     "terme": "Contributions obligatoires",
+     "alias": [
+      "contributions obligatoires",
+      "budget ordinaire"
+     ],
+     "def": "Part du budget ordinaire d'une organisation que chaque État membre doit verser selon un barème.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Contributions volontaires",
+     "alias": [
+      "contributions volontaires"
+     ],
+     "def": "Financements facultatifs, souvent fléchés vers des programmes précis, qui donnent au donateur de l'influence sur leur contenu.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Arriérés",
+     "alias": [
+      "arrieres",
+      "impayes"
+     ],
+     "def": "Sommes dues et non versées par un État membre.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Multilatéralisme",
+     "alias": [
+      "multilateralisme"
+     ],
+     "def": "Gestion des questions internationales au sein d'institutions où plusieurs États coopèrent selon des règles communes.",
+     "theme": "norm"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Cyberwar Is Coming! (La cyberguerre arrive !)",
+   "auteur": "John Arquilla et David Ronfeldt",
+   "annee": "1993",
+   "type": "Article",
+   "url": "https://www.rand.org/pubs/reprints/RP223.html",
+   "courant": "guerre",
+   "nat": "cyber",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Article fondateur paru dans Comparative Strategy (vol. 12, n° 2, 1993), diffusé par la RAND Corporation qui en héberge la notice et le PDF. C'est une thèse prospective d'analystes de défense, que les auteurs disent eux-mêmes trop spéculative pour une définition précise.",
+   "recoupe": [
+    {
+     "source": "Texte intégral (reproduction)",
+     "url": "https://memefest.org/media/shared/www/cyberwar_is_coming.html"
+    }
+   ],
+   "resume": "Arquilla et Ronfeldt soutiennent que la révolution de l'information transforme la nature des conflits : l'information devient une ressource stratégique et la guerre porte sur le savoir, qui sait quoi, quand et où. Ils distinguent la cyberguerre, menée par les armées selon des principes informationnels, et la « netwar », conflit de niveau sociétal mené aussi par des acteurs non étatiques. Ils en concluent que les réseaux l'emporteront sur les hiérarchies et que les institutions devront hybrider les deux formes.",
+   "pourquoi": "C'est la clé de lecture de la une : un État organisé en silos ministériels affronte des attaquants en réseau, et Lecornu répond en recentralisant les priorités à Matignon. Dans une copie, mobilise la netwar pour montrer que la vague de 2026 vise la société et la confiance, pas seulement des systèmes, et discute si la recentralisation suffit face à un adversaire en réseau.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment les auteurs définissent-ils la cyberguerre ?",
+     "choix": [
+      "Conduire et préparer des opérations militaires selon des principes liés à l'information",
+      "Pirater des ordinateurs civils",
+      "Mener une propagande sur Internet",
+      "Détruire les satellites ennemis"
+     ],
+     "bonne": 0,
+     "explication": "La cyberguerre est d'abord une manière militaire de combattre fondée sur la maîtrise de l'information, bien plus large que le piratage.",
+     "extrait": "Cyberwar refers to conducting, and preparing to conduct, military operations according to information-related principles.",
+     "ou": "section « Explaining Cyberwar »",
+     "trad": "La cyberguerre désigne le fait de conduire, et de préparer, des opérations militaires selon des principes liés à l'information.",
+     "source_reponse": "Texte intégral de l'article"
+    },
+    {
+     "type": "court",
+     "q": "Quel terme désigne, chez les auteurs, le conflit informationnel de grande ampleur entre nations ou sociétés ?",
+     "reponses": [
+      "netwar",
+      "la netwar",
+      "guerre en reseau"
+     ],
+     "explication": "La netwar concerne la société entière et peut être menée par des acteurs non étatiques.",
+     "extrait": "Netwar refers to information-related conflict at a grand level between nations or societies.",
+     "ou": "section « Explaining Netwar »",
+     "trad": "La netwar désigne un conflit lié à l'information, à grande échelle, entre nations ou sociétés.",
+     "source_reponse": "Texte intégral de l'article"
+    },
+    {
+     "type": "vf",
+     "q": "Pour les auteurs, les conflits futurs opposeront surtout des hiérarchies.",
+     "vrai": false,
+     "explication": "C'est l'inverse : ils annoncent des conflits menés par des réseaux plutôt que par des hiérarchies.",
+     "extrait": "Both concepts imply that future conflicts will be fought more by \"networks\" than by \"hierarchies,\"",
+     "ou": "résumé",
+     "trad": "Les deux concepts impliquent que les conflits futurs seront menés davantage par des « réseaux » que par des « hiérarchies »,",
+     "source_reponse": "Texte intégral de l'article"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel effet la révolution de l'information a-t-elle sur les institutions, selon l'article ?",
+     "choix": [
+      "Elle perturbe et érode les hiérarchies autour desquelles elles sont construites",
+      "Elle renforce leur centralisation",
+      "Elle les rend inutiles",
+      "Elle n'a aucun effet"
+     ],
+     "bonne": 0,
+     "explication": "L'information circule hors des canaux hiérarchiques, ce qui affaiblit les organisations classiques.",
+     "extrait": "It disrupts and erodes the hierarchies around which institutions are normally designed.",
+     "ou": "section « Effects of the Information Revolution »",
+     "trad": "Elle perturbe et érode les hiérarchies autour desquelles les institutions sont normalement conçues.",
+     "source_reponse": "Texte intégral de l'article"
+    },
+    {
+     "type": "qcm",
+     "q": "Appliquée à la France de décembre 2026, quelle conséquence tirer de la thèse ? (raisonnement)",
+     "choix": [
+      "Un État en silos doit hybrider hiérarchie et réseau pour répondre à des attaquants en réseau",
+      "Il suffit d'acheter plus de pare-feu",
+      "La cybersécurité relève seulement des entreprises",
+      "Les attaques en réseau sont sans enjeu stratégique"
+     ],
+     "bonne": 0,
+     "explication": "Les auteurs invitent à mêler principes hiérarchiques et réseau ; la recentralisation à Matignon n'est qu'une moitié de la réponse.",
+     "extrait": "The network form is very different from the institutional form.",
+     "ou": "section « Effects of the Information Revolution »",
+     "trad": "La forme en réseau est très différente de la forme institutionnelle.",
+     "source_reponse": "Texte intégral de l'article"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Netwar",
+     "alias": [
+      "netwar",
+      "guerre en reseau"
+     ],
+     "def": "Conflit informationnel de niveau sociétal, mené par des États ou des acteurs non étatiques organisés en réseau, qui vise l'opinion, la confiance et le fonctionnement d'une société.",
+     "exemple": "Les vagues de piratages et de fuites qui sapent la confiance dans l'État.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "RAND Corporation",
+     "alias": [
+      "rand",
+      "rand corporation"
+     ],
+     "def": "Think tank américain créé en 1948, financé en grande partie par la défense, pionnier de la stratégie et de la prospective.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Cyberguerre",
+     "alias": [
+      "cyberguerre",
+      "cyberwar"
+     ],
+     "def": "Chez Arquilla et Ronfeldt, conduite d'opérations militaires fondée sur la maîtrise de l'information et sa privation à l'adversaire.",
+     "theme": "cyber"
+    },
+    {
+     "terme": "Hiérarchie",
+     "alias": [
+      "hierarchie"
+     ],
+     "def": "Organisation pyramidale où l'information et les ordres circulent verticalement.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Réseau",
+     "alias": [
+      "reseau",
+      "organisation en reseau"
+     ],
+     "def": "Organisation de nœuds autonomes reliés horizontalement, plus souple et plus difficile à décapiter qu'une hiérarchie.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Comparative Strategy",
+     "alias": [
+      "comparative strategy"
+     ],
+     "def": "Revue universitaire américaine d'études stratégiques.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Révolution de l'information",
+     "alias": [
+      "revolution de l'information"
+     ],
+     "def": "Transformation de l'économie et des sociétés par les technologies de traitement et de transmission de l'information.",
+     "theme": "info"
+    }
+   ]
+  },
+  {
+   "titre": "Tragedy of the Commons (La tragédie des communs)",
+   "auteur": "Garrett Hardin",
+   "annee": "1968",
+   "type": "Article",
+   "url": "https://www.econlib.org/library/Enc/TragedyoftheCommons.html?to_print=true",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Notice rédigée par Hardin lui-même pour l'encyclopédie économique d'Econlib, qui reprend la thèse de son article de Science (vol. 162, 1968). C'est une thèse théorique, célèbre et discutée : Elinor Ostrom a montré que des communautés gèrent durablement des communs sans privatisation ni État.",
+   "recoupe": [],
+   "resume": "Sur un pâturage ouvert à tous, chaque éleveur gagne tout le bénéfice d'une bête de plus et ne supporte qu'une fraction du coût du surpâturage, si bien que chacun ajoute des bêtes jusqu'à la ruine du commun. Hardin en tire qu'un commun non géré, dans un monde aux ressources limitées, finit toujours ruiné, et que l'appel à la vertu ne suffit pas : il faut la propriété ou une contrainte collective. Il étend le raisonnement à l'atmosphère et aux océans, traités comme des décharges communes.",
+   "pourquoi": "Il éclaire le règlement déforestation : la forêt tropicale est un commun mondial (climat, biodiversité) que chaque producteur a intérêt à défricher. L'UE choisit la contrainte par l'accès à son marché. Dans une copie, oppose Hardin à Ostrom pour discuter si une norme imposée de l'extérieur vaut mieux que la gestion par les communautés locales.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Que ferait un éleveur intéressé sur un pâturage commun, selon Hardin ?",
+     "choix": [
+      "Il ajouterait une bête de plus à son troupeau",
+      "Il retirerait des bêtes pour préserver l'herbe",
+      "Il clôturerait le pâturage",
+      "Il négocierait un quota avec les autres"
+     ],
+     "bonne": 0,
+     "explication": "Le gain lui revient en entier, le coût est partagé : chacun a intérêt à ajouter des bêtes.",
+     "extrait": "a self-seeking herdsman would add another animal to his herd.",
+     "ou": "4e paragraphe",
+     "trad": "un éleveur intéressé ajouterait une bête de plus à son troupeau.",
+     "source_reponse": "Notice de Hardin, Econlib"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Hardin, un commun non géré dans un monde aux richesses limitées finit inévitablement ruiné.",
+     "vrai": true,
+     "explication": "C'est la conclusion centrale, qui justifie une forme de contrôle.",
+     "extrait": "An unmanaged commons in a world of limited material wealth and unlimited desires inevitably ends in ruin.",
+     "ou": "6e paragraphe",
+     "trad": "Un commun non géré, dans un monde aux richesses matérielles limitées et aux désirs illimités, finit inévitablement en ruine.",
+     "source_reponse": "Notice de Hardin, Econlib"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi les propriétaires du pâturage clôturé l'entretenaient-ils, selon Hardin ?",
+     "choix": [
+      "Parce qu'ils avaient intérêt à prendre soin de leur terre",
+      "Parce que l'État les y obligeait",
+      "Parce que l'herbe y poussait mieux naturellement",
+      "Parce qu'une ONG les finançait"
+     ],
+     "bonne": 0,
+     "explication": "La propriété fait supporter au propriétaire le coût de la dégradation, ce qui l'incite à préserver.",
+     "extrait": "The owners did this because they had an incentive to take care of their land.",
+     "ou": "2e paragraphe",
+     "trad": "Les propriétaires le faisaient parce qu'ils avaient intérêt à prendre soin de leur terre.",
+     "source_reponse": "Notice de Hardin, Econlib"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Hardin décrit-il le traitement de l'atmosphère ?",
+     "choix": [
+      "Comme une décharge commune où chacun peut rejeter ses déchets",
+      "Comme une propriété des États",
+      "Comme un bien géré par l'ONU",
+      "Comme une ressource illimitée sans coût"
+     ],
+     "bonne": 0,
+     "explication": "La pollution est la tragédie des communs à l'envers : on y rejette au lieu d'y prélever.",
+     "extrait": "it is treated as a common dump into which everyone may discharge wastes.",
+     "ou": "12e paragraphe",
+     "trad": "elle est traitée comme une décharge commune où chacun peut rejeter ses déchets.",
+     "source_reponse": "Notice de Hardin, Econlib"
+    },
+    {
+     "type": "qcm",
+     "q": "En quoi le règlement déforestation applique-t-il la logique de Hardin ? (raisonnement)",
+     "choix": [
+      "Il introduit une contrainte extérieure qui fait payer à l'importateur le coût de la destruction d'un commun",
+      "Il privatise les forêts tropicales",
+      "Il compte sur la bonne volonté des producteurs",
+      "Il interdit tout commerce de bois"
+     ],
+     "bonne": 0,
+     "explication": "Faute de propriétaire mondial des forêts, l'UE crée une contrainte par l'accès à son marché, conforme à l'idée qu'un moyen coercitif est nécessaire.",
+     "extrait": "without some coercive means of controlling the actions of each individual.",
+     "ou": "5e paragraphe",
+     "trad": "sans un moyen coercitif de contrôler les actions de chaque individu.",
+     "source_reponse": "Notice de Hardin, Econlib"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Tragédie des communs",
+     "alias": [
+      "tragedie des communs",
+      "tragedy of the commons"
+     ],
+     "def": "Situation où une ressource accessible à tous est surexploitée parce que chacun garde le bénéfice de son usage et partage le coût de la dégradation.",
+     "exemple": "Le défrichement de la forêt amazonienne pour le soja et l'élevage.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Commun",
+     "alias": [
+      "commun",
+      "communs",
+      "bien commun"
+     ],
+     "def": "Ressource partagée dont on peut difficilement exclure des usagers et dont l'usage par l'un réduit ce qui reste aux autres.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Externalité",
+     "alias": [
+      "externalite",
+      "externalites"
+     ],
+     "def": "Effet d'une activité sur des tiers qui n'est pas payé ni compensé par le marché, comme la pollution.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Commun géré",
+     "alias": [
+      "commun gere",
+      "managed commons"
+     ],
+     "def": "Ressource commune dont l'usage est limité par des règles, comme les quotas de bêtes par éleveur.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Elinor Ostrom",
+     "alias": [
+      "ostrom",
+      "elinor ostrom"
+     ],
+     "def": "Politiste américaine, prix Nobel d'économie 2009, qui a montré que des communautés gèrent durablement des communs par leurs propres règles.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Econlib",
+     "alias": [
+      "econlib"
+     ],
+     "def": "Bibliothèque en ligne d'économie publiée par le Liberty Fund, qui héberge une encyclopédie d'articles signés.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Surpâturage",
+     "alias": [
+      "surpaturage"
+     ],
+     "def": "Exploitation d'un pâturage au-delà de sa capacité de régénération.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "1er janv.",
+   "evenement": "Fin du mandat d'António Guterres à la tête de l'ONU, le jour même où la FINUL cesse ses opérations au Liban",
+   "pourquoi": "La France, contributeur important de la FINUL, doit organiser le retrait de ses soldats sur un an et peser sur la suite que le Conseil de sécurité décidera d'ici le 31 mars.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+  },
+  {
+   "date": "2 janv.",
+   "evenement": "Entrée en vigueur de la loi américaine MATCH sur les puces",
+   "pourquoi": "Guette les premières mesures chinoises : modestes si les conseillers de Pékin disent vrai, lourdes s'ils bluffent.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html"
+  },
+  {
+   "date": "5-7 janv.",
+   "evenement": "Troisième trêve de 48 heures en Ukraine pour le Noël orthodoxe, et possible nouvel échange de prisonniers le 7",
+   "pourquoi": "Regarde si une salve russe la précède encore et si Moscou confirme l'échange annoncé par Kiev.",
+   "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+  }
+ ]
+}
