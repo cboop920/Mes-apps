@@ -1,0 +1,1527 @@
+{
+ "date": "2027-01-01",
+ "edito": "L'année s'ouvre sur des vides : une ONU sans chef élu, un détroit d'Ormuz sans règle de passage, des trêves sans paix. Les discours de vœux, à Pékin comme à Paris, racontent un ordre qu'on maîtrise ; les faits montrent des grandes puissances qui gèrent la crise entre elles, ou ne la gèrent plus. Retiens la question de Bull : sommes-nous encore une société internationale, ou seulement un système de rapports de force ?",
+ "lectures": [
+  {
+   "titre": "L'ONU entre en 2027 sans secrétaire général élu : Catherine Pollard prend l'intérim, faute d'accord entre les cinq membres permanents",
+   "source": "Associated Press (Edith M. Lederer), via CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/30/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers/",
+   "date_evt": "2027-01-01",
+   "date_pub": "30 déc.",
+   "rattrapage": false,
+   "duree": "7 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "jur",
+   "zone": "Monde (ONU, New York)",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Dépêche AP signée par la doyenne des correspondants à l'ONU, publiée la veille de la passation ; la désignation de Catherine Pollard, l'échec de onze tours de scrutin et sa prise de fonctions au 1er janvier sont confirmés indépendamment par Al Jazeera et l'agence Anadolu. Les montants des arriérés américains sont des chiffres de l'ONU rapportés par AP ; la crainte d'une organisation « à la dérive » est l'interprétation de Richard Gowan (International Crisis Group), que Pollard conteste en promettant la continuité.",
+   "recoupe": [
+    {
+     "source": "Al Jazeera, « Catherine Pollard sworn in as interim UN chief amid leadership deadlock » (23 déc.)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+    },
+    {
+     "source": "Anadolu Agency, discours d'investiture de Catherine Pollard (24 déc.)",
+     "url": "https://aa.com.tr/en/world/newly-appointed-un-caretaker-chief-pledges-consistency-stability-and-service/4169230"
+    }
+   ],
+   "resume": "Le mandat d'António Guterres s'est achevé le 31 décembre et, pour la première fois depuis 1961, aucun successeur n'a été choisi : la Guyanienne Catherine Pollard, haute fonctionnaire de l'ONU depuis 37 ans, assure depuis le 1er janvier un intérim de deux mois, le temps que le Conseil de sécurité s'accorde parmi sept candidats. L'enjeu : une organisation privée de chef politique, lourdement endettée par les arriérés américains, au moment où les frappes sur Cuba et la crise d'Ormuz exigent une médiation.",
+   "pourquoi": "À la une parce que c'est la traduction institutionnelle de la fracture entre grandes puissances : les cinq permanents, dont la France, n'ont même pas su s'entendre sur un nom. Quand l'arène où Paris dispose de son levier le plus singulier, le siège permanent, se grippe, c'est un pan de la puissance française qui s'affaiblit.",
+   "regard": "Remarque le profil choisi : une gestionnaire du budget et de l'administration, pas une diplomate. Les permanents ont désigné quelqu'un qui ne les gênera pas ; demande-toi à qui profite un secrétariat qui gère sans parler, et note que Washington, premier débiteur, est aussi celui qui frappe.",
+   "france": "La France partage la responsabilité de l'impasse, car chaque membre permanent a pu bloquer un candidat, et elle perd pour deux mois au moins un secrétaire général capable de porter une médiation sur Cuba ou l'Iran, dossiers où Paris s'est publiquement écarté de Washington. La crise budgétaire pèse aussi sur les opérations de paix où la France est engagée.",
+   "acteurs": [
+    {
+     "acteur": "Catherine Pollard",
+     "veut": "Tenir la maison (continuité, stabilité, service) sans excéder un mandat qu'elle sait purement intérimaire."
+    },
+    {
+     "acteur": "Les cinq membres permanents",
+     "veut": "Un secrétaire général qui ne les contraigne pas ; officieusement, chacun garde son veto comme monnaie d'échange pour d'autres dossiers."
+    },
+    {
+     "acteur": "États-Unis (Marco Rubio)",
+     "veut": "Peser sur le choix final tout en maintenant la pression financière par les arriérés."
+    },
+    {
+     "acteur": "Amérique latine et Guyana",
+     "veut": "Obtenir le poste au nom de la rotation régionale ; le Guyana soutient sa propre ambassadrice, Carolyn Rodrigues-Birkett."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Comment Marco Rubio, cité par l'article, décrivait-il en novembre les candidats au poste ?",
+     "choix": [
+      "Quelques bons candidats, que Washington apprécie",
+      "Aucun candidat acceptable",
+      "Des candidats imposés par la Chine",
+      "Un seul candidat possible"
+     ],
+     "bonne": 0,
+     "explication": "Washington laisse entendre qu'il a ses favoris : le choix final reste un marchandage entre permanents, où chacun protège les siens.",
+     "extrait": "There are a couple of good candidates, people that we like",
+     "ou": "21e paragraphe",
+     "trad": "Il y a quelques bons candidats, des gens que nous apprécions"
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'ancien ambassadeur américain Robert Wood, l'ONU entre en territoire inconnu.",
+     "vrai": true,
+     "explication": "C'est la formule qui résume l'article : l'ONU n'a pas de précédent récent pour un intérim de ce type.",
+     "extrait": "We are in uncharted territory",
+     "ou": "3e paragraphe",
+     "trad": "Nous sommes en territoire inconnu"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle formule Guterres emploie-t-il pour résumer son credo au moment de partir ?",
+     "choix": [
+      "La force du droit doit l'emporter sur le droit de la force",
+      "Le monde a besoin de moins d'ONU",
+      "La paix passe par l'équilibre des puissances",
+      "Le Conseil de sécurité doit être réformé d'abord"
+     ],
+     "bonne": 0,
+     "explication": "Guterres oppose le droit à la force, au lendemain de frappes américaines sur Cuba qu'il a jugées contraires au droit international.",
+     "extrait": "The force of law must prevail over the law of force",
+     "ou": "10e paragraphe",
+     "trad": "La force du droit doit l'emporter sur le droit de la force"
+    },
+    {
+     "type": "qcm",
+     "q": "Que craint Richard Gowan (International Crisis Group) pour l'organisation ?",
+     "choix": [
+      "Qu'elle dérive pendant au moins six mois",
+      "Qu'elle soit dissoute",
+      "Que la Chine en prenne la direction",
+      "Que son siège quitte New York"
+     ],
+     "bonne": 0,
+     "explication": "Gowan estime que l'intérim et la paralysie du Conseil pourraient laisser l'ONU sans cap pendant une demi-année au moins.",
+     "extrait": "I think that the organization could drift for half a year at a minimum",
+     "ou": "28e paragraphe",
+     "trad": "Je pense que l'organisation pourrait dériver pendant au moins six mois"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi, selon Gowan, Catherine Pollard risque-t-elle de rester discrète dans une grande crise ?",
+     "choix": [
+      "Elle peut estimer ne pas avoir le mandat politique pour s'exprimer",
+      "Elle n'a pas le droit de parler au Conseil",
+      "Elle ne parle pas anglais",
+      "Elle est déjà candidate au poste"
+     ],
+     "bonne": 0,
+     "explication": "C'est la limite d'un intérim : sans élection par le Conseil, la voix politique du secrétaire général s'affaiblit, ce qui sert les grandes puissances.",
+     "extrait": "Pollard may not feel that she has the political mandate to speak out over a big crisis",
+     "ou": "17e paragraphe",
+     "trad": "Pollard pourrait estimer ne pas avoir le mandat politique pour s'exprimer lors d'une grande crise"
+    },
+    {
+     "type": "court",
+     "q": "Que dit vouloir préserver Catherine Pollard pour l'organisation (sa « capacité à… ») ?",
+     "reponses": [
+      "agir",
+      "capacite a agir",
+      "capacite d agir",
+      "act"
+     ],
+     "explication": "Son mot d'ordre est la continuité : que l'ONU garde sa capacité d'agir malgré l'absence de chef élu.",
+     "extrait": "preserving its capacity to act",
+     "ou": "4e paragraphe",
+     "trad": "préserver sa capacité à agir"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Intérim de paralysie",
+     "alias": [
+      "interim de paralysie",
+      "caretaker"
+     ],
+     "def": "Solution d'attente par laquelle une institution confie sa direction à un gestionnaire sans mandat politique parce que ses membres dominants ne s'accordent pas ; elle gèle l'institution sans la réformer.",
+     "exemple": "Catherine Pollard, secrétaire générale par intérim de l'ONU du 1er janvier au 28 février 2027.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Veto de sélection",
+     "alias": [
+      "veto de selection"
+     ],
+     "def": "Usage du droit de veto non pour bloquer une résolution mais pour écarter une personne, ce qui transforme une nomination en marchandage entre grandes puissances.",
+     "exemple": "Onze tours de scrutin sans qu'aucun des sept candidats ne réunisse les cinq permanents.",
+     "theme": "jur"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Secrétaire général de l'ONU",
+     "alias": [
+      "sg",
+      "secretaire general"
+     ],
+     "def": "Plus haut fonctionnaire de l'ONU, nommé par l'Assemblée générale sur recommandation du Conseil de sécurité, où les cinq permanents ont un veto.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Conseil de sécurité",
+     "alias": [
+      "csnu",
+      "conseil de securite"
+     ],
+     "def": "Organe de l'ONU chargé de la paix et de la sécurité internationales : 15 membres dont 5 permanents dotés du droit de veto (États-Unis, Chine, Russie, France, Royaume-Uni).",
+     "theme": "jur"
+    },
+    {
+     "terme": "Straw poll",
+     "alias": [
+      "vote indicatif",
+      "straw poll"
+     ],
+     "def": "Vote indicatif et confidentiel du Conseil de sécurité pour tester les soutiens de chaque candidat au poste de secrétaire général.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Rotation régionale",
+     "alias": [
+      "rotation regionale"
+     ],
+     "def": "Usage non écrit selon lequel le poste de secrétaire général revient tour à tour aux différentes régions ; c'était cette fois le tour de l'Amérique latine.",
+     "theme": "norm"
+    },
+    {
+     "terme": "Arriérés",
+     "alias": [
+      "arrieres"
+     ],
+     "def": "Contributions obligatoires non versées par un État membre au budget ordinaire ou au budget des opérations de paix ; ceux des États-Unis dépassent 4 milliards de dollars selon l'ONU.",
+     "theme": "eco"
+    },
+    {
+     "terme": "International Crisis Group",
+     "alias": [
+      "icg",
+      "crisis group"
+     ],
+     "def": "Organisation non gouvernementale d'analyse et de prévention des conflits ; Richard Gowan y suit l'ONU.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Catherine Pollard",
+     "alias": [
+      "pollard"
+     ],
+     "def": "Haute fonctionnaire guyanienne de l'ONU, ancienne secrétaire générale adjointe à la gestion, première femme à diriger l'organisation, à titre intérimaire.",
+     "theme": "jur"
+    },
+    {
+     "terme": "António Guterres",
+     "alias": [
+      "guterres"
+     ],
+     "def": "Ancien Premier ministre portugais, secrétaire général de l'ONU de 2017 au 31 décembre 2026.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Ormuz : 22 navires frappés en décembre selon le centre maritime de la coalition, qui prévoit d'autres attaques au même rythme",
+   "source": "The Defense Post, d'après le Joint Maritime Information Center (JMIC)",
+   "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/",
+   "date_evt": "2026-12-31",
+   "date_pub": "31 déc.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Site spécialisé défense qui relaie l'avis du JMIC, centre d'information maritime de la coalition navale dirigée par les États-Unis : Iran International et Middle East Eye donnent les mêmes chiffres, mais tous remontent à ce seul avis, que je n'ai pas pu lire directement, d'où la cote 2. Le décompte et les trafics sont des faits rapportés ; l'attribution aux Gardiens de la révolution et la prévision d'attaques sont l'évaluation de la coalition, et Middle East Eye qualifie la menace de « critique » là où les autres écrivent « sévère ».",
+   "recoupe": [
+    {
+     "source": "Iran International, « 22 vessels struck in Strait of Hormuz in December » (31 déc.)",
+     "url": "https://www.iranintl.com/en/202612315913"
+    },
+    {
+     "source": "Middle East Eye, live blog (31 déc.)",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-22-vessels-hit-strait-hormuz-attacks-december-began"
+    },
+    {
+     "source": "The Defense Post, réunion de Mar-a-Lago sur une reprise des frappes, d'après Axios (31 déc.)",
+     "url": "https://thedefensepost.com/2026/12/31/trump-aides-iran-strikes/"
+    }
+   ],
+   "resume": "Le centre maritime de la coalition compte 22 navires touchés dans le détroit d'Ormuz depuis le 1er décembre, dont cinq pétroliers et un vraquier entre le 26 et le 29, tous par des projectiles et non par des mines ; le trafic reste autour de 39 passages par jour contre environ 138 en moyenne en 2025, et des centaines de navires attendent au mouillage. L'enjeu : la guerre d'usure contre le trafic s'installe alors que Donald Trump a réuni son équipe de sécurité pour envisager une reprise des frappes majeures contre l'Iran.",
+   "pourquoi": "Deuxième parce que le bilan mensuel change la lecture : ce ne sont plus des incidents mais un régime durable d'attrition sur la première artère énergétique mondiale, au moment même où Washington pèse une nouvelle escalade.",
+   "regard": "Regarde la bataille des récits : Téhéran revendique des mines, la coalition ne voit que des projectiles. Dire « mines », c'est affirmer un contrôle territorial du détroit ; dire « projectiles », c'est décrire des attaques ponctuelles qu'une escorte peut contrer. Et un chiffre cité par trois médias qui remontent au même avis reste une seule source.",
+   "france": "Chaque semaine de trafic réduit renchérit l'assurance et le fret pour les armateurs comme CMA CGM et pèse sur les approvisionnements de TotalEnergies dans le Golfe ; la base navale française d'Abou Dhabi se trouve au cœur de la zone d'alerte.",
+   "acteurs": [
+    {
+     "acteur": "Gardiens de la révolution (Iran)",
+     "veut": "Faire payer le blocus américain par l'insécurité du trafic, sans franchir le seuil d'une guerre ouverte."
+    },
+    {
+     "acteur": "Coalition navale et CENTCOM (États-Unis)",
+     "veut": "Maintenir un flux minimal escorté et démontrer que le détroit reste ouvert."
+    },
+    {
+     "acteur": "Donald Trump et son équipe",
+     "veut": "Choisir entre frappe majeure, frappe limitée ou maintien du blocus et des sanctions ; officieusement, ne pas s'enliser après Cuba."
+    },
+    {
+     "acteur": "Armateurs et assureurs",
+     "veut": "Des règles de passage prévisibles ; à défaut, ils attendent au mouillage ou facturent le risque."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "energie"
+   ],
+   "atlas": {
+    "dimension": 4,
+    "texte": "La guerre a fait du détroit d'Ormuz une vulnérabilité partagée plutôt qu'un simple levier iranien. En décembre 2026, le centre d'information maritime de la coalition navale dirigée par les États-Unis a recensé 22 navires frappés dans le détroit, tous par des projectiles selon les rapports officiels, alors que Téhéran revendiquait des mines. Le trafic, autour d'une quarantaine de passages quotidiens à la fin du mois contre près de 140 en moyenne en 2025, ne se maintient que sous escorte américaine, et plusieurs centaines de navires attendaient au mouillage. L'Iran démontre ainsi sa capacité de nuisance sur les exportations du Golfe, mais il ne peut l'exercer qu'au prix d'une exposition accrue à une reprise des frappes, que Washington envisageait ouvertement à la fin de l'année.",
+    "sources": "JMIC, avis rapporté par The Defense Post et Iran International, 31 décembre 2026 ; The Defense Post d'après Axios, 31 décembre 2026."
+   },
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien de navires le JMIC a-t-il comptés comme frappés dans le détroit en décembre ?",
+     "reponses": [
+      "22",
+      "vingt-deux",
+      "vingt deux"
+     ],
+     "explication": "C'est le bilan mensuel qui transforme une suite d'incidents en campagne d'attrition.",
+     "extrait": "Joint Maritime Information Center Counts 22 Ships Struck in Hormuz in December",
+     "ou": "titre",
+     "trad": "Le Joint Maritime Information Center compte 22 navires frappés à Ormuz en décembre"
+    },
+    {
+     "type": "vf",
+     "q": "Selon les rapports officiels, les navires ont été touchés par des mines.",
+     "vrai": false,
+     "explication": "Les rapports officiels parlent de projectiles ; les mines sont une revendication iranienne non confirmée, et la distinction compte pour savoir qui contrôle le détroit.",
+     "extrait": "Official reports list projectiles rather than mines as the cause of all the attacks",
+     "ou": "section « Projectiles, Not Mines »",
+     "trad": "Les rapports officiels désignent des projectiles, et non des mines, comme cause de toutes les attaques"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle était la moyenne quotidienne de navires dans le détroit en 2025, point de comparaison de l'article ?",
+     "choix": [
+      "Environ 138",
+      "Environ 39",
+      "Environ 406",
+      "Environ 22"
+     ],
+     "bonne": 0,
+     "explication": "Le trafic de fin décembre, autour de 39 passages par jour, reste très loin de cette moyenne d'avant-guerre.",
+     "extrait": "far below its 2025 average of about 138 vessels a day",
+     "ou": "section « Hundreds of Ships at Anchor »",
+     "trad": "bien en dessous de sa moyenne 2025 d'environ 138 navires par jour"
+    },
+    {
+     "type": "qcm",
+     "q": "Que prévoit le centre pour les semaines à venir ?",
+     "choix": [
+      "De nouvelles frappes à un rythme comparable",
+      "La fin des attaques grâce à la trêve",
+      "La fermeture totale du détroit",
+      "Un accord de passage avec l'Iran"
+     ],
+     "bonne": 0,
+     "explication": "Le centre anticipe la poursuite de l'attrition : c'est ce qui justifie de parler d'un régime durable plutôt que d'une crise ponctuelle.",
+     "extrait": "expecting further strikes at a similar pace",
+     "ou": "chapeau",
+     "trad": "s'attend à de nouvelles frappes à un rythme similaire"
+    },
+    {
+     "type": "vf",
+     "q": "Les affirmations iraniennes sur les mines ont été confirmées par une autorité nationale.",
+     "vrai": false,
+     "explication": "Aucune autorité officielle ne les a confirmées : c'est une déclaration d'acteur, pas un fait établi.",
+     "extrait": "had not been confirmed by any official or national authority",
+     "ou": "section « Projectiles, Not Mines »",
+     "trad": "n'avaient été confirmées par aucune autorité officielle ou nationale"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la file de navires au mouillage est-elle un indicateur utile pour un analyste ?",
+     "choix": [
+      "Elle mesure le coût économique de l'insécurité même sans nouvelle attaque",
+      "Elle prouve que l'Iran a posé des mines",
+      "Elle montre que le blocus est levé",
+      "Elle indique que les assureurs ont quitté la région"
+     ],
+     "bonne": 0,
+     "explication": "Tant que l'engorgement persiste, la perturbation continue de coûter, ce qui donne à Téhéran un levier même entre deux frappes.",
+     "extrait": "The center expects the backlog to persist",
+     "ou": "dernier paragraphe",
+     "trad": "Le centre s'attend à ce que l'engorgement persiste"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Indicateur de flux",
+     "alias": [
+      "indicateur de flux"
+     ],
+     "def": "Donnée de trafic (passages, navires en attente, délais) utilisée pour mesurer l'effet réel d'une menace sur une route commerciale, indépendamment des récits des belligérants.",
+     "exemple": "39 passages par jour à Ormuz fin décembre 2026 contre environ 138 en 2025.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Guerre d'attrition du trafic",
+     "alias": [
+      "attrition du trafic"
+     ],
+     "def": "Stratégie qui vise moins à fermer une route qu'à y rendre chaque passage risqué et coûteux, pour faire payer l'adversaire par l'économie mondiale.",
+     "exemple": "Frappes régulières de pétroliers sortants à Ormuz, décembre 2026.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "JMIC",
+     "alias": [
+      "jmic",
+      "joint maritime information center"
+     ],
+     "def": "Centre d'information maritime des Combined Maritime Forces, coalition navale dirigée par les États-Unis à Bahreïn ; il publie des avis de sécurité pour les navires marchands.",
+     "theme": "arme"
+    },
+    {
+     "terme": "CENTCOM",
+     "alias": [
+      "centcom",
+      "us central command"
+     ],
+     "def": "Commandement militaire américain responsable du Moyen-Orient, qui escorte les navires et annonce les opérations de déminage.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Gardiens de la révolution",
+     "alias": [
+      "pasdaran",
+      "cgri",
+      "irgc"
+     ],
+     "def": "Armée idéologique de la République islamique d'Iran, distincte de l'armée régulière, dotée de sa propre marine active dans le détroit.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Détroit d'Ormuz",
+     "alias": [
+      "ormuz",
+      "hormuz"
+     ],
+     "def": "Passage maritime entre l'Iran et Oman par où transite une grande partie du pétrole et du GNL exportés du Golfe.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Vraquier",
+     "alias": [
+      "vraquier",
+      "bulk carrier"
+     ],
+     "def": "Navire de charge transportant des marchandises en vrac, comme les céréales ou les minerais.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Mouillage",
+     "alias": [
+      "mouillage",
+      "anchorage"
+     ],
+     "def": "Zone où les navires jettent l'ancre en attendant de pouvoir passer ou décharger.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Blocus naval",
+     "alias": [
+      "blocus"
+     ],
+     "def": "Interdiction par la force de l'accès aux ports d'un pays ; les États-Unis l'appliquent aux ports iraniens.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Niveau de menace « sévère »",
+     "alias": [
+      "severe"
+     ],
+     "def": "Deuxième degré le plus élevé de l'échelle de menace du JMIC, qui en compte cinq : des attaques délibérées y sont jugées très probables.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Ukraine : la trêve du Nouvel An tient en grande partie et Kiev et Moscou achèvent un échange de 350 prisonniers chacun, négocié par Washington",
+   "source": "Euronews (Gavin Blackburn, avec AFP)",
+   "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+   "date_evt": "2026-12-31",
+   "date_pub": "31 déc.",
+   "rattrapage": false,
+   "duree": "5 min, en anglais",
+   "format": "Article",
+   "courant": "diplo",
+   "nat": "hyb",
+   "zone": "Russie et espace post-soviétique",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média européen de référence appuyé sur l'AFP et les communiqués des deux ministères ; Meduza, média russe indépendant, confirme séparément l'échange du 31 décembre et le calendrier des trois trêves. Les chiffres de prisonniers sont des faits confirmés par les deux camps ; les 420 violations dénoncées par Moscou et le bilan de la frappe de Lgov (21 morts selon Moscou chez Euronews, 23 selon le gouverneur chez Meduza) sont des déclarations d'acteurs non vérifiées.",
+   "recoupe": [
+    {
+     "source": "Meduza, « Moscow and Kyiv begin New Year's truce a day after Ukrainian strike kills 23 in Russian city » (31 déc.)",
+     "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+    }
+   ],
+   "resume": "Le 31 décembre, au premier jour de la trêve de 48 heures du Nouvel An, l'Ukraine et la Russie ont échangé 350 prisonniers de guerre chacune, dernière étape d'un échange négocié par les États-Unis et présenté comme le plus important de la guerre ; les deux camps signalent une nette baisse des tirs malgré des accusations de violations. L'enjeu : les trêves humanitaires s'enchaînent, mais le Kremlin ne fait qu'évoquer de nouvelles négociations « dès janvier » et Washington répond que rien n'est confirmé.",
+   "pourquoi": "Troisième parce que c'est le seul canal de coopération qui fonctionne entre Kiev et Moscou, et parce que sa réussite, sous médiation américaine exclusive, dit qui tient la clé d'une éventuelle négociation.",
+   "regard": "Regarde la séquence : frappes massives juste avant chaque trêve, puis échange de prisonniers pendant. Chaque camp gagne un récit d'humanité sans rien céder sur le terrain ; une trêve qui tient deux jours ne prouve pas qu'une paix est proche, elle prouve que les deux parties ont intérêt à paraître raisonnables aux yeux de Washington.",
+   "france": "Les médiateurs présents lors des échanges sont américains, Jared Kushner et Steve Witkoff ; la France, pilier de la coalition des volontaires pour les garanties de sécurité, reste hors de ce canal. Paris doit donc peser par le financement et la future force de réassurance plutôt que par la table de négociation.",
+   "acteurs": [
+    {
+     "acteur": "Volodymyr Zelensky",
+     "veut": "Ramener ses soldats et garder Washington impliqué, en remerciant publiquement les États-Unis."
+    },
+    {
+     "acteur": "Kremlin (Iouri Ouchakov)",
+     "veut": "Montrer sa bonne volonté à Washington tout en accusant Kiev de violations, sans s'engager sur un calendrier."
+    },
+    {
+     "acteur": "États-Unis (Kushner, Witkoff)",
+     "veut": "Garder le monopole de la médiation et engranger des résultats visibles."
+    },
+    {
+     "acteur": "Européens",
+     "veut": "Être associés à toute négociation sur la sécurité du continent, dont ils sont pour l'instant spectateurs."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Combien de prisonniers chaque camp a-t-il libérés le 31 décembre ?",
+     "reponses": [
+      "350",
+      "trois cent cinquante",
+      "trois cent cinquante prisonniers"
+     ],
+     "explication": "C'est la dernière tranche d'un échange étalé sur décembre.",
+     "extrait": "350 Russian servicemen have been returned",
+     "ou": "5e paragraphe",
+     "trad": "350 militaires russes ont été rendus"
+    },
+    {
+     "type": "qcm",
+     "q": "Qui a négocié l'échange de prisonniers ?",
+     "choix": [
+      "Les États-Unis",
+      "La Turquie",
+      "L'Union européenne",
+      "Le Vatican"
+     ],
+     "bonne": 0,
+     "explication": "L'échange est présenté comme une étape d'un accord obtenu par Washington, ce qui illustre son monopole actuel de la médiation.",
+     "extrait": "completing the latest stage of a US-brokered exchange",
+     "ou": "1er paragraphe",
+     "trad": "achevant la dernière étape d'un échange négocié par les États-Unis"
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'état-major ukrainien, la trêve couvre aussi les eaux de la mer Noire.",
+     "vrai": true,
+     "explication": "Kiev insiste sur un périmètre large, toutes armes et tout le territoire, pour pouvoir dénoncer toute frappe.",
+     "extrait": "covers the entirety of Ukrainian territory and the waters of the Black Sea",
+     "ou": "section sur la trêve du Nouvel An",
+     "trad": "couvre l'ensemble du territoire ukrainien et les eaux de la mer Noire"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment un responsable américain a-t-il commenté l'annonce russe de nouvelles négociations en janvier ?",
+     "choix": [
+      "Rien n'est encore confirmé",
+      "Les pourparlers auront lieu à Genève",
+      "Washington refuse toute négociation",
+      "Un accord est déjà signé"
+     ],
+     "bonne": 0,
+     "explication": "L'écart entre l'annonce russe et la prudence américaine montre que le Kremlin utilise l'annonce de pourparlers comme signal politique.",
+     "extrait": "nothing is confirmed yet.",
+     "ou": "section sur l'état des négociations",
+     "trad": "rien n'est encore confirmé."
+    },
+    {
+     "type": "qcm",
+     "q": "Que représente l'échange de prisonniers dans la relation entre Kiev et Moscou depuis 2022 ?",
+     "choix": [
+      "L'un des rares domaines de coopération",
+      "Une première absolue",
+      "Une mesure imposée par l'ONU",
+      "Une contrepartie à des cessions territoriales"
+     ],
+     "bonne": 0,
+     "explication": "C'est un canal humanitaire qui survit à la guerre ; il ne préjuge pas d'un accord politique.",
+     "extrait": "Exchanging prisoners of war has been one of the rare areas of cooperation between the countries",
+     "ou": "chapeau",
+     "trad": "L'échange de prisonniers de guerre est l'un des rares domaines de coopération entre les deux pays"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Canal résiduel",
+     "alias": [
+      "canal residuel"
+     ],
+     "def": "Domaine de coopération étroit qui survit entre belligérants (prisonniers, corps, céréales) et sert de test de confiance et de vitrine pour le médiateur, sans engager le fond du conflit.",
+     "exemple": "Les échanges de prisonniers russo-ukrainiens négociés par Washington en décembre 2026.",
+     "theme": "hyb"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Trêve",
+     "alias": [
+      "treve",
+      "cessez-le-feu",
+      "ceasefire"
+     ],
+     "def": "Suspension temporaire et limitée des combats, sans règlement politique ; celle du Nouvel An dure 48 heures.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Prisonnier de guerre",
+     "alias": [
+      "pow",
+      "prisonnier de guerre"
+     ],
+     "def": "Combattant capturé, protégé par la troisième convention de Genève, qui encadre sa détention et son échange.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Iouri Ouchakov",
+     "alias": [
+      "ouchakov",
+      "ushakov"
+     ],
+     "def": "Conseiller diplomatique de Vladimir Poutine, chargé des contacts avec Washington.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Steve Witkoff",
+     "alias": [
+      "witkoff"
+     ],
+     "def": "Envoyé spécial de Donald Trump, chargé des négociations sur l'Ukraine et le Moyen-Orient.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Jared Kushner",
+     "alias": [
+      "kushner"
+     ],
+     "def": "Gendre et conseiller officieux de Donald Trump, présent aux échanges comme médiateur.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "État-major général ukrainien",
+     "alias": [
+      "etat-major ukrainien",
+      "general staff"
+     ],
+     "def": "Commandement militaire de l'Ukraine, qui a précisé le périmètre de la trêve.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Lgov",
+     "alias": [
+      "lgov"
+     ],
+     "def": "Ville de la région russe de Koursk frappée à la veille de la trêve ; Moscou et le gouverneur donnent des bilans différents.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Vœux de Xi Jinping pour 2027 : l'IA, le centenaire de l'armée et le XXIe Congrès, et une « réunion historique » à trois avec Washington et Moscou",
+   "source": "Agence Xinhua (texte intégral officiel, en français)",
+   "url": "https://french.news.cn/20261231/4832ff3c29454f6faae1f0b403ee3958/c.html",
+   "date_evt": "2026-12-31",
+   "date_pub": "31 déc.",
+   "rattrapage": false,
+   "duree": "7 min, en français",
+   "format": "Discours",
+   "courant": "compet",
+   "nat": "info",
+   "zone": "Chine et Indo-Pacifique",
+   "fiabilite": "A",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Texte officiel diffusé par l'agence d'État : il fait foi de ce que Xi a dit, et la version anglaise de Xinhua et celle du gouvernement chinois concordent, mais toutes viennent du même émetteur, d'où la cote 2 faute de source indépendante. Le PIB « estimé » à 148 000 milliards de yuans et les succès technologiques sont des déclarations de l'acteur sur ses propres mérites, non des faits vérifiés.",
+   "recoupe": [
+    {
+     "source": "Xinhua, version anglaise officielle (31 déc.)",
+     "url": "https://english.news.cn/20261231/b97ea70ea4334db48f265f6116295a19/c.html"
+    },
+    {
+     "source": "China Daily, annonce du 14e message consécutif (30 déc.)",
+     "url": "https://www.chinadaily.com.cn/a/202612/30/WS6b351012e4b03ebf851a54b1.html"
+    }
+   ],
+   "resume": "Dans ses vœux du 31 décembre, Xi Jinping revendique un PIB d'environ 148 000 milliards de yuans, une avance en intelligence artificielle couronnée par la création d'une Organisation mondiale de coopération en matière d'IA, et annonce pour 2027 le XXIe Congrès du Parti et la modernisation d'une armée « de premier rang mondial » ; il cite aussi la réunion des chefs d'État chinois, russe et américain et leur « Déclaration pour la paix ». L'enjeu : Pékin se présente en copilote d'un ordre à trois, dont l'Europe est absente.",
+   "pourquoi": "Quatrième parce que le message ajoute peu au bilan de Wang Yi du 29 décembre, mais il fixe l'agenda de 2027 au plus haut niveau : Congrès du Parti, centenaire de l'armée, gouvernance de l'IA. C'est le calendrier qu'une direction de l'IE doit caler dès maintenant.",
+   "regard": "Lis ce que le texte tait autant que ce qu'il dit : ni taux de croissance, ni semi-conducteurs, ni Europe, et une seule phrase douce sur Taïwan. Un discours de vœux est un instrument d'image ; le silence sur les puces, la veille de l'entrée en vigueur d'une loi américaine qui les vise, est lui-même un message de retenue.",
+   "france": "L'Europe n'apparaît nulle part dans le tableau d'un ordre mondial réglé entre Pékin, Washington et Moscou, ce qui relativise le « partenariat constructif » promis à l'UE. La création d'une organisation mondiale de l'IA pilotée par Pékin concurrence directement l'agenda de gouvernance que Paris porte depuis le sommet sur l'IA de février 2025.",
+   "acteurs": [
+    {
+     "acteur": "Xi Jinping",
+     "veut": "Consolider son autorité avant le XXIe Congrès et présenter la Chine comme puissance technologique et faiseuse de paix."
+    },
+    {
+     "acteur": "Parti communiste chinois",
+     "veut": "Un récit de réussite malgré les « vents contraires » pour légitimer le XVe Plan."
+    },
+    {
+     "acteur": "Armée populaire de libération",
+     "veut": "Arriver à son centenaire de 2027 avec des capacités de premier rang, notamment face à Taïwan."
+    },
+    {
+     "acteur": "Taïwan",
+     "veut": "Ne pas être absorbée par le récit de « réunification pacifique » que Pékin adresse à ses « compatriotes »."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "À combien Xi estime-t-il le PIB chinois ?",
+     "choix": [
+      "148 000 milliards de yuans",
+      "148 000 milliards de dollars",
+      "14 800 milliards de yuans",
+      "48 000 milliards de yuans"
+     ],
+     "bonne": 0,
+     "explication": "C'est une estimation en yuans, non un chiffre définitif ; attention à l'unité et à la devise.",
+     "extrait": "Le PIB est estimé à 148 000 milliards de yuans RMB.",
+     "ou": "3e paragraphe"
+    },
+    {
+     "type": "court",
+     "q": "Quel sigle désigne l'Organisation mondiale de coopération en matière d'IA lancée par la Chine ?",
+     "reponses": [
+      "waico"
+     ],
+     "explication": "Pékin veut fixer les règles de l'IA par une organisation qu'il initie.",
+     "extrait": "pris l'initiative de créer l'Organisation mondiale de la coopération en matière d'IA (WAICO).",
+     "ou": "4e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quels chefs d'État ont, selon Xi, publié la « Déclaration pour la paix » ?",
+     "choix": [
+      "Chine, Russie et États-Unis",
+      "Chine, Inde et Brésil",
+      "Chine, UE et États-Unis",
+      "Chine et pays de l'OCS"
+     ],
+     "bonne": 0,
+     "explication": "Le message valorise un format à trois grandes puissances, sans l'Europe.",
+     "extrait": "ont tenu une réunion historique et publié la Déclaration pour la paix",
+     "ou": "7e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Le message annonce que le Parti communiste chinois tiendra son XXIe Congrès national en 2027.",
+     "vrai": true,
+     "explication": "C'est l'échéance politique majeure de l'année, qui conditionne le renouvellement de la direction.",
+     "extrait": "En 2027, le Parti communiste chinois tiendra son XXIe Congrès national",
+     "ou": "9e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel objectif militaire Xi assigne-t-il ?",
+     "choix": [
+      "Bâtir une armée de premier rang mondial",
+      "Réduire les effectifs de moitié",
+      "Dénucléariser la péninsule",
+      "Fusionner l'armée et la police"
+     ],
+     "bonne": 0,
+     "explication": "La formule reprend l'objectif de modernisation lié au centenaire de l'armée en 2027, échéance scrutée à Taïwan.",
+     "extrait": "d'œuvrer à bâtir une armée de premier rang mondial",
+     "ou": "9e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quel ton le message aborde-t-il Taïwan ?",
+     "choix": [
+      "Un appel aux « compatriotes » à s'engager dans la réunification",
+      "Une menace d'intervention militaire",
+      "Une reconnaissance du statu quo",
+      "Aucune mention de Taïwan"
+     ],
+     "bonne": 0,
+     "explication": "Le registre est celui de la séduction, pas de la menace : Pékin garde la coercition pour d'autres canaux et ménage Washington.",
+     "extrait": "Nous espérons que davantage de nos compatriotes de Taiwan s'engageront",
+     "ou": "10e paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Concert des puissances",
+     "alias": [
+      "concert des puissances",
+      "concert"
+     ],
+     "def": "Gestion de l'ordre international par un petit club de grandes puissances qui s'accordent entre elles au-dessus des institutions et des petits États.",
+     "exemple": "La « Déclaration pour la paix » Chine-Russie-États-Unis citée par Xi dans ses vœux pour 2027.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Xinhua",
+     "alias": [
+      "xinhua",
+      "chine nouvelle"
+     ],
+     "def": "Agence de presse officielle de la République populaire de Chine, qui publie les textes faisant foi.",
+     "theme": "info"
+    },
+    {
+     "terme": "XVe Plan quinquennal",
+     "alias": [
+      "xve plan",
+      "15e plan quinquennal"
+     ],
+     "def": "Programme chinois de développement économique et social pour 2026-2030.",
+     "theme": "eco"
+    },
+    {
+     "terme": "XXIe Congrès du PCC",
+     "alias": [
+      "xxie congres",
+      "21e congres"
+     ],
+     "def": "Congrès national du Parti communiste chinois prévu en 2027, qui renouvelle les instances dirigeantes.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "WAICO",
+     "alias": [
+      "waico"
+     ],
+     "def": "Organisation mondiale de coopération en matière d'IA, lancée à l'initiative de la Chine.",
+     "theme": "norm"
+    },
+    {
+     "terme": "OCS",
+     "alias": [
+      "ocs",
+      "organisation de cooperation de shanghai"
+     ],
+     "def": "Organisation de coopération de Shanghai, forum régional de sécurité et d'économie animé par la Chine et la Russie.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Communauté d'avenir partagé pour l'humanité",
+     "alias": [
+      "communaute d'avenir partage"
+     ],
+     "def": "Formule doctrinale de Xi Jinping pour décrire l'ordre mondial souhaité par Pékin, alternatif à l'ordre libéral occidental.",
+     "theme": "info"
+    },
+    {
+     "terme": "Quatre initiatives mondiales",
+     "alias": [
+      "quatre initiatives"
+     ],
+     "def": "Ensemble d'initiatives chinoises (développement, sécurité, civilisation, gouvernance) qui structurent la diplomatie de Pékin.",
+     "theme": "info"
+    },
+    {
+     "terme": "Armée populaire de libération",
+     "alias": [
+      "apl",
+      "armee populaire de liberation"
+     ],
+     "def": "Forces armées de la Chine, placées sous l'autorité du Parti, qui fêtent leur centenaire en 2027.",
+     "theme": "arme"
+    }
+   ]
+  },
+  {
+   "titre": "Derniers vœux de Macron : il se porte garant de protéger la présidentielle des « ingérences et manipulations » et met l'avenir du continent en jeu",
+   "source": "LCP (Ivan Valerio)",
+   "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son",
+   "date_evt": "2026-12-31",
+   "date_pub": "31 déc.",
+   "rattrapage": false,
+   "duree": "4 min, en français",
+   "format": "Discours",
+   "courant": "secu",
+   "nat": "info",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Chaîne parlementaire qui cite entre guillemets l'allocution du 31 décembre ; BFMTV, repris par Yahoo, rapporte les mêmes phrases de façon indépendante. Les citations sont des faits ; le bilan chiffré (emplois, budget de défense) est la revendication du président, et l'article y mêle son propre jugement sur son impopularité.",
+   "recoupe": [
+    {
+     "source": "BFMTV via Yahoo Actualités, « Ce qu'il faut retenir des derniers vœux d'Emmanuel Macron » (31 déc.)",
+     "url": "https://fr.news.yahoo.com/presidentielle-reseaux-sociaux-bilan-quil-192957283.html"
+    }
+   ],
+   "resume": "Pour ses derniers vœux, à moins de quatre mois de la présidentielle à laquelle il ne peut se présenter, Emmanuel Macron a défendu son bilan en reconnaissant des échecs, appelé à ne pas céder à « l'esprit de défaite » et s'est porté garant de préserver le scrutin des ingérences et manipulations. L'enjeu : la protection de l'élection devient un engagement personnel du chef de l'État, dans une France frappée tout le mois par des cyberattaques.",
+   "pourquoi": "Cinquième parce que l'essentiel de l'allocution est de politique intérieure, mais une phrase compte pour l'IE : l'intégrité de la présidentielle face aux ingérences étrangères est désormais un engagement présidentiel public, sur lequel l'État sera jugé.",
+   "regard": "Remarque ce qui manque : ni la Russie, ni la Chine, ni les États-Unis ne sont nommés, pas plus que les cyberattaques du mois. Un président qui promet de protéger l'élection sans désigner de menace se garde les mains libres pour l'attribution ; note aussi que l'article mêle citations et jugements du journaliste, à séparer.",
+   "france": "La promesse engage VIGINUM, l'ANSSI et la DGSI sur toute la campagne ; tout incident d'ingérence avéré deviendra un test de crédibilité pour l'État. Pour les entreprises de médias et les plateformes, la pression réglementaire sur la modération pendant la campagne va s'accroître.",
+   "acteurs": [
+    {
+     "acteur": "Emmanuel Macron",
+     "veut": "Sortir en garant des institutions et de l'unité, et peser sur l'esprit de la campagne sans soutenir de candidat."
+    },
+    {
+     "acteur": "Candidats à la présidentielle",
+     "veut": "Capter ou contester le bilan ; officieusement, éviter d'être associés à une ingérence étrangère."
+    },
+    {
+     "acteur": "Puissances étrangères auteurs d'ingérences",
+     "veut": "Exploiter la polarisation et la défiance pendant la campagne."
+    },
+    {
+     "acteur": "VIGINUM et services de l'État",
+     "veut": "Détecter et caractériser les manœuvres sans paraître arbitrer le débat politique."
+    }
+   ],
+   "dossiers": [
+    "ingerence"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Contre quoi Macron promet-il de préserver le « choix souverain » des Français ?",
+     "choix": [
+      "Les ingérences et manipulations",
+      "Les sondages",
+      "Les grèves",
+      "L'abstention"
+     ],
+     "bonne": 0,
+     "explication": "C'est la phrase qui intéresse l'IE : la protection de l'élection devient un engagement personnel du président.",
+     "extrait": "Ce choix souverain n'appartient qu'à vous, je me porte garant pour le préserver des ingérences et manipulations",
+     "ou": "2e paragraphe"
+    },
+    {
+     "type": "court",
+     "q": "Selon Macron, le vote est un acte de… ?",
+     "reponses": [
+      "resistance",
+      "résistance"
+     ],
+     "explication": "La formule donne son titre à l'article et vise l'abstention et le découragement.",
+     "extrait": "N'oublions jamais que le vote est un acte de résistance",
+     "ou": "2e paragraphe"
+    },
+    {
+     "type": "vf",
+     "q": "Dans ses vœux, Macron évoque une paix juste et durable en Ukraine.",
+     "vrai": true,
+     "explication": "La politique étrangère n'occupe qu'une phrase, centrée sur l'Ukraine et l'avenir du continent.",
+     "extrait": "pour une paix juste et durable en Ukraine",
+     "ou": "4e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui est « en jeu », selon le président ?",
+     "choix": [
+      "L'avenir de notre continent",
+      "La survie de l'euro",
+      "L'avenir de l'OTAN",
+      "La place de la France à l'ONU"
+     ],
+     "bonne": 0,
+     "explication": "Il lie la présidentielle à l'enjeu européen, sans nommer d'adversaire.",
+     "extrait": "L'avenir de notre continent est en jeu",
+     "ou": "4e paragraphe"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'absence de toute puissance nommée dans la promesse contre les ingérences est-elle significative ?",
+     "choix": [
+      "Elle laisse à l'État la liberté d'attribuer plus tard selon les preuves",
+      "Elle prouve qu'aucune ingérence n'a été détectée",
+      "Elle signifie que la France a renoncé à la riposte",
+      "Elle est imposée par le Conseil constitutionnel"
+     ],
+     "bonne": 0,
+     "explication": "Ne pas désigner d'auteur évite de politiser la menace et préserve la marge d'attribution des services.",
+     "extrait": "je me porte garant pour le préserver des ingérences et manipulations",
+     "ou": "2e paragraphe"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Garantie présidentielle du scrutin",
+     "alias": [
+      "garantie du scrutin"
+     ],
+     "def": "Engagement public du chef de l'État à protéger la sincérité d'une élection contre les manœuvres étrangères, qui fait de tout incident un test de crédibilité de l'État.",
+     "exemple": "Vœux d'Emmanuel Macron du 31 décembre 2026, avant la présidentielle d'avril 2027.",
+     "theme": "info"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Ingérence étrangère",
+     "alias": [
+      "ingerence",
+      "ingerence etrangere"
+     ],
+     "def": "Action d'un État ou d'un acteur étranger visant à influencer de façon cachée ou déloyale les décisions, le débat public ou les élections d'un autre pays.",
+     "theme": "info"
+    },
+    {
+     "terme": "Manipulation de l'information",
+     "alias": [
+      "manipulation de l'information",
+      "fimi"
+     ],
+     "def": "Diffusion coordonnée de contenus trompeurs pour orienter l'opinion ; l'UE parle de FIMI quand elle vient de l'étranger.",
+     "theme": "info"
+    },
+    {
+     "terme": "VIGINUM",
+     "alias": [
+      "viginum"
+     ],
+     "def": "Service de vigilance et de protection contre les ingérences numériques étrangères, rattaché au SGDSN.",
+     "theme": "info"
+    },
+    {
+     "terme": "LCP",
+     "alias": [
+      "lcp",
+      "la chaine parlementaire"
+     ],
+     "def": "La Chaîne parlementaire, média public de l'Assemblée nationale.",
+     "theme": "info"
+    },
+    {
+     "terme": "Présidentielle 2027",
+     "alias": [
+      "presidentielle"
+     ],
+     "def": "Élection du président de la République française prévue au printemps 2027, à laquelle Emmanuel Macron ne peut se présenter après deux mandats consécutifs.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Majorité numérique",
+     "alias": [
+      "majorite numerique"
+     ],
+     "def": "Âge minimal d'accès aux réseaux sociaux ; le Parlement doit débattre d'une interdiction en dessous de 15 ans.",
+     "theme": "norm"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "The International Civil Servant in Law and in Fact (Le fonctionnaire international en droit et en fait)",
+   "auteur": "Dag Hammarskjöld",
+   "annee": "1961",
+   "type": "Discours",
+   "url": "https://unssc.org/sites/default/files/ics_100_no_4_oxfordspeech.pdf",
+   "courant": "diplo",
+   "nat": "jur",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Texte intégral de la conférence prononcée à Oxford le 30 mai 1961, republié par la Fondation Dag Hammarskjöld, source primaire. Son contexte, la contestation soviétique du secrétaire général, est largement documenté dans la littérature académique.",
+   "recoupe": [
+    {
+     "source": "Bibliothèque numérique de l'ONU, notice du texte",
+     "url": "https://digitallibrary.un.org/record/4001234"
+    }
+   ],
+   "resume": "Face à Khrouchtchev, qui affirmait qu'il existe des pays neutres mais pas d'hommes neutres, Hammarskjöld défend l'indépendance du secrétariat de l'ONU : ses fonctionnaires ne servent plus leur pays une fois nommés, comme le veut l'article 100 de la Charte. Il reconnaît que les articles 98 et 99 donnent au secrétaire général un rôle politique, ce qui l'expose aux controverses. Sa réponse : la neutralité n'est pas l'absence d'opinion mais l'intégrité de l'action.",
+   "pourquoi": "C'est le texte de référence pour juger l'intérim de Catherine Pollard : une gestionnaire sans mandat politique osera-t-elle user de l'article 99 ? Dans un écrit EGE, il permet d'opposer l'ONU-acteur à l'ONU-instrument des grandes puissances.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle phrase de Khrouchtchev Hammarskjöld discute-t-il ?",
+     "choix": [
+      "Il y a des pays neutres, mais pas d'hommes neutres",
+      "L'ONU est une machine américaine",
+      "Le secrétaire général doit être élu par le peuple",
+      "La neutralité est une trahison"
+     ],
+     "bonne": 0,
+     "explication": "C'est la contestation soviétique de l'impartialité du secrétaire général, qui a conduit à la proposition de « troïka ».",
+     "extrait": "while there are neutral countries, there are no neutral men",
+     "ou": "section I, p. 4",
+     "trad": "s'il existe des pays neutres, il n'existe pas d'hommes neutres",
+     "source_reponse": "Texte intégral de la conférence"
+    },
+    {
+     "type": "court",
+     "q": "Quel article de la Charte consacre l'indépendance du personnel de l'ONU ?",
+     "reponses": [
+      "100",
+      "article 100"
+     ],
+     "explication": "L'article 100 reprend presque mot pour mot les règles de la Société des Nations.",
+     "extrait": "Article 100 follows almost verbatim the League regulations on independence and international responsibility",
+     "ou": "section III, p. 5",
+     "trad": "L'article 100 reprend presque mot pour mot les règles de la Société des Nations sur l'indépendance et la responsabilité internationale",
+     "source_reponse": "Texte intégral de la conférence"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Hammarskjöld, le fonctionnaire international doit être « politiquement célibataire ».",
+     "vrai": true,
+     "explication": "Il peut avoir des opinions, mais ne doit servir aucun camp dans l'exercice de ses fonctions.",
+     "extrait": "politically celibate",
+     "ou": "section II, p. 5",
+     "trad": "politiquement célibataire",
+     "source_reponse": "Texte intégral de la conférence"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel article a fait du secrétaire général plus qu'un simple administrateur ?",
+     "choix": [
+      "L'article 99",
+      "L'article 2",
+      "L'article 51",
+      "L'article 27"
+     ],
+     "bonne": 0,
+     "explication": "L'article 99 lui permet de saisir le Conseil de sécurité de toute menace pour la paix : c'est la source de son rôle politique.",
+     "extrait": "transformed the Secretary-General of the United Nations from a purely administrative official",
+     "ou": "section III, p. 6",
+     "trad": "a transformé le secrétaire général des Nations unies, d'un fonctionnaire purement administratif",
+     "source_reponse": "Texte intégral de la conférence"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle réponse Hammarskjöld oppose-t-il à l'idée qu'il n'y a pas d'homme neutre ?",
+     "choix": [
+      "Il existe une action neutre, si l'on a de l'intégrité",
+      "Il faut des fonctionnaires sans opinion",
+      "Il faut une direction collégiale",
+      "La neutralité est impossible, donc inutile"
+     ],
+     "bonne": 0,
+     "explication": "Il déplace la neutralité de la personne vers l'action, ce qui fonde l'autorité morale du secrétaire général.",
+     "extrait": "there is no neutral man, but there is, if you have integrity, neutral action by the right kind of man",
+     "ou": "avant-propos, p. 2-3",
+     "trad": "il n'y a pas d'homme neutre, mais il y a, si l'on a de l'intégrité, une action neutre menée par le bon type d'homme",
+     "source_reponse": "Avant-propos de la Fondation, citant une conférence de presse"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Neutralité d'action",
+     "alias": [
+      "neutralite d'action"
+     ],
+     "def": "Principe selon lequel l'impartialité d'un fonctionnaire international tient à l'intégrité de ses décisions, non à l'absence d'opinion personnelle.",
+     "exemple": "La réponse de Hammarskjöld à Khrouchtchev en 1961.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Article 99 de la Charte",
+     "alias": [
+      "article 99"
+     ],
+     "def": "Disposition qui permet au secrétaire général d'attirer l'attention du Conseil de sécurité sur toute affaire menaçant la paix.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Article 100 de la Charte",
+     "alias": [
+      "article 100"
+     ],
+     "def": "Disposition qui interdit au secrétaire général et au personnel de recevoir des instructions d'un gouvernement.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Troïka",
+     "alias": [
+      "troika"
+     ],
+     "def": "Proposition soviétique de 1960 de remplacer le secrétaire général par trois représentants (Ouest, Est, non-alignés).",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Société des Nations",
+     "alias": [
+      "sdn"
+     ],
+     "def": "Organisation internationale créée en 1919, ancêtre de l'ONU, qui a inventé la fonction publique internationale.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Dag Hammarskjöld",
+     "alias": [
+      "hammarskjold"
+     ],
+     "def": "Diplomate suédois, secrétaire général de l'ONU de 1953 à sa mort en 1961 dans un accident d'avion en Rhodésie du Nord.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Fonction publique internationale",
+     "alias": [
+      "fonction publique internationale"
+     ],
+     "def": "Corps de fonctionnaires au service d'une organisation internationale, indépendants de leur État d'origine.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "The Anarchical Society: A Study of Order in World Politics (La société anarchique), chapitres 1 à 3",
+   "auteur": "Hedley Bull",
+   "annee": "1977",
+   "type": "Livre",
+   "url": "https://pages.ucsd.edu/~bslantchev/courses/ps240/03%20Anarchy,%20Hierarchy,%20and%20Sovereignty/Bull%20-%20The%20Anarchical%20Society%20(Ch%201-3).pdf",
+   "courant": "diplo",
+   "nat": "norm",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Texte original des trois premiers chapitres, dans une édition universitaire mise en ligne pour un cours de l'université de Californie à San Diego. Ouvrage fondateur de l'École anglaise des relations internationales, dont la portée est reconnue par toute la littérature.",
+   "recoupe": [
+    {
+     "source": "Cambridge Core, chapitre de référence sur Bull",
+     "url": "https://www.cambridge.org/core/product/identifier/CBO9780511816635A014/type/BOOK_PART"
+    }
+   ],
+   "resume": "Bull distingue le système international, où des États interagissent assez pour tenir compte les uns des autres, de la société internationale, où ils se reconnaissent liés par des règles et des institutions communes. L'anarchie, l'absence de gouvernement mondial, n'empêche pas l'ordre. Cet ordre repose sur cinq institutions : l'équilibre des puissances, le droit international, la diplomatie, la gestion par les grandes puissances et la guerre.",
+   "pourquoi": "Il donne les mots pour penser la journée : une ONU sans chef élu faute d'accord des grandes puissances, un Xi qui célèbre un club à trois. Dans un écrit EGE, il permet de demander si l'on glisse d'une société internationale vers un simple système de rapports de force.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui distingue une société internationale d'un système international selon Bull ?",
+     "choix": [
+      "La conscience d'intérêts communs et de règles partagées",
+      "La présence d'un gouvernement mondial",
+      "Le nombre d'États",
+      "L'existence d'une monnaie commune"
+     ],
+     "bonne": 0,
+     "explication": "Le système suppose seulement des contacts ; la société suppose des règles et des institutions reconnues.",
+     "extrait": "A society of states (or international society) exists when a group of states, conscious of certain common interests",
+     "ou": "chapitre 1, p. 13",
+     "trad": "Une société d'États existe quand un groupe d'États, conscients de certains intérêts communs",
+     "source_reponse": "Texte original, chapitre 1"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Bull, un système international peut exister sans société internationale.",
+     "vrai": true,
+     "explication": "C'est le cœur de sa distinction : l'interaction ne suffit pas à créer des règles partagées.",
+     "extrait": "an international system may exist that is not an international society",
+     "ou": "chapitre 1, p. 13",
+     "trad": "un système international peut exister sans être une société internationale",
+     "source_reponse": "Texte original, chapitre 1"
+    },
+    {
+     "type": "qcm",
+     "q": "Laquelle de ces institutions ne figure pas dans la liste de Bull ?",
+     "choix": [
+      "Le gouvernement mondial",
+      "L'équilibre des puissances",
+      "La diplomatie",
+      "La gestion par les grandes puissances"
+     ],
+     "bonne": 0,
+     "explication": "Justement : l'ordre existe sans gouvernement mondial, d'où le titre « société anarchique ».",
+     "extrait": "the balance of power, international law, the diplomatic mechanism, the managerial system of the great powers, and war",
+     "ou": "chapitre 3, p. 71",
+     "trad": "l'équilibre des puissances, le droit international, le mécanisme diplomatique, le système de gestion par les grandes puissances et la guerre",
+     "source_reponse": "Texte original, chapitre 3"
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quoi repose le rôle spécial des grandes puissances, selon Bull ?",
+     "choix": [
+      "L'acceptation par les petites puissances de leurs droits et responsabilités particuliers",
+      "Leur seule force militaire",
+      "Un vote de l'Assemblée générale",
+      "Un traité signé en 1945"
+     ],
+     "bonne": 0,
+     "explication": "La gestion par les grandes puissances n'est légitime que si les autres l'acceptent ; une paralysie des permanents use ce consentement.",
+     "extrait": "the acquiescence of the smaller powers in the assumption by great powers of special rights and responsibilities",
+     "ou": "chapitre 3, p. 71",
+     "trad": "l'acquiescement des petites puissances à ce que les grandes s'attribuent des droits et responsabilités particuliers",
+     "source_reponse": "Texte original, chapitre 3"
+    },
+    {
+     "type": "vf",
+     "q": "Bull considère que l'ordre est toujours la valeur suprême en politique internationale.",
+     "vrai": false,
+     "explication": "Il précise que l'ordre n'est ni la seule valeur ni nécessairement la première, face à la justice notamment.",
+     "extrait": "order is not the only value in international politics, nor is it necessarily an overriding one",
+     "ou": "chapitre 3, p. 72",
+     "trad": "l'ordre n'est pas la seule valeur en politique internationale, ni nécessairement une valeur prépondérante",
+     "source_reponse": "Texte original, chapitre 3"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Système et société internationale",
+     "alias": [
+      "societe internationale",
+      "systeme international"
+     ],
+     "def": "Distinction de l'École anglaise entre des États qui se contentent d'interagir (système) et des États qui partagent règles et institutions (société).",
+     "exemple": "Une ONU paralysée par ses membres permanents signale l'érosion de la société internationale au profit du seul système.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "École anglaise",
+     "alias": [
+      "ecole anglaise",
+      "english school"
+     ],
+     "def": "Courant des relations internationales (Bull, Wight, Watson) centré sur la notion de société internationale.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Anarchie internationale",
+     "alias": [
+      "anarchie"
+     ],
+     "def": "Absence d'autorité supérieure aux États ; pour Bull, elle n'exclut pas l'ordre.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Ordre international",
+     "alias": [
+      "ordre international"
+     ],
+     "def": "Ensemble de pratiques qui préservent les buts élémentaires de la société des États : survie, limitation de la violence, respect des engagements.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Équilibre des puissances",
+     "alias": [
+      "equilibre des puissances",
+      "balance of power"
+     ],
+     "def": "Situation où aucun État ne peut dominer seul les autres, institution clé de l'ordre selon Bull.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Hedley Bull",
+     "alias": [
+      "bull"
+     ],
+     "def": "Politiste australien (1932-1985), professeur à Oxford, figure majeure de l'École anglaise.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Analogie domestique",
+     "alias": [
+      "analogie domestique"
+     ],
+     "def": "Raisonnement qui transpose aux États les conditions de l'ordre entre individus ; Bull en montre les limites.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "Every War Must End (Toute guerre doit finir)",
+   "auteur": "Fred Charles Iklé",
+   "annee": "1971",
+   "type": "Livre",
+   "url": "https://www.kirkusreviews.com/book-reviews/a/fred-charles-ikle/every-war-must-end",
+   "courant": "guerre",
+   "nat": "arme",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "qualif": "Livre non disponible en ligne : le compte rendu de Kirkus (1971) et l'étude de l'US Army War College d'Oberst (1992), qui cite la préface, servent de sources sur la thèse. Ce sont des lectures de seconde main, à recouper avec l'ouvrage.",
+   "recoupe": [
+    {
+     "source": "D. J. Oberst, Why Wars End, US Army War College, 1992",
+     "url": "https://apps.dtic.mil/sti/pdfs/ADA250825.pdf"
+    }
+   ],
+   "resume": "Écrit pendant la guerre du Vietnam par un chercheur de la RAND, le livre s'étonne que l'on étudie tant le déclenchement des guerres et si peu leur fin. Iklé montre que les combats se prolongent au-delà de tout bénéfice parce que les dirigeants raisonnent mal en pleine bataille, surestiment leurs chances et craignent le prix politique intérieur d'une paix de concessions. Il invite à penser la sortie avant l'entrée.",
+   "pourquoi": "Il éclaire Ormuz comme l'Ukraine : Washington pèse une reprise des frappes contre l'Iran sans dire comment elles finiraient, et les trêves ukrainiennes montrent deux camps qui craignent plus la paix de concessions que la guerre. Dans un écrit EGE, il sert à interroger la stratégie de sortie d'un acteur.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle question Iklé place-t-il au centre de son livre ?",
+     "choix": [
+      "Comment met-on fin aux guerres ?",
+      "Pourquoi les guerres commencent-elles ?",
+      "Qui gagne les guerres ?",
+      "Combien coûtent les guerres ?"
+     ],
+     "bonne": 0,
+     "explication": "Il prend le contre-pied d'une littérature obsédée par les causes des guerres.",
+     "extrait": "Ikle tries to fathom how wars are brought to an end",
+     "ou": "1er paragraphe du compte rendu",
+     "trad": "Iklé cherche à comprendre comment on met fin aux guerres",
+     "source_reponse": "Kirkus Reviews, 1971"
+    },
+    {
+     "type": "vf",
+     "q": "Selon le compte rendu, les combats se prolongent parfois trop parce qu'il est difficile de décider rationnellement en pleine bataille.",
+     "vrai": true,
+     "explication": "C'est un des mécanismes centraux : le brouillard et la passion de la bataille faussent le calcul.",
+     "extrait": "in the heat of battle it's difficult to make rational decisions so combat sometimes drags on much too long",
+     "ou": "1er paragraphe du compte rendu",
+     "trad": "dans le feu de la bataille, il est difficile de prendre des décisions rationnelles, si bien que les combats durent parfois beaucoup trop",
+     "source_reponse": "Kirkus Reviews, 1971"
+    },
+    {
+     "type": "qcm",
+     "q": "Pour quelle institution Iklé travaillait-il, selon le compte rendu ?",
+     "choix": [
+      "La RAND",
+      "La CIA",
+      "L'ONU",
+      "Harvard"
+     ],
+     "bonne": 0,
+     "explication": "Le livre naît du travail des stratèges de la RAND pendant la guerre du Vietnam.",
+     "extrait": "Drawing heavily on the wisdom of hindsight, the lessons of history and the brain trust at Rand",
+     "ou": "1er paragraphe du compte rendu",
+     "trad": "S'appuyant largement sur le recul, les leçons de l'histoire et le cercle d'experts de la RAND",
+     "source_reponse": "Kirkus Reviews, 1971"
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui divise le plus un gouvernement, selon Iklé cité par Oberst ?",
+     "choix": [
+      "Devoir faire la paix au prix de concessions majeures",
+      "Déclarer la guerre",
+      "Augmenter les impôts",
+      "Changer d'alliés"
+     ],
+     "bonne": 0,
+     "explication": "Le coût politique intérieur d'une paix de concessions explique que des dirigeants prolongent des guerres perdues.",
+     "extrait": "nothing is more divisive for a government than having to make peace at the price of major concessions",
+     "ou": "section « Factors Affecting Utility », p. 50",
+     "trad": "rien ne divise davantage un gouvernement que de devoir faire la paix au prix de concessions majeures",
+     "source_reponse": "Oberst, Why Wars End, 1992"
+    },
+    {
+     "type": "qcm",
+     "q": "Que devient le sens des réalités d'un dirigeant placé entre capitulation et destruction ?",
+     "choix": [
+      "Il semble se rétrécir",
+      "Il s'aiguise",
+      "Il reste inchangé",
+      "Il dépend de l'opinion"
+     ],
+     "bonne": 0,
+     "explication": "Acculé, un dirigeant choisit souvent la poursuite du combat : c'est une leçon pour toute stratégie de pression maximale.",
+     "extrait": "a leader's sense of reality seems to shrink when faced with the choice between abject surrender and destruction",
+     "ou": "1er paragraphe du compte rendu",
+     "trad": "le sens des réalités d'un dirigeant semble se rétrécir face au choix entre capitulation abjecte et destruction",
+     "source_reponse": "Kirkus Reviews, 1971"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Terminaison de guerre",
+     "alias": [
+      "terminaison de guerre",
+      "war termination"
+     ],
+     "def": "Étude des conditions dans lesquelles les belligérants acceptent d'arrêter les combats : calcul des gains, coût de la poursuite et prix politique intérieur de la paix.",
+     "exemple": "Les trêves successives en Ukraine, décembre 2026-janvier 2027.",
+     "theme": "pensee"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "RAND Corporation",
+     "alias": [
+      "rand"
+     ],
+     "def": "Centre de recherche américain fondé en 1948, historiquement lié à l'armée de l'air, berceau de la pensée stratégique nucléaire.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Fred Charles Iklé",
+     "alias": [
+      "ikle"
+     ],
+     "def": "Stratège américain d'origine suisse (1924-2011), chercheur à la RAND puis sous-secrétaire à la Défense sous Reagan.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Paix de concessions",
+     "alias": [
+      "paix de concessions"
+     ],
+     "def": "Règlement dans lequel un belligérant renonce à des objectifs majeurs, politiquement coûteux pour son gouvernement.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Brouillard des estimations",
+     "alias": [
+      "fog of military estimates"
+     ],
+     "def": "Expression d'Iklé pour l'incertitude des évaluations militaires avant et pendant une guerre.",
+     "theme": "methode"
+    },
+    {
+     "terme": "US Army War College",
+     "alias": [
+      "army war college"
+     ],
+     "def": "École supérieure de guerre de l'armée de terre américaine, à Carlisle (Pennsylvanie).",
+     "theme": "methode"
+    },
+    {
+     "terme": "Stratégie de sortie",
+     "alias": [
+      "strategie de sortie",
+      "exit strategy"
+     ],
+     "def": "Plan qui définit à l'avance comment et à quelles conditions une opération militaire prendra fin.",
+     "theme": "arme"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2 janv.",
+   "evenement": "Entrée en vigueur de la loi américaine MATCH sur les puces",
+   "pourquoi": "Le silence de Xi sur les semi-conducteurs dans ses vœux sera testé par les premières mesures chinoises.",
+   "url": "https://fr.qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+  },
+  {
+   "date": "6-7 janv.",
+   "evenement": "Troisième trêve de 48 heures en Ukraine, pour le Noël orthodoxe",
+   "pourquoi": "Regarde si elle est précédée d'une salve massive, comme les deux premières, et si des pourparlers sont enfin datés.",
+   "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+  },
+  {
+   "date": "28 févr.",
+   "evenement": "Fin prévue de l'intérim de Catherine Pollard à la tête de l'ONU",
+   "pourquoi": "Le Conseil de sécurité doit avoir choisi un secrétaire général d'ici là ; un nouvel échec ouvrirait une crise institutionnelle.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+  }
+ ]
+}
