@@ -1,0 +1,1052 @@
+{
+ "date": "2027-01-02",
+ "edito": "Un seul fil ce matin, l'énergie comme champ de bataille : Washington et Israël relancent la guerre contre l'Iran en menaçant Téhéran s'il touche au pétrole du Golfe, le jour même où l'Europe cesse d'acheter le GNL russe. Retiens que l'Europe change de fournisseurs au pire moment, et apprends avec Kent à dire exactement ce que tu sais d'une nuit de guerre : peu de faits, beaucoup de rumeurs.",
+ "lectures": [
+  {
+   "titre": "Iran : Washington et Israël relancent la guerre par une vague de frappes conjointes, « Operation True Alliance », et Trump menace Téhéran s'il touche à l'énergie du Golfe",
+   "source": "Euronews (Peter Barabas et Babak Kamiar), avec AFP et IRNA",
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+   "date_evt": "2027-01-02",
+   "date_pub": "2 janv.",
+   "rattrapage": false,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "arme",
+   "zone": "Moyen-Orient",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Article d'un grand média européen qui s'appuie sur la déclaration de Donald Trump, le communiqué de l'armée israélienne et les médias d'État iraniens (IRNA, télévision d'État via l'AFP) ; le lancement de l'opération, son nom et ses cibles sont confirmés indépendamment par le fil en direct du Times of Israel, qui cite l'armée israélienne, ainsi qu'un tir de missile balistique iranien vers Israël. Reste non vérifiée l'information d'Axios (trois sources anonymes) sur une tentative d'assassinat du Guide suprême Mojtaba Khamenei à Mashhad : aucune source ne la confirme ni ne la dément, et le bilan humain n'était pas connu à la rédaction.",
+   "recoupe": [
+    {
+     "source": "The Times of Israel, fil en direct du 2 janvier (communiqué de Tsahal, reprise d'Axios)",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    }
+   ],
+   "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une vague de frappes sur l'Iran (Téhéran, Ispahan, Mashhad), baptisée « Operation True Alliance », pour dégrader le programme nucléaire et empêcher sa reconstruction ; l'Iran a répondu par un tir de missile balistique vers Israël. L'enjeu : la guerre, qui semblait suspendue depuis des semaines, reprend au moment où Ormuz concentre déjà les attaques contre les navires, et Trump menace explicitement Téhéran s'il vise l'énergie régionale.",
+   "pourquoi": "À la une sans discussion : la reprise d'une guerre ouverte entre deux puissances nucléaires de fait ou de droit et l'Iran, au-dessus du détroit par lequel passe une part majeure du pétrole et du GNL mondiaux, déplace tous les rapports de force du jour, marchés de l'énergie compris.",
+   "regard": "Regarde la phrase de Trump sur l'énergie : elle désigne d'avance la riposte que Washington redoute le plus, les installations du Golfe et le détroit, et fixe une ligne rouge économique, pas militaire. Autre leçon de méthode : l'annonce d'une tentative contre le Guide repose sur trois sources anonymes d'un seul média ; tant qu'elle n'est pas recoupée, elle reste une rumeur d'analyste, pas un fait.",
+   "france": "La France est exposée directement par sa base interarmées d'Abou Dhabi et ses forces dans la région, et indirectement par le prix du pétrole et du GNL, qui pèse sur la facture énergétique et sur TotalEnergies, très présent au Qatar et aux Émirats. Aucune réaction officielle française n'était publiée à l'heure de cette veille : surveille si Paris répète sa ligne de 2026, désapprouver les frappes sans rompre avec Washington.",
+   "acteurs": [
+    {
+     "acteur": "Donald Trump",
+     "veut": "Empêcher définitivement une arme nucléaire iranienne et dissuader toute riposte contre l'énergie du Golfe ; officieusement, agir avant que le nouveau Congrès démocrate ne limite ses pouvoirs de guerre."
+    },
+    {
+     "acteur": "Israël (Tsahal, gouvernement)",
+     "veut": "Dégrader le programme nucléaire et empêcher sa reconstruction, en frappant aussi les chefs militaires, les lanceurs et la défense aérienne."
+    },
+    {
+     "acteur": "Iran (Guide, Gardiens de la révolution)",
+     "veut": "Survivre et montrer qu'il peut riposter, sans donner prise à une escalade qui vise le régime lui-même ; son levier principal reste Ormuz."
+    },
+    {
+     "acteur": "Démocrates du Congrès (Hakeem Jeffries)",
+     "veut": "Reprendre la main dès le 3 janvier pour mettre fin à ce qu'ils appellent une guerre de choix."
+    }
+   ],
+   "dossiers": [
+    "iran",
+    "energie"
+   ],
+   "atlas": {
+    "dimension": 5,
+    "texte": "La guerre est repartie dans la nuit du 1er au 2 janvier 2027, quand les États-Unis et Israël ont lancé une opération conjointe, baptisée « True Alliance » par l'armée israélienne, contre des chefs militaires, des sites de lancement de missiles et la défense aérienne du centre et de l'ouest de l'Iran, avec l'objectif déclaré de dégrader le programme nucléaire et d'empêcher sa reconstruction. Des explosions ont été signalées à Téhéran, Ispahan et Mashhad, et l'Iran a répondu par un tir de missile balistique vers Israël. Le président américain a assorti l'attaque d'une mise en garde explicite contre toute frappe iranienne sur l'énergie régionale, ce qui montre que le rapport de force se joue autant sur les installations du Golfe et le détroit d'Ormuz que sur le programme nucléaire lui-même. Le calendrier pèse aussi : l'opération précède de quelques heures l'arrivée d'une majorité démocrate au Congrès, décidée à encadrer les pouvoirs de guerre de la Maison-Blanche.",
+    "sources": "Euronews, 2 janvier 2027 ; The Times of Israel, fil en direct du 2 janvier 2027."
+   },
+   "quiz": [
+    {
+     "type": "court",
+     "q": "Quel nom l'armée israélienne a-t-elle donné à l'opération conjointe ?",
+     "reponses": [
+      "Operation True Alliance",
+      "true alliance",
+      "operation true alliance"
+     ],
+     "explication": "Le nom insiste sur l'alliance : c'est la première fois que la campagne est présentée d'emblée comme pleinement conjointe.",
+     "extrait": "Operation True Alliance",
+     "ou": "5e paragraphe",
+     "trad": "Opération Véritable Alliance"
+    },
+    {
+     "type": "qcm",
+     "q": "Contre quoi Trump met-il spécialement Téhéran en garde ?",
+     "choix": [
+      "Une attaque contre l'énergie régionale",
+      "Une attaque contre des bases américaines en Europe",
+      "La fermeture de son ambassade à Washington",
+      "Un essai nucléaire"
+     ],
+     "bonne": 0,
+     "explication": "Washington fixe une ligne rouge économique : la riposte la plus redoutée vise les installations du Golfe et les flux d'Ormuz.",
+     "extrait": "if Iran, in any way, shape, or form, attack regional energy",
+     "ou": "3e paragraphe",
+     "trad": "si l'Iran, de quelque manière que ce soit, attaque l'énergie régionale"
+    },
+    {
+     "type": "qcm",
+     "q": "Quel objectif l'armée israélienne affiche-t-elle pour l'opération ?",
+     "choix": [
+      "Dégrader le programme nucléaire et empêcher sa reconstruction",
+      "Occuper la côte iranienne d'Ormuz",
+      "Obtenir la libération d'otages",
+      "Détruire la flotte pétrolière iranienne"
+     ],
+     "bonne": 0,
+     "explication": "L'objectif affiché est nucléaire, même si les cibles citées ailleurs (chefs, lanceurs, défense aérienne) montrent une campagne plus large.",
+     "extrait": "the operation aims to degrade Iran's nuclear program, disrupt efforts to rebuild it",
+     "ou": "6e paragraphe",
+     "trad": "l'opération vise à dégrader le programme nucléaire iranien et à perturber les efforts pour le reconstruire"
+    },
+    {
+     "type": "court",
+     "q": "Dans quelle deuxième ville d'Iran des explosions ont-elles touché un hôtel ?",
+     "reponses": [
+      "Mashhad",
+      "machhad",
+      "mashad"
+     ],
+     "explication": "Mashhad est aussi le lieu où, selon Axios (non confirmé), Israël aurait visé le Guide suprême.",
+     "extrait": "explosions at a hotel in Iran's second-largest city of Mashhad",
+     "ou": "7e paragraphe",
+     "trad": "des explosions dans un hôtel de Mashhad, deuxième ville d'Iran"
+    },
+    {
+     "type": "vf",
+     "q": "Selon l'article, les frappes ont commencé tôt le samedi, heure de l'Iran.",
+     "vrai": true,
+     "explication": "Trump parle de « ce soir » car il s'exprime à l'heure américaine du vendredi : toujours vérifier le fuseau d'une date d'événement.",
+     "extrait": "launched a wave of massive strikes across Iran early Saturday",
+     "ou": "1er paragraphe",
+     "trad": "ont lancé une vague de frappes massives à travers l'Iran tôt samedi"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la phrase « Iran will never have a nuclear weapon » compte-t-elle pour juger la durée de la guerre ?",
+     "choix": [
+      "Elle fixe un objectif maximal difficile à déclarer atteint, donc une campagne potentiellement longue",
+      "Elle annonce la fin des frappes",
+      "Elle signifie que l'Iran a accepté un accord",
+      "Elle ne concerne que les sanctions"
+     ],
+     "bonne": 0,
+     "explication": "Un objectif formulé en « jamais » ne se vérifie pas par une seule salve : il justifie des frappes répétées chaque fois que Téhéran tente de reconstruire.",
+     "extrait": "Iran will never have a nuclear weapon",
+     "ou": "4e paragraphe",
+     "trad": "l'Iran n'aura jamais l'arme nucléaire"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Ligne rouge économique",
+     "alias": [
+      "ligne rouge energetique"
+     ],
+     "def": "Seuil fixé par un belligérant non pas sur des cibles militaires mais sur des flux économiques (énergie, détroits) dont l'atteinte déclencherait une riposte majeure.",
+     "exemple": "Trump menace l'Iran s'il attaque « l'énergie régionale » au moment même où il le frappe.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Source unique anonyme",
+     "alias": [
+      "source unique"
+     ],
+     "def": "Information reposant sur un seul média citant des sources non nommées : elle se signale, ne se présente jamais comme un fait et attend un recoupement indépendant.",
+     "exemple": "La tentative contre Mojtaba Khamenei à Mashhad, rapportée par Axios seul.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Tsahal",
+     "alias": [
+      "idf",
+      "tsahal"
+     ],
+     "def": "Forces de défense d'Israël, l'armée israélienne.",
+     "theme": "arme"
+    },
+    {
+     "terme": "IRNA",
+     "alias": [
+      "irna"
+     ],
+     "def": "Agence de presse officielle de la République islamique d'Iran.",
+     "theme": "info"
+    },
+    {
+     "terme": "Mojtaba Khamenei",
+     "alias": [
+      "khamenei",
+      "mojtaba"
+     ],
+     "def": "Guide suprême de l'Iran, selon les sources de la veille, fils d'Ali Khamenei ; son sort après les frappes n'est pas établi.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Mashhad",
+     "alias": [
+      "machhad"
+     ],
+     "def": "Deuxième ville d'Iran, dans le nord-est, grand centre religieux chiite.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Ispahan",
+     "alias": [
+      "isfahan"
+     ],
+     "def": "Grande ville du centre de l'Iran, qui abrite d'importantes installations militaires et nucléaires.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Détroit d'Ormuz",
+     "alias": [
+      "ormuz",
+      "hormuz"
+     ],
+     "def": "Passage maritime entre l'Iran et la péninsule Arabique, par lequel transite une part majeure du pétrole et du GNL exportés du Golfe.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Axios",
+     "alias": [
+      "axios"
+     ],
+     "def": "Média américain d'information politique, réputé pour ses révélations fondées sur des sources anonymes.",
+     "theme": "info"
+    },
+    {
+     "terme": "Pouvoirs de guerre",
+     "alias": [
+      "war powers",
+      "war powers resolution"
+     ],
+     "def": "Partage des compétences entre le président américain, chef des armées, et le Congrès, qui déclare la guerre et peut encadrer l'emploi de la force.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Hakeem Jeffries",
+     "alias": [
+      "jeffries"
+     ],
+     "def": "Chef des démocrates à la Chambre des représentants, appelé à en devenir le président avec la nouvelle majorité.",
+     "theme": "jur"
+    }
+   ]
+  },
+  {
+   "titre": "Ukraine : la trêve du Nouvel An coûte six vies civiles et des milliers de violations alléguées, et le bilan de 2026 montre une conquête russe cinq fois plus faible qu'en 2025",
+   "source": "CBS News, avec l'Associated Press",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+   "date_evt": "2027-01-01",
+   "date_pub": "1er janv.",
+   "rattrapage": false,
+   "duree": "4 min, en anglais",
+   "format": "Article",
+   "courant": "guerre",
+   "nat": "info",
+   "zone": "Russie et espace post-soviétique",
+   "fiabilite": "B",
+   "credibilite": "2",
+   "opinion": false,
+   "qualif": "Article de CBS nourri par l'AP : les six morts et les 15 blessés, ainsi que les comptes de violations, sont des chiffres des états-majors ukrainien et russe, recoupés par Meduza mais issus des mêmes sources belligérantes, donc probables plutôt que confirmés. Le bilan territorial de 2026 vient du blog ukrainien Deep State, que CBS dit ne pas pouvoir vérifier ; le commandement américain en Europe, cité par Meduza, confirme seulement l'absence de frappes à longue portée.",
+   "recoupe": [
+    {
+     "source": "Meduza, 1er janvier (état-major ukrainien, ministère russe de la Défense, commandement américain en Europe)",
+     "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians"
+    }
+   ],
+   "resume": "Pendant la trêve du Nouvel An négociée par Washington, Kiev accuse Moscou de 5 700 violations et de six morts civils, Moscou en reproche plus de 4 000 à l'Ukraine ; le blog Deep State chiffre la conquête russe de 2026 à 846 km², cinq fois moins qu'en 2025, presque tout au premier semestre. L'enjeu : ces trêves courtes servent aux deux camps à se présenter en partie raisonnable, tandis que la guerre des chiffres prépare la négociation.",
+   "pourquoi": "Au deuxième rang parce qu'elle donne, pour la première fois sur l'année entière, la mesure d'un front presque figé, ce qui change le rapport de force avant une éventuelle négociation, et parce que c'est un cas d'école de guerre des chiffres.",
+   "regard": "Méfie-toi des chiffres de violations : 5 726 contre 4 007, chaque camp compte ce qui l'arrange et personne ne peut vérifier. Le chiffre utile est ailleurs : presque rien de conquis au second semestre, ce qui affaiblit l'argument russe selon lequel le temps joue pour Moscou.",
+   "france": "Pour Paris, qui soutient Kiev et porte avec Londres les réflexions sur une force de réassurance, un front figé renforce l'hypothèse d'un cessez-le-feu à garantir, donc d'un engagement européen à dimensionner. L'impact est indirect pour les entreprises, mais il conditionne les futurs chantiers de reconstruction où des groupes français se positionnent.",
+   "acteurs": [
+    {
+     "acteur": "Ukraine (état-major, ministère de la Défense)",
+     "veut": "Montrer que la Russie viole la trêve et que l'armée ukrainienne a repris du terrain (1 200 km² et 73 localités revendiqués en 2026)."
+    },
+    {
+     "acteur": "Russie (ministère de la Défense)",
+     "veut": "Renvoyer la responsabilité des violations à Kiev et garder l'image d'une partie disposée aux trêves."
+    },
+    {
+     "acteur": "États-Unis (médiateurs, commandement en Europe)",
+     "veut": "Accumuler des trêves courtes pour installer un processus ; le commandement américain sert d'arbitre discret en constatant l'absence de frappes à longue portée."
+    },
+    {
+     "acteur": "Deep State",
+     "veut": "Blog ukrainien de cartographie du front, dont les relevés servent de référence de fait aux médias, avec le risque d'une source non neutre."
+    }
+   ],
+   "dossiers": [],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quel bilan l'état-major ukrainien donne-t-il des attaques russes pendant la trêve ?",
+     "choix": [
+      "6 morts et 15 blessés",
+      "2 morts et 5 blessés",
+      "23 morts",
+      "Aucune victime"
+     ],
+     "bonne": 0,
+     "explication": "Chiffre ukrainien, repris par CBS et Meduza, mais issu d'une seule partie.",
+     "extrait": "Russian attacks across Ukraine killed six people and wounded 15",
+     "ou": "1er paragraphe",
+     "trad": "des attaques russes à travers l'Ukraine ont tué six personnes et blessé 15"
+    },
+    {
+     "type": "court",
+     "q": "Avec quel moyen principal la Russie aurait-elle violé la trêve, selon Kiev ?",
+     "reponses": [
+      "drones",
+      "des drones",
+      "drone"
+     ],
+     "explication": "Le drone est devenu l'arme de la ligne de front : il permet de violer une trêve sans frappe à longue portée visible.",
+     "extrait": "more than 5,700 times, largely with drones in areas along the front line",
+     "ou": "3e paragraphe",
+     "trad": "plus de 5 700 fois, surtout avec des drones le long de la ligne de front"
+    },
+    {
+     "type": "qcm",
+     "q": "Quand la troisième trêve est-elle prévue ?",
+     "choix": [
+      "Du 6 au 8 janvier, pour le Noël orthodoxe",
+      "Du 14 au 15 janvier",
+      "Le 24 février, anniversaire de l'invasion",
+      "Aucune n'est prévue"
+     ],
+     "bonne": 0,
+     "explication": "Les trêves suivent le calendrier religieux : un vocabulaire de paix sans accord de fond.",
+     "extrait": "A third truce is scheduled from Jan. 6 to Jan. 8 to mark Orthodox Christmas.",
+     "ou": "4e paragraphe",
+     "trad": "Une troisième trêve est prévue du 6 au 8 janvier pour le Noël orthodoxe."
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de kilomètres carrés la Russie a-t-elle occupés en plus en 2026, selon Deep State ?",
+     "choix": [
+      "846,2 km²",
+      "8 462 km²",
+      "84 km²",
+      "1 200 km²"
+     ],
+     "bonne": 0,
+     "explication": "1 200 km² est le chiffre des reprises revendiquées par Kiev, pas de la conquête russe : ne confonds pas les deux.",
+     "extrait": "the increase in occupied territory amounted to 846.2 square kilometers (about 372 square miles)",
+     "ou": "10e paragraphe",
+     "trad": "l'augmentation du territoire occupé s'élève à 846,2 km² (environ 372 miles carrés)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que révèle la répartition de la conquête russe entre les deux semestres de 2026 ?",
+     "choix": [
+      "Un essoufflement : presque tout a été pris au premier semestre",
+      "Une accélération en fin d'année",
+      "Une progression régulière",
+      "Une conquête concentrée en décembre"
+     ],
+     "bonne": 0,
+     "explication": "Moins de 30 miles carrés en six mois : l'offensive russe a presque cessé de produire des gains, ce qui pèse sur le rapport de force à la table de négociation.",
+     "extrait": "297 square miles taken in the first half of the year compared to less than 30 in the second half",
+     "ou": "11e paragraphe",
+     "trad": "297 miles carrés pris au premier semestre contre moins de 30 au second"
+    },
+    {
+     "type": "vf",
+     "q": "CBS affirme avoir vérifié elle-même les chiffres de Deep State.",
+     "vrai": false,
+     "explication": "CBS dit l'inverse : bon réflexe à retenir, signaler quand on reprend un chiffre qu'on ne peut pas contrôler.",
+     "extrait": "CBS News cannot independently verify the figures reported by Deep State",
+     "ou": "12e paragraphe",
+     "trad": "CBS News ne peut pas vérifier de manière indépendante les chiffres de Deep State"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Guerre des chiffres",
+     "alias": [
+      "bataille des chiffres"
+     ],
+     "def": "Usage concurrent de statistiques invérifiables (violations, pertes, territoires) par des belligérants pour gagner la bataille du récit et peser sur une négociation.",
+     "exemple": "5 726 violations selon Kiev, 4 007 selon Moscou pendant la même trêve.",
+     "theme": "info"
+    },
+    {
+     "terme": "Front figé",
+     "alias": [
+      "front gele",
+      "stalemate"
+     ],
+     "def": "Situation où les lignes ne bougent presque plus malgré les combats ; elle pousse vers un cessez-le-feu, chaque camp cherchant à figer la carte à son avantage.",
+     "exemple": "Moins de 30 miles carrés conquis par la Russie au second semestre 2026.",
+     "theme": "arme"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "État-major général ukrainien",
+     "alias": [
+      "etat-major ukrainien",
+      "general staff"
+     ],
+     "def": "Commandement militaire suprême des forces armées ukrainiennes, qui publie chaque jour ses bilans.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Deep State",
+     "alias": [
+      "deepstate",
+      "deep state map"
+     ],
+     "def": "Projet ukrainien de cartographie en sources ouvertes de la ligne de front, très repris par les médias.",
+     "theme": "info"
+    },
+    {
+     "terme": "Trêve",
+     "alias": [
+      "cessez-le-feu",
+      "ceasefire",
+      "treve"
+     ],
+     "def": "Suspension temporaire et limitée des combats, sans règlement du conflit.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Noël orthodoxe",
+     "alias": [
+      "noel orthodoxe"
+     ],
+     "def": "Noël célébré le 7 janvier par les Églises qui suivent le calendrier julien, dont l'Église russe.",
+     "theme": "pensee"
+    },
+    {
+     "terme": "Commandement américain en Europe",
+     "alias": [
+      "eucom"
+     ],
+     "def": "Commandement militaire des États-Unis pour l'Europe, qui a constaté l'absence de frappes à longue portée pendant la trêve.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Frappe à longue portée",
+     "alias": [
+      "longue portee"
+     ],
+     "def": "Attaque par missile ou drone loin derrière la ligne de front, contre des villes ou des infrastructures.",
+     "theme": "arme"
+    },
+    {
+     "terme": "Échange de prisonniers",
+     "alias": [
+      "echange de prisonniers"
+     ],
+     "def": "Restitution réciproque de détenus entre belligérants, l'un des rares canaux qui fonctionnent pendant la guerre.",
+     "theme": "hyb"
+    },
+    {
+     "terme": "Meduza",
+     "alias": [
+      "meduza"
+     ],
+     "def": "Média russe indépendant en exil, installé à Riga.",
+     "theme": "info"
+    }
+   ]
+  },
+  {
+   "titre": "Fin du GNL russe dans l'Union : depuis le 1er janvier, même les contrats de long terme sont interdits, mais 35 milliards de m³ de gaz russe arrivent encore chaque année",
+   "source": "Eunews (Annachiara Magenta)",
+   "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/",
+   "date_evt": "2027-01-01",
+   "date_pub": "30 déc.",
+   "rattrapage": true,
+   "duree": "3 min, en anglais",
+   "format": "Article",
+   "courant": "compet",
+   "nat": "eco",
+   "zone": "Europe et France",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "opinion": false,
+   "qualif": "Média spécialisé des affaires européennes qui s'appuie sur le règlement (UE) 2026/261, les données de la Commission et celles du centre de recherche CREA ; le calendrier de l'interdiction (GNL en janvier 2027, gaz par gazoduc en septembre 2027) et sa nature de règlement commercial sont confirmés indépendamment par The Kyiv Independent. La hausse des importations de novembre est un chiffre du CREA, et la déclaration de Novatek celle d'un acteur intéressé.",
+   "recoupe": [
+    {
+     "source": "The Kyiv Independent, « Structural shift », analyse du règlement (févr. 2026)",
+     "url": "https://kyivindependent.com/structural-shift-eu-ban-on-russian-gas-set-to-harm-russia-long-term-despite-loopholes"
+    }
+   ],
+   "resume": "Depuis le 1er janvier à 0 h, l'Union interdit tout GNL russe, y compris celui livré au titre des contrats de long terme, avec des amendes d'au moins 40 millions d'euros ou 3,5 % du chiffre d'affaires mondial pour les contrevenants ; le gaz par gazoduc suivra en septembre 2027. L'enjeu : la part russe des importations gazières est tombée de 45 % à 13 %, mais environ 35 milliards de m³ entrent encore par an, et Moscou perd son premier marché pour le GNL de Yamal.",
+   "pourquoi": "Rattrapage : publié le 30 décembre et entré en vigueur le 1er janvier à minuit, juste avant la fenêtre de cette veille, qui ne l'avait pas traité. C'est la rupture énergétique la plus structurante de l'Union avec Moscou depuis 2022, et la France y est en première ligne.",
+   "regard": "Remarque le choix juridique : une mesure commerciale votée à la majorité qualifiée, pas une sanction à l'unanimité, pour contourner les vetos hongrois et slovaque. Et regarde la hausse de 84 % des importations en novembre : les acheteurs ont rempli les cuves avant la fermeture, ce qui retarde l'effet réel de la mesure.",
+   "france": "Les hausses de novembre ont surtout profité à la France et à l'Espagne, dont les terminaux recevaient le GNL de Yamal ; TotalEnergies, actionnaire de Yamal LNG, doit désormais réorienter ses volumes. La France devra compenser par du GNL américain ou qatari, au moment où la guerre rend Ormuz incertain.",
+   "acteurs": [
+    {
+     "acteur": "Commission européenne",
+     "veut": "Achever la sortie du gaz russe sans déclencher de crise d'approvisionnement, en gardant une clause de suspension de quatre semaines en cas d'urgence."
+    },
+    {
+     "acteur": "Novatek (Leonid Mikhelson)",
+     "veut": "Livrer jusqu'à la dernière minute et trouver des débouchés en Asie ; officieusement, parier sur les failles (reclassement de l'origine, transit)."
+    },
+    {
+     "acteur": "Hongrie et Slovaquie",
+     "veut": "Garder l'accès au gaz russe par gazoduc ; elles contestent le règlement devant la Cour de justice de l'Union."
+    },
+    {
+     "acteur": "Fournisseurs américains et qataris",
+     "veut": "Prendre la part de marché laissée par la Russie sur le GNL européen."
+    }
+   ],
+   "dossiers": [
+    "energie"
+   ],
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle amende minimale le règlement prévoit-il pour les entreprises contrevenantes ?",
+     "choix": [
+      "40 millions d'euros ou 3,5 % du chiffre d'affaires mondial",
+      "1 million d'euros",
+      "10 % du chiffre d'affaires européen",
+      "Aucune amende, seulement des avertissements"
+     ],
+     "bonne": 0,
+     "explication": "Le montant est pensé pour dissuader les grands énergéticiens, pas les petits négociants.",
+     "extrait": "fines for companies of at least 40 million euros or 3.5 per cent of their annual global turnover",
+     "ou": "4e paragraphe",
+     "trad": "des amendes d'au moins 40 millions d'euros ou 3,5 % du chiffre d'affaires mondial annuel"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment a évolué la part de Moscou dans les importations gazières de l'Union ?",
+     "choix": [
+      "De 45 % en 2021 à 13 % en 2026",
+      "De 20 % à 10 %",
+      "De 45 % à 0 %",
+      "Elle a augmenté"
+     ],
+     "bonne": 0,
+     "explication": "La dépendance a été réduite de plus des deux tiers, mais pas supprimée.",
+     "extrait": "Moscow’s share of the EU’s total gas imports has fallen from 45 per cent in 2021 to 13 per cent in 2026",
+     "ou": "5e paragraphe",
+     "trad": "la part de Moscou dans les importations totales de gaz de l'UE est passée de 45 % en 2021 à 13 % en 2026"
+    },
+    {
+     "type": "court",
+     "q": "À quelle date le GNL russe des contrats de court terme a-t-il été interdit (jour et mois 2026) ?",
+     "reponses": [
+      "25 avril",
+      "25 avril 2026",
+      "25/04"
+     ],
+     "explication": "L'interdiction est progressive : court terme d'abord, long terme au 1er janvier 2027, gazoduc en septembre 2027.",
+     "extrait": "For LNG, the ban came into force on 25 April 2026 for supplies under short-term contracts concluded before 17 June 2025",
+     "ou": "2e paragraphe",
+     "trad": "Pour le GNL, l'interdiction est entrée en vigueur le 25 avril 2026 pour les livraisons au titre de contrats de court terme conclus avant le 17 juin 2025"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi l'interdiction du 1er janvier ne met-elle pas fin à la dépendance européenne au gaz russe ?",
+     "choix": [
+      "Environ 35 milliards de m³ continuent d'arriver chaque année, notamment par gazoduc",
+      "Parce que le règlement a été annulé",
+      "Parce que la Russie a doublé ses prix",
+      "Parce que la France en est exemptée"
+     ],
+     "bonne": 0,
+     "explication": "Le GNL n'est qu'une partie : le gaz par gazoduc n'est visé qu'en septembre 2027.",
+     "extrait": "around 35 billion cubic metres continue to reach the European market each year, with an estimated value of 10 billion euros",
+     "ou": "5e paragraphe",
+     "trad": "environ 35 milliards de m³ continuent d'arriver chaque année sur le marché européen, pour une valeur estimée à 10 milliards d'euros"
+    },
+    {
+     "type": "qcm",
+     "q": "Que traduit la hausse de 84 % des importations de gaz russe en novembre ?",
+     "choix": [
+      "Un stockage de précaution avant l'entrée en vigueur de l'interdiction",
+      "Un échec définitif du règlement",
+      "Une baisse de la demande européenne",
+      "Une décision de la Russie de réduire ses prix de moitié"
+     ],
+     "bonne": 0,
+     "explication": "Les acheteurs anticipent la fermeture : l'effet d'une interdiction se lit sur plusieurs mois, pas le jour J.",
+     "extrait": "European imports of Russian gas rose by 84 per cent in November compared with the previous month",
+     "ou": "6e paragraphe",
+     "trad": "les importations européennes de gaz russe ont augmenté de 84 % en novembre par rapport au mois précédent"
+    },
+    {
+     "type": "vf",
+     "q": "La Commission peut suspendre temporairement l'interdiction, jusqu'à quatre semaines, en cas d'urgence déclarée par un État membre.",
+     "vrai": true,
+     "explication": "C'est la soupape de sécurité du texte, à surveiller si la guerre avec l'Iran perturbe le GNL du Golfe.",
+     "extrait": "to temporarily suspend its application for up to 4 weeks",
+     "ou": "8e paragraphe",
+     "trad": "suspendre temporairement son application pour une durée maximale de quatre semaines"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Mesure commerciale plutôt que sanction",
+     "alias": [
+      "base juridique commerciale"
+     ],
+     "def": "Choix de fonder une rupture économique sur la politique commerciale (majorité qualifiée) plutôt que sur la PESC (unanimité), pour neutraliser les vetos nationaux.",
+     "exemple": "Le règlement 2026/261 sur le gaz russe, contesté par la Hongrie et la Slovaquie.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Stockage d'anticipation",
+     "alias": [
+      "front-loading",
+      "stockage anticipe"
+     ],
+     "def": "Achat massif juste avant l'entrée en vigueur d'une restriction, qui retarde son effet réel sur les flux et les revenus de la cible.",
+     "exemple": "Importations de gaz russe en hausse de 84 % en novembre 2026.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "GNL",
+     "alias": [
+      "gnl",
+      "lng",
+      "gaz naturel liquefie"
+     ],
+     "def": "Gaz naturel liquéfié, transporté par méthanier puis regazéifié dans un terminal.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Yamal LNG",
+     "alias": [
+      "yamal"
+     ],
+     "def": "Usine de liquéfaction de gaz de l'Arctique russe, contrôlée par Novatek, dont TotalEnergies est actionnaire.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Novatek",
+     "alias": [
+      "novatek"
+     ],
+     "def": "Premier producteur privé de gaz russe et principal exportateur de GNL du pays, dirigé par Leonid Mikhelson.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Règlement (UE) 2026/261",
+     "alias": [
+      "2026/261",
+      "reglement gaz russe"
+     ],
+     "def": "Texte européen qui organise l'interdiction progressive des importations de gaz russe, GNL puis gazoduc.",
+     "theme": "jur"
+    },
+    {
+     "terme": "CREA",
+     "alias": [
+      "crea"
+     ],
+     "def": "Centre de recherche sur l'énergie et l'air pur, centre indépendant installé en Finlande qui suit les flux d'énergie russes.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Majorité qualifiée",
+     "alias": [
+      "vmq",
+      "majorite qualifiee"
+     ],
+     "def": "Règle de vote du Conseil de l'UE : 55 % des États représentant au moins 65 % de la population, sans droit de veto individuel.",
+     "theme": "jur"
+    },
+    {
+     "terme": "Contrat de long terme",
+     "alias": [
+      "contrat long terme"
+     ],
+     "def": "Contrat d'approvisionnement gazier sur dix à vingt ans ou plus, souvent avec clause d'achat ferme.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Milliard de mètres cubes",
+     "alias": [
+      "bcm",
+      "md m3"
+     ],
+     "def": "Unité de volume du gaz naturel ; l'Union importait plus de 150 milliards de m³ de gaz russe par an en 2021.",
+     "theme": "eco"
+    }
+   ]
+  }
+ ],
+ "complements": [
+  {
+   "titre": "Words of Estimative Probability (Les mots de la probabilité estimative)",
+   "auteur": "Sherman Kent",
+   "annee": "1964",
+   "type": "Article",
+   "url": "https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf",
+   "courant": "secu",
+   "nat": "info",
+   "fiabilite": "A",
+   "credibilite": "1",
+   "qualif": "Texte intégral publié par la CIA dans sa revue Studies in Intelligence (vol. 8, n° 4), source primaire déclassifiée en 1993. Kent, fondateur de l'analyse du renseignement américain, y défend une thèse personnelle qu'il présente lui-même comme contestée.",
+   "recoupe": [
+    {
+     "source": "CIA, page de la revue Studies in Intelligence",
+     "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability"
+    }
+   ],
+   "resume": "En 1951, une estimation nationale jugeait une attaque soviétique contre la Yougoslavie « une possibilité sérieuse » ; Kent découvre que ses collègues y mettaient des probabilités allant de 20 % à 80 %. Il en tire une règle : une estimation doit être exprimée par une gamme de mots fixes adossés à des probabilités (presque certain, probable, chances égales, probablement pas, presque certainement pas). Contre les « poètes » qui préfèrent la nuance, il plaide pour les « mathématiciens » : un jugement doit être sans ambiguïté et assumé.",
+   "pourquoi": "La lecture n°1 regorge d'informations incertaines (tentative contre le Guide, bilan inconnu, riposte) : Kent apprend à dire exactement à quel point on croit une chose. Dans une note EGE, il justifie ta manière de graduer la confiance et ta cotation des sources.",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Quelle formule de l'estimation de 1951 sur la Yougoslavie pose problème à Kent ?",
+     "choix": [
+      "Une possibilité sérieuse",
+      "Presque certain",
+      "Hautement improbable",
+      "Chances égales"
+     ],
+     "bonne": 0,
+     "explication": "« Sérieuse possibilité » ne dit rien du niveau réel de probabilité : chacun y a mis ses propres chiffres.",
+     "extrait": "an attack on Yugoslavia in 1951 should be considered a serious possibility.",
+     "ou": "section Early Brush with Ambiguity",
+     "trad": "une attaque contre la Yougoslavie en 1951 doit être considérée comme une possibilité sérieuse.",
+     "source_reponse": "Texte intégral de l'article (CIA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelles probabilités Kent lui-même mettait-il derrière cette formule ?",
+     "choix": [
+      "Environ 65 contre 35 en faveur d'une attaque",
+      "10 contre 90",
+      "50 contre 50",
+      "99 contre 1"
+     ],
+     "bonne": 0,
+     "explication": "Même l'auteur principal y voyait plutôt une attaque probable, ce que les lecteurs n'avaient pas compris.",
+     "extrait": "my personal estimate was on the dark side, namely that the odds were around 65 to 35 in favor of an attack.",
+     "ou": "section Early Brush with Ambiguity",
+     "trad": "mon estimation personnelle était pessimiste : environ 65 contre 35 en faveur d'une attaque.",
+     "source_reponse": "Texte intégral de l'article (CIA)"
+    },
+    {
+     "type": "vf",
+     "q": "Les membres du bureau des estimations avaient tous la même probabilité en tête.",
+     "vrai": false,
+     "explication": "C'est toute la découverte de Kent : un mot commun masquait des probabilités très différentes.",
+     "extrait": "each Board member had had somewhat different odds in mind",
+     "ou": "section Early Brush with Ambiguity",
+     "trad": "chaque membre du bureau avait en tête des probabilités assez différentes",
+     "source_reponse": "Texte intégral de l'article (CIA)"
+    },
+    {
+     "type": "court",
+     "q": "Comment Kent surnomme-t-il les partisans d'une expression nuancée, opposés aux « mathématiciens » ?",
+     "reponses": [
+      "poetes",
+      "les poetes",
+      "poets"
+     ],
+     "explication": "Kent reconnaît leur argument mais le rejette : la clarté du jugement prime sur l'élégance.",
+     "extrait": "Quite figuratively I am going to call them the \"poets\" - as opposed to the \"mathematicians\"",
+     "ou": "section The Aesthetic Opposition",
+     "trad": "De manière toute figurée, je les appellerai les « poètes », par opposition aux « mathématiciens »",
+     "source_reponse": "Texte intégral de l'article (CIA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Que signifie « improbable » dans le tableau de Kent ?",
+     "choix": [
+      "Environ trois chances contre une que l'événement n'arrive pas",
+      "Impossible",
+      "Une chance sur deux",
+      "Certain"
+     ],
+     "bonne": 0,
+     "explication": "Un terme d'estimation doit renvoyer à un ordre de grandeur chiffrable, environ 25 % ici.",
+     "extrait": "the chances of its NOT happening are in our judgment about three to one.",
+     "ou": "section An Odds Table",
+     "trad": "les chances qu'il ne se produise PAS sont, à notre avis, d'environ trois contre une.",
+     "source_reponse": "Texte intégral de l'article (CIA)"
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle leçon en tirer pour un analyste qui rapporte la tentative contre le Guide iranien ?",
+     "choix": [
+      "Exprimer un degré de confiance précis et assumé plutôt qu'une formule vague",
+      "Ne jamais rapporter une information incertaine",
+      "Reprendre la formulation du média d'origine",
+      "Laisser le lecteur deviner la probabilité"
+     ],
+     "bonne": 0,
+     "explication": "Kent veut des jugements « sans ambiguïté » et signés : dire par exemple « non confirmé, source unique anonyme ».",
+     "extrait": "Let the judgment be unmistakable and let it be unmistakably ours.",
+     "ou": "conclusion",
+     "trad": "Que le jugement soit sans ambiguïté, et qu'il soit sans ambiguïté le nôtre.",
+     "source_reponse": "Texte intégral de l'article (CIA)"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Probabilité estimative",
+     "alias": [
+      "wep",
+      "mots de probabilite"
+     ],
+     "def": "Vocabulaire normalisé qui associe chaque expression d'incertitude à une fourchette de probabilité, pour que l'auteur et le lecteur d'une estimation comprennent la même chose.",
+     "exemple": "« Probable » vaut environ 75 % chez Kent.",
+     "theme": "methode"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Sherman Kent",
+     "alias": [
+      "kent"
+     ],
+     "def": "Historien de Yale devenu dirigeant du bureau des estimations nationales de la CIA, considéré comme le père de l'analyse du renseignement.",
+     "theme": "methode"
+    },
+    {
+     "terme": "NIE",
+     "alias": [
+      "nie",
+      "national intelligence estimate"
+     ],
+     "def": "Estimation nationale de renseignement : jugement coordonné de la communauté du renseignement américaine sur une question.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Studies in Intelligence",
+     "alias": [
+      "studies in intelligence"
+     ],
+     "def": "Revue professionnelle de la CIA consacrée au métier du renseignement.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Estimation",
+     "alias": [
+      "estimate"
+     ],
+     "def": "Jugement analytique sur ce qui est probable quand les faits manquent, distinct du fait établi.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Cotation",
+     "alias": [
+      "grille de l'amiraute"
+     ],
+     "def": "Évaluation séparée de la fiabilité d'une source et de la crédibilité d'une information.",
+     "theme": "methode"
+    },
+    {
+     "terme": "Yougoslavie de Tito",
+     "alias": [
+      "yougoslavie",
+      "tito"
+     ],
+     "def": "État communiste qui avait rompu avec Staline en 1948, d'où la crainte d'une attaque soviétique en 1951.",
+     "theme": "pensee"
+    }
+   ]
+  },
+  {
+   "titre": "The Bridge: Natural Gas in a Redivided Europe (Le pont : le gaz naturel dans une Europe à nouveau divisée)",
+   "auteur": "Thane Gustafson",
+   "annee": "2020",
+   "type": "Livre",
+   "url": "https://media.nature.com/original/magazine-assets/d41586-019-03694-y/d41586-019-03694-y.pdf",
+   "courant": "compet",
+   "nat": "eco",
+   "fiabilite": "B",
+   "credibilite": "1",
+   "qualif": "Livre de référence publié par Harvard University Press, connu ici par deux comptes rendus académiques concordants, celui d'Andrew Moravcsik dans Nature et celui de Jeronim Perović (université de Zurich). Sa thèse centrale, la résilience du commerce gazier face à la politique, est une interprétation que 2022 puis l'interdiction de 2027 ont démentie.",
+   "recoupe": [
+    {
+     "source": "Jeronim Perović, compte rendu de The Bridge (université de Zurich)",
+     "url": "https://www.hist.uzh.ch/dam/jcr:e3f0d0c1-02ad-4f80-b082-fc8a1451b916/Perovic_Review%20of%20The%20Bridge_JMH_1-2021.pdf"
+    }
+   ],
+   "resume": "Gustafson retrace soixante ans de commerce gazier entre l'URSS, puis la Russie, et l'Europe : malgré Prague en 1968, la Pologne en 1981 ou la chute de l'URSS, les flux sont restés presque constants, parce que les gazoducs créent une dépendance mutuelle de long terme. Selon lui, la libéralisation européenne a donné l'essentiel du levier à l'acheteur et le gaz a modéré les conflits. Il conclut que le gaz russe resterait le grand « pont » énergétique de l'Europe vers les renouvelables.",
+   "pourquoi": "C'est le meilleur livre pour comprendre ce que l'interdiction du GNL russe brise : une relation que l'on croyait à l'abri de la géopolitique. Dans un écrit EGE, utilise-le comme thèse à discuter : l'interdépendance protège-t-elle, ou crée-t-elle une vulnérabilité exploitable ?",
+   "quiz": [
+    {
+     "type": "qcm",
+     "q": "Selon le compte rendu de Nature, quelle est la thèse de Gustafson sur le commerce du gaz ?",
+     "choix": [
+      "Il reflète des tendances lentes de l'offre et de la demande plus que la géopolitique",
+      "Il est entièrement dicté par le Kremlin",
+      "Il a disparu après 1991",
+      "Il dépend seulement des États-Unis"
+     ],
+     "bonne": 0,
+     "explication": "Gustafson privilégie les déterminants économiques et techniques sur les chocs politiques.",
+     "extrait": "the trade in gas reflects slow-moving patterns of market demand and supply",
+     "ou": "p. 30, début",
+     "trad": "le commerce du gaz reflète des tendances lentes de l'offre et de la demande",
+     "source_reponse": "Andrew Moravcsik, Nature, 2019"
+    },
+    {
+     "type": "vf",
+     "q": "Pour Gustafson, les relations gazières Europe-Russie ont été bouleversées par chaque crise politique.",
+     "vrai": false,
+     "explication": "Il souligne au contraire leur quasi-constance malgré les chocs.",
+     "extrait": "Yet relations between Europe and Russia in the natural-gas sector have remained nearly constant.",
+     "ou": "p. 30",
+     "trad": "Pourtant, les relations entre l'Europe et la Russie dans le gaz sont restées presque constantes.",
+     "source_reponse": "Andrew Moravcsik, Nature, 2019"
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi les gazoducs créent-ils une relation durable ?",
+     "choix": [
+      "Ils prennent des décennies à construire puis fonctionnent des décennies",
+      "Ils sont bon marché et faciles à déplacer",
+      "Ils appartiennent tous à l'UE",
+      "Ils transportent aussi du pétrole"
+     ],
+     "bonne": 0,
+     "explication": "L'infrastructure fixe lie acheteur et vendeur sur le long terme, contrairement au GNL, qui peut changer de destination.",
+     "extrait": "Pipelines take decades to build, then tend to operate for decades more",
+     "ou": "p. 30-31",
+     "trad": "Les gazoducs prennent des décennies à construire, puis fonctionnent généralement des décennies de plus",
+     "source_reponse": "Andrew Moravcsik, Nature, 2019"
+    },
+    {
+     "type": "court",
+     "q": "Selon Perović résumant Gustafson, qui détient l'essentiel du levier après la libéralisation européenne ?",
+     "reponses": [
+      "l'acheteur",
+      "acheteur",
+      "the buyer"
+     ],
+     "explication": "Le passage au prix spot et au GNL a transféré le pouvoir vers les clients européens.",
+     "extrait": "the buyer has most of the leverage.",
+     "ou": "p. 194",
+     "trad": "c'est l'acheteur qui détient l'essentiel du levier.",
+     "source_reponse": "Jeronim Perović, compte rendu"
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Gustafson jugeait-il l'effet de Nord Stream 2 ?",
+     "choix": [
+      "Plus de dépendance européenne, sans plus de levier pour la Russie",
+      "Une indépendance totale de l'Europe",
+      "Un levier décisif pour Moscou",
+      "Sans effet sur la dépendance"
+     ],
+     "bonne": 0,
+     "explication": "C'est précisément le pari que 2022 a invalidé : la dépendance a bien été utilisée comme levier.",
+     "extrait": "will undoubtedly increase European dependency on Russian gas, but is unlikely to give Russia more leverage",
+     "ou": "p. 194",
+     "trad": "augmentera sans doute la dépendance européenne au gaz russe, mais ne donnera probablement pas plus de levier à la Russie",
+     "source_reponse": "Jeronim Perović, compte rendu"
+    },
+    {
+     "type": "qcm",
+     "q": "Que montre l'interdiction de 2027 au regard de la thèse du livre ?",
+     "choix": [
+      "Que la géopolitique peut finalement rompre une interdépendance que l'on croyait stable",
+      "Que Gustafson avait entièrement raison",
+      "Que le gaz russe reste le « pont » de l'Europe",
+      "Que les gazoducs ont disparu"
+     ],
+     "bonne": 0,
+     "explication": "La thèse d'une interdépendance modératrice est à discuter avec Farrell et Newman : une dépendance peut devenir une arme.",
+     "extrait": "Russian gas is likely to remain Europe’s major energy bridge to a future world of renewables.",
+     "ou": "p. 31, conclusion",
+     "trad": "le gaz russe devrait rester le grand pont énergétique de l'Europe vers un monde d'énergies renouvelables.",
+     "source_reponse": "Andrew Moravcsik, Nature, 2019"
+    }
+   ],
+   "notions": [
+    {
+     "terme": "Marchandise relationnelle",
+     "alias": [
+      "relationship commodity"
+     ],
+     "def": "Bien dont l'échange repose sur une infrastructure fixe et des contrats longs, qui lient durablement acheteur et vendeur au-delà du seul prix.",
+     "exemple": "Le gaz par gazoduc entre la Russie et l'Europe de 1968 à 2022.",
+     "theme": "eco"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Thane Gustafson",
+     "alias": [
+      "gustafson"
+     ],
+     "def": "Politiste américain de Georgetown, spécialiste de l'énergie russe.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Nord Stream 2",
+     "alias": [
+      "nord stream"
+     ],
+     "def": "Gazoduc sous la Baltique entre la Russie et l'Allemagne, achevé en 2021 et jamais mis en service commercial.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Prix spot",
+     "alias": [
+      "spot"
+     ],
+     "def": "Prix d'une livraison immédiate sur le marché, par opposition au prix indexé d'un contrat long.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Gazprom",
+     "alias": [
+      "gazprom"
+     ],
+     "def": "Groupe gazier russe contrôlé par l'État, longtemps monopole des exportations par gazoduc.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Interdépendance",
+     "alias": [
+      "interdependance"
+     ],
+     "def": "Dépendance réciproque entre deux acteurs, qui peut stabiliser leur relation ou être retournée en arme.",
+     "theme": "eco"
+    },
+    {
+     "terme": "Libéralisation du marché gazier",
+     "alias": [
+      "liberalisation"
+     ],
+     "def": "Politique européenne d'ouverture à la concurrence, de séparation des réseaux et de transparence des prix.",
+     "theme": "norm"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "3 janv.",
+   "evenement": "Réunion à Téhéran des ministres des Affaires étrangères de Turquie, d'Arabie saoudite, du Qatar, d'Égypte et du Pakistan",
+   "pourquoi": "Prévue avant les frappes : regarde si elle est maintenue et si une médiation régionale s'organise.",
+   "url": "https://aroundprague.cz/en/news/us/trump-news-today-january-1-2027-all-options-open-on-cuba-as-panel-backs-d-c"
+  },
+  {
+   "date": "3 janv.",
+   "evenement": "Installation du nouveau Congrès américain à majorité démocrate",
+   "pourquoi": "Hakeem Jeffries promet d'agir contre la guerre en Iran dans les 100 premières heures : premier test des pouvoirs de guerre.",
+   "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+  },
+  {
+   "date": "6-8 janv.",
+   "evenement": "Troisième trêve en Ukraine, pour le Noël orthodoxe",
+   "pourquoi": "Observe si elle est précédée d'une salve massive et si un calendrier de négociation apparaît.",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+  }
+ ]
+}
